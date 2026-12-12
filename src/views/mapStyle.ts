@@ -21,7 +21,7 @@ export const LAND_STYLE = {
 export const TILES = {
   url: 'tiles/cawm/{z}/{x}/{y}.png',
   minNativeZoom: 4,
-  maxNativeZoom: 9,
+  maxNativeZoom: 8,
 };
 
 export function markerHtml(placeId: string, certainty: Certainty, dimmed: boolean, label: string): string {

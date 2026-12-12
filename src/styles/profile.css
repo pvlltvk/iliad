@@ -135,10 +135,14 @@
   font-style: italic;
   color: var(--clay-light);
   margin-bottom: 0.5rem;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
 }
 
 .quote__translation {
   margin-bottom: 0.5rem;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
 }
 
 .quote footer .ref {
