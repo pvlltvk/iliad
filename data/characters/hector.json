@@ -1,0 +1,185 @@
+{
+  "id": "hector",
+  "side": "trojan",
+  "name": {
+    "en": "Hector",
+    "ru": "Гектор",
+    "el": "Έκτορας",
+    "grc": "Ἕκτωρ"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.242",
+      "grc": "Ἕκτορος ἀνδροφόνοιο",
+      "text": {
+        "en": "man-slaying Hector",
+        "ru": "мужеубийца Гектор",
+        "el": "ο ανδροφόνος Έκτορας"
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.816",
+      "grc": "κορυθαίολος Ἕκτωρ",
+      "text": {
+        "en": "Hector of the flashing helmet",
+        "ru": "шлемоблещущий Гектор",
+        "el": "ο Έκτορας με την αστραφτερή περικεφαλαία"
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.505",
+      "grc": "φαίδιμος Ἕκτωρ",
+      "text": {
+        "en": "glorious Hector",
+        "ru": "блистательный Гектор",
+        "el": "ο λαμπρός Έκτορας"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of King Priam and Queen Hecuba, Hector is the first warrior of Troy and the commander of its army. He is married to Andromache, and their son is still a baby in arms. His father is too old to fight, so the defence of the city rests on him.",
+        "ru": "Сын царя Приама и царицы Гекубы, Гектор — первый воин Трои и предводитель её войска. Он женат на Андромахе, их сын ещё младенец. Отец слишком стар для битв, и защита города держится на Гекторе.",
+        "el": "Γιος του βασιλιά Πρίαμου και της βασίλισσας Εκάβης, ο Έκτορας είναι ο πρώτος πολεμιστής της Τροίας και αρχηγός του στρατού της. Είναι παντρεμένος με την Ανδρομάχη και ο γιος τους είναι ακόμη βρέφος. Ο πατέρας του είναι πολύ γέρος για να πολεμήσει, κι έτσι η άμυνα της πόλης στηρίζεται σε εκείνον."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.440-449",
+      "text": {
+        "en": "Book 6 shows what he is fighting for. Back inside the walls he meets his mother, his brother Paris with Helen, and finally his wife and son at the Scaean Gate. He tells Andromache plainly that he believes Troy will fall one day, yet shame and the habit of leading from the front send him back to the battle.",
+        "ru": "Шестая песнь показывает, за что он сражается. Вернувшись в город, он встречает мать, брата Париса с Еленой и, наконец, жену и сына у Скейских ворот. Андромахе он прямо говорит, что Троя однажды падёт, — и всё же стыд и привычка биться в первых рядах возвращают его на поле боя.",
+        "el": "Η έκτη ραψωδία δείχνει για ποιο πράγμα πολεμά. Μέσα στα τείχη συναντά τη μητέρα του, τον αδελφό του τον Πάρη με την Ελένη και, τέλος, τη γυναίκα και τον γιο του στις Σκαιές Πύλες. Λέει καθαρά στην Ανδρομάχη ότι πιστεύει πως η Τροία κάποτε θα πέσει· κι όμως η ντροπή και η συνήθεια να μάχεται στην πρώτη γραμμή τον στέλνουν πίσω στη μάχη."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.99-110",
+      "text": {
+        "en": "Success makes him overconfident. When Achilles returns to the field, Hector has kept the Trojans camped on the plain against advice, and the army is routed. Alone before the Scaean Gate, he admits to himself that his own folly has cost Trojan lives, and he cannot face the reproach that waits for him inside.",
+        "ru": "Успехи делают его самонадеянным. Когда Ахиллес возвращается в бой, войско, которое Гектор вопреки советам оставил в поле, обращено в бегство. Оставшись один перед Скейскими воротами, он признаётся себе, что погубил людей своим безрассудством, и не может вынести упрёков, которые ждут его в городе.",
+        "el": "Οι επιτυχίες τον κάνουν υπερβολικά σίγουρο. Όταν ο Αχιλλέας επιστρέφει στη μάχη, ο στρατός, που ο Έκτορας τον κράτησε στον κάμπο παρά τις συμβουλές, τρέπεται σε φυγή. Μόνος μπροστά στις Σκαιές Πύλες, παραδέχεται στον εαυτό του ότι η απερισκεψία του κόστισε ζωές, και δεν αντέχει την ντροπή που τον περιμένει μέσα στην πόλη."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 3,
+      "ref": "3.38-76",
+      "text": {
+        "en": "Seeing Paris shrink from Menelaus, he rebukes his brother before the army and shames him into a duel.",
+        "ru": "Видя, как Парис отступает перед Менелаем, он при всём войске осыпает брата упрёками и заставляет его принять поединок.",
+        "el": "Βλέποντας τον Πάρη να υποχωρεί μπροστά στον Μενέλαο, τον επιπλήττει μπροστά σε όλο τον στρατό και τον ντροπιάζει ώσπου να δεχτεί τη μονομαχία."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.394-481",
+      "text": {
+        "en": "At the Scaean Gate he says farewell to Andromache. His baby son screams at the nodding plume of his helmet; Hector laughs, takes it off, and prays that the boy will one day be a better man than his father.",
+        "ru": "У Скейских ворот он прощается с Андромахой. Младенец пугается колышущегося гребня на шлеме; Гектор смеётся, снимает шлем и молит богов, чтобы сын однажды превзошёл отца.",
+        "el": "Στις Σκαιές Πύλες αποχαιρετά την Ανδρομάχη. Το μωρό του τρομάζει με το λοφίο της περικεφαλαίας· ο Έκτορας γελά, τη βγάζει και εύχεται στους θεούς ο γιος του να γίνει κάποτε καλύτερος από τον πατέρα του."
+      }
+    },
+    {
+      "book": 7,
+      "ref": "7.244-305",
+      "text": {
+        "en": "He fights Ajax in single combat until nightfall; neither wins, and the two part as friends, trading a sword for a belt.",
+        "ru": "До самой ночи бьётся в поединке с Аяксом Теламонидом; победителя нет, и противники расходятся друзьями, обменявшись мечом и поясом.",
+        "el": "Μονομαχεί με τον Αίαντα ώσπου πέφτει η νύχτα· κανείς δεν νικά και οι δύο χωρίζουν φίλοι, ανταλλάσσοντας ένα ξίφος με μια ζώνη."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.445-471",
+      "text": {
+        "en": "He smashes the gate of the Achaean wall with a huge stone and leaps through, eyes blazing, calling the Trojans after him.",
+        "ru": "Огромным камнем он разбивает ворота ахейской стены и врывается внутрь с огнём в глазах, призывая троян за собой.",
+        "el": "Με μια τεράστια πέτρα σπάει την πύλη του τείχους των Αχαιών και ορμά μέσα με μάτια που φλέγονται, καλώντας τους Τρώες να τον ακολουθήσουν."
+      }
+    },
+    {
+      "book": 15,
+      "ref": "15.704-718",
+      "text": {
+        "en": "He grips the stern of Protesilaus' ship and shouts for fire: the Trojans have reached the Achaean ships at last.",
+        "ru": "Он хватается за корму корабля Протесилая и кличет огня: трояне наконец у ахейских судов.",
+        "el": "Πιάνει την πρύμνη του πλοίου του Πρωτεσίλαου και φωνάζει να φέρουν φωτιά· οι Τρώες έφτασαν επιτέλους στα πλοία των Αχαιών."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.818-861",
+      "text": {
+        "en": "He deals the last blow to Patroclus, already stripped of his armour by Apollo and wounded by Euphorbus. The dying Patroclus warns him that his own death at Achilles' hands is near.",
+        "ru": "Он наносит последний удар Патроклу, которого уже обезоружил Аполлон и ранил Эвфорб. Умирая, Патрокл предрекает, что и Гектору недолго жить: его сразит Ахиллес.",
+        "el": "Δίνει το τελειωτικό χτύπημα στον Πάτροκλο, που ο Απόλλωνας τον είχε ήδη ξεγυμνώσει από τα όπλα του και ο Εύφορβος τον είχε πληγώσει. Ο ετοιμοθάνατος Πάτροκλος τον προειδοποιεί ότι κι ο δικός του θάνατος από το χέρι του Αχιλλέα είναι κοντά."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.284-313",
+      "text": {
+        "en": "Now wearing the armour of Achilles, taken from Patroclus, he scorns Polydamas' advice to retreat behind the walls, and the Trojans cheer him on.",
+        "ru": "Уже облачённый в доспехи Ахиллеса, снятые с Патрокла, он отвергает совет Полидамаса отступить за стены, и трояне шумно его поддерживают.",
+        "el": "Φορώντας πια την πανοπλία του Αχιλλέα, που την πήρε από τον Πάτροκλο, απορρίπτει τη συμβουλή του Πολυδάμαντα να αποσυρθούν πίσω από τα τείχη, και οι Τρώες τον επευφημούν."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.136-363",
+      "text": {
+        "en": "When Achilles comes at him, he runs three times around the walls of Troy. Athena, disguised as his brother Deiphobus, tricks him into standing; finding himself alone, he charges anyway and falls to Achilles' spear.",
+        "ru": "Когда Ахиллес устремляется на него, он трижды обегает стены Трои. Афина, приняв облик его брата Деифоба, обманом заставляет его остановиться; поняв, что остался один, Гектор всё же бросается в бой и падает от копья Ахиллеса.",
+        "el": "Όταν ο Αχιλλέας ορμά καταπάνω του, τρέχει τρεις φορές γύρω από τα τείχη της Τροίας. Η Αθηνά, με τη μορφή του αδελφού του Δηίφοβου, τον ξεγελά και τον κάνει να σταθεί· όταν βλέπει ότι είναι μόνος, ορμά παρ’ όλα αυτά και πέφτει από το δόρυ του Αχιλλέα."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.777-804",
+    "text": {
+      "en": "Achilles drags his body behind his chariot and keeps it unburied for days, until Priam ransoms it. The Trojans spend nine days gathering wood, burn Hector on the tenth and heap up his barrow; the Iliad ends with his funeral.",
+      "ru": "Ахиллес волочит его тело за колесницей и много дней не отдаёт его, пока Приам не выкупает сына. Девять дней трояне свозят лес, на десятый сжигают Гектора и насыпают над ним курган: погребением Гектора «Илиада» и заканчивается.",
+      "el": "Ο Αχιλλέας σέρνει το σώμα του πίσω από το άρμα του και το κρατά άταφο για μέρες, ώσπου ο Πρίαμος το εξαγοράζει. Εννιά μέρες οι Τρώες κουβαλούν ξύλα, τη δέκατη καίνε τον Έκτορα και υψώνουν τον τύμβο του· με την κηδεία του τελειώνει η «Ιλιάδα»."
+    }
+  },
+  "quotes": [
+    {
+      "book": 6,
+      "ref": "6.447-449",
+      "grc": "εὖ γὰρ ἐγὼ τόδε οἶδα κατὰ φρένα καὶ κατὰ θυμόν·\nἔσσεται ἦμαρ ὅτʼ ἄν ποτʼ ὀλώλῃ Ἴλιος ἱρὴ\nκαὶ Πρίαμος καὶ λαὸς ἐϋμμελίω Πριάμοιο.",
+      "en": "Well do I know that the day will surely come when mighty Ilius shall be destroyed with Priam and Priam’s people…",
+      "ru": "Твердо я ведаю сам, убеждаясь и мыслью и сердцем,\nБудет некогда день, и погибнет священная Троя,\nС нею погибнет Приам и народ копьеносца Приама.",
+      "el": "ὅτ’ εἶναι τοῦτο φανερὸ στὰ βάθη τῆς ψυχῆς μου·\nθὰ φθάσ’ ἡ μέρα νὰ χαθῆ κι ἡ ῎Ιλιος ἡ ἁγία\nκαὶ ὁ Πρίαμος ὁ δυνατὸς μὲ ὅλον τὸν λαόν του."
+    },
+    {
+      "book": 12,
+      "ref": "12.243",
+      "grc": "εἷς οἰωνὸς ἄριστος ἀμύνεσθαι περὶ πάτρης.",
+      "en": "There is one omen, and one only—that a man should fight for his country.",
+      "ru": "Знаменье лучшее всех — за отечество храбро сражаться!",
+      "el": "ἔνα σημάδι μόνον\nεἶναι καλόν, νὰ προμαχῆς γιὰ τὴν γλυκιὰ πατρίδα."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/hector.webp",
+    "title": {
+      "en": "Hector arming, with Priam and Hecuba, Attic red-figure amphora (Euthymides), c. 510 BC",
+      "ru": "Гектор облачается в доспехи, рядом Приам и Гекуба, аттическая краснофигурная амфора (Евфимид), ок. 510 до н. э.",
+      "el": "Ο Έκτορας οπλίζεται, με τον Πρίαμο και την Εκάβη, αττικός ερυθρόμορφος αμφορέας (Ευθυμίδης), γύρω στο 510 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Staatliche Antikensammlungen, Munich, Inv. 2307; photo: Bibi Saint-Pol",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hektor_arming_Staatliche_Antikensammlungen_2307.jpg"
+  }
+}

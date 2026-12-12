@@ -1,0 +1,159 @@
+{
+  "id": "andromache",
+  "side": "trojan",
+  "name": {
+    "en": "Andromache",
+    "ru": "Андромаха",
+    "el": "Ανδρομάχη",
+    "grc": "Ἀνδρομάχη"
+  },
+  "firstBook": 6,
+  "epithets": [
+    {
+      "book": 6,
+      "ref": "6.377",
+      "grc": "Ἀνδρομάχη λευκώλενος",
+      "text": {
+        "en": "white-armed Andromache",
+        "ru": "лилейнораменная Андромаха",
+        "el": "η λευκοχέρα Ανδρομάχη"
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.394",
+      "grc": "ἄλοχος πολύδωρος",
+      "text": {
+        "en": "richly dowered wife",
+        "ru": "богато одарённая супруга",
+        "el": "η πολύπροικη σύζυγος"
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.395",
+      "grc": "θυγάτηρ μεγαλήτορος Ἠετίωνος",
+      "text": {
+        "en": "daughter of great-hearted Eetion",
+        "ru": "дочь великодушного Этиона",
+        "el": "η κόρη του μεγαλόψυχου Ηετίωνα"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Hector's wife, daughter of Eetion, king of Thebe under Mount Placus, a city of the Cilicians not far from Troy. She and Hector have one child, the baby Astyanax.",
+        "ru": "Жена Гектора, дочь Этиона, царя Фив Плакийских — города киликийцев неподалёку от Трои. У неё и Гектора единственный сын, младенец Астианакс.",
+        "el": "Η σύζυγος του Έκτορα, κόρη του Ηετίωνα, βασιλιά της Θήβης κάτω από το όρος Πλάκος, πόλης των Κιλίκων κοντά στην Τροία. Εκείνη και ο Έκτορας έχουν ένα παιδί, τον μικρό Αστυάνακτα."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.407-439",
+      "text": {
+        "en": "She meets Hector at the Scaean Gate and reminds him that Achilles killed her father and all seven of her brothers when he sacked Thebe, so that Hector is now father, mother, brother and husband to her. She begs him to fight from the wall, and even gives him a soldier's advice about its weakest point.",
+        "ru": "Встретив Гектора у Скейских ворот, Андромаха напоминает ему, что Ахиллес, разорив Фивы, убил её отца и всех семерых братьев: теперь Гектор для неё и отец, и мать, и брат, и муж. Она молит его сражаться со стены и даже, как опытный воин, указывает самое уязвимое её место.",
+        "el": "Συναντά τον Έκτορα στις Σκαιές Πύλες και του θυμίζει ότι ο Αχιλλέας, όταν κούρσεψε τη Θήβη, σκότωσε τον πατέρα της και τους επτά αδελφούς της, κι έτσι τώρα ο Έκτορας είναι γι’ αυτήν πατέρας, μητέρα, αδελφός και σύζυγος. Τον ικετεύει να πολεμήσει από το τείχος και του δείχνει μάλιστα, σαν έμπειρος πολεμιστής, το πιο αδύναμο σημείο του."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.437-472",
+      "text": {
+        "en": "When the end comes she is at home at her loom, ordering a bath to be heated for Hector's return from battle. Hearing the wailing from the tower, she runs to the wall, sees his body dragged towards the ships and faints, flinging away the headdress Aphrodite gave her on her wedding day.",
+        "ru": "Когда наступает конец, она сидит дома за станком и велит согреть воду, чтобы Гектор омылся, вернувшись из боя. Услышав вопли с башни, она бежит на стену, видит, как его тело волокут к кораблям, и падает без чувств, сбросив с головы покрывало — свадебный дар Афродиты.",
+        "el": "Όταν έρχεται το τέλος, είναι στο σπίτι, στον αργαλειό, και διατάζει να ζεστάνουν νερό για να λουστεί ο Έκτορας όταν γυρίσει από τη μάχη. Ακούγοντας τους θρήνους από τον πύργο, τρέχει στο τείχος, βλέπει το σώμα του να το σέρνουν προς τα πλοία και λιποθυμά, πετώντας μακριά το κεφαλόδεσμο που της χάρισε η Αφροδίτη τη μέρα του γάμου της."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 6,
+      "ref": "6.369-389",
+      "text": {
+        "en": "Hector looks for her at home, but she has rushed to the great tower with the nurse and the baby, frantic at news that the Trojans are losing.",
+        "ru": "Гектор ищет её дома, но она с кормилицей и младенцем бросилась на великую башню, услышав, что трояне терпят поражение.",
+        "el": "Ο Έκτορας την ψάχνει στο σπίτι, όμως εκείνη έχει τρέξει με την τροφό και το μωρό στον μεγάλο πύργο, ταραγμένη από τα νέα ότι οι Τρώες χάνουν."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.466-484",
+      "text": {
+        "en": "Their son is frightened by Hector's helmet and both parents laugh; she takes the child back, smiling through her tears.",
+        "ru": "Сын пугается отцовского шлема, и оба родителя смеются; она принимает ребёнка из рук Гектора, улыбаясь сквозь слёзы.",
+        "el": "Ο γιος τους τρομάζει με την περικεφαλαία του πατέρα του και γελούν και οι δύο· εκείνη παίρνει πίσω το παιδί χαμογελώντας μέσα από τα δάκρυά της."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.494-502",
+      "text": {
+        "en": "She walks home, turning back again and again, and with her maids mourns Hector in his own house while he is still alive.",
+        "ru": "Она идёт домой, то и дело оглядываясь, и вместе со служанками оплакивает Гектора в его доме, хотя он ещё жив.",
+        "el": "Γυρίζει στο σπίτι κοιτάζοντας ξανά και ξανά πίσω, και με τις δούλες της θρηνεί τον Έκτορα μέσα στο σπίτι του ενώ είναι ακόμη ζωντανός."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.477-514",
+      "text": {
+        "en": "Her lament on the wall: Hector's death leaves her a widow and their son an orphan, while his body lies naked by the ships for dogs and worms.",
+        "ru": "Её плач на стене: смерть Гектора делает её вдовой, а сына сиротой, и тело мужа нагим лежит у кораблей на съедение псам и червям.",
+        "el": "Ο θρήνος της στο τείχος: ο θάνατος του Έκτορα την αφήνει χήρα και το παιδί τους ορφανό, ενώ το σώμα του κείτεται γυμνό στα πλοία, βορά στα σκυλιά και στα σκουλήκια."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.723-745",
+      "text": {
+        "en": "At the funeral she leads the women's lament, holding Hector's head in her hands.",
+        "ru": "На погребении она первой начинает плач, держа в руках голову Гектора.",
+        "el": "Στην κηδεία αρχίζει πρώτη τον θρήνο των γυναικών, κρατώντας στα χέρια της το κεφάλι του Έκτορα."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.725-738",
+    "text": {
+      "en": "The poem ends before her fate, but she foresees it: Troy will be sacked, she will be carried off as a slave in the Achaean ships, and her son will either share her slavery or be hurled from the tower by some Achaean whose kinsman Hector killed.",
+      "ru": "Поэма заканчивается раньше, чем свершается её судьба, но Андромаха её предвидит: Троя будет разорена, саму её увезут рабыней на ахейских кораблях, а сын либо разделит её неволю, либо его сбросит с башни какой-нибудь ахеец, мстя за родича, убитого Гектором.",
+      "el": "Το έπος τελειώνει πριν από τη μοίρα της, όμως εκείνη την προβλέπει: η Τροία θα κουρσευτεί, η ίδια θα πάρει τον δρόμο της σκλαβιάς με τα πλοία των Αχαιών, και ο γιος της ή θα τη συνοδέψει στη δουλεία ή θα τον γκρεμίσει από τον πύργο κάποιος Αχαιός που ο Έκτορας του σκότωσε συγγενή."
+    }
+  },
+  "quotes": [
+    {
+      "book": 6,
+      "ref": "6.429-430",
+      "grc": "Ἕκτορ ἀτὰρ σύ μοί ἐσσι πατὴρ καὶ πότνια μήτηρ\nἠδὲ κασίγνητος, σὺ δέ μοι θαλερὸς παρακοίτης·",
+      "en": "Nay—Hector—you who to me are father, mother, brother, and dear husband…",
+      "ru": "Гектор, ты все мне теперь — и отец, и любезная матерь,\nТы и брат мой единственный, ты и супруг мой прекрасный!",
+      "el": "῞Εκτωρ, σὺ εἶσαι δι’ ἐμὲ πατέρας καὶ μητέρα,\nσὺ ἀδελφός, σὺ ἀνθηρὸς τῆς κλίνης σύντροφός μου."
+    },
+    {
+      "book": 6,
+      "ref": "6.482-484",
+      "grc": "ὣς εἰπὼν ἀλόχοιο φίλης ἐν χερσὶν ἔθηκε\nπαῖδʼ ἑόν· ἣ δʼ ἄρα μιν κηώδεϊ δέξατο κόλπῳ\nδακρυόεν γελάσασα· πόσις δʼ ἐλέησε νοήσας,",
+      "en": "With this he laid the child again in the arms of his wife, who took him to her own soft bosom, smiling through her tears.",
+      "ru": "Рек — и супруге возлюбленной на руки он полагает\nМилого сына; дитя к благовонному лону прижала\nМать, улыбаясь сквозь слезы. Супруг умилился душевно,",
+      "el": "῾Ως εἶπε αὐτά, στὴν ἀγκαλιὰ τῆς ποθητῆς συμβίας\nτὸ βρέφος ἔβαλε καὶ αὐτὴ στὸ μυροβόλο στῆθος\nτὸ πῆρε γελοκλαίοντας· τὴν ἐλυπήθη ἐκεῖνος,"
+    }
+  ],
+  "image": {
+    "book": 6,
+    "ref": "6.466-470",
+    "file": "images/characters/andromache.webp",
+    "title": {
+      "en": "Astyanax on Andromache’s knees reaches for his father Hector’s helmet, Apulian red-figure column-krater, c. 370–360 BC",
+      "ru": "Астианакт на коленях Андромахи тянется к шлему отца, Гектора, апулийский краснофигурный кратер, ок. 370–360 до н. э.",
+      "el": "Ο Αστυάνακτας στα γόνατα της Ανδρομάχης απλώνει το χέρι στο κράνος του πατέρα του, του Έκτορα, απουλιακός ερυθρόμορφος κρατήρας, γύρω στο 370–360 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Museo Nazionale Jatta, Ruvo di Puglia; photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hector_Astyanax_MN_Jatta.jpg"
+  }
+}

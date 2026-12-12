@@ -1,0 +1,151 @@
+{
+  "id": "menelaus",
+  "side": "achaean",
+  "name": {
+    "en": "Menelaus",
+    "ru": "Менелай",
+    "el": "Μενέλαος",
+    "grc": "Μενέλαος"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 2,
+      "ref": "2.408",
+      "grc": "βοὴν ἀγαθὸς Μενέλαος",
+      "text": {
+        "en": "Menelaus of the loud war-cry",
+        "ru": "Менелай, мощный в боевом кличе",
+        "el": "ο Μενέλαος με τη δυνατή πολεμική κραυγή"
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.21",
+      "grc": "ἀρηΐφιλος Μενέλαος",
+      "text": {
+        "en": "Menelaus, beloved of Ares",
+        "ru": "Менелай, любезный Аресу",
+        "el": "ο αγαπημένος του Άρη Μενέλαος"
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.284",
+      "grc": "ξανθὸς Μενέλαος",
+      "text": {
+        "en": "fair-haired Menelaus",
+        "ru": "русокудрый Менелай",
+        "el": "ο ξανθός Μενέλαος"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Menelaus is the younger brother of Agamemnon and king of Sparta. He is Helen's husband, and her flight to Troy with Paris, who had been a guest in his house, is the reason the whole expedition exists. He is a decent, straightforward man, brave but never the strongest in the field.",
+        "ru": "Менелай — младший брат Агамемнона, царь Спарты. Он муж Елены, и её бегство в Трою с Парисом, гостившим в его доме, — причина всего похода. Это человек порядочный и прямой, храбрый, но не сильнейший на поле боя.",
+        "el": "Ο Μενέλαος είναι ο μικρότερος αδελφός του Αγαμέμνονα και βασιλιάς της Σπάρτης. Είναι ο σύζυγος της Ελένης, και η φυγή της στην Τροία με τον Πάρη, που ήταν φιλοξενούμενος στο σπίτι του, είναι ο λόγος που έγινε όλη η εκστρατεία. Είναι άνθρωπος ευθύς και αξιοπρεπής, γενναίος αλλά ποτέ ο δυνατότερος στο πεδίο."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.96-102",
+      "text": {
+        "en": "Book 3 shows him at his most sympathetic. He says it is time for both armies to stop suffering for his quarrel, and agrees to settle it in single combat with Paris. Later, Antenor remembers him as a man of few words who spoke clearly and to the point.",
+        "ru": "Третья песнь показывает его с лучшей стороны. Он говорит, что пора обоим войскам перестать страдать из-за его обиды, и соглашается решить дело поединком с Парисом. Позже Антенор вспоминает его как человека немногословного, говорившего ясно и по существу.",
+        "el": "Η τρίτη ραψωδία τον δείχνει στην πιο συμπαθητική του πλευρά. Λέει ότι ήρθε η ώρα να πάψουν και οι δύο στρατοί να υποφέρουν για τη δική του διαμάχη και δέχεται να τη λύσει σε μονομαχία με τον Πάρη. Αργότερα ο Αντήνορας τον θυμάται ως άνθρωπο των λίγων λέξεων, που μιλούσε καθαρά και στο θέμα."
+      }
+    },
+    {
+      "book": 17,
+      "ref": "17.1-6",
+      "text": {
+        "en": "When Patroclus falls, Menelaus stands over the body like a mother cow over her first calf. He fights beside Ajax for it, and when the Greeks can spare no one he sends Antilochus to tell Achilles the news.",
+        "ru": "Когда Патрокл падает, Менелай стоит над телом, как корова над первым телёнком. Он бьётся за него рядом с Аяксом, а когда ахеяне не могут никого отпустить, посылает Антилоха с вестью к Ахиллесу.",
+        "el": "Όταν πέφτει ο Πάτροκλος, ο Μενέλαος στέκεται πάνω από το σώμα του σαν αγελάδα πάνω από το πρώτο της μοσχάρι. Πολεμά για αυτό δίπλα στον Αίαντα και, όταν οι Αχαιοί δεν μπορούν να λείψουν από πουθενά, στέλνει τον Αντίλοχο να πει τα νέα στον Αχιλλέα."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 3,
+      "ref": "3.340-382",
+      "text": {
+        "en": "In the duel he has Paris at his mercy, dragging him by the helmet-strap, until Aphrodite snaps the strap and whisks Paris away in a mist, leaving Menelaus with an empty helmet.",
+        "ru": "В поединке он держит Париса в своей власти, волоча его за ремень шлема, пока Афродита не обрывает ремень и не уносит Париса в тумане, оставив Менелаю пустой шлем.",
+        "el": "Στη μονομαχία έχει τον Πάρη στο έλεός του και τον σέρνει από το λουρί του κράνους, ώσπου η Αφροδίτη κόβει το λουρί και τον αρπάζει μέσα σε ομίχλη, αφήνοντας στον Μενέλαο ένα άδειο κράνος."
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.104-152",
+      "text": {
+        "en": "Pandarus breaks the truce by shooting him. Athena turns the arrow aside so that the wound is shallow, but the sight of his brother's blood shakes Agamemnon badly.",
+        "ru": "Пандар нарушает перемирие, ранив его стрелой. Афина отклоняет стрелу, и рана неглубока, но вид крови брата сильно потрясает Агамемнона.",
+        "el": "Ο Πάνδαρος παραβιάζει την ανακωχή και τον πληγώνει με βέλος. Η Αθηνά εκτρέπει το βέλος και η πληγή είναι ελαφριά, αλλά το αίμα του αδελφού του συγκλονίζει τον Αγαμέμνονα."
+      }
+    },
+    {
+      "book": 7,
+      "ref": "7.92-122",
+      "text": {
+        "en": "When no one answers Hector's challenge, he alone rises in anger and would have been killed had Agamemnon not seized his hand and held him back.",
+        "ru": "Когда никто не отвечает на вызов Гектора, он один встаёт, гневный, и погиб бы, если бы Агамемнон не схватил его за руку и не удержал.",
+        "el": "Όταν κανείς δεν απαντά στην πρόκληση του Έκτορα, σηκώνεται μόνος του οργισμένος και θα είχε σκοτωθεί, αν ο Αγαμέμνονας δεν τον έπιανε από το χέρι και δεν τον συγκρατούσε."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.601-639",
+      "text": {
+        "en": "He kills Peisander in close combat, then taunts the Trojans as shameless dogs who have outraged Zeus, god of hospitality.",
+        "ru": "Он убивает Писандра в рукопашной, а затем бросает троянцам, что они бесстыдные псы, оскорбившие Зевса, покровителя гостеприимства.",
+        "el": "Σκοτώνει τον Πείσανδρο σε σώμα με σώμα και ύστερα βρίζει τους Τρώες ως ξετσίπωτα σκυλιά που προσέβαλαν τον Δία, προστάτη της φιλοξενίας."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.566-613",
+      "text": {
+        "en": "At the chariot race he accuses young Antilochus of foul play, but yields as soon as Antilochus gives way, and lets him keep the prize.",
+        "ru": "На состязании колесниц он обвиняет юного Антилоха в нечестной езде, но уступает, как только тот смиряется, и оставляет награду ему.",
+        "el": "Στον αγώνα αρμάτων κατηγορεί τον νεαρό Αντίλοχο για αθέμιτο παιχνίδι, αλλά υποχωρεί μόλις εκείνος υποχωρεί και τον αφήνει να κρατήσει το έπαθλο."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.602-613",
+    "text": {
+      "en": "Menelaus is still alive at the end of the funeral games, and Helen is still in Troy. His last act in the poem is generosity: he lets a young man's trick pass and gives up his own claim.",
+      "ru": "Менелай жив и после погребальных игр, а Елена всё ещё в Трое. Его последний поступок в поэме — великодушие: он прощает юноше хитрость и отказывается от своих прав.",
+      "el": "Ο Μενέλαος είναι ζωντανός στο τέλος των επιτάφιων αγώνων και η Ελένη βρίσκεται ακόμη στην Τροία. Η τελευταία του πράξη στο ποίημα είναι μεγαλοψυχία: παραβλέπει το κόλπο ενός νέου και παραιτείται από το δικαίωμά του."
+    }
+  },
+  "quotes": [
+    {
+      "book": 3,
+      "ref": "3.351-354",
+      "grc": "Ζεῦ ἄνα δὸς τίσασθαι ὅ με πρότερος κάκʼ ἔοργε\nδῖον Ἀλέξανδρον, καὶ ἐμῇς ὑπὸ χερσὶ δάμασσον,\nὄφρα τις ἐρρίγῃσι καὶ ὀψιγόνων ἀνθρώπων\nξεινοδόκον κακὰ ῥέξαι, ὅ κεν φιλότητα παράσχῃ.",
+      "en": "…grant me revenge on Alexandrus who has wronged me; subdue him under my hand that in ages yet to come a man may shrink from doing ill deeds in the house of his host.",
+      "ru": "«Зевс! помоги покарать сотворившего мне оскорбленье!\nВ прах моею рукой низложи Приамида Париса;\nПусть ужасается каждый и в поздно рожденных потомках\nЗлом воздавать за приязнь добродушному гостеприимцу».",
+      "el": "« Κάμε, ὦ πατέρα Δία,\nνὰ ἐκδικηθῶ τὸν ἄνθρωπο ποὺ ἀδίκησέ με πρῶτα,\nτὸν θεῖον Πάριν νὰ σβησθῆ στὴν λόγχην μου ἀποκάτω,\nγιὰ νὰ τρομάζη στὸ ἑξῆς καθένας ν’ ἀδικήση\nτὸν ἄνθρωπον ποὺ σπίτι του φιλόξενα τὸν δέχθη»."
+    }
+  ],
+  "image": {
+    "book": 17,
+    "ref": "17.45-60",
+    "file": "images/characters/menelaus.webp",
+    "title": {
+      "en": "Menelaus and Hector fighting over the body of Euphorbos, East Greek plate, Middle Wild Goat style, c. 600 BC",
+      "ru": "Менелай и Гектор сражаются над телом Эвфорба, восточногреческое блюдо в стиле «диких козлов», ок. 600 до н. э.",
+      "el": "Ο Μενέλαος και ο Έκτορας μάχονται πάνω από το σώμα του Εύφορβου, ανατολικοελληνικό πινάκιο, ύφος των αγριοκάτσικων, γύρω στο 600 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "British Museum, London, 1860,0404.1 (GR 1860.4-4.1); photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plate_Euphorbos_BM_GR1860.4-4.1.jpg"
+  }
+}

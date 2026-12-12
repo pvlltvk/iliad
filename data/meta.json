@@ -1,4 +1,35 @@
 {
   "reviewed": { "en": true, "ru": true, "el": false },
-  "assets": []
+  "assets": [
+    {
+      "kind": "font",
+      "name": "EB Garamond",
+      "sourceId": "eb-garamond"
+    },
+    {
+      "kind": "font",
+      "name": "Gentium Book Plus",
+      "sourceId": "gentium-book-plus"
+    },
+    {
+      "kind": "tiles",
+      "name": "CAWM/AWMC ancient world tiles",
+      "sourceId": "cawm-awmc"
+    },
+    {
+      "kind": "geo",
+      "name": "Natural Earth land",
+      "sourceId": "natural-earth"
+    },
+    {
+      "kind": "library",
+      "name": "Leaflet",
+      "sourceId": "leaflet"
+    },
+    {
+      "kind": "library",
+      "name": "Cytoscape.js",
+      "sourceId": "cytoscape"
+    }
+  ]
 }

@@ -1,20 +1,1584 @@
 [
   {
-    "id": "phthia",
-    "name": { "en": "Phthia", "ru": "Фтия", "el": "Φθία", "grc": "Φθίη" },
-    "lat": 39.1,
-    "lon": 22.4,
-    "certainty": "probable",
-    "kind": "homeland",
-    "characters": [{ "book": 0, "id": "achilles" }],
+    "id": "troy",
+    "name": { "en": "Troy (Ilios)", "ru": "Троя (Илион)", "el": "Τροία (Ίλιον)", "grc": "Ἴλιος / Τροίη" },
+    "lat": 39.957438,
+    "lon": 26.238516,
+    "certainty": "certain",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/550595",
+    "characters": [
+      { "book": 0, "id": "priam" },
+      { "book": 0, "id": "hector" },
+      { "book": 0, "id": "paris" },
+      { "book": 3, "ref": "3.121-128", "id": "helen" },
+      { "book": 22, "ref": "22.165-166", "id": "achilles" }
+    ],
     "mentions": [
       {
         "book": 1,
-        "ref": "1.155",
+        "ref": "1.128-129",
         "text": {
-          "en": "Achilles' homeland, which he threatens to sail back to.",
-          "ru": "Родина Ахиллеса, куда он грозит уплыть.",
-          "el": "Η πατρίδα του Αχιλλέα, όπου απειλεί να γυρίσει."
+          "en": "Achilles tells Agamemnon to give the girl back: the Achaeans will repay him three and four times over if Zeus ever lets them sack well-walled Troy.",
+          "ru": "Ахиллес требует от Агамемнона вернуть деву: ахейцы воздадут ему втрое и вчетверо, если Зевс позволит разрушить крепкостенную Трою.",
+          "el": "Ο Αχιλλέας ζητά από τον Αγαμέμνονα να επιστρέψει την κόρη: οι Αχαιοί θα τον αποζημιώσουν τρεις και τέσσερις φορές, αν ποτέ ο Δίας τούς αφήσει να κυριέψουν την καλοτειχισμένη Τροία."
+        }
+      },
+      {
+        "book": 3,
+        "ref": "3.121-128",
+        "text": {
+          "en": "Iris finds Helen in her hall in Troy, weaving into a great purple cloth the battles fought for her sake.",
+          "ru": "Ирида находит Елену в её троянском чертоге: та ткёт на большом пурпурном полотне битвы, что ведутся из-за неё.",
+          "el": "Η Ίριδα βρίσκει την Ελένη στο παλάτι της στην Τροία να υφαίνει σε μεγάλο πορφυρό ύφασμα τις μάχες που γίνονται για χάρη της."
+        }
+      },
+      {
+        "book": 22,
+        "ref": "22.165-166",
+        "text": {
+          "en": "Achilles chases Hector three times around Priam's city while all the gods look on.",
+          "ru": "Ахиллес трижды гонит Гектора вокруг града Приама, и все боги взирают на них.",
+          "el": "Ο Αχιλλέας κυνηγά τον Έκτορα τρεις φορές γύρω από την πόλη του Πριάμου, ενώ όλοι οι θεοί κοιτάζουν."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pergamos",
+    "name": { "en": "Pergamos (citadel of Troy)", "ru": "Пергам", "el": "Πέργαμος (ακρόπολη της Τροίας)", "grc": "Πέργαμος" },
+    "lat": 39.958,
+    "lon": 26.2392,
+    "certainty": "probable",
+    "kind": "landmark",
+    "characters": [
+      { "book": 4, "ref": "4.507-508", "id": "apollo" },
+      { "book": 5, "ref": "5.445-448", "id": "aeneas" }
+    ],
+    "mentions": [
+      {
+        "book": 4,
+        "ref": "4.507-508",
+        "text": {
+          "en": "Apollo looks down in anger from Pergamos and shouts to rally the retreating Trojans.",
+          "ru": "Аполлон с высот Пергама гневно смотрит на бой и громким кличем ободряет отступающих троян.",
+          "el": "Ο Απόλλωνας κοιτάζει θυμωμένος από την Πέργαμο και φωνάζει για να ξαναδώσει θάρρος στους Τρώες που υποχωρούν."
+        }
+      },
+      {
+        "book": 5,
+        "ref": "5.445-448",
+        "text": {
+          "en": "Apollo carries the wounded Aeneas to holy Pergamos, where his temple stands, and Leto and Artemis heal him there.",
+          "ru": "Аполлон уносит раненого Энея в священный Пергам, где стоит его храм, и там Латона и Артемида исцеляют героя.",
+          "el": "Ο Απόλλωνας μεταφέρει τον πληγωμένο Αινεία στην ιερή Πέργαμο, όπου βρίσκεται ο ναός του, και εκεί η Λητώ και η Άρτεμη τον γιατρεύουν."
+        }
+      }
+    ]
+  },
+  {
+    "id": "scaean-gate",
+    "name": { "en": "Scaean Gate", "ru": "Скейские ворота", "el": "Σκαιές Πύλες", "grc": "Σκαιαὶ πύλαι" },
+    "lat": 39.9572,
+    "lon": 26.2368,
+    "certainty": "disputed",
+    "kind": "landmark",
+    "characters": [
+      { "book": 3, "ref": "3.145-146", "id": "helen" },
+      { "book": 3, "ref": "3.145-146", "id": "priam" },
+      { "book": 6, "ref": "6.392-395", "id": "hector" },
+      { "book": 6, "ref": "6.392-395", "id": "andromache" },
+      { "book": 22, "ref": "22.359-360", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 3,
+        "ref": "3.145-146",
+        "text": {
+          "en": "Helen comes to the Scaean Gate, where Priam sits with the Trojan elders looking out over the plain.",
+          "ru": "Елена приходит к Скейским воротам, где Приам со старейшинами Трои взирает на поле.",
+          "el": "Η Ελένη φτάνει στις Σκαιές Πύλες, όπου ο Πρίαμος κάθεται με τους γέροντες της Τροίας και αγναντεύει τον κάμπο."
+        }
+      },
+      {
+        "book": 6,
+        "ref": "6.392-395",
+        "text": {
+          "en": "As Hector reaches the Scaean Gate on his way back to the plain, Andromache comes running to meet him.",
+          "ru": "Когда Гектор подходит к Скейским воротам, чтобы вновь выйти в поле, навстречу ему бежит Андромаха.",
+          "el": "Καθώς ο Έκτορας φτάνει στις Σκαιές Πύλες για να ξαναβγεί στον κάμπο, η Ανδρομάχη τρέχει να τον συναντήσει."
+        }
+      },
+      {
+        "book": 22,
+        "ref": "22.359-360",
+        "text": {
+          "en": "With his last breath Hector foretells that Paris and Apollo will kill Achilles at the Scaean Gate.",
+          "ru": "Умирающий Гектор предрекает, что Парис и Аполлон погубят Ахиллеса у Скейских ворот.",
+          "el": "Ξεψυχώντας, ο Έκτορας προλέγει ότι ο Πάρις και ο Απόλλωνας θα σκοτώσουν τον Αχιλλέα στις Σκαιές Πύλες."
+        }
+      }
+    ]
+  },
+  {
+    "id": "achaean-camp",
+    "name": { "en": "The Achaean ships and camp", "ru": "Корабли и стан ахеян", "el": "Τα πλοία και το στρατόπεδο των Αχαιών", "grc": "νῆες Ἀχαιῶν" },
+    "lat": 40.0,
+    "lon": 26.215,
+    "certainty": "disputed",
+    "kind": "camp",
+    "characters": [
+      { "book": 1, "ref": "1.306-307", "id": "achilles" },
+      { "book": 1, "ref": "1.306-307", "id": "patroclus" },
+      { "book": 15, "ref": "15.716-718", "id": "hector" }
+    ],
+    "mentions": [
+      {
+        "book": 1,
+        "ref": "1.306-307",
+        "text": {
+          "en": "After the quarrel Achilles goes back to his huts and ships with the son of Menoetius and his men.",
+          "ru": "После ссоры Ахиллес уходит к своим шатрам и кораблям вместе с сыном Менетия и дружиной.",
+          "el": "Μετά τη φιλονικία ο Αχιλλέας γυρίζει στις σκηνές και στα πλοία του μαζί με τον γιο του Μενοίτιου και τους συντρόφους του."
+        }
+      },
+      {
+        "book": 7,
+        "ref": "7.436-441",
+        "text": {
+          "en": "The Achaeans raise a wall with towers and gates in front of their ships and dig a deep, staked trench outside it.",
+          "ru": "Ахейцы возводят перед кораблями стену с башнями и воротами, а снаружи роют глубокий ров с кольями.",
+          "el": "Οι Αχαιοί χτίζουν μπροστά στα πλοία τους τείχος με πύργους και πύλες και σκάβουν απέξω βαθιά τάφρο με πασσάλους."
+        }
+      },
+      {
+        "book": 15,
+        "ref": "15.716-718",
+        "text": {
+          "en": "Hector seizes the stern of an Achaean ship, will not let go, and shouts to the Trojans to bring fire.",
+          "ru": "Гектор хватается за корму ахейского корабля, не выпускает её и велит троянам нести огонь.",
+          "el": "Ο Έκτορας αρπάζει την πρύμνη ενός αχαϊκού πλοίου, δεν την αφήνει και φωνάζει στους Τρώες να φέρουν φωτιά."
+        }
+      }
+    ]
+  },
+  {
+    "id": "scamander",
+    "name": { "en": "Scamander (Xanthos)", "ru": "Скамандр (Ксанф)", "el": "Σκάμανδρος (Ξάνθος)", "grc": "Σκάμανδρος / Ξάνθος" },
+    "lat": 39.828707,
+    "lon": 26.478424,
+    "certainty": "certain",
+    "kind": "river",
+    "pleiades": "https://pleiades.stoa.org/places/550871",
+    "characters": [
+      { "book": 21, "ref": "21.211-213", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.465-467",
+        "text": {
+          "en": "The Achaean host pours out onto the plain of the Scamander and halts in its flowering meadow.",
+          "ru": "Ахейское войско разливается по Скамандрийской равнине и встаёт на цветущем лугу у реки.",
+          "el": "Ο στρατός των Αχαιών ξεχύνεται στον κάμπο του Σκαμάνδρου και στέκεται στο ανθισμένο λιβάδι του."
+        }
+      },
+      {
+        "book": 20,
+        "ref": "20.73-74",
+        "text": {
+          "en": "The great deep-eddying river, whom gods call Xanthos and men Scamander, takes the field against Hephaestus.",
+          "ru": "Против Гефеста выходит великая глубокопучинная река, которую боги зовут Ксанфом, а смертные Скамандром.",
+          "el": "Απέναντι στον Ήφαιστο στέκεται ο μεγάλος βαθυστρόβιλος ποταμός, που οι θεοί τον λένε Ξάνθο και οι άνθρωποι Σκάμανδρο."
+        }
+      },
+      {
+        "book": 21,
+        "ref": "21.211-213",
+        "text": {
+          "en": "Enraged at the slaughter in his waters, the river takes human shape and speaks to Achilles out of a deep eddy.",
+          "ru": "Разгневанная бойней в своих водах, река принимает облик мужа и из глубокой пучины обращается к Ахиллесу.",
+          "el": "Οργισμένος για τη σφαγή στα νερά του, ο ποταμός παίρνει ανθρώπινη μορφή και μιλά στον Αχιλλέα μέσα από μια βαθιά δίνη."
+        }
+      }
+    ]
+  },
+  {
+    "id": "simoeis",
+    "name": { "en": "Simoeis", "ru": "Симоис", "el": "Σιμόεις", "grc": "Σιμόεις" },
+    "lat": 39.968118,
+    "lon": 26.24337,
+    "certainty": "probable",
+    "kind": "river",
+    "pleiades": "https://pleiades.stoa.org/places/550883",
+    "characters": [
+      { "book": 4, "ref": "4.473-477", "id": "ajax" },
+      { "book": 5, "ref": "5.773-777", "id": "hera" },
+      { "book": 5, "ref": "5.773-777", "id": "athena" }
+    ],
+    "mentions": [
+      {
+        "book": 4,
+        "ref": "4.473-477",
+        "text": {
+          "en": "Young Simoeisios, named after the river on whose banks his mother bore him, falls to the spear of Telamonian Ajax.",
+          "ru": "Юный Симоисий, названный по реке, на чьих берегах родила его мать, падает от копья Аякса Теламонида.",
+          "el": "Ο νεαρός Σιμοείσιος, που πήρε το όνομα του ποταμού στις όχθες του οποίου τον γέννησε η μάνα του, πέφτει από το δόρυ του Τελαμώνιου Αίαντα."
+        }
+      },
+      {
+        "book": 5,
+        "ref": "5.773-777",
+        "text": {
+          "en": "Hera and Athena halt their chariot where the Simoeis meets the Scamander, and the river makes ambrosia spring up for their horses.",
+          "ru": "Гера и Афина останавливают колесницу там, где Симоис сливается со Скамандром, и река взращивает амброзию для их коней.",
+          "el": "Η Ήρα και η Αθηνά σταματούν το άρμα τους εκεί όπου ο Σιμόεις σμίγει με τον Σκάμανδρο, και ο ποταμός φυτρώνει αμβροσία για τα άλογά τους."
+        }
+      },
+      {
+        "book": 21,
+        "ref": "21.307-308",
+        "text": {
+          "en": "Rearing up, the Scamander calls on his brother Simoeis to help him check Achilles.",
+          "ru": "Вздымаясь ввысь, Скамандр призывает брата Симоиса вместе обуздать Ахиллеса.",
+          "el": "Υψώνοντας τα κύματά του, ο Σκάμανδρος καλεί τον αδελφό του τον Σιμόεντα να τον βοηθήσει να σταματήσουν τον Αχιλλέα."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mount-ida",
+    "name": { "en": "Mount Ida (Gargaron)", "ru": "Ида (Гаргар)", "el": "Ίδη (Γάργαρο)", "grc": "Ἴδη / Γάργαρον" },
+    "lat": 39.692742,
+    "lon": 26.819177,
+    "certainty": "certain",
+    "kind": "mountain",
+    "pleiades": "https://pleiades.stoa.org/places/550592",
+    "characters": [
+      { "book": 2, "ref": "2.819-821", "id": "aeneas" },
+      { "book": 2, "ref": "2.819-821", "id": "aphrodite" },
+      { "book": 8, "ref": "8.47-52", "id": "zeus" },
+      { "book": 14, "ref": "14.292-293", "id": "hera" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.819-821",
+        "text": {
+          "en": "Aeneas, whom Aphrodite bore to Anchises on the slopes of Ida, leads the Dardanians.",
+          "ru": "Дарданян ведёт Эней, которого Афродита родила Анхизу в лесах на склонах Иды.",
+          "el": "Τους Δαρδάνους οδηγεί ο Αινείας, που τον γέννησε η Αφροδίτη στον Αγχίση στις πλαγιές της Ίδης."
+        }
+      },
+      {
+        "book": 8,
+        "ref": "8.47-52",
+        "text": {
+          "en": "Zeus drives to Gargaron, the peak of many-fountained Ida with his precinct and altar, and sits there watching Troy and the Achaean ships.",
+          "ru": "Зевс прибывает на Гаргар, вершину многоводной Иды, где его роща и алтарь, и оттуда взирает на Трою и ахейские корабли.",
+          "el": "Ο Δίας φτάνει στο Γάργαρο, την κορυφή της πολύπηγης Ίδης όπου έχει τέμενος και βωμό, και κάθεται εκεί αγναντεύοντας την Τροία και τα πλοία των Αχαιών."
+        }
+      },
+      {
+        "book": 14,
+        "ref": "14.292-293",
+        "text": {
+          "en": "Hera arrives at Gargaron on the summit of lofty Ida, and Zeus the cloud-gatherer catches sight of her.",
+          "ru": "Гера восходит на Гаргар, вершину высокой Иды, и тучегонитель Зевс замечает её.",
+          "el": "Η Ήρα ανεβαίνει στο Γάργαρο, στην κορυφή της ψηλής Ίδης, και ο νεφελοσυνάκτης Δίας τη βλέπει."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tomb-of-ilus",
+    "name": { "en": "Tomb of Ilus", "ru": "Могила Ила", "el": "Ο τάφος του Ίλου", "grc": "σῆμα Ἴλου" },
+    "lat": 39.97,
+    "lon": 26.215,
+    "certainty": "disputed",
+    "kind": "landmark",
+    "characters": [
+      { "book": 10, "ref": "10.414-415", "id": "hector" },
+      { "book": 11, "ref": "11.369-377", "id": "paris" },
+      { "book": 11, "ref": "11.369-377", "id": "diomedes" },
+      { "book": 24, "ref": "24.349-351", "id": "priam" }
+    ],
+    "mentions": [
+      {
+        "book": 10,
+        "ref": "10.414-415",
+        "text": {
+          "en": "Dolon reveals that Hector is holding council with the Trojan elders beside the tomb of godlike Ilus.",
+          "ru": "Долон выдаёт, что Гектор держит совет с троянскими старейшинами у могилы богоравного Ила.",
+          "el": "Ο Δόλωνας αποκαλύπτει ότι ο Έκτορας συσκέπτεται με τους γέροντες των Τρώων δίπλα στον τάφο του θεϊκού Ίλου."
+        }
+      },
+      {
+        "book": 11,
+        "ref": "11.369-377",
+        "text": {
+          "en": "Leaning on the pillar of Ilus' burial mound, Paris shoots Diomedes through the foot.",
+          "ru": "Прислонившись к столбу на кургане Ила, Парис пускает стрелу и пробивает Диомеду ступню.",
+          "el": "Ακουμπισμένος στη στήλη του τύμβου του Ίλου, ο Πάρις τοξεύει τον Διομήδη και του τρυπά το πόδι."
+        }
+      },
+      {
+        "book": 24,
+        "ref": "24.349-351",
+        "text": {
+          "en": "Driving past the great tomb of Ilus at dusk, Priam and his herald stop to water their mules and horses at the river.",
+          "ru": "Миновав в сумерках великую могилу Ила, Приам и его глашатай останавливаются напоить мулов и коней в реке.",
+          "el": "Περνώντας το σούρουπο από τον μεγάλο τάφο του Ίλου, ο Πρίαμος και ο κήρυκάς του σταματούν να ποτίσουν τα μουλάρια και τα άλογα στο ποτάμι."
+        }
+      }
+    ]
+  },
+  {
+    "id": "fig-tree",
+    "name": { "en": "The fig tree", "ru": "Смоковница", "el": "Η αγριοσυκιά", "grc": "ἐρινεός" },
+    "lat": 39.9555,
+    "lon": 26.233,
+    "certainty": "disputed",
+    "kind": "landmark",
+    "characters": [
+      { "book": 6, "ref": "6.431-434", "id": "andromache" },
+      { "book": 22, "ref": "22.145-147", "id": "hector" },
+      { "book": 22, "ref": "22.145-147", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 6,
+        "ref": "6.431-434",
+        "text": {
+          "en": "Andromache begs Hector to post his men by the fig tree, where the city wall is easiest to climb.",
+          "ru": "Андромаха молит Гектора поставить войско у смоковницы, где на городскую стену легче всего взойти.",
+          "el": "Η Ανδρομάχη ικετεύει τον Έκτορα να στήσει τους άντρες του δίπλα στην αγριοσυκιά, όπου το τείχος ανεβαίνεται πιο εύκολα."
+        }
+      },
+      {
+        "book": 11,
+        "ref": "11.166-168",
+        "text": {
+          "en": "Routed Trojans stream across the plain past the tomb of Ilus and the fig tree, making for the city.",
+          "ru": "Разбитые трояне бегут через поле мимо могилы Ила и смоковницы, стремясь к городу.",
+          "el": "Οι Τρώες σε φυγή διασχίζουν τον κάμπο περνώντας από τον τάφο του Ίλου και την αγριοσυκιά, τρέχοντας προς την πόλη."
+        }
+      },
+      {
+        "book": 22,
+        "ref": "22.145-147",
+        "text": {
+          "en": "Hector and Achilles race past the lookout and the windswept fig tree along the cart road beneath the wall.",
+          "ru": "Гектор и Ахиллес мчатся мимо дозорного холма и обвеваемой ветром смоковницы по дороге под стеной.",
+          "el": "Ο Έκτορας και ο Αχιλλέας τρέχουν δίπλα στη βίγλα και στην ανεμόδαρτη αγριοσυκιά, στον αμαξόδρομο κάτω από το τείχος."
+        }
+      }
+    ]
+  },
+  {
+    "id": "callicolone",
+    "name": { "en": "Callicolone", "ru": "Калликолона", "el": "Καλλικολώνη", "grc": "Καλλικολώνη" },
+    "lat": 39.968056,
+    "lon": 26.43204,
+    "certainty": "disputed",
+    "kind": "landmark",
+    "pleiades": "https://pleiades.stoa.org/places/550609",
+    "characters": [
+      { "book": 20, "ref": "20.149-152", "id": "apollo" }
+    ],
+    "mentions": [
+      {
+        "book": 20,
+        "ref": "20.51-53",
+        "text": {
+          "en": "Ares spurs on the Trojans, now from the top of the citadel, now running along the Simoeis on the hill of Callicolone.",
+          "ru": "Арес ободряет троян то с вершины кремля, то несясь вдоль Симоиса по холму Калликолоне.",
+          "el": "Ο Άρης εμψυχώνει τους Τρώες, πότε από την κορυφή της ακρόπολης, πότε τρέχοντας πλάι στον Σιμόεντα πάνω στον λόφο της Καλλικολώνης."
+        }
+      },
+      {
+        "book": 20,
+        "ref": "20.149-152",
+        "text": {
+          "en": "The gods who favour Troy, gathered around Apollo and Ares, sit on the brows of Callicolone to watch the battle.",
+          "ru": "Боги, держащие сторону Трои, садятся вокруг Аполлона и Ареса на вершинах Калликолоны, чтобы смотреть на битву.",
+          "el": "Οι θεοί που υποστηρίζουν την Τροία κάθονται γύρω από τον Απόλλωνα και τον Άρη στις κορυφές της Καλλικολώνης για να παρακολουθούν τη μάχη."
+        }
+      }
+    ]
+  },
+  {
+    "id": "batieia",
+    "name": { "en": "Batieia (Myrine's mound)", "ru": "Ватиея (могила Мирины)", "el": "Βατίεια (ο τύμβος της Μυρίνης)", "grc": "Βατίεια" },
+    "lat": 39.95,
+    "lon": 26.229,
+    "certainty": "disputed",
+    "kind": "landmark",
+    "characters": [
+      { "book": 2, "ref": "2.811-816", "id": "hector" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.811-816",
+        "text": {
+          "en": "On this steep mound before the city, which the gods call the tomb of Myrine, the Trojans and their allies form up under Hector.",
+          "ru": "У этого высокого кургана перед городом, который боги зовут могилой Мирины, трояне и союзники строятся под началом Гектора.",
+          "el": "Σε αυτόν τον απότομο τύμβο μπροστά στην πόλη, που οι θεοί τον λένε μνήμα της Μυρίνης, οι Τρώες και οι σύμμαχοί τους παρατάσσονται υπό τον Έκτορα."
+        }
+      }
+    ]
+  },
+  {
+    "id": "hellespont",
+    "name": { "en": "Hellespont", "ru": "Геллеспонт", "el": "Ελλήσποντος", "grc": "Ἑλλήσποντος" },
+    "lat": 40.218808,
+    "lon": 26.476866,
+    "certainty": "certain",
+    "kind": "region",
+    "pleiades": "https://pleiades.stoa.org/places/501434",
+    "characters": [
+      { "book": 7, "ref": "7.84-86", "id": "hector" },
+      { "book": 9, "ref": "9.359-363", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 7,
+        "ref": "7.84-86",
+        "text": {
+          "en": "Issuing his challenge, Hector pictures the burial mound the Achaeans will heap for his victim on the shore of the broad Hellespont.",
+          "ru": "Бросая вызов, Гектор представляет курган, который ахейцы насыплют сражённому им на берегу широкого Геллеспонта.",
+          "el": "Ρίχνοντας την πρόκλησή του, ο Έκτορας φαντάζεται τον τύμβο που θα υψώσουν οι Αχαιοί για όποιον σκοτώσει, στην ακτή του πλατιού Ελλησπόντου."
+        }
+      },
+      {
+        "book": 9,
+        "ref": "9.359-363",
+        "text": {
+          "en": "Achilles tells the envoys that at dawn they will see his ships on the Hellespont, sailing for home in Phthia.",
+          "ru": "Ахиллес говорит послам, что на заре они увидят его корабли на Геллеспонте, плывущие домой, во Фтию.",
+          "el": "Ο Αχιλλέας λέει στους πρέσβεις ότι την αυγή θα δουν τα πλοία του στον Ελλήσποντο να ταξιδεύουν για το σπίτι, τη Φθία."
+        }
+      }
+    ]
+  },
+  {
+    "id": "chryse",
+    "name": { "en": "Chryse", "ru": "Хриса", "el": "Χρύση", "grc": "Χρύση" },
+    "lat": 39.521256,
+    "lon": 26.082881,
+    "certainty": "disputed",
+    "kind": "sanctuary",
+    "pleiades": "https://pleiades.stoa.org/places/550500",
+    "characters": [
+      { "book": 1, "ref": "1.37-38", "id": "apollo" },
+      { "book": 1, "ref": "1.430-441", "id": "odysseus" }
+    ],
+    "mentions": [
+      {
+        "book": 1,
+        "ref": "1.37-38",
+        "text": {
+          "en": "Chryses calls on Apollo, protector of Chryse and holy Cilla, to avenge the insult done to his priest.",
+          "ru": "Хрис взывает к Аполлону, хранителю Хрисы и святой Киллы, чтобы тот отомстил за обиду своего жреца.",
+          "el": "Ο Χρύσης επικαλείται τον Απόλλωνα, προστάτη της Χρύσης και της ιερής Κίλλας, να εκδικηθεί την προσβολή του ιερέα του."
+        }
+      },
+      {
+        "book": 1,
+        "ref": "1.430-441",
+        "text": {
+          "en": "Odysseus sails into the harbour of Chryse with a hecatomb and places Chryseis in her father's arms.",
+          "ru": "Одиссей приводит корабль в гавань Хрисы с гекатомбой и передаёт Хрисеиду в руки отца.",
+          "el": "Ο Οδυσσέας φτάνει με εκατόμβη στο λιμάνι της Χρύσης και παραδίδει τη Χρυσηίδα στην αγκαλιά του πατέρα της."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tenedos",
+    "name": { "en": "Tenedos", "ru": "Тенедос", "el": "Τένεδος", "grc": "Τένεδος" },
+    "lat": 39.820585,
+    "lon": 26.035321,
+    "certainty": "certain",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/550912",
+    "characters": [
+      { "book": 1, "ref": "1.37-38", "id": "apollo" },
+      { "book": 11, "ref": "11.624-626", "id": "achilles" },
+      { "book": 11, "ref": "11.624-626", "id": "nestor" }
+    ],
+    "mentions": [
+      {
+        "book": 1,
+        "ref": "1.37-38",
+        "text": {
+          "en": "In his prayer Chryses hails Apollo as the mighty lord of Tenedos.",
+          "ru": "В молитве Хрис величает Аполлона могучим владыкой Тенедоса.",
+          "el": "Στην προσευχή του ο Χρύσης ονομάζει τον Απόλλωνα κραταιό άρχοντα της Τενέδου."
+        }
+      },
+      {
+        "book": 11,
+        "ref": "11.624-626",
+        "text": {
+          "en": "Hecamede, who mixes Nestor's drink, was chosen for him from the captives when Achilles sacked Tenedos.",
+          "ru": "Гекамеду, что готовит Нестору питьё, старец получил из пленниц, когда Ахиллес разорил Тенедос.",
+          "el": "Η Εκαμήδη, που ετοιμάζει το ποτό του Νέστορα, του δόθηκε από τις αιχμάλωτες όταν ο Αχιλλέας κούρσεψε την Τένεδο."
+        }
+      },
+      {
+        "book": 13,
+        "ref": "13.32-33",
+        "text": {
+          "en": "Poseidon stables his horses in a wide cave deep in the sea between Tenedos and rocky Imbros.",
+          "ru": "Посейдон оставляет коней в широкой пещере в глубине моря между Тенедосом и скалистым Имбросом.",
+          "el": "Ο Ποσειδώνας αφήνει τα άλογά του σε μια πλατιά σπηλιά στα βάθη της θάλασσας ανάμεσα στην Τένεδο και στη βραχώδη Ίμβρο."
+        }
+      }
+    ]
+  },
+  {
+    "id": "thebe",
+    "name": { "en": "Thebe under Plakos", "ru": "Фивы Плакийские", "el": "Θήβη η Υποπλακία", "grc": "Θήβη Ὑποπλακίη" },
+    "lat": 39.597431,
+    "lon": 27.020171,
+    "certainty": "probable",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/550919",
+    "characters": [
+      { "book": 0, "id": "andromache" },
+      { "book": 1, "ref": "1.366-369", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 1,
+        "ref": "1.366-369",
+        "text": {
+          "en": "Achilles reminds Thetis how the Achaeans sacked Thebe, Eetion's holy city, and picked Chryseis from its spoils for Agamemnon.",
+          "ru": "Ахиллес напоминает Фетиде, как ахейцы разорили священные Фивы Этиона и из добычи выбрали Агамемнону Хрисеиду.",
+          "el": "Ο Αχιλλέας θυμίζει στη Θέτιδα πώς οι Αχαιοί κούρσεψαν τη Θήβη, την ιερή πόλη του Ηετίωνα, και διάλεξαν από τα λάφυρα τη Χρυσηίδα για τον Αγαμέμνονα."
+        }
+      },
+      {
+        "book": 6,
+        "ref": "6.395-397",
+        "text": {
+          "en": "Andromache is the daughter of Eetion, who ruled the Cilicians in Thebe below wooded Plakos.",
+          "ru": "Андромаха — дочь Этиона, что царил над киликийцами в Фивах Плакийских под лесистым Плаком.",
+          "el": "Η Ανδρομάχη είναι κόρη του Ηετίωνα, που βασίλευε στους Κίλικες στη Θήβη κάτω από τον δασωμένο Πλάκο."
+        }
+      },
+      {
+        "book": 6,
+        "ref": "6.414-416",
+        "text": {
+          "en": "Andromache tells Hector that Achilles killed her father and sacked high-gated Thebe.",
+          "ru": "Андромаха говорит Гектору, что Ахиллес убил её отца и разорил высоковратные Фивы.",
+          "el": "Η Ανδρομάχη λέει στον Έκτορα ότι ο Αχιλλέας σκότωσε τον πατέρα της και κούρσεψε την ψηλόπυλη Θήβη."
+        }
+      }
+    ]
+  },
+  {
+    "id": "lyrnessus",
+    "name": { "en": "Lyrnessus", "ru": "Лирнесс", "el": "Λυρνησσός", "grc": "Λυρνησσός" },
+    "lat": 39.508231,
+    "lon": 27.082027,
+    "certainty": "disputed",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/550703",
+    "characters": [
+      { "book": 2, "ref": "2.688-691", "id": "achilles" },
+      { "book": 20, "ref": "20.188-192", "id": "aeneas" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.688-691",
+        "text": {
+          "en": "Achilles sulks over Briseis, whom he won with great toil when he sacked Lyrnessus and the walls of Thebe.",
+          "ru": "Ахиллес гневается из-за Брисеиды, которую с великим трудом добыл, разрушив Лирнесс и стены Фив.",
+          "el": "Ο Αχιλλέας είναι θυμωμένος για τη Βρισηίδα, που την κέρδισε με πολύ κόπο όταν κούρσεψε τη Λυρνησσό και τα τείχη της Θήβης."
+        }
+      },
+      {
+        "book": 19,
+        "ref": "19.59-60",
+        "text": {
+          "en": "Achilles wishes Artemis had shot Briseis dead among the ships on the day he took Lyrnessus.",
+          "ru": "Ахиллес жалеет, что Артемида не сразила Брисеиду стрелой у кораблей в тот день, когда он взял Лирнесс.",
+          "el": "Ο Αχιλλέας εύχεται να είχε σκοτώσει η Άρτεμη τη Βρισηίδα με το βέλος της στα πλοία, τη μέρα που κυρίεψε τη Λυρνησσό."
+        }
+      },
+      {
+        "book": 20,
+        "ref": "20.188-192",
+        "text": {
+          "en": "Achilles taunts Aeneas with the day he fled from Ida to Lyrnessus, which Achilles then sacked.",
+          "ru": "Ахиллес язвит Энею, напоминая, как тот бежал с Иды в Лирнесс, а Ахиллес затем разрушил этот город.",
+          "el": "Ο Αχιλλέας περιγελά τον Αινεία θυμίζοντάς του πώς έφυγε από την Ίδη στη Λυρνησσό, που ο Αχιλλέας την κούρσεψε έπειτα."
+        }
+      }
+    ]
+  },
+  {
+    "id": "dardania",
+    "name": { "en": "Dardania", "ru": "Дардания", "el": "Δαρδανία", "grc": "Δαρδανίη" },
+    "lat": 39.78,
+    "lon": 26.62,
+    "certainty": "disputed",
+    "kind": "region",
+    "characters": [
+      { "book": 0, "id": "aeneas" },
+      { "book": 20, "ref": "20.215-218", "id": "zeus" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.819-821",
+        "text": {
+          "en": "The Dardanians march in Troy's army under Aeneas, son of Anchises.",
+          "ru": "Дарданяне выступают в троянском войске под началом Энея, сына Анхиза.",
+          "el": "Οι Δάρδανοι πολεμούν στον στρατό της Τροίας με αρχηγό τον Αινεία, γιο του Αγχίση."
+        }
+      },
+      {
+        "book": 20,
+        "ref": "20.215-218",
+        "text": {
+          "en": "Aeneas tells how Dardanus, son of Zeus, founded Dardania on the foothills of Ida before holy Ilios stood on the plain.",
+          "ru": "Эней рассказывает, как Дардан, сын Зевса, основал Дарданию на склонах Иды, когда священного Илиона ещё не было на равнине.",
+          "el": "Ο Αινείας διηγείται πώς ο Δάρδανος, γιος του Δία, ίδρυσε τη Δαρδανία στους πρόποδες της Ίδης, πριν χτιστεί στον κάμπο το ιερό Ίλιον."
+        }
+      }
+    ]
+  },
+  {
+    "id": "imbros",
+    "name": { "en": "Imbros", "ru": "Имброс", "el": "Ίμβρος", "grc": "Ἴμβρος" },
+    "lat": 40.163312,
+    "lon": 25.856713,
+    "certainty": "certain",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/501439",
+    "characters": [
+      { "book": 24, "ref": "24.77-79", "id": "thetis" },
+      { "book": 24, "ref": "24.751-753", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 13,
+        "ref": "13.32-33",
+        "text": {
+          "en": "Poseidon's undersea cave, where he leaves his horses, lies between Tenedos and rocky Imbros.",
+          "ru": "Подводная пещера Посейдона, где он оставляет коней, лежит между Тенедосом и скалистым Имбросом.",
+          "el": "Η υποθαλάσσια σπηλιά του Ποσειδώνα, όπου αφήνει τα άλογά του, βρίσκεται ανάμεσα στην Τένεδο και στη βραχώδη Ίμβρο."
+        }
+      },
+      {
+        "book": 24,
+        "ref": "24.77-79",
+        "text": {
+          "en": "Iris plunges into the dark sea between Samos and rocky Imbros on her way to fetch Thetis.",
+          "ru": "Ирида бросается в тёмное море между Самосом и скалистым Имбросом, спеша за Фетидой.",
+          "el": "Η Ίριδα βουτά στη σκοτεινή θάλασσα ανάμεσα στη Σάμο και στη βραχώδη Ίμβρο για να φέρει τη Θέτιδα."
+        }
+      },
+      {
+        "book": 24,
+        "ref": "24.751-753",
+        "text": {
+          "en": "Hecuba recalls how Achilles sold her other captured sons across the sea to Samos, Imbros and Lemnos.",
+          "ru": "Гекуба вспоминает, как Ахиллес продавал её пленённых сыновей за море — на Самос, Имброс и Лемнос.",
+          "el": "Η Εκάβη θυμάται πώς ο Αχιλλέας πουλούσε τους άλλους γιους της που αιχμαλώτιζε πέρα από τη θάλασσα, στη Σάμο, στην Ίμβρο και στη Λήμνο."
+        }
+      }
+    ]
+  },
+  {
+    "id": "lemnos",
+    "name": { "en": "Lemnos", "ru": "Лемнос", "el": "Λήμνος", "grc": "Λῆμνος" },
+    "lat": 39.90502,
+    "lon": 25.229094,
+    "certainty": "certain",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/550693",
+    "characters": [
+      { "book": 14, "ref": "14.229-231", "id": "hera" },
+      { "book": 21, "ref": "21.34-40", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 1,
+        "ref": "1.590-594",
+        "text": {
+          "en": "Hephaestus recalls how Zeus hurled him from heaven and he fell all day long, landing half-dead on Lemnos.",
+          "ru": "Гефест вспоминает, как Зевс сбросил его с неба: целый день он летел и упал на Лемнос едва живым.",
+          "el": "Ο Ήφαιστος θυμάται πώς ο Δίας τον πέταξε από τον ουρανό· έπεφτε όλη μέρα και προσγειώθηκε μισοπεθαμένος στη Λήμνο."
+        }
+      },
+      {
+        "book": 14,
+        "ref": "14.229-231",
+        "text": {
+          "en": "Hera crosses the sea from Athos to Lemnos, city of Thoas, and there meets Sleep, the brother of Death.",
+          "ru": "Гера переносится морем от Афона на Лемнос, град Фоанта, и там встречает Сон, брата Смерти.",
+          "el": "Η Ήρα περνά τη θάλασσα από τον Άθω στη Λήμνο, την πόλη του Θόαντα, και εκεί συναντά τον Ύπνο, τον αδελφό του Θανάτου."
+        }
+      },
+      {
+        "book": 21,
+        "ref": "21.34-40",
+        "text": {
+          "en": "Achilles once seized Lycaon, a son of Priam, in his father's orchard by night and sold him as a slave on Lemnos.",
+          "ru": "Некогда Ахиллес ночью захватил Ликаона, сына Приама, в отцовском саду и продал его в рабство на Лемнос.",
+          "el": "Κάποτε ο Αχιλλέας έπιασε νύχτα τον Λυκάονα, γιο του Πριάμου, στο περιβόλι του πατέρα του και τον πούλησε σκλάβο στη Λήμνο."
+        }
+      }
+    ]
+  },
+  {
+    "id": "samothrace",
+    "name": { "en": "Samothrace (Thracian Samos)", "ru": "Самофракия (Сам Фракийский)", "el": "Σαμοθράκη", "grc": "Σάμος Θρηϊκίη" },
+    "lat": 40.452314,
+    "lon": 25.576238,
+    "certainty": "certain",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/501597",
+    "characters": [
+      { "book": 24, "ref": "24.77-79", "id": "thetis" }
+    ],
+    "mentions": [
+      {
+        "book": 13,
+        "ref": "13.10-14",
+        "text": {
+          "en": "Poseidon watches the battle from the highest peak of wooded Thracian Samos, where all of Ida, Troy and the ships lie in view.",
+          "ru": "Посейдон наблюдает битву с высочайшей вершины лесистого Сама Фракийского, откуда видны вся Ида, Троя и корабли.",
+          "el": "Ο Ποσειδώνας παρακολουθεί τη μάχη από την ψηλότερη κορυφή της δασωμένης Σαμοθράκης, απ' όπου φαίνονται όλη η Ίδη, η Τροία και τα πλοία."
+        }
+      },
+      {
+        "book": 24,
+        "ref": "24.77-79",
+        "text": {
+          "en": "Sent by Zeus to summon Thetis, Iris dives into the sea between Samos and Imbros.",
+          "ru": "Посланная Зевсом за Фетидой, Ирида ныряет в море между Самосом и Имбросом.",
+          "el": "Σταλμένη από τον Δία να καλέσει τη Θέτιδα, η Ίριδα βουτά στη θάλασσα ανάμεσα στη Σάμο και στην Ίμβρο."
+        }
+      }
+    ]
+  },
+  {
+    "id": "lesbos",
+    "name": { "en": "Lesbos", "ru": "Лесбос", "el": "Λέσβος", "grc": "Λέσβος" },
+    "lat": 39.177457,
+    "lon": 26.237476,
+    "certainty": "certain",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/550696",
+    "characters": [
+      { "book": 9, "ref": "9.128-130", "id": "agamemnon" },
+      { "book": 9, "ref": "9.128-130", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 9,
+        "ref": "9.128-130",
+        "text": {
+          "en": "Among his gifts Agamemnon offers Achilles seven women of Lesbos, chosen when Achilles himself took the island.",
+          "ru": "Среди даров Агамемнон предлагает Ахиллесу семь лесбосских жён, выбранных, когда Ахиллес сам взял остров.",
+          "el": "Ανάμεσα στα δώρα του ο Αγαμέμνονας προσφέρει στον Αχιλλέα επτά γυναίκες της Λέσβου, που τις διάλεξε όταν ο ίδιος ο Αχιλλέας κυρίεψε το νησί."
+        }
+      },
+      {
+        "book": 9,
+        "ref": "9.664-665",
+        "text": {
+          "en": "That night Achilles sleeps beside Diomede, a woman he brought from Lesbos.",
+          "ru": "В ту ночь Ахиллес спит рядом с Диомедой, которую привёз с Лесбоса.",
+          "el": "Εκείνη τη νύχτα ο Αχιλλέας κοιμάται δίπλα στη Διομήδη, μια γυναίκα που έφερε από τη Λέσβο."
+        }
+      }
+    ]
+  },
+  {
+    "id": "olympus",
+    "name": { "en": "Mount Olympus", "ru": "Олимп", "el": "Όλυμπος", "grc": "Οὔλυμπος" },
+    "lat": 40.085556,
+    "lon": 22.358611,
+    "certainty": "certain",
+    "kind": "mountain",
+    "pleiades": "https://pleiades.stoa.org/places/491677",
+    "characters": [
+      { "book": 1, "ref": "1.44", "id": "apollo" },
+      { "book": 1, "ref": "1.221-222", "id": "athena" },
+      { "book": 1, "ref": "1.497-499", "id": "thetis" },
+      { "book": 1, "ref": "1.497-499", "id": "zeus" },
+      { "book": 1, "ref": "1.536-537", "id": "hera" }
+    ],
+    "mentions": [
+      {
+        "book": 1,
+        "ref": "1.44",
+        "text": {
+          "en": "Apollo strides down from the peaks of Olympus, his heart full of rage, to punish the Achaeans.",
+          "ru": "Аполлон, гневный сердцем, нисходит с вершин Олимпа, чтобы покарать ахейцев.",
+          "el": "Ο Απόλλωνας κατεβαίνει από τις κορυφές του Ολύμπου με θυμό στην καρδιά για να τιμωρήσει τους Αχαιούς."
+        }
+      },
+      {
+        "book": 1,
+        "ref": "1.497-499",
+        "text": {
+          "en": "Thetis rises to Olympus and finds Zeus sitting apart from the other gods on its topmost peak.",
+          "ru": "Фетида восходит на Олимп и находит Зевса, сидящего вдали от прочих богов на самой высокой вершине.",
+          "el": "Η Θέτιδα ανεβαίνει στον Όλυμπο και βρίσκει τον Δία να κάθεται μακριά από τους άλλους θεούς στην ψηλότερη κορυφή."
+        }
+      },
+      {
+        "book": 14,
+        "ref": "14.225-227",
+        "text": {
+          "en": "Hera darts down from the heights of Olympus over Pieria and Emathia on her way to deceive Zeus.",
+          "ru": "Гера стремительно слетает с высот Олимпа через Пиерию и Эмафию, задумав обмануть Зевса.",
+          "el": "Η Ήρα ορμά από τις κορφές του Ολύμπου περνώντας πάνω από την Πιερία και την Ημαθία, με σκοπό να ξεγελάσει τον Δία."
+        }
+      }
+    ]
+  },
+  {
+    "id": "aulis",
+    "name": { "en": "Aulis", "ru": "Авлида", "el": "Αυλίδα", "grc": "Αὐλίς" },
+    "lat": 38.43026,
+    "lon": 23.593655,
+    "certainty": "certain",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/579889",
+    "characters": [
+      { "book": 2, "ref": "2.303-305", "id": "odysseus" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.303-305",
+        "text": {
+          "en": "Odysseus recalls the omen seen at Aulis, where the Achaean ships gathered to bring ruin on Priam and the Trojans.",
+          "ru": "Одиссей вспоминает знамение в Авлиде, где собирались ахейские корабли, неся беду Приаму и троянам.",
+          "el": "Ο Οδυσσέας θυμίζει τον οιωνό που είδαν στην Αυλίδα, όπου μαζεύτηκαν τα πλοία των Αχαιών φέρνοντας συμφορά στον Πρίαμο και στους Τρώες."
+        }
+      },
+      {
+        "book": 2,
+        "ref": "2.496",
+        "text": {
+          "en": "The Catalogue of Ships names rocky Aulis among the Boeotian towns.",
+          "ru": "В Перечне кораблей скалистая Авлида названа среди беотийских городов.",
+          "el": "Ο Κατάλογος των Νεών αναφέρει τη βραχώδη Αυλίδα ανάμεσα στις πόλεις της Βοιωτίας."
+        }
+      }
+    ]
+  },
+  {
+    "id": "phthia",
+    "name": { "en": "Phthia", "ru": "Фтия", "el": "Φθία", "grc": "Φθίη" },
+    "lat": 39.321705,
+    "lon": 22.378253,
+    "certainty": "disputed",
+    "kind": "region",
+    "pleiades": "https://pleiades.stoa.org/places/541052",
+    "characters": [
+      { "book": 0, "id": "achilles" },
+      { "book": 11, "ref": "11.765-766", "id": "patroclus" }
+    ],
+    "mentions": [
+      {
+        "book": 1,
+        "ref": "1.152-156",
+        "text": {
+          "en": "Achilles says the Trojans never stole his cattle or ravaged the crops of fertile Phthia: he has no quarrel of his own with them.",
+          "ru": "Ахиллес говорит, что трояне никогда не угоняли его коров и не губили жатвы плодородной Фтии: у него с ними нет своей вражды.",
+          "el": "Ο Αχιλλέας λέει ότι οι Τρώες ποτέ δεν του έκλεψαν βόδια ούτε κατέστρεψαν τις σοδειές της εύφορης Φθίας· δεν έχει δική του διαφορά μαζί τους."
+        }
+      },
+      {
+        "book": 9,
+        "ref": "9.393-395",
+        "text": {
+          "en": "Achilles says that if he gets home, Peleus will find him a wife among the many Achaean women of Hellas and Phthia.",
+          "ru": "Ахиллес говорит, что если вернётся домой, Пелей сам найдёт ему жену среди многих ахеянок Эллады и Фтии.",
+          "el": "Ο Αχιλλέας λέει πως, αν γυρίσει στο σπίτι, ο Πηλέας θα του βρει γυναίκα ανάμεσα στις πολλές Αχαιές της Ελλάδας και της Φθίας."
+        }
+      },
+      {
+        "book": 11,
+        "ref": "11.765-766",
+        "text": {
+          "en": "Nestor reminds Patroclus of the day Menoetius sent him from Phthia to join Agamemnon.",
+          "ru": "Нестор напоминает Патроклу о дне, когда Менетий отправлял его из Фтии к Агамемнону.",
+          "el": "Ο Νέστορας θυμίζει στον Πάτροκλο τη μέρα που ο Μενοίτιος τον έστειλε από τη Φθία στον Αγαμέμνονα."
+        }
+      }
+    ]
+  },
+  {
+    "id": "mycenae",
+    "name": { "en": "Mycenae", "ru": "Микены", "el": "Μυκήνες", "grc": "Μυκῆναι" },
+    "lat": 37.727537,
+    "lon": 22.753834,
+    "certainty": "certain",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/570491",
+    "characters": [
+      { "book": 0, "id": "agamemnon" },
+      { "book": 4, "ref": "4.51-52", "id": "hera" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.569-577",
+        "text": {
+          "en": "The men of well-built Mycenae come in a hundred ships under Agamemnon, the largest and finest contingent of all.",
+          "ru": "Мужи благоустроенных Микен приходят на ста кораблях под началом Агамемнона: это самая большая и лучшая дружина.",
+          "el": "Οι άντρες των καλοχτισμένων Μυκηνών έρχονται με εκατό πλοία υπό τον Αγαμέμνονα, το πιο μεγάλο και διαλεχτό σώμα απ' όλα."
+        }
+      },
+      {
+        "book": 4,
+        "ref": "4.51-52",
+        "text": {
+          "en": "Hera names Argos, Sparta and wide-streeted Mycenae as the three cities dearest to her.",
+          "ru": "Гера называет Аргос, Спарту и широкоулицые Микены тремя самыми милыми ей городами.",
+          "el": "Η Ήρα ονομάζει το Άργος, τη Σπάρτη και τις πλατύδρομες Μυκήνες τις τρεις πιο αγαπημένες της πόλεις."
+        }
+      },
+      {
+        "book": 11,
+        "ref": "11.45-46",
+        "text": {
+          "en": "As Agamemnon arms, Athena and Hera thunder to honour the king of Mycenae, rich in gold.",
+          "ru": "Когда Агамемнон облачается в доспехи, Афина и Гера гремят громом в честь царя златообильных Микен.",
+          "el": "Καθώς ο Αγαμέμνονας οπλίζεται, η Αθηνά και η Ήρα βροντούν για να τιμήσουν τον βασιλιά των πολύχρυσων Μυκηνών."
+        }
+      }
+    ]
+  },
+  {
+    "id": "sparta",
+    "name": { "en": "Sparta (Lacedaemon)", "ru": "Спарта (Лакедемон)", "el": "Σπάρτη (Λακεδαίμων)", "grc": "Σπάρτη / Λακεδαίμων" },
+    "lat": 37.081782,
+    "lon": 22.424672,
+    "certainty": "probable",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/570685",
+    "characters": [
+      { "book": 0, "id": "menelaus" },
+      { "book": 0, "id": "helen" },
+      { "book": 3, "ref": "3.443-444", "id": "paris" },
+      { "book": 4, "ref": "4.51-52", "id": "hera" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.581-587",
+        "text": {
+          "en": "Menelaus leads sixty ships from hollow Lacedaemon, from Sparta and the towns around it.",
+          "ru": "Менелай ведёт шестьдесят кораблей из глубокодольного Лакедемона, из Спарты и окрестных городов.",
+          "el": "Ο Μενέλαος οδηγεί εξήντα πλοία από τη βαθιά Λακεδαίμονα, από τη Σπάρτη και τις γύρω πόλεις."
+        }
+      },
+      {
+        "book": 3,
+        "ref": "3.443-444",
+        "text": {
+          "en": "Paris recalls the day he first snatched Helen away from lovely Lacedaemon in his seagoing ships.",
+          "ru": "Парис вспоминает день, когда впервые увёз Елену из прелестного Лакедемона на быстрых кораблях.",
+          "el": "Ο Πάρις θυμάται τη μέρα που πρωτάρπαξε την Ελένη από την όμορφη Λακεδαίμονα με τα ποντοπόρα πλοία του."
+        }
+      },
+      {
+        "book": 4,
+        "ref": "4.51-52",
+        "text": {
+          "en": "Hera counts Sparta among the three cities she loves most, with Argos and Mycenae.",
+          "ru": "Гера причисляет Спарту к трём самым любимым своим городам, вместе с Аргосом и Микенами.",
+          "el": "Η Ήρα λογαριάζει τη Σπάρτη ανάμεσα στις τρεις πόλεις που αγαπά περισσότερο, μαζί με το Άργος και τις Μυκήνες."
+        }
+      }
+    ]
+  },
+  {
+    "id": "argos",
+    "name": { "en": "Argos", "ru": "Аргос", "el": "Άργος", "grc": "Ἄργος" },
+    "lat": 37.630878,
+    "lon": 22.720438,
+    "certainty": "certain",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/570106",
+    "characters": [
+      { "book": 0, "id": "diomedes" },
+      { "book": 4, "ref": "4.51-52", "id": "hera" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.559-568",
+        "text": {
+          "en": "Diomedes, good at the war cry, leads the men of Argos and walled Tiryns in eighty black ships.",
+          "ru": "Диомед, могучий в бранном клике, ведёт мужей Аргоса и стенами крепкого Тиринфа на восьмидесяти чёрных кораблях.",
+          "el": "Ο Διομήδης με τη δυνατή πολεμική κραυγή οδηγεί τους άντρες του Άργους και της τειχισμένης Τίρυνθας σε ογδόντα μαύρα πλοία."
+        }
+      },
+      {
+        "book": 4,
+        "ref": "4.51-52",
+        "text": {
+          "en": "Argos heads the list of the three cities Hera holds dearest.",
+          "ru": "Аргос стоит первым среди трёх городов, особенно милых Гере.",
+          "el": "Το Άργος είναι πρώτο στις τρεις πόλεις που η Ήρα αγαπά περισσότερο."
+        }
+      }
+    ]
+  },
+  {
+    "id": "tiryns",
+    "name": { "en": "Tiryns", "ru": "Тиринф", "el": "Τίρυνθα", "grc": "Τίρυνς" },
+    "lat": 37.599283,
+    "lon": 22.799986,
+    "certainty": "certain",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/570740",
+    "characters": [
+      { "book": 0, "id": "diomedes" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.559-563",
+        "text": {
+          "en": "Walled Tiryns sends its men to Troy in the contingent led by Diomedes.",
+          "ru": "Стенами крепкий Тиринф отправляет своих мужей под Трою в дружине Диомеда.",
+          "el": "Η τειχισμένη Τίρυνθα στέλνει τους άντρες της στην Τροία με το σώμα του Διομήδη."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ithaca",
+    "name": { "en": "Ithaca", "ru": "Итака", "el": "Ιθάκη", "grc": "Ἰθάκη" },
+    "lat": 38.400317,
+    "lon": 20.692809,
+    "certainty": "probable",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/530906",
+    "characters": [
+      { "book": 0, "id": "odysseus" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.631-637",
+        "text": {
+          "en": "Odysseus leads the Cephallenians of Ithaca and leafy Neritos in twelve red-prowed ships.",
+          "ru": "Одиссей ведёт кефалленян с Итаки и лесистого Нерита на двенадцати червленоносых кораблях.",
+          "el": "Ο Οδυσσέας οδηγεί τους Κεφαλλήνες της Ιθάκης και του φυλλωμένου Νήριτου σε δώδεκα κοκκινόπλωρα πλοία."
+        }
+      },
+      {
+        "book": 3,
+        "ref": "3.200-202",
+        "text": {
+          "en": "From the wall Helen points out Odysseus, raised in rocky Ithaca and versed in every kind of trick and cunning plan.",
+          "ru": "Со стены Елена указывает на Одиссея, взращённого на каменистой Итаке и искусного во всяких хитростях.",
+          "el": "Από το τείχος η Ελένη δείχνει τον Οδυσσέα, που μεγάλωσε στην πετρώδη Ιθάκη και ξέρει κάθε λογής δόλο και πονηρό σχέδιο."
+        }
+      }
+    ]
+  },
+  {
+    "id": "salamis",
+    "name": { "en": "Salamis", "ru": "Саламин", "el": "Σαλαμίνα", "grc": "Σαλαμίς" },
+    "lat": 37.942665,
+    "lon": 23.484339,
+    "certainty": "certain",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/580101",
+    "characters": [
+      { "book": 0, "id": "ajax" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.557-558",
+        "text": {
+          "en": "Ajax brings twelve ships from Salamis and stations them beside the Athenian ranks.",
+          "ru": "Аякс приводит двенадцать кораблей с Саламина и ставит их рядом с афинскими фалангами.",
+          "el": "Ο Αίαντας φέρνει δώδεκα πλοία από τη Σαλαμίνα και τα στήνει δίπλα στις φάλαγγες των Αθηναίων."
+        }
+      },
+      {
+        "book": 7,
+        "ref": "7.198-199",
+        "text": {
+          "en": "Before facing Hector, Ajax boasts that he was not born and raised in Salamis to be a novice in war.",
+          "ru": "Перед поединком с Гектором Аякс хвалится, что родился и вырос на Саламине не неумелым в бою.",
+          "el": "Πριν αντιμετωπίσει τον Έκτορα, ο Αίαντας καυχιέται πως δεν γεννήθηκε και δεν ανατράφηκε στη Σαλαμίνα για να είναι άμαθος στον πόλεμο."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pylos",
+    "name": { "en": "Pylos", "ru": "Пилос", "el": "Πύλος", "grc": "Πύλος" },
+    "lat": 37.027138,
+    "lon": 21.694962,
+    "certainty": "probable",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/156116232",
+    "characters": [
+      { "book": 0, "id": "nestor" }
+    ],
+    "mentions": [
+      {
+        "book": 1,
+        "ref": "1.247-252",
+        "text": {
+          "en": "Nestor, the clear-voiced speaker of the Pylians, has outlived two generations born with him in sacred Pylos and now rules the third.",
+          "ru": "Нестор, сладкоречивый вития пилосцев, пережил два поколения, родившихся с ним в священном Пилосе, и правит третьим.",
+          "el": "Ο Νέστορας, ο γλυκόλαλος ρήτορας των Πυλίων, έχει δει να χάνονται δύο γενιές που γεννήθηκαν μαζί του στην ιερή Πύλο και τώρα βασιλεύει στην τρίτη."
+        }
+      },
+      {
+        "book": 2,
+        "ref": "2.591-602",
+        "text": {
+          "en": "Nestor, the Gerenian horseman, leads ninety ships from Pylos and the towns around it.",
+          "ru": "Геренский конник Нестор ведёт девяносто кораблей из Пилоса и окрестных городов.",
+          "el": "Ο Γερήνιος ιππότης Νέστορας οδηγεί ενενήντα πλοία από την Πύλο και τις γύρω πόλεις."
+        }
+      },
+      {
+        "book": 11,
+        "ref": "11.682",
+        "text": {
+          "en": "Nestor recalls driving a huge herd of captured Elean cattle home into Neleus' Pylos in his youth.",
+          "ru": "Нестор вспоминает, как в юности пригнал огромную добычу элейского скота в Нелеев Пилос.",
+          "el": "Ο Νέστορας θυμάται πώς στα νιάτα του έφερε ένα τεράστιο κοπάδι λάφυρα από την Ήλιδα στην Πύλο του Νηλέα."
+        }
+      }
+    ]
+  },
+  {
+    "id": "opous",
+    "name": { "en": "Opous", "ru": "Опунт", "el": "Οπούντας", "grc": "Ὀπόεις" },
+    "lat": 38.630641,
+    "lon": 23.047878,
+    "certainty": "probable",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/540986",
+    "characters": [
+      { "book": 0, "id": "patroclus" },
+      { "book": 18, "ref": "18.324-327", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 18,
+        "ref": "18.324-327",
+        "text": {
+          "en": "Achilles grieves over his empty promise to Menoetius to bring his son home to Opous with a share of Troy's spoils.",
+          "ru": "Ахиллес скорбит о напрасном обещании, данном Менетию: вернуть ему сына в Опунт с долей троянской добычи.",
+          "el": "Ο Αχιλλέας θρηνεί για την άδεια υπόσχεση που έδωσε στον Μενοίτιο, να του φέρει πίσω τον γιο του στον Οπούντα με μερίδιο από τα λάφυρα της Τροίας."
+        }
+      },
+      {
+        "book": 23,
+        "ref": "23.84-86",
+        "text": {
+          "en": "The shade of Patroclus recalls how Menoetius brought him as a small boy from Opous to the house of Peleus.",
+          "ru": "Тень Патрокла вспоминает, как Менетий привёз его ещё ребёнком из Опунта в дом Пелея.",
+          "el": "Η σκιά του Πατρόκλου θυμάται πώς ο Μενοίτιος τον έφερε μικρό παιδί από τον Οπούντα στο σπίτι του Πηλέα."
+        }
+      }
+    ]
+  },
+  {
+    "id": "athens",
+    "name": { "en": "Athens", "ru": "Афины", "el": "Αθήνα", "grc": "Ἀθῆναι" },
+    "lat": 37.971647,
+    "lon": 23.723955,
+    "certainty": "certain",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/579885",
+    "characters": [
+      { "book": 2, "ref": "2.546-551", "id": "athena" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.546-551",
+        "text": {
+          "en": "Athens, the people of Erechtheus, whom Athena reared and set in her rich temple, sends its men to Troy.",
+          "ru": "Под Трою идут Афины, народ Эрехфея, которого вскормила Афина и поселила в своём богатом храме.",
+          "el": "Στην Τροία στέλνει τους άντρες της η Αθήνα, ο λαός του Ερεχθέα, που τον ανέθρεψε η θεά Αθηνά και τον εγκατέστησε στον πλούσιο ναό της."
+        }
+      }
+    ]
+  },
+  {
+    "id": "thebes",
+    "name": { "en": "Thebes", "ru": "Фивы", "el": "Θήβα", "grc": "Θῆβαι" },
+    "lat": 38.319949,
+    "lon": 23.317653,
+    "certainty": "certain",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/541138",
+    "characters": [
+      { "book": 4, "ref": "4.405-409", "id": "diomedes" },
+      { "book": 5, "ref": "5.802-805", "id": "athena" }
+    ],
+    "mentions": [
+      {
+        "book": 4,
+        "ref": "4.376-378",
+        "text": {
+          "en": "Agamemnon recalls how Tydeus, Diomedes' father, came to Mycenae gathering troops for the war against the holy walls of Thebes.",
+          "ru": "Агамемнон вспоминает, как Тидей, отец Диомеда, приходил в Микены собирать войско против священных стен Фив.",
+          "el": "Ο Αγαμέμνονας θυμίζει πώς ο Τυδέας, ο πατέρας του Διομήδη, ήρθε στις Μυκήνες να μαζέψει στρατό για τον πόλεμο ενάντια στα ιερά τείχη της Θήβας."
+        }
+      },
+      {
+        "book": 4,
+        "ref": "4.405-409",
+        "text": {
+          "en": "Sthenelus retorts that he and Diomedes took seven-gated Thebes, where their fathers perished by their own folly.",
+          "ru": "Сфенел отвечает, что они с Диомедом взяли семивратные Фивы, под которыми их отцы погибли от собственного безрассудства.",
+          "el": "Ο Σθένελος απαντά ότι εκείνος και ο Διομήδης κυρίεψαν την επτάπυλη Θήβα, εκεί όπου οι πατέρες τους χάθηκαν από τη δική τους αφροσύνη."
+        }
+      },
+      {
+        "book": 5,
+        "ref": "5.802-805",
+        "text": {
+          "en": "Athena reminds Diomedes how his father went alone as an envoy to Thebes among the many Cadmeans.",
+          "ru": "Афина напоминает Диомеду, как его отец один пришёл послом в Фивы к многочисленным кадмеянам.",
+          "el": "Η Αθηνά θυμίζει στον Διομήδη πώς ο πατέρας του πήγε μόνος, ως αγγελιοφόρος, στη Θήβα ανάμεσα στους πολλούς Καδμείους."
+        }
+      }
+    ]
+  },
+  {
+    "id": "calydon",
+    "name": { "en": "Calydon", "ru": "Калидон", "el": "Καλυδώνα", "grc": "Καλυδών" },
+    "lat": 38.372926,
+    "lon": 21.533183,
+    "certainty": "certain",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/540699",
+    "characters": [
+      { "book": 14, "ref": "14.113-117", "id": "diomedes" }
+    ],
+    "mentions": [
+      {
+        "book": 9,
+        "ref": "9.529-531",
+        "text": {
+          "en": "In Phoenix's tale of Meleager, the Curetes and the Aetolians fight around the lovely city of Calydon.",
+          "ru": "В рассказе Феникса о Мелеагре куреты и этолийцы бьются у стен прелестного Калидона.",
+          "el": "Στην ιστορία του Φοίνικα για τον Μελέαγρο, οι Κουρήτες και οι Αιτωλοί πολεμούν γύρω από την όμορφη Καλυδώνα."
+        }
+      },
+      {
+        "book": 14,
+        "ref": "14.113-117",
+        "text": {
+          "en": "Diomedes traces his descent from Oeneus, whose family lived in Pleuron and steep Calydon.",
+          "ru": "Диомед ведёт свой род от Ойнея, чья семья жила в Плевроне и крутом Калидоне.",
+          "el": "Ο Διομήδης λέει ότι κατάγεται από τον Οινέα, που η οικογένειά του ζούσε στην Πλευρώνα και στην απόκρημνη Καλυδώνα."
+        }
+      }
+    ]
+  },
+  {
+    "id": "pytho",
+    "name": { "en": "Pytho (Delphi)", "ru": "Пифос (Дельфы)", "el": "Πυθώ (Δελφοί)", "grc": "Πυθώ" },
+    "lat": 38.482289,
+    "lon": 22.501169,
+    "certainty": "certain",
+    "kind": "sanctuary",
+    "pleiades": "https://pleiades.stoa.org/places/540726",
+    "characters": [
+      { "book": 9, "ref": "9.401-405", "id": "apollo" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.519",
+        "text": {
+          "en": "The Phocians who hold rocky Pytho are listed in the Catalogue of Ships.",
+          "ru": "Фокейцы, населяющие утёсистый Пифос, названы в Перечне кораблей.",
+          "el": "Οι Φωκείς που κατοικούν τη βραχώδη Πυθώ αναφέρονται στον Κατάλογο των Νεών."
+        }
+      },
+      {
+        "book": 9,
+        "ref": "9.401-405",
+        "text": {
+          "en": "Achilles says not even the treasure behind the stone threshold of Apollo's shrine at rocky Pytho is worth as much as his life.",
+          "ru": "Ахиллес говорит, что даже сокровища за каменным порогом храма Аполлона в утёсистом Пифосе не стоят его жизни.",
+          "el": "Ο Αχιλλέας λέει ότι ούτε οι θησαυροί πίσω από το πέτρινο κατώφλι του ναού του Απόλλωνα στη βραχώδη Πυθώ δεν αξίζουν όσο η ζωή του."
+        }
+      }
+    ]
+  },
+  {
+    "id": "dodona",
+    "name": { "en": "Dodona", "ru": "Додона", "el": "Δωδώνη", "grc": "Δωδώνη" },
+    "lat": 39.546436,
+    "lon": 20.787732,
+    "certainty": "certain",
+    "kind": "sanctuary",
+    "pleiades": "https://pleiades.stoa.org/places/530843",
+    "characters": [
+      { "book": 16, "ref": "16.233-235", "id": "achilles" },
+      { "book": 16, "ref": "16.233-235", "id": "zeus" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.749-750",
+        "text": {
+          "en": "The Enienes and Peraebians, who made their homes around wintry Dodona, join the Achaean army.",
+          "ru": "Эниены и перребы, поселившиеся вокруг холодной Додоны, вступают в ахейское войско.",
+          "el": "Οι Αινιάνες και οι Περραιβοί, που έστησαν τα σπίτια τους γύρω από τη χιονοδαρμένη Δωδώνη, ενώνονται με τον στρατό των Αχαιών."
+        }
+      },
+      {
+        "book": 16,
+        "ref": "16.233-235",
+        "text": {
+          "en": "Achilles prays to Zeus of Dodona, whose interpreters, the Selloi, sleep on the ground with unwashed feet.",
+          "ru": "Ахиллес молится Зевсу Додонскому, чьи прорицатели-селлы спят на голой земле, не омывая ног.",
+          "el": "Ο Αχιλλέας προσεύχεται στον Δία της Δωδώνης, που οι προφήτες του, οι Σελλοί, κοιμούνται χάμω με άπλυτα πόδια."
+        }
+      }
+    ]
+  },
+  {
+    "id": "skyros",
+    "name": { "en": "Skyros", "ru": "Скирос", "el": "Σκύρος", "grc": "Σκῦρος" },
+    "lat": 38.902984,
+    "lon": 24.565356,
+    "certainty": "certain",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/541108",
+    "characters": [
+      { "book": 9, "ref": "9.666-668", "id": "achilles" }
+    ],
+    "mentions": [
+      {
+        "book": 9,
+        "ref": "9.666-668",
+        "text": {
+          "en": "Patroclus' companion Iphis was a gift from Achilles when he took steep Skyros, the city of Enyeus.",
+          "ru": "Подруга Патрокла Ифида — дар Ахиллеса, взявшего крутой Скирос, город Эниея.",
+          "el": "Η Ίφις, η σύντροφος του Πατρόκλου, ήταν δώρο του Αχιλλέα όταν κυρίεψε την απόκρημνη Σκύρο, την πόλη του Ενυέα."
+        }
+      },
+      {
+        "book": 19,
+        "ref": "19.326-327",
+        "text": {
+          "en": "Achilles thinks of his dear son Neoptolemus, who is being raised on Skyros.",
+          "ru": "Ахиллес думает о милом сыне Неоптолеме, что растёт на Скиросе.",
+          "el": "Ο Αχιλλέας σκέφτεται τον αγαπημένο του γιο, τον Νεοπτόλεμο, που μεγαλώνει στη Σκύρο."
+        }
+      }
+    ]
+  },
+  {
+    "id": "crete",
+    "name": { "en": "Crete", "ru": "Крит", "el": "Κρήτη", "grc": "Κρήτη" },
+    "lat": 35.206117,
+    "lon": 25.125068,
+    "certainty": "certain",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/589748",
+    "characters": [
+      { "book": 3, "ref": "3.230-233", "id": "helen" },
+      { "book": 3, "ref": "3.230-233", "id": "menelaus" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.645-649",
+        "text": {
+          "en": "Idomeneus leads the Cretans from Knossos, Gortyn and the other towns of hundred-citied Crete.",
+          "ru": "Идоменей ведёт критян из Кносса, Гортины и других городов стоградного Крита.",
+          "el": "Ο Ιδομενέας οδηγεί τους Κρήτες από την Κνωσό, τη Γόρτυνα και τις άλλες πόλεις της εκατόμπολης Κρήτης."
+        }
+      },
+      {
+        "book": 3,
+        "ref": "3.230-233",
+        "text": {
+          "en": "Helen points out Idomeneus, whom Menelaus often welcomed in their house whenever he came from Crete.",
+          "ru": "Елена указывает на Идоменея, которого Менелай часто принимал в их доме, когда тот приезжал с Крита.",
+          "el": "Η Ελένη δείχνει τον Ιδομενέα, που ο Μενέλαος τον φιλοξενούσε συχνά στο σπίτι τους όποτε ερχόταν από την Κρήτη."
+        }
+      }
+    ]
+  },
+  {
+    "id": "elis",
+    "name": { "en": "Elis", "ru": "Элида", "el": "Ήλιδα", "grc": "Ἦλις" },
+    "lat": 37.747674,
+    "lon": 21.688396,
+    "certainty": "probable",
+    "kind": "region",
+    "pleiades": "https://pleiades.stoa.org/places/570221",
+    "characters": [
+      { "book": 11, "ref": "11.670-672", "id": "nestor" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.615-619",
+        "text": {
+          "en": "The Epeians of Buprasion and bright Elis sail to Troy in forty ships under four leaders.",
+          "ru": "Эпейцы из Бупрасия и божественной Элиды плывут под Трою на сорока кораблях с четырьмя вождями.",
+          "el": "Οι Επειοί από το Βουπράσιο και τη θεϊκή Ήλιδα ταξιδεύουν για την Τροία με σαράντα πλοία και τέσσερις αρχηγούς."
+        }
+      },
+      {
+        "book": 11,
+        "ref": "11.670-672",
+        "text": {
+          "en": "Nestor recalls the cattle raid against the Eleans in his youth, when he killed Itymoneus.",
+          "ru": "Нестор вспоминает свой юношеский набег на элейцев за скотом, когда он убил Итимонея.",
+          "el": "Ο Νέστορας θυμάται τη νεανική του επιδρομή για βόδια εναντίον των Ηλείων, όταν σκότωσε τον Ιτυμονέα."
+        }
+      }
+    ]
+  },
+  {
+    "id": "cranae",
+    "name": { "en": "Cranae", "ru": "Краная", "el": "Κρανάη", "grc": "Κρανάη" },
+    "lat": 36.754112,
+    "lon": 22.573968,
+    "certainty": "disputed",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/570379",
+    "characters": [
+      { "book": 3, "ref": "3.443-445", "id": "paris" },
+      { "book": 3, "ref": "3.443-445", "id": "helen" }
+    ],
+    "mentions": [
+      {
+        "book": 3,
+        "ref": "3.443-445",
+        "text": {
+          "en": "Paris reminds Helen that on the island of Cranae, after he carried her off, they first lay together in love.",
+          "ru": "Парис напоминает Елене, что на острове Кранае, увезя её, он впервые разделил с ней любовь и ложе.",
+          "el": "Ο Πάρις θυμίζει στην Ελένη ότι στο νησί Κρανάη, αφού την άρπαξε, ενώθηκαν για πρώτη φορά στην αγάπη."
+        }
+      }
+    ]
+  },
+  {
+    "id": "sidon",
+    "name": { "en": "Sidon", "ru": "Сидон", "el": "Σιδώνα", "grc": "Σιδονίη" },
+    "lat": 33.561947,
+    "lon": 35.37279,
+    "certainty": "certain",
+    "kind": "city",
+    "pleiades": "https://pleiades.stoa.org/places/678393",
+    "characters": [
+      { "book": 6, "ref": "6.288-292", "id": "paris" },
+      { "book": 6, "ref": "6.288-292", "id": "helen" }
+    ],
+    "mentions": [
+      {
+        "book": 6,
+        "ref": "6.288-292",
+        "text": {
+          "en": "Hecuba's richest robes are Sidonian work, brought by Paris from Sidon on the voyage on which he carried Helen home.",
+          "ru": "Лучшие покровы Гекубы — работа сидонских жён: их привёз из Сидона Парис в том же плавании, в котором увёз Елену.",
+          "el": "Τα πιο πλούσια πέπλα της Εκάβης είναι έργα Σιδωνίων γυναικών, που τα έφερε ο Πάρις από τη Σιδώνα στο ίδιο ταξίδι που έφερε την Ελένη."
+        }
+      },
+      {
+        "book": 23,
+        "ref": "23.740-745",
+        "text": {
+          "en": "For the footrace Achilles offers a silver mixing bowl, the finest on earth, crafted by skilled Sidonians.",
+          "ru": "Для состязания в беге Ахиллес выставляет серебряную чашу, прекраснейшую на земле, работы искусных сидонян.",
+          "el": "Για τον αγώνα δρόμου ο Αχιλλέας βάζει έπαθλο έναν ασημένιο κρατήρα, τον ωραιότερο στη γη, έργο των επιδέξιων Σιδωνίων."
+        }
+      }
+    ]
+  },
+  {
+    "id": "lycia",
+    "name": { "en": "Lycia", "ru": "Ликия", "el": "Λυκία", "grc": "Λυκίη" },
+    "lat": 36.634121,
+    "lon": 29.575135,
+    "certainty": "certain",
+    "kind": "region",
+    "pleiades": "https://pleiades.stoa.org/places/638965",
+    "characters": [
+      { "book": 16, "ref": "16.676-683", "id": "apollo" }
+    ],
+    "mentions": [
+      {
+        "book": 2,
+        "ref": "2.876-877",
+        "text": {
+          "en": "Sarpedon and Glaucus lead the Lycians from far-off Lycia, from the banks of the swirling Xanthos.",
+          "ru": "Сарпедон и Главк ведут ликийцев из далёкой Ликии, от берегов пучинного Ксанфа.",
+          "el": "Ο Σαρπηδόνας και ο Γλαύκος οδηγούν τους Λυκίους από τη μακρινή Λυκία, από τις όχθες του στροβιλιστού Ξάνθου."
+        }
+      },
+      {
+        "book": 16,
+        "ref": "16.676-683",
+        "text": {
+          "en": "At Zeus' bidding Apollo washes Sarpedon's body and gives it to Sleep and Death, who lay it down in the rich land of Lycia.",
+          "ru": "По слову Зевса Аполлон омывает тело Сарпедона и вручает его Сну и Смерти, которые относят его в тучную Ликию.",
+          "el": "Με εντολή του Δία ο Απόλλωνας πλένει το σώμα του Σαρπηδόνα και το δίνει στον Ύπνο και στον Θάνατο, που το αφήνουν στην εύφορη Λυκία."
+        }
+      }
+    ]
+  },
+  {
+    "id": "cyprus",
+    "name": { "en": "Cyprus", "ru": "Кипр", "el": "Κύπρος", "grc": "Κύπρος" },
+    "lat": 34.995436,
+    "lon": 33.222467,
+    "certainty": "certain",
+    "kind": "island",
+    "pleiades": "https://pleiades.stoa.org/places/707498",
+    "characters": [
+      { "book": 5, "ref": "5.330", "id": "aphrodite" },
+      { "book": 11, "ref": "11.19-23", "id": "agamemnon" }
+    ],
+    "mentions": [
+      {
+        "book": 5,
+        "ref": "5.330",
+        "text": {
+          "en": "The poem calls Aphrodite Kypris, the Cyprian, as Diomedes hunts her down with his pitiless bronze.",
+          "ru": "Поэма зовёт Афродиту Кипридой, когда Диомед гонится за ней с беспощадной медью.",
+          "el": "Το έπος ονομάζει την Αφροδίτη Κύπριδα, καθώς ο Διομήδης την κυνηγά με τον άσπλαχνο χαλκό του."
+        }
+      },
+      {
+        "book": 11,
+        "ref": "11.19-23",
+        "text": {
+          "en": "Agamemnon's breastplate was a guest-gift from Kinyras, who heard on Cyprus that the Achaeans were sailing for Troy.",
+          "ru": "Панцирь Агамемнона — дар гостеприимства от Кинира, который на Кипре услышал, что ахейцы плывут к Трое.",
+          "el": "Ο θώρακας του Αγαμέμνονα ήταν δώρο φιλοξενίας του Κινύρα, που άκουσε στην Κύπρο ότι οι Αχαιοί θα έπλεαν για την Τροία."
         }
       }
     ]

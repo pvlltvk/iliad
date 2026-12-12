@@ -1,0 +1,177 @@
+{
+  "id": "priam",
+  "side": "trojan",
+  "name": {
+    "en": "Priam",
+    "ru": "Приам",
+    "el": "Πρίαμος",
+    "grc": "Πρίαμος"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 3,
+      "ref": "3.303",
+      "grc": "Δαρδανίδης Πρίαμος",
+      "text": {
+        "en": "Priam, son of the line of Dardanus",
+        "ru": "Дарданид Приам",
+        "el": "ο Πρίαμος, απόγονος του Δαρδάνου"
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.47",
+      "grc": "ἐϋμμελίω Πριάμοιο",
+      "text": {
+        "en": "Priam of the good ash spear",
+        "ru": "копьеносец Приам",
+        "el": "ο Πρίαμος με το καλό μελένιο κοντάρι"
+      }
+    },
+    {
+      "book": 7,
+      "ref": "7.366",
+      "grc": "θεόφιν μήστωρ ἀτάλαντος",
+      "text": {
+        "en": "a match for the gods in counsel",
+        "ru": "советом равный бессмертным",
+        "el": "ισάξιος με τους θεούς στη φρόνηση"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "The aged king of Troy, son of Laomedon and husband of Hecuba. He has fathered many sons, among them Hector and Paris. Too old to fight, he watches the war from the city walls.",
+        "ru": "Престарелый царь Трои, сын Лаомедонта и супруг Гекубы. У него много сыновей, среди них Гектор и Парис. Слишком старый для битв, он следит за войной со стен города.",
+        "el": "Ο γέρος βασιλιάς της Τροίας, γιος του Λαομέδοντα και σύζυγος της Εκάβης. Έχει πολλούς γιους, ανάμεσά τους τον Έκτορα και τον Πάρη. Πολύ γέρος για να πολεμήσει, παρακολουθεί τον πόλεμο από τα τείχη της πόλης."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.161-170",
+      "text": {
+        "en": "Priam is the gentlest figure in Troy. Though the war began over Helen, he calls her his dear child, seats her beside him on the wall and tells her that the gods, not she, are to blame.",
+        "ru": "Приам — самый кроткий человек в Трое. Хотя война началась из-за Елены, он зовёт её милым дитятей, сажает рядом с собой на стене и говорит, что винить надо богов, а не её.",
+        "el": "Ο Πρίαμος είναι η πιο ήπια μορφή της Τροίας. Αν και ο πόλεμος άρχισε για την Ελένη, τη λέει «παιδί μου», την καθίζει δίπλα του στο τείχος και της λέει ότι φταίνε οι θεοί κι όχι εκείνη."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.469-512",
+      "text": {
+        "en": "His great scene comes at the end. Guided by Hermes, the old man drives by night into the Achaean camp, kneels before Achilles and kisses the hands that killed his sons. Achilles, remembering his own father, weeps with him: one mourns a son, the other a father and a friend.",
+        "ru": "Его главная сцена — в конце поэмы. Ведомый Гермесом, старец ночью въезжает в ахейский стан, припадает к коленям Ахиллеса и целует руки, убившие его сыновей. Ахиллес, вспомнив собственного отца, плачет вместе с ним: один оплакивает сына, другой — отца и друга.",
+        "el": "Η μεγάλη του σκηνή έρχεται στο τέλος. Με οδηγό τον Ερμή, ο γέροντας μπαίνει νύχτα στο στρατόπεδο των Αχαιών, γονατίζει μπροστά στον Αχιλλέα και φιλά τα χέρια που σκότωσαν τους γιους του. Ο Αχιλλέας, θυμούμενος τον δικό του πατέρα, κλαίει μαζί του: ο ένας θρηνεί τον γιο του, ο άλλος τον πατέρα και τον φίλο του."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 3,
+      "ref": "3.161-180",
+      "text": {
+        "en": "From the tower by the Scaean Gate he asks Helen to name the Achaean leaders on the plain below.",
+        "ru": "С башни у Скейских ворот он просит Елену назвать ему ахейских вождей на равнине.",
+        "el": "Από τον πύργο στις Σκαιές Πύλες ζητά από την Ελένη να του ονομάσει τους αρχηγούς των Αχαιών στον κάμπο."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.259-313",
+      "text": {
+        "en": "He drives out to swear the oaths for the duel between Paris and Menelaus, then returns to the city, unable to bear watching his son fight.",
+        "ru": "Он выезжает в поле, чтобы скрепить клятвой поединок Париса и Менелая, и возвращается в город: смотреть, как бьётся его сын, ему не под силу.",
+        "el": "Βγαίνει στον κάμπο για να ορκιστεί για τη μονομαχία του Πάρη με τον Μενέλαο και γυρίζει στην πόλη, γιατί δεν αντέχει να δει τον γιο του να πολεμά."
+      }
+    },
+    {
+      "book": 7,
+      "ref": "7.365-378",
+      "text": {
+        "en": "In the Trojan assembly he proposes a truce so that both sides can burn their dead.",
+        "ru": "На собрании троян он предлагает перемирие, чтобы обе стороны могли предать огню павших.",
+        "el": "Στη συνέλευση των Τρώων προτείνει ανακωχή, ώστε και οι δύο πλευρές να κάψουν τους νεκρούς τους."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.526-536",
+      "text": {
+        "en": "Watching Achilles rout the Trojans, he orders the gates held open for the fleeing army.",
+        "ru": "Видя, как Ахиллес гонит троян, он велит держать ворота открытыми для бегущего войска.",
+        "el": "Βλέποντας τον Αχιλλέα να κυνηγά τους Τρώες, διατάζει να μείνουν ανοιχτές οι πύλες για τον στρατό που φεύγει."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.25-78",
+      "text": {
+        "en": "From the wall he begs Hector to come inside rather than face Achilles alone, foreseeing his own death if Troy falls, and tears out his grey hair.",
+        "ru": "Со стены он умоляет Гектора укрыться в городе и не встречать Ахиллеса одному, предвидит собственную гибель, если Троя падёт, и рвёт на себе седые волосы.",
+        "el": "Από το τείχος ικετεύει τον Έκτορα να μπει στην πόλη και να μην αντιμετωπίσει μόνος τον Αχιλλέα, προβλέπει τον δικό του θάνατο αν πέσει η Τροία και ξεριζώνει τα άσπρα μαλλιά του."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.477-506",
+      "text": {
+        "en": "He kisses Achilles' hands and begs him, for the sake of his own father Peleus, to give back Hector's body.",
+        "ru": "Он целует руки Ахиллеса и молит его, ради памяти об отце Пелее, вернуть тело Гектора.",
+        "el": "Φιλά τα χέρια του Αχιλλέα και τον ικετεύει, στο όνομα του πατέρα του του Πηλέα, να του δώσει πίσω το σώμα του Έκτορα."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.628-632",
+      "text": {
+        "en": "After they have eaten, Priam and Achilles gaze at each other in wonder: the old king at the young man's godlike stature, Achilles at Priam's noble looks and words.",
+        "ru": "После трапезы Приам и Ахиллес смотрят друг на друга с изумлением: старец — на богоподобную стать героя, Ахиллес — на благородный облик Приама, внимая его речам.",
+        "el": "Αφού φάνε, ο Πρίαμος και ο Αχιλλέας κοιτάζονται με θαυμασμό: ο γέρος βασιλιάς το θεϊκό παράστημα του νέου, ο Αχιλλέας την αρχοντική όψη και τα λόγια του Πριάμου."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.777-804",
+    "text": {
+      "en": "The poem leaves Priam alive, burying Hector during the truce Achilles has granted him. The fall of Troy and his own death, which he foresaw in Book 22, lie beyond the Iliad.",
+      "ru": "Поэма оставляет Приама в живых: во время перемирия, дарованного Ахиллесом, он хоронит Гектора. Падение Трои и собственная гибель, которую он предвидел в двадцать второй песни, остаются за пределами «Илиады».",
+      "el": "Το έπος αφήνει τον Πρίαμο ζωντανό, να θάβει τον Έκτορα στη διάρκεια της ανακωχής που του χάρισε ο Αχιλλέας. Η άλωση της Τροίας και ο δικός του θάνατος, που τον είχε προβλέψει στην εικοστή δεύτερη ραψωδία, μένουν έξω από την «Ιλιάδα»."
+    }
+  },
+  "quotes": [
+    {
+      "book": 3,
+      "ref": "3.164-165",
+      "grc": "οὔ τί μοι αἰτίη ἐσσί, θεοί νύ μοι αἴτιοί εἰσιν\nοἵ μοι ἐφώρμησαν πόλεμον πολύδακρυν Ἀχαιῶν·",
+      "en": "I lay no blame upon you, it is the gods, not you who are to blame. It is they that have brought about this terrible war with the Achaeans.",
+      "ru": "Ты предо мною невинна; единые боги виновны:\nБоги с плачевной войной на меня устремили ахеян!",
+      "el": "σὺ δὲν μοῦ πταίεις, οἱ θεοὶ μοῦ πταίουν, ὁποὺ ἐκεῖνοι\nμ’ ἔριξαν στὸν πολύθρηνον τῶν Ἀχαιῶν ἀγώνα·"
+    },
+    {
+      "book": 24,
+      "ref": "24.505-506",
+      "grc": "ἔτλην δʼ οἷʼ οὔ πώ τις ἐπιχθόνιος βροτὸς ἄλλος,\nἀνδρὸς παιδοφόνοιο ποτὶ στόμα χεῖρʼ ὀρέγεσθαι.",
+      "en": "…I have steeled myself as no man yet has ever steeled himself before me, and have raised to my lips the hand of him who slew my son.",
+      "ru": "Я испытую, чего на земле не испытывал смертный:\nМужа, убийцы детей моих, руки к устам прижимаю!",
+      "el": "πόπαθ’ αὐτὸ ποὺ ἄλλος θνητὸς δὲν ἔχει πάθει ἀκόμη,\nτοῦ ἀνδρὸς ὁποὺ μ’ ὀρφάνεψε τὸ χέρι νὰ φιλήσω."
+    }
+  ],
+  "image": {
+    "book": 24,
+    "ref": "24.469-477",
+    "file": "images/characters/priam.webp",
+    "title": {
+      "en": "Priam comes to Achilles’ hut to ransom the body of Hector, Attic red-figure kylix (Briseis Painter), c. 480 BC",
+      "ru": "Приам приходит в шатёр Ахиллеса, чтобы выкупить тело Гектора, аттическая краснофигурная килика (Художник Бризеиды), ок. 480 до н. э.",
+      "el": "Ο Πρίαμος έρχεται στην καλύβα του Αχιλλέα για να λυτρώσει το σώμα του Έκτορα, αττική ερυθρόμορφη κύλικα (Ζωγράφος της Βρισηίδας), γύρω στο 480 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "British Museum, London, 1843,1103.54 (E 75); photo: Marie-Lan Nguyen",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hektor_ransom_BM_E75.jpg"
+  }
+}

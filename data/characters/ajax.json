@@ -1,0 +1,158 @@
+{
+  "id": "ajax",
+  "side": "achaean",
+  "name": {
+    "en": "Ajax the Great",
+    "ru": "Аякс Теламонид",
+    "el": "Αίαντας ο Τελαμώνιος",
+    "grc": "Αἴας Τελαμώνιος"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 3,
+      "ref": "3.229",
+      "grc": "ἕρκος Ἀχαιῶν",
+      "text": {
+        "en": "bulwark of the Achaeans",
+        "ru": "твердыня данаев",
+        "el": "ο στύλος των Αχαιών"
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.610",
+      "grc": "μέγας Τελαμώνιος Αἴας",
+      "text": {
+        "en": "great Ajax, son of Telamon",
+        "ru": "великий Аякс Теламонид",
+        "el": "ο μέγας ο Τελαμώνιος Αίας"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of Telamon, king of Salamis, Ajax is the tallest and strongest man in the Achaean army after Achilles. He carries a huge shield like a tower and speaks little: Odysseus argues, Diomedes strikes, and Ajax simply stands where he is and holds the line.",
+        "ru": "Сын Теламона, царя Саламина, Аякс — самый высокий и сильный в ахейском войске после Ахиллеса. Он носит огромный щит, подобный башне, и немногословен: Одиссей убеждает, Диомед разит, а Аякс просто стоит на месте и держит строй.",
+        "el": "Γιος του Τελαμώνα, βασιλιά της Σαλαμίνας, ο Αίαντας είναι ο ψηλότερος και ο δυνατότερος του αχαϊκού στρατού μετά τον Αχιλλέα. Κρατά μια τεράστια ασπίδα σαν πύργο και μιλά λίγο· ο Οδυσσέας πείθει, ο Διομήδης χτυπά κι ο Αίαντας απλώς μένει εκεί που είναι και κρατά τη γραμμή."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.768-769",
+      "text": {
+        "en": "The Catalogue of Ships says it outright: with Achilles sulking by his ships, Ajax is the best man in the army, since Achilles is far the greater.",
+        "ru": "Перечень кораблей говорит об этом прямо: пока Ахиллес сидит у своих судов, лучший муж в войске — Аякс, ибо Ахиллес намного сильнее.",
+        "el": "Ο Κατάλογος των Πλοίων το λέει καθαρά: όσο ο Αχιλλέας σιγοβράζει στα καράβια του, ο καλύτερος άντρας του στρατού είναι ο Αίαντας, αφού ο Αχιλλέας είναι πολύ μεγαλύτερος."
+      }
+    },
+    {
+      "book": 15,
+      "ref": "15.674-746",
+      "text": {
+        "en": "Once Zeus turns the battle toward the ships, Ajax becomes the army's last wall. He is stubborn rather than quick, and that is exactly what the Achaeans need when the Trojans come with fire.",
+        "ru": "Когда Зевс обращает битву к кораблям, Аякс становится последней стеной войска. Он упорен, а не проворен, и именно этого ахейцам не хватает, когда троянцы идут с огнём.",
+        "el": "Όταν ο Δίας στρέφει τη μάχη προς τα πλοία, ο Αίαντας γίνεται το τελευταίο τείχος του στρατού. Είναι πεισματάρης και όχι ευκίνητος, και αυτό ακριβώς χρειάζονται οι Αχαιοί όταν οι Τρώες έρχονται με φωτιά."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 7,
+      "ref": "7.206-312",
+      "text": {
+        "en": "Chosen by lot to answer Hector's challenge, he fights him until darkness stops them. Neither man falls, and they part with gifts: Hector's sword for Ajax's bright belt.",
+        "ru": "Жребий выбирает его для поединка с Гектором, и они бьются до наступления тьмы. Никто не падает, и бойцы расстаются с дарами: меч Гектора — за блестящий пояс Аякса.",
+        "el": "Διαλεγμένος με κλήρο να απαντήσει στην πρόκληση του Έκτορα, μονομαχεί μαζί του ώσπου το σκοτάδι τούς χωρίζει. Κανείς δεν πέφτει και χωρίζουν με δώρα: το ξίφος του Έκτορα για τη λαμπερή ζώνη του Αίαντα."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.622-642",
+      "text": {
+        "en": "Last of the envoys to speak to Achilles, he cuts the talk short. Men accept a price even for a murdered brother or son, he says; Achilles keeps a savage heart over a single girl.",
+        "ru": "Последним из послов к Ахиллесу он обрывает пустые речи. Люди принимают выкуп даже за убитого брата или сына, говорит он, а Ахиллес сохраняет дикое сердце из-за одной девы.",
+        "el": "Τελευταίος από τους πρέσβεις που μιλούν στον Αχιλλέα, κόβει τις πολλές κουβέντες. Οι άνθρωποι δέχονται λύτρα ακόμη και για αδελφό ή γιο που σκοτώθηκε, λέει· ο Αχιλλέας κρατά άγρια καρδιά για μία μόνο κοπέλα."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.544-574",
+      "text": {
+        "en": "When Zeus puts fear into him, he gives ground only step by step, like a stubborn donkey in a cornfield that boys cannot beat out with their sticks.",
+        "ru": "Когда Зевс вселяет в него страх, он отступает лишь шаг за шагом, как упрямый осёл на ниве, которого мальчишки не могут выгнать палками.",
+        "el": "Όταν ο Δίας του βάζει φόβο, υποχωρεί μόνο βήμα βήμα, σαν πεισματάρικο γαϊδούρι σε χωράφι που τα παιδιά δεν μπορούν να διώξουν με τα ραβδιά τους."
+      }
+    },
+    {
+      "book": 15,
+      "ref": "15.674-746",
+      "text": {
+        "en": "Striding along the decks with an enormous ship-pike, he cuts down Trojans who come at the ships with fire, while Hector shouts for fire to be brought.",
+        "ru": "Шагая по палубам с огромным корабельным копьём, он разит троянцев, которые идут на корабли с огнём, пока Гектор кричит, требуя огня.",
+        "el": "Βηματίζοντας στα καταστρώματα με ένα τεράστιο ναυτικό δόρυ, θερίζει τους Τρώες που έρχονται με φωτιά στα πλοία, ενώ ο Έκτορας φωνάζει να φέρουν φωτιά."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.102-123",
+      "text": {
+        "en": "Pelted with missiles, he is finally forced back when Hector slices the head off his spear. A ship catches fire, and Ajax knows a god is at work.",
+        "ru": "Осыпаемый дротиками, он в конце концов вынужден отступить, когда Гектор отсекает наконечник его копья. Корабль загорается, и Аякс понимает: здесь действует бог.",
+        "el": "Βομβαρδιζόμενος με βέλη, αναγκάζεται τελικά να υποχωρήσει όταν ο Έκτορας κόβει την αιχμή του δόρατός του. Ένα πλοίο παίρνει φωτιά κι ο Αίαντας καταλαβαίνει ότι εδώ δουλεύει θεός."
+      }
+    },
+    {
+      "book": 17,
+      "ref": "17.123-139",
+      "text": {
+        "en": "He stands over the body of Patroclus with his broad shield, like a lion over its cubs, and will not let the Trojans drag it away.",
+        "ru": "Он стоит над телом Патрокла, прикрывая его широким щитом, как лев над львятами, и не даёт троянцам утащить его.",
+        "el": "Στέκεται πάνω από το σώμα του Πατρόκλου με την πλατιά ασπίδα του, σαν λιοντάρι πάνω από τα μικρά του, και δεν αφήνει τους Τρώες να το σύρουν μακριά."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.708-737",
+      "text": {
+        "en": "At the funeral games he wrestles Odysseus. Each lifts the other off the ground, neither can throw him, and Achilles declares the match a draw.",
+        "ru": "На погребальных играх он борется с Одиссеем. Каждый отрывает другого от земли, никто не может повалить соперника, и Ахиллес объявляет ничью.",
+        "el": "Στους ταφικούς αγώνες παλεύει με τον Οδυσσέα. Ο ένας σηκώνει τον άλλον από το έδαφος, κανείς δεν μπορεί να τον ρίξει και ο Αχιλλέας κηρύσσει ισοπαλία."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.798-825",
+    "text": {
+      "en": "The Iliad leaves him alive and unbeaten. In the armed contest with Diomedes at the funeral games, the Achaeans stop the fight when Diomedes' spear-point comes at Ajax's neck, afraid for his life, and both men are honoured. His story beyond the poem is not told here.",
+      "ru": "«Илиада» оставляет его живым и непобеждённым. В вооружённом состязании с Диомедом на погребальных играх ахейцы, испугавшись за Аякса, прекращают бой, когда остриё копья Диомеда направлено на шею Аякса, и оба героя получают награды. Что с ним будет дальше, поэма не рассказывает.",
+      "el": "Η Ιλιάδα τον αφήνει ζωντανό και αήττητο. Στη μονομαχία με τον Διομήδη στους ταφικούς αγώνες, οι Αχαιοί, φοβούμενοι για τον Αίαντα, σταματούν τον αγώνα όταν η αιχμή του Διομήδη φτάνει κοντά στον λαιμό του, και οι δύο ήρωες τιμώνται. Η συνέχεια της ιστορίας του δεν λέγεται στην ποίηση αυτή."
+    }
+  },
+  "quotes": [
+    {
+      "book": 3,
+      "ref": "3.228-229",
+      "grc": "τὸν δʼ Ἑλένη τανύπεπλος ἀμείβετο δῖα γυναικῶν·\nοὗτος δʼ Αἴας ἐστὶ πελώριος ἕρκος Ἀχαιῶν·",
+      "en": "“That,” answered Helen, “is huge Ajax, bulwark of the Achaeans…”",
+      "ru": "Старцу в женах знаменитая вновь отвечала Елена:\n«Муж сей — Аякс Теламонид великий, твердыня данаев.",
+      "el": "Ἀπάντησε ἡ μακρόπεπλη ῾Ελένη γυνὴ θεία:\n« Ὁ Αἴας ὁ γιγάντινος, τῶν Ἀχαιῶν ὁ στύλος·"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/ajax.webp",
+    "title": {
+      "en": "Achilles and Ajax playing a board game, Attic black-figure amphora by Exekias, c. 540–530 BC",
+      "ru": "Ахиллес и Аякс за игрой в кости, аттическая чернофигурная амфора работы Эксекия, ок. 540–530 до н. э.",
+      "el": "Ο Αχιλλέας και ο Αίαντας παίζουν επιτραπέζιο παιχνίδι, αττικός μελανόμορφος αμφορέας του Εξηκία, γύρω στο 540–530 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musei Vaticani, Museo Gregoriano Etrusco, 16757; photo: Jakob Bådagård",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akhilleus_Aias_MGEt_16757.jpg"
+  }
+}

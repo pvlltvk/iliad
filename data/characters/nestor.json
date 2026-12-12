@@ -1,0 +1,150 @@
+{
+  "id": "nestor",
+  "side": "achaean",
+  "name": {
+    "en": "Nestor",
+    "ru": "Нестор",
+    "el": "Νέστορας",
+    "grc": "Νέστωρ"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.248",
+      "grc": "ἡδυεπής",
+      "text": {
+        "en": "sweet-spoken",
+        "ru": "сладкоречивый",
+        "el": "ο γλυκολόγος"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.248",
+      "grc": "λιγὺς Πυλίων ἀγορητής",
+      "text": {
+        "en": "clear-voiced speaker of the Pylians",
+        "ru": "громогласный вития пилосский",
+        "el": "ο λιγυρός ομιλητής της Πύλου"
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.336",
+      "grc": "Γερήνιος ἱππότα Νέστωρ",
+      "text": {
+        "en": "Nestor the Gerenian horseman",
+        "ru": "Нестор, конник геренский",
+        "el": "ο Γερήνιος ο Νέστωρ ιππηλάτης"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "King of Pylos and by far the oldest of the Achaean leaders, Nestor has outlived two generations of men and now rules a third. Too old to fight much himself, he is the army's counsellor and its memory, always ready to remind younger men how much better the heroes of his youth were.",
+        "ru": "Царь Пилоса и самый старый из ахейских вождей, Нестор пережил два поколения людей и теперь правит третьим. Он слишком стар для битв и служит войску советчиком и памятью, всегда готовый напомнить молодым, сколько лучше были герои его юности.",
+        "el": "Βασιλιάς της Πύλου και μακράν ο γηραιότερος των Αχαιών αρχηγών, ο Νέστορας έχει ζήσει περισσότερο από δύο γενιές ανθρώπων και βασιλεύει τώρα στην τρίτη. Πολύ γέρος για να πολεμά, είναι ο σύμβουλος και η μνήμη του στρατού, πάντα έτοιμος να θυμίζει στους νεότερους πόσο καλύτεροι ήταν οι ήρωες της νιότης του."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.247-305",
+      "text": {
+        "en": "He first appears as a peacemaker. With Agamemnon and Achilles at each other's throats, he rises with honeyed words and begs them both to yield. Agamemnon allows that he speaks well, but neither man gives way.",
+        "ru": "Впервые он выступает миротворцем. Когда Агамемнон и Ахиллес готовы вцепиться друг другу в горло, он поднимается со сладкими речами и умоляет обоих уступить. Агамемнон признаёт его правоту, но ни один не уступает.",
+        "el": "Εμφανίζεται πρώτα ως ειρηνοποιός. Όταν ο Αγαμέμνονας και ο Αχιλλέας είναι έτοιμοι να αλληλοσπαραχτούν, σηκώνεται με γλυκά λόγια και τους ικετεύει και τους δύο να υποχωρήσουν. Ο Αγαμέμνονας παραδέχεται ότι μιλά σωστά, αλλά κανείς από τους δύο δεν υποχωρεί."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.656-803",
+      "text": {
+        "en": "In Book 11 he makes Patroclus stay in his hut and delivers his longest speech: a tale of his youthful raids on the Eleans, ending with a proposal. If Achilles will not fight, let Patroclus wear his armour and lead the Myrmidons, so the Trojans might take him for Achilles. Patroclus carries the idea away with him.",
+        "ru": "В одиннадцатой песни он задерживает Патрокла в своей хижине и произносит самую длинную речь: рассказ о набегах его юности на элейцев, а в конце — предложение. Если Ахиллес не хочет сражаться, пусть Патрокл наденет его доспехи и поведёт мирмидонцев, чтобы троянцы приняли его за Ахиллеса. Патрокл уносит эту мысль с собой.",
+        "el": "Στην ενδέκατη ραψωδία κρατά τον Πάτροκλο στην καλύβα του και εκφωνεί τον μακρύτερο λόγο του: μια διήγηση για τις νεανικές του επιδρομές εναντίον των Ηλείων, που καταλήγει σε πρόταση. Αν ο Αχιλλέας δεν θέλει να πολεμήσει, ας φορέσει ο Πάτροκλος την πανοπλία του και ας οδηγήσει τους Μυρμιδόνες, ώστε οι Τρώες να τον περάσουν για τον Αχιλλέα. Ο Πάτροκλος παίρνει την ιδέα μαζί του."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 2,
+      "ref": "2.336-368",
+      "text": {
+        "en": "When the army stampedes toward the ships, he scolds the assembly for acting like children. He advises organising the troops by tribe and clan, so every leader can see who fights well and who does not.",
+        "ru": "Когда войско бросается к кораблям, он бранит собрание за ребячество. Он советует построить войско по племенам и родам, чтобы каждый вождь видел, кто сражается хорошо, а кто плохо.",
+        "el": "Όταν ο στρατός ορμά προς τα πλοία, επιπλήττει τη συνέλευση που φέρεται σαν παιδιά. Συμβουλεύει να οργανωθεί ο στρατός κατά φυλές και γένη, ώστε κάθε αρχηγός να βλέπει ποιος πολεμά καλά και ποιος όχι."
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.293-310",
+      "text": {
+        "en": "As the armies close, he draws up his Pylians with chariots in front, infantry behind, and the weaker men in the middle, where they have no choice but to fight.",
+        "ru": "Когда войска сближаются, он строит пилосцев: колесницы впереди, пехота позади, слабейшие посередине, где им остаётся только сражаться.",
+        "el": "Καθώς οι στρατοί πλησιάζουν, παρατάσσει τους Πυλίους με τα άρματα μπροστά, το πεζικό πίσω και τους πιο αδύναμους στη μέση, όπου δεν έχουν άλλη επιλογή από το να πολεμήσουν."
+      }
+    },
+    {
+      "book": 7,
+      "ref": "7.123-161",
+      "text": {
+        "en": "When every Achaean shrinks from Hector's challenge, he shames them by wishing he were young again and recalling how, in his prime, he killed the giant Ereuthalion. Nine men stand up.",
+        "ru": "Когда все ахейцы робеют перед вызовом Гектора, он стыдит их: ему бы вернуть молодость, ведь в расцвете сил он убил великана Эревфалиона. Поднимаются девять мужей.",
+        "el": "Όταν όλοι οι Αχαιοί διστάζουν μπροστά στην πρόκληση του Έκτορα, τους ντροπιάζει: μακάρι να ήταν νέος ξανά, γιατί στην ακμή του σκότωσε τον γίγαντα Ερευθαλίωνα. Σηκώνονται εννιά άντρες."
+      }
+    },
+    {
+      "book": 8,
+      "ref": "8.78-117",
+      "text": {
+        "en": "Left alone when Paris's arrow kills his trace-horse, he is saved by Diomedes, who hauls him into his own chariot and drives for Hector.",
+        "ru": "Когда стрела Париса убивает его пристяжного коня, он остаётся один, и его спасает Диомед: он втаскивает старика в свою колесницу и мчится на Гектора.",
+        "el": "Μένει μόνος όταν το βέλος του Πάρη σκοτώνει το πλάγιο άλογό του και τον σώζει ο Διομήδης, που τον ανεβάζει στο δικό του άρμα και ορμά κατά του Έκτορα."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.93-113",
+      "text": {
+        "en": "His advice carries the war council: send envoys to Achilles with rich gifts and gentle words. Agamemnon agrees.",
+        "ru": "Его совет определяет решение военного совета: послать к Ахиллесу послов с богатыми дарами и мягкими словами. Агамемнон соглашается.",
+        "el": "Η συμβουλή του κερδίζει το πολεμικό συμβούλιο: να σταλούν στον Αχιλλέα πρέσβεις με πλούσια δώρα και γλυκά λόγια. Ο Αγαμέμνονας συμφωνεί."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.615-650",
+    "text": {
+      "en": "The poem never touches him. At the funeral games Achilles gives him a prize he is too old to compete for, and Nestor accepts it with joy, wishing again for his lost strength. He is left alive and honoured, still talking.",
+      "ru": "Поэма его не трогает. На погребальных играх Ахиллес дарит ему награду, за которую он уже слишком стар состязаться, и Нестор радостно принимает её, снова сетуя на утраченную силу. Он остаётся живым и почитаемым, всё ещё рассказывающим.",
+      "el": "Η ποίηση δεν τον αγγίζει. Στους ταφικούς αγώνες ο Αχιλλέας του δίνει ένα έπαθλο για το οποίο είναι πια πολύ γέρος να διαγωνιστεί και ο Νέστορας το δέχεται με χαρά, ευχόμενος πάλι τη χαμένη του δύναμη. Μένει ζωντανός και τιμημένος, ακόμη να μιλά."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.249-252",
+      "grc": "τοῦ καὶ ἀπὸ γλώσσης μέλιτος γλυκίων ῥέεν αὐδή·\nτῷ δʼ ἤδη δύο μὲν γενεαὶ μερόπων ἀνθρώπων\nἐφθίαθʼ, οἵ οἱ πρόσθεν ἅμα τράφεν ἠδʼ ἐγένοντο\nἐν Πύλῳ ἠγαθέῃ, μετὰ δὲ τριτάτοισιν ἄνασσεν·",
+      "en": "…and the words fell from his lips sweeter than honey. Two generations of men born and bred in Pylos had passed away under his rule, and he was now reigning over the third.",
+      "ru": "Речи из уст его вещих, сладчайшие меда, лилися.\nДва поколенья уже современных ему человеков\nСкрылись, которые некогда с ним возрастали и жили\nВ Пилосе пышном; над третьим уж племенем царствовал старец.",
+      "el": "ποὺ ὡσὰν τὸ μέλι ἡ λαλιὰ τοῦ ἐκύλ’ ἀπὸ τὰ χείλη·\nδυὸ γενεὲς εἶχαν σβησθῆ τῶν πρόσκαιρων άνθρώπων,\nστὴν Πύλον, συνομήλικοι καὶ συνανάστροφοί του,\nτώρα εἰς τὴν τρίτην γενεὰν βασίλευεν ὁ γέρος῾"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/nestor.webp",
+    "title": {
+      "en": "Nestor and his sons sacrifice to Poseidon on the shore of Pylos (Odyssey 3), Attic red-figure calyx-krater (Meleager Painter), c. 400–380 BC",
+      "ru": "Нестор с сыновьями приносит жертву Посейдону на берегу Пилоса («Одиссея», песнь 3), аттический краснофигурный кратер-калик (Художник Мелеагра), ок. 400–380 до н. э.",
+      "el": "Ο Νέστορας και οι γιοι του θυσιάζουν στον Ποσειδώνα στην ακτή της Πύλου (Οδύσσεια, ραψωδία γ), αττικός ερυθρόμορφος κρατήρας (Ζωγράφος του Μελεάγρου), γύρω στο 400–380 π.Χ."
+    },
+    "sourceId": "commons-nguyen-cc-by-2-5",
+    "credit": "Museo Arqueológico Nacional, Madrid; photo: Marie-Lan Nguyen (Jastrow), CC BY 2.5, via Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sacrifice_Nestor_Pylos_Meleager_Painter_MAN.jpg"
+  }
+}

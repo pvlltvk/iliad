@@ -1,0 +1,167 @@
+{
+  "id": "odysseus",
+  "side": "achaean",
+  "name": {
+    "en": "Odysseus",
+    "ru": "Одиссей",
+    "el": "Οδυσσέας",
+    "grc": "Ὀδυσσεύς"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.311",
+      "grc": "πολύμητις Ὀδυσσεύς",
+      "text": {
+        "en": "Odysseus of many wiles",
+        "ru": "многоумный Одиссей",
+        "el": "ο πολύβουλος Οδυσσέας"
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.244",
+      "grc": "δῖος Ὀδυσσεύς",
+      "text": {
+        "en": "godlike Odysseus",
+        "ru": "божественный Одиссей",
+        "el": "ο θείος Οδυσσέας"
+      }
+    },
+    {
+      "book": 8,
+      "ref": "8.97",
+      "grc": "πολύτλας δῖος Ὀδυσσεύς",
+      "text": {
+        "en": "much-enduring, godlike Odysseus",
+        "ru": "многострадальный божественный Одиссей",
+        "el": "ο πολύπαθος θείος Οδυσσέας"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Odysseus is king of Ithaca, a rocky island at the western edge of the Greek world, and he has left a wife and young son at home. He is not the strongest of the Greek leaders but the most resourceful: he always has a plan, and he can talk as well as he fights.",
+        "ru": "Одиссей — царь Итаки, скалистого острова на западном краю греческого мира; дома он оставил жену и маленького сына. Он не самый сильный из греческих вождей, но самый изобретательный: у него всегда есть план, и говорит он не хуже, чем сражается.",
+        "el": "Ο Οδυσσέας είναι βασιλιάς της Ιθάκης, ενός βραχώδους νησιού στη δυτική άκρη του ελληνικού κόσμου, και έχει αφήσει στο σπίτι γυναίκα και μικρό γιο. Δεν είναι ο δυνατότερος από τους Έλληνες αρχηγούς αλλά ο πιο πολυμήχανος: έχει πάντα σχέδιο και μιλά το ίδιο καλά όσο και πολεμά."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.191-224",
+      "text": {
+        "en": "Book 3 draws his portrait. Helen points him out from the walls of Troy, and Antenor, who once hosted him, recalls how he would stand stiff, eyes on the ground, so that you took him for a fool, until the voice came from his chest and the words fell like winter snow.",
+        "ru": "Третья песнь рисует его портрет. Елена показывает его со стен Трои, а Антенор, когда-то принимавший его в доме, вспоминает: Одиссей стоял неподвижно, потупив глаза, и казался глупцом, пока из груди не раздавался голос и слова не сыпались, как зимний снег.",
+        "el": "Η τρίτη ραψωδία ζωγραφίζει το πορτρέτο του. Η Ελένη τον δείχνει από τα τείχη της Τροίας και ο Αντήνορας, που τον είχε φιλοξενήσει κάποτε, θυμάται πώς στεκόταν ακίνητος με τα μάτια στη γη, ώστε να τον περάσεις για ανόητο, ώσπου έβγαινε η φωνή από το στήθος του και τα λόγια έπεφταν σαν χειμωνιάτικο χιόνι."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.401-488",
+      "text": {
+        "en": "Wit is not his only strength. When the Greeks flee and leave him alone, he reasons that cowards run but a man who means to be best must stand, and he fights on, wounded, until Menelaus and Ajax come to his rescue.",
+        "ru": "Не одним умом он силён. Когда ахеяне бегут и оставляют его одного, он рассуждает, что бегут трусы, а тот, кто хочет быть лучшим, должен стоять, и сражается дальше, раненый, пока Менелай и Аякс не приходят ему на помощь.",
+        "el": "Δεν είναι μόνο το μυαλό η δύναμή του. Όταν οι Αχαιοί το βάζουν στα πόδια και τον αφήνουν μόνο, σκέφτεται ότι τρέχουν οι δειλοί, ενώ όποιος θέλει να είναι ο καλύτερος πρέπει να μείνει, και συνεχίζει να πολεμά, πληγωμένος, ώσπου έρχονται να τον σώσουν ο Μενέλαος και ο Αίαντας."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.430-474",
+      "text": {
+        "en": "Agamemnon puts him in charge of the ship that takes Chryseis home to her father. Odysseus hands her back, and Apollo's plague on the Greeks is lifted.",
+        "ru": "Агамемнон поручает ему корабль, везущий Хрисеиду к отцу. Одиссей возвращает её, и мор, посланный Аполлоном, прекращается.",
+        "el": "Ο Αγαμέμνονας τον βάζει επικεφαλής του πλοίου που πηγαίνει τη Χρυσηίδα στον πατέρα της. Ο Οδυσσέας την παραδίδει και ο λοιμός του Απόλλωνα σταματά."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.182-277",
+      "text": {
+        "en": "When the army stampedes for the ships, he takes Agamemnon's sceptre and turns the men back, then silences the loud-mouthed Thersites with a blow across the back.",
+        "ru": "Когда войско бросается к кораблям, он берёт скипетр Агамемнона и возвращает людей, а затем унимает крикуна Терсита ударом по спине.",
+        "el": "Όταν ο στρατός ορμά στα πλοία, παίρνει το σκήπτρο του Αγαμέμνονα και γυρίζει τους άντρες πίσω, και ύστερα σωπαίνει τον φωνακλά Θερσίτη με ένα χτύπημα στην πλάτη."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.223-306",
+      "text": {
+        "en": "As spokesman of the embassy to Achilles he lists Agamemnon's gifts, tactfully leaving out the king's demand that Achilles submit. Achilles answers that he hates a man who says one thing and hides another in his heart.",
+        "ru": "Как глава посольства к Ахиллесу он перечисляет дары Агамемнона, тактично умалчивая о требовании царя, чтобы Ахиллес подчинился. Ахиллес отвечает, что ненавидит того, кто говорит одно, а на душе таит другое.",
+        "el": "Ως εκπρόσωπος της πρεσβείας προς τον Αχιλλέα απαριθμεί τα δώρα του Αγαμέμνονα, παραλείποντας διακριτικά την απαίτηση του βασιλιά να υποταχθεί ο Αχιλλέας. Εκείνος απαντά ότι μισεί όποιον λέει άλλα και κρύβει άλλα στην καρδιά του."
+      }
+    },
+    {
+      "book": 10,
+      "ref": "10.469-541",
+      "text": {
+        "en": "On a night raid with Diomedes he spots the sleeping camp of the Thracian king Rhesus, and while Diomedes kills, Odysseus clears the way and leads the captured horses out.",
+        "ru": "В ночной вылазке с Диомедом он замечает спящий стан фракийского царя Реса и, пока Диомед убивает, расчищает путь и выводит захваченных коней.",
+        "el": "Σε νυχτερινή επιδρομή με τον Διομήδη εντοπίζει το κοιμισμένο στρατόπεδο του Θράκα βασιλιά Ρήσου και, ενώ ο Διομήδης σκοτώνει, ο Οδυσσέας ανοίγει τον δρόμο και βγάζει έξω τα άλογα που αιχμαλωτίστηκαν."
+      }
+    },
+    {
+      "book": 19,
+      "ref": "19.154-237",
+      "text": {
+        "en": "He persuades the grieving Achilles to let the army eat before battle, arguing that men cannot fight on empty stomachs and that grief for the dead must not go on for ever.",
+        "ru": "Он убеждает скорбящего Ахиллеса дать войску поесть перед боем: голодные люди не сражаются, а скорбь о мёртвых не может длиться вечно.",
+        "el": "Πείθει τον πενθούντα Αχιλλέα να αφήσει τον στρατό να φάει πριν από τη μάχη, υποστηρίζοντας ότι οι άντρες δεν πολεμούν νηστικοί και ότι το πένθος για τους νεκρούς δεν μπορεί να κρατά για πάντα."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.708-739",
+      "text": {
+        "en": "At the funeral games he wrestles Ajax to a standstill: Ajax cannot lift him, and Odysseus unbalances Ajax with a trip. Achilles declares the match a draw.",
+        "ru": "На погребальных играх он борется с Аяксом вничью: Аякс не может его поднять, а Одиссей подсекает Аякса. Ахиллес объявляет ничью.",
+        "el": "Στους επιτάφιους αγώνες παλεύει με τον Αίαντα και φτάνουν σε ισοπαλία: ο Αίαντας δεν μπορεί να τον σηκώσει, ο Οδυσσέας τον ρίχνει με ένα τρικ. Ο Αχιλλέας κηρύσσει την πάλη ισόπαλη."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.768-784",
+    "text": {
+      "en": "Odysseus is still alive at the end of the games, and Athena's favour is plain. In the foot race he prays to her, she lightens his legs, and the rival Ajax slips and complains that the goddess stands by Odysseus like a mother. His long way home lies outside the Iliad.",
+      "ru": "Одиссей жив и по окончании игр, и благоволение Афины очевидно. В беге он молится ей, она делает ноги лёгкими, а соперник Аякс поскальзывается и жалуется, что богиня опекает Одиссея, как мать. Его долгий путь домой лежит за пределами «Илиады».",
+      "el": "Ο Οδυσσέας είναι ζωντανός στο τέλος των αγώνων και η εύνοια της Αθηνάς είναι φανερή. Στο τρέξιμο την παρακαλεί, εκείνη του ελαφρώνει τα πόδια και ο αντίπαλός του Αίαντας γλιστρά και παραπονιέται ότι η θεά στέκεται στον Οδυσσέα σαν μητέρα. Ο μακρύς δρόμος της επιστροφής του μένει έξω από την Ιλιάδα."
+    }
+  },
+  "quotes": [
+    {
+      "book": 3,
+      "ref": "3.221-223",
+      "grc": "ἀλλʼ ὅτε δὴ ὄπα τε μεγάλην ἐκ στήθεος εἵη\nκαὶ ἔπεα νιφάδεσσιν ἐοικότα χειμερίῃσιν,\nοὐκ ἂν ἔπειτʼ Ὀδυσῆΐ γʼ ἐρίσσειε βροτὸς ἄλλος·",
+      "en": "…but when he raised his voice, and the words came driving from his deep chest like winter snow before the wind, then there was none to touch him…",
+      "ru": "Но когда издавал он голос могучий из персей,\nРечи, как снежная вьюга, из уст у него устремлялись!\nНет, не дерзнул бы никто с Одиссеем стязаться словами;",
+      "el": "Ἀλλ’ ἅμ’ ἀπὸ τὰ στήθη του βγῆκε ἡ φωνὴ ἡ μεγάλη\nκαὶ ὡσὰν πυκνὲς χιονόψιχες οἱ λόγοι του πετιόνταν,\nθνητὸς δὲν ἦταν ἄξιος νὰ μετρηθῆ μ’ ἐκεῖνον·"
+    },
+    {
+      "book": 19,
+      "ref": "19.217-219",
+      "grc": "κρείσσων εἰς ἐμέθεν καὶ φέρτερος οὐκ ὀλίγον περ\nἔγχει, ἐγὼ δέ κε σεῖο νοήματί γε προβαλοίμην\nπολλόν, ἐπεὶ πρότερος γενόμην καὶ πλείονα οἶδα.",
+      "en": "…in battle you are better than I, and that more than a little, but in counsel I am much before you, for I am older and of greater knowledge.",
+      "ru": "Ты знаменитей меня, а не меньше того и сильнее\nВ битве копьем; но тебя, о герой, превзойду я далеко\nЗнанием: прежде родился я, больше тебя я изведал.",
+      "el": "ἐμὲ στὴν λόγχην ξεπερνᾶς τωόντι καὶ ὄχι ὀλίγο,\nἀλλ’ εἶμ’ ἐγὼ στὴν νόησιν πολὺ καλύτερός σου,\nὡς ἔχω χρόνια πλιότερα καὶ πλιότερα ἔχω μάθει˙"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/odysseus.webp",
+    "title": {
+      "en": "Odysseus and the Sirens, Attic red-figure stamnos (Siren Painter), c. 480–470 BC",
+      "ru": "Одиссей и сирены, аттический краснофигурный стамнос (Художник сирен), ок. 480–470 до н. э.",
+      "el": "Ο Οδυσσέας και οι Σειρήνες, αττικός ερυθρόμορφος στάμνος (Ζωγράφος των Σειρήνων), γύρω στο 480–470 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "British Museum, London, 1843,1103.31 (E 440); photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg"
+  }
+}

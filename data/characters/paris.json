@@ -1,0 +1,167 @@
+{
+  "id": "paris",
+  "side": "trojan",
+  "name": {
+    "en": "Paris (Alexander)",
+    "ru": "Парис (Александр)",
+    "el": "Πάρις (Αλέξανδρος)",
+    "grc": "Πάρις / Ἀλέξανδρος"
+  },
+  "firstBook": 3,
+  "epithets": [
+    {
+      "book": 3,
+      "ref": "3.16",
+      "grc": "Ἀλέξανδρος θεοειδὴς",
+      "text": {
+        "en": "godlike Alexander",
+        "ru": "боговидный Александр",
+        "el": "ο θεόμορφος Αλέξανδρος"
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.329",
+      "grc": "Ἑλένης πόσις ἠϋκόμοιο",
+      "text": {
+        "en": "husband of lovely-haired Helen",
+        "ru": "супруг лепокудрой Елены",
+        "el": "ο άντρας της ωραιόμαλλης Ελένης"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "A son of Priam, also called Alexander. While a guest in the house of Menelaus at Sparta, he carried off Menelaus' wife Helen, with a store of treasure, and brought her to Troy; the Achaeans have sailed against the city to win her back. He is a favourite of Aphrodite, strikingly handsome, and an archer.",
+        "ru": "Сын Приама, которого зовут также Александром. Гостя в доме Менелая в Спарте, он увёз его жену Елену вместе с богатствами и доставил её в Трою; чтобы вернуть её, ахейцы и пошли войной на город. Он любимец Афродиты, красавец и лучник.",
+        "el": "Γιος του Πριάμου, που τον λένε και Αλέξανδρο. Ενώ φιλοξενούνταν στο σπίτι του Μενελάου στη Σπάρτη, πήρε τη γυναίκα του, την Ελένη, μαζί με πολλούς θησαυρούς και την έφερε στην Τροία· για να την πάρουν πίσω, οι Αχαιοί εκστράτευσαν εναντίον της πόλης. Είναι ευνοούμενος της Αφροδίτης, πανέμορφος και τοξότης."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.15-447",
+      "text": {
+        "en": "Through him the poem studies charm without staying power. He swaggers out to challenge the best of the Achaeans, bolts at the sight of Menelaus, takes Hector's rebuke with good grace and agrees to a duel, then has to be whisked off the field by Aphrodite. Helen greets him with scorn, and he answers by taking her to bed.",
+        "ru": "В нём поэма показывает обаяние без стойкости. Он с вызовом выходит перед строем, бросается назад, завидев Менелая, добродушно сносит упрёки Гектора и соглашается на поединок — а затем Афродите приходится уносить его с поля. Елена встречает его презрением, а он в ответ увлекает её на ложе.",
+        "el": "Μέσα από αυτόν το έπος δείχνει τη γοητεία χωρίς αντοχή. Βγαίνει καμαρωτός να προκαλέσει τους καλύτερους Αχαιούς, το βάζει στα πόδια μόλις βλέπει τον Μενέλαο, δέχεται καλόκαρδα την επίπληξη του Έκτορα και συμφωνεί σε μονομαχία, και τελικά η Αφροδίτη πρέπει να τον αρπάξει από το πεδίο. Η Ελένη τον υποδέχεται με περιφρόνηση κι εκείνος απαντά παίρνοντάς την στο κρεβάτι."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.369-395",
+      "text": {
+        "en": "Yet he is not simply a coward. He flatly refuses to give Helen back, and with a bow in his hands he is dangerous: one of his arrows puts Diomedes, the Achaeans' fiercest fighter of the moment, out of the battle.",
+        "ru": "Но он не просто трус. Он наотрез отказывается вернуть Елену, а с луком в руках опасен: одна его стрела выводит из боя Диомеда, грознейшего в те дни бойца ахейцев.",
+        "el": "Δεν είναι όμως απλώς δειλός. Αρνείται κατηγορηματικά να επιστρέψει την Ελένη, και με το τόξο στο χέρι είναι επικίνδυνος: ένα του βέλος βγάζει από τη μάχη τον Διομήδη, τον πιο ορμητικό πολεμιστή των Αχαιών εκείνες τις μέρες."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 3,
+      "ref": "3.15-37",
+      "text": {
+        "en": "He strides out before the Trojan ranks in a leopard skin, but shrinks back into the crowd when Menelaus comes at him.",
+        "ru": "Он выходит перед троянским строем в барсовой шкуре, но, завидев Менелая, прячется обратно в толпу.",
+        "el": "Βγαίνει μπροστά από τις γραμμές των Τρώων με μια δορά λεοπάρδαλης, μα μόλις ο Μενέλαος ορμά πάνω του, χώνεται πάλι μέσα στο πλήθος."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.58-75",
+      "text": {
+        "en": "Stung by Hector's rebuke, he offers to settle the war by single combat with Menelaus, for Helen and her treasure.",
+        "ru": "Задетый упрёками Гектора, он предлагает решить исход войны поединком с Менелаем за Елену и её богатства.",
+        "el": "Πληγωμένος από την επίπληξη του Έκτορα, προτείνει να κριθεί ο πόλεμος με μονομαχία ανάμεσα σε αυτόν και τον Μενέλαο, για την Ελένη και τους θησαυρούς της."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.340-382",
+      "text": {
+        "en": "Menelaus is dragging him off by the helmet strap when Aphrodite snaps the strap, hides Paris in mist and sets him down in his own bedroom.",
+        "ru": "Менелай уже тащит его за ремень шлема, но Афродита рвёт ремень, окутывает Париса мглой и переносит в его опочивальню.",
+        "el": "Ο Μενέλαος τον σέρνει ήδη από το λουρί της περικεφαλαίας, όταν η Αφροδίτη σπάει το λουρί, τον τυλίγει σε ομίχλη και τον αφήνει στην κάμαρή του."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.421-447",
+      "text": {
+        "en": "Helen wishes he had died on the field; he shrugs off the defeat and takes her to bed.",
+        "ru": "Елена жалеет, что он не погиб в бою; он отмахивается от поражения и зовёт её на ложе.",
+        "el": "Η Ελένη εύχεται να είχε σκοτωθεί στη μάχη· εκείνος παραμερίζει την ήττα και την παίρνει στο κρεβάτι."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.503-514",
+      "text": {
+        "en": "Roused by Hector, he races down through the city in shining armour, like a stallion that has broken its tether.",
+        "ru": "Подстёгнутый Гектором, он мчится через город в сияющих доспехах, словно конь, сорвавшийся с привязи.",
+        "el": "Παρακινημένος από τον Έκτορα, τρέχει μέσα από την πόλη με αστραφτερή πανοπλία, σαν άλογο που έσπασε το καπίστρι του."
+      }
+    },
+    {
+      "book": 7,
+      "ref": "7.354-364",
+      "text": {
+        "en": "In the Trojan assembly he refuses to give Helen back, though he offers to return the treasure he took from Argos and add more of his own.",
+        "ru": "На собрании троян он отказывается вернуть Елену, хотя готов отдать сокровища, увезённые из Аргоса, и прибавить к ним своих.",
+        "el": "Στη συνέλευση των Τρώων αρνείται να δώσει πίσω την Ελένη, αν και προσφέρεται να επιστρέψει τους θησαυρούς που πήρε από το Άργος και να προσθέσει κι άλλους δικούς του."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.369-395",
+      "text": {
+        "en": "Shooting from behind the tomb of Ilus, he pins Diomedes' foot to the ground with an arrow and laughs; Diomedes scorns him as a mere archer.",
+        "ru": "Стреляя из-за могильного холма Ила, он пробивает стрелой ступню Диомеда и смеётся; Диомед презрительно зовёт его жалким стрелком.",
+        "el": "Ρίχνοντας πίσω από τον τύμβο του Ίλου, καρφώνει με βέλος το πόδι του Διομήδη στο χώμα και γελά· ο Διομήδης τον περιφρονεί σαν απλό τοξότη."
+      }
+    }
+  ],
+  "fate": {
+    "book": 22,
+    "ref": "22.359-360",
+    "text": {
+      "en": "The dying Hector foretells that Paris, together with Apollo, will kill Achilles at the Scaean Gate.",
+      "ru": "Умирающий Гектор предрекает, что Парис вместе с Аполлоном убьёт Ахиллеса у Скейских ворот.",
+      "el": "Ο ετοιμοθάνατος Έκτορας προλέγει ότι ο Πάρις μαζί με τον Απόλλωνα θα σκοτώσει τον Αχιλλέα στις Σκαιές Πύλες."
+    }
+  },
+  "quotes": [
+    {
+      "book": 3,
+      "ref": "3.39-40",
+      "grc": "Δύσπαρι εἶδος ἄριστε γυναιμανὲς ἠπεροπευτὰ\nαἴθʼ ὄφελες ἄγονός τʼ ἔμεναι ἄγαμός τʼ ἀπολέσθαι·",
+      "en": "Paris… evil-hearted Paris, fair to see, but woman-mad, and false of tongue, would that you had never been born, or that you had died unwed.",
+      "ru": "Видом лишь храбрый, несчастный Парис, женолюбец, прельститель!\nЛучше бы ты не родился или безбрачен погибнул!",
+      "el": "Δύσπαρι, ἐξαίσιε στὴν εἰδή, γυναιμανῆ καὶ πλάνε,\nποτὲ νὰ μὴ εἶχες γεννηθῆ ἢ νά ᾽χες ἀποθάνει\nἄγαμος"
+    },
+    {
+      "book": 3,
+      "ref": "3.64-66",
+      "grc": "μή μοι δῶρʼ ἐρατὰ πρόφερε χρυσέης Ἀφροδίτης·\nοὔ τοι ἀπόβλητʼ ἐστὶ θεῶν ἐρικυδέα δῶρα\nὅσσά κεν αὐτοὶ δῶσιν, ἑκὼν δʼ οὐκ ἄν τις ἕλοιτο·",
+      "en": "Still, taunt me not with the gifts that golden Venus has given me; they are precious; let not a man disdain them, for the gods give them where they are minded, and none can have them for the asking.",
+      "ru": "Не осуждай ты любезных даров златой Афродиты.\nНет, ни один не порочен из светлых даров нам бессмертных;\nИх они сами дают; произвольно никто не получит.",
+      "el": "τὰ γλυκὰ δῶρα τῆς χρυσῆς θεᾶς μὴ μοῦ ὀνειδίζης\nποιὸς θ’ ἀψηφήση τὰ λαμπρὰ τῶν ἀθανάτων δῶρα;\nΚαὶ στανικῶς δὲν παίρνονται, τὰ δίδ’ ἡ θέλησίς των"
+    }
+  ],
+  "image": {
+    "book": 3,
+    "ref": "3.373-382",
+    "file": "images/characters/paris.webp",
+    "title": {
+      "en": "Menelaus pursuing Paris, with Aphrodite and Artemis looking on, Attic red-figure kylix signed by Douris and Kalliades, c. 490–460 BC",
+      "ru": "Менелай преследует Париса, Афродита и Артемида наблюдают, аттическая краснофигурная килика с подписями Дурида и Каллиада, ок. 490–460 до н. э.",
+      "el": "Ο Μενέλαος καταδιώκει τον Πάρη, με την Αφροδίτη και την Άρτεμη να παρακολουθούν, αττική ερυθρόμορφη κύλικα με υπογραφές του Δούρι και του Καλλιάδη, γύρω στο 490–460 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musée du Louvre, Paris, G 115; photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Menelaus_Paris_Louvre_G115.jpg"
+  }
+}
