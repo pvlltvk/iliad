@@ -165,8 +165,8 @@
   {
     "id": "scamander",
     "name": { "en": "Scamander (Xanthos)", "ru": "Скамандр (Ксанф)", "el": "Σκάμανδρος (Ξάνθος)", "grc": "Σκάμανδρος / Ξάνθος" },
-    "lat": 39.828707,
-    "lon": 26.478424,
+    "lat": 39.94551,
+    "lon": 26.21339,
     "certainty": "certain",
     "kind": "river",
     "pleiades": "https://pleiades.stoa.org/places/550871",
@@ -206,8 +206,8 @@
   {
     "id": "simoeis",
     "name": { "en": "Simoeis", "ru": "Симоис", "el": "Σιμόεις", "grc": "Σιμόεις" },
-    "lat": 39.968118,
-    "lon": 26.24337,
+    "lat": 39.97856,
+    "lon": 26.22853,
     "certainty": "probable",
     "kind": "river",
     "pleiades": "https://pleiades.stoa.org/places/550883",
