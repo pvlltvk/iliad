@@ -1,0 +1,102 @@
+import { test, expect } from '@playwright/test';
+import {
+  EXPECTED_CHARACTER_COUNT,
+  characters,
+  relationTypes,
+  visibleRelations,
+} from './data.ts';
+import { canvasCounts, presetState, waitForGraph } from './support.ts';
+
+type Point = { x: number; y: number };
+
+function positionOf(positions: unknown, id: string): Point {
+  if (Array.isArray(positions)) {
+    const entry = positions.find((p: { id?: string }) => p.id === id);
+    if (entry) return entry as Point;
+  } else if (positions && typeof positions === 'object') {
+    const entry = (positions as Record<string, Point>)[id];
+    if (entry) return entry;
+  }
+  throw new Error(`data-node-positions has no position for ${id}`);
+}
+
+test.beforeEach(async ({ page }) => {
+  await presetState(page, { book: 24, lang: 'en' });
+});
+
+test('renders one node per character at book 24', async ({ page }) => {
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  await expect(page.getByTestId('graph-canvas')).toHaveAttribute('data-nodes', String(characters.length));
+  expect(characters).toHaveLength(EXPECTED_CHARACTER_COUNT);
+});
+
+test('renders every relation as an edge at book 24', async ({ page }) => {
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  await expect(page.getByTestId('graph-canvas')).toHaveAttribute(
+    'data-edges',
+    String(visibleRelations(24).length),
+  );
+});
+
+test('the canvas has a non-zero size', async ({ page }) => {
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  const box = await page.getByTestId('graph-canvas').boundingBox();
+  expect(box?.width).toBeGreaterThan(0);
+  expect(box?.height).toBeGreaterThan(0);
+});
+
+test('every character has an accessible graph-node link', async ({ page }) => {
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  for (const { id } of characters) {
+    await expect(page.getByTestId(`graph-node-${id}`)).toBeAttached();
+  }
+});
+
+test('unchecking an edge-type filter removes exactly that type from the edge count', async ({ page }) => {
+  const types = relationTypes();
+  expect(types.length).toBeGreaterThan(0);
+
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  const total = visibleRelations(24).length;
+  await expect(page.getByTestId('graph-canvas')).toHaveAttribute('data-edges', String(total));
+
+  for (const type of types) {
+    const filter = page.getByTestId(`edge-filter-${type}`);
+    await filter.uncheck();
+    await expect(page.getByTestId('graph-canvas')).toHaveAttribute(
+      'data-edges',
+      String(total - visibleRelations(24, type).length),
+    );
+    await filter.check();
+    await expect(page.getByTestId('graph-canvas')).toHaveAttribute('data-edges', String(total));
+  }
+});
+
+test('unchecking every filter leaves no edges and keeps the nodes', async ({ page }) => {
+  const types = relationTypes();
+  expect(types.length).toBeGreaterThan(0);
+
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  for (const type of types) await page.getByTestId(`edge-filter-${type}`).uncheck();
+  await expect(page.getByTestId('graph-canvas')).toHaveAttribute('data-edges', '0');
+  expect((await canvasCounts(page)).nodes).toBe(characters.length);
+});
+
+test('clicking a node on the canvas opens that character', async ({ page }) => {
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  const canvas = page.getByTestId('graph-canvas');
+  await expect(canvas).toHaveAttribute('data-node-positions', /\S/);
+  const positions: unknown = JSON.parse((await canvas.getAttribute('data-node-positions')) ?? '{}');
+  const { x, y } = positionOf(positions, 'achilles');
+
+  await canvas.click({ position: { x, y } });
+  await expect(page).toHaveURL(/#\/en\/characters\/achilles$/);
+  await expect(page.getByTestId('profile-achilles')).toBeVisible();
+});
