@@ -1,0 +1,15 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+}
