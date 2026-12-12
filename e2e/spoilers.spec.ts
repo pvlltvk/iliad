@@ -105,7 +105,11 @@ test.describe('map at book 5', () => {
     for (const place of withHiddenMentions) {
       await page.getByTestId(`map-marker-${place.id}`).dispatchEvent('click');
       const popup = page.locator('.leaflet-popup-content');
-      await expect(popup).toBeVisible();
+      await expect(popup, `${place.id} popup`).toHaveCount(1);
+      await expect(popup.locator('h3'), `${place.id} popup title`).toHaveText(place.name.en);
+      for (const mention of place.mentions.filter((m) => m.book <= BOOK)) {
+        await expect(popup, `${place.id} lost: ${mention.text.en}`).toContainText(mention.text.en);
+      }
       for (const mention of place.mentions.filter((m) => m.book > BOOK)) {
         await expect(popup, `${place.id} leaked: ${mention.text.en}`).not.toContainText(mention.text.en);
       }
