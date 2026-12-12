@@ -25,14 +25,14 @@ function stylesheet(): StylesheetJson {
         'background-color': 'data(fill)',
         'border-color': COLORS.glaze,
         'border-width': 3,
-        width: 46,
-        height: 46,
+        width: 'data(size)' as never,
+        height: 'data(size)' as never,
         label: 'data(label)',
         'text-wrap': 'wrap',
         'text-valign': 'bottom',
         'text-margin-y': 6,
         'font-family': 'Gentium Book Plus, EB Garamond, serif',
-        'font-size': 15,
+        'font-size': 'data(fontSize)' as never,
         color: COLORS.glaze,
         'text-background-color': COLORS.slip,
         'text-background-opacity': 0.85,
@@ -59,15 +59,38 @@ function stylesheet(): StylesheetJson {
   ];
 }
 
+const NARROW_VIEWPORT = '(max-width: 640px)';
+
+const NARROW_MIN_ZOOM = 0.2;
+const NARROW_ZOOM = 0.45;
+
+function narrow(): boolean {
+  return window.matchMedia(NARROW_VIEWPORT).matches;
+}
+
+function nodeSizes(): { size: number; fontSize: number } {
+  return narrow() ? { size: 60, fontSize: 24 } : { size: 46, fontSize: 15 };
+}
+
+function frame(cy: Core): void {
+  if (!narrow()) {
+    cy.fit(undefined, 40);
+    return;
+  }
+  cy.zoom(NARROW_ZOOM);
+  cy.center();
+}
+
 function elements(ctx: ViewContext): ElementDefinition[] {
   const { dataset, lang, book } = ctx;
+  const sizes = nodeSizes();
   const positions = layoutPositions(dataset.characters);
   const nodes: ElementDefinition[] = dataset.characters.map((character) => {
     const met = characterAppears(character, book);
     const name = nameOf(character, lang);
     return {
       group: 'nodes',
-      data: { id: character.id, name, label: `${name}\n${character.name.grc}`, fill: SIDE_FILL[character.side] },
+      data: { id: character.id, name, label: `${name}\n${character.name.grc}`, fill: SIDE_FILL[character.side], ...sizes },
       position: positions.get(character.id) ?? { x: 0, y: 0 },
       classes: `${character.side}${met ? '' : ' unmet'}`,
       locked: true,
@@ -157,10 +180,10 @@ export async function renderGraph(container: HTMLElement, ctx: ViewContext): Pro
     container: canvas,
     elements: elements(ctx),
     style: stylesheet(),
-    layout: { name: 'preset', fit: true, padding: 40 },
+    layout: { name: 'preset', fit: !narrow(), padding: 40 },
     autoungrabify: true,
     boxSelectionEnabled: false,
-    minZoom: 0.3,
+    minZoom: narrow() ? NARROW_MIN_ZOOM : 0.3,
     maxZoom: 2.5,
     wheelSensitivity: 0.25,
   });
@@ -187,10 +210,11 @@ export async function renderGraph(container: HTMLElement, ctx: ViewContext): Pro
 
   const onResize = () => {
     cy.resize();
-    cy.fit(undefined, 40);
+    if (!narrow()) frame(cy);
     refresh();
   };
   window.addEventListener('resize', onResize);
+  frame(cy);
   cy.ready(refresh);
   refresh();
 

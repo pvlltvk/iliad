@@ -50,6 +50,12 @@
   border-radius: var(--radius);
 }
 
+@media (max-width: 640px) {
+  .graph-canvas {
+    height: clamp(30rem, 78vh, 48rem);
+  }
+}
+
 .graph-note {
   font-size: 0.9rem;
   color: var(--ink-muted);

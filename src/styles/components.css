@@ -120,11 +120,6 @@
   color: var(--ink-muted);
 }
 
-.credit__via {
-  color: var(--ink-muted);
-  font-size: 0.9rem;
-}
-
 .about-review {
   border-left: 4px solid var(--ochre);
   padding-left: 0.75rem;

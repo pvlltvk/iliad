@@ -18,12 +18,15 @@ function sourceItem(source: Source): HTMLElement {
   );
 }
 
+function withStop(text: string): string {
+  return /[.!?…]$/.test(text) ? text : `${text}.`;
+}
+
 export function renderAbout(container: HTMLElement, ctx: ViewContext): void {
   const { lang, dataset } = ctx;
   const sources = [...dataset.sources].sort(
     (a, b) => KIND_ORDER.indexOf(a.kind) - KIND_ORDER.indexOf(b.kind) || a.title.localeCompare(b.title),
   );
-  const sourceTitle = new Map(dataset.sources.map((source) => [source.id, source.title]));
 
   const images = dataset.characters.map((character) => {
     const image = character.image;
@@ -32,12 +35,11 @@ export function renderAbout(container: HTMLElement, ctx: ViewContext): void {
       { testid: `credits-image-${character.id}`, class: 'credit' },
       h('strong', {}, nameOf(character, lang)),
       ': ',
-      pickL10n(image.title, lang).text,
-      '. ',
-      image.credit,
-      '. ',
+      withStop(pickL10n(image.title, lang).text),
+      ' ',
+      withStop(image.credit),
+      ' ',
       h('a', { href: image.sourceUrl, rel: 'noopener', target: '_blank' }, image.license),
-      sourceTitle.has(image.sourceId) ? h('span', { class: 'credit__via' }, ` (${sourceTitle.get(image.sourceId)})`) : null,
     );
   });
 

@@ -115,6 +115,54 @@
   background-color: var(--glaze);
 }
 
+@media (max-width: 640px) {
+  .site-header {
+    --header-brand-h: 2.25rem;
+    --header-nav-h: 2.25rem;
+    top: calc(-1 * (var(--header-brand-h) + var(--header-nav-h)));
+  }
+
+  .site-header__bar {
+    display: grid;
+    grid-template-rows: var(--header-brand-h) var(--header-nav-h) 2.5rem;
+    gap: 0;
+    padding-block: 0;
+  }
+
+  .site-brand {
+    margin-right: 0;
+    align-items: center;
+  }
+
+  .site-brand__title {
+    font-size: 1.25rem;
+  }
+
+  .site-brand__grc {
+    font-size: 0.95rem;
+  }
+
+  .site-nav {
+    flex-wrap: nowrap;
+    align-items: center;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .site-nav a {
+    flex: none;
+  }
+
+  .site-controls {
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+
+  .book-select span {
+    display: none;
+  }
+}
+
 main {
   max-width: var(--content-width);
   margin: 0 auto;
