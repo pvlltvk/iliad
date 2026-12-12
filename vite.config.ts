@@ -4,6 +4,7 @@ export default defineConfig({
   base: './',
   build: {
     target: 'es2022',
+    manifest: true,
   },
   preview: {
     port: 4173,
