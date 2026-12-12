@@ -1,0 +1,135 @@
+.page-header {
+  margin-bottom: calc(var(--gap) * 1.5);
+}
+
+.char-group {
+  margin-bottom: calc(var(--gap) * 2);
+}
+
+.char-group > h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.char-group > h2::after {
+  content: '';
+  flex: 1;
+  height: 14px;
+  background-image: var(--meander-dark);
+  background-repeat: repeat-x;
+  opacity: 0.35;
+}
+
+.char-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
+  gap: var(--gap);
+}
+
+.char-card a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-decoration: none;
+  color: var(--glaze);
+  background: var(--clay);
+  border: 3px solid var(--glaze);
+  border-radius: var(--radius);
+  box-shadow: inset 0 0 0 1px var(--clay-light), 4px 4px 0 var(--glaze);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.char-card a:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: inset 0 0 0 1px var(--clay-light), 6px 6px 0 var(--glaze);
+  color: var(--glaze);
+}
+
+.char-card--god a {
+  background: var(--ochre);
+}
+
+.char-card--trojan a {
+  background: var(--glaze);
+  color: var(--clay-light);
+  box-shadow: inset 0 0 0 1px var(--clay), 4px 4px 0 var(--clay);
+}
+
+.char-card--trojan a:hover {
+  color: var(--clay-pale);
+  box-shadow: inset 0 0 0 1px var(--clay), 6px 6px 0 var(--clay);
+}
+
+.char-card__portrait {
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-bottom: 3px solid var(--glaze);
+  background: var(--slip-deep);
+  display: grid;
+  place-items: center;
+}
+
+.char-card--trojan .char-card__portrait {
+  border-bottom-color: var(--clay);
+}
+
+.char-card__portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(0.15) contrast(1.05);
+}
+
+.char-card__body {
+  padding: 0.75rem 0.9rem 0.9rem;
+  display: grid;
+  gap: 0.15rem;
+}
+
+.char-card__name {
+  margin: 0;
+  font-size: clamp(1.05rem, 0.8vw + 0.9rem, 1.3rem);
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+}
+
+.name-grc {
+  font-size: 1.05rem;
+  opacity: 0.85;
+}
+
+.char-card__epithet {
+  margin: 0.35rem 0 0;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.char-card--unmet a {
+  filter: grayscale(0.7);
+  opacity: 0.75;
+}
+
+.char-card--unmet .spoiler-placeholder {
+  margin: 0.4rem 0 0;
+  background: rgb(246 234 213 / 0.85);
+}
+
+.silhouette {
+  width: 62%;
+  aspect-ratio: 100 / 140;
+  background: var(--glaze);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140'%3E%3Cpath d='M38 6h24v6h-4v9c0 4 4 7 10 11 12 8 20 22 20 40 0 24-14 42-26 50v6h6v6H32v-6h6v-6C26 114 12 96 12 72c0-18 8-32 20-40 6-4 10-7 10-11v-9h-4z M28 30c-10 0-16 6-16 14s4 12 8 14l2-5c-3-1-5-4-5-8 0-5 4-9 11-9z M72 30c10 0 16 6 16 14s-4 12-8 14l-2-5c3-1 5-4 5-8 0-5-4-9-11-9z'/%3E%3C/svg%3E") center / contain no-repeat;
+  opacity: 0.85;
+}
+
+.silhouette--trojan {
+  background: var(--wine);
+}
+
+.silhouette--god {
+  background: var(--ochre);
+}

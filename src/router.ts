@@ -4,7 +4,7 @@ export type Route =
   | { view: 'characters'; lang: Lang }
   | { view: 'profile'; lang: Lang; id: string }
   | { view: 'graph'; lang: Lang }
-  | { view: 'map'; lang: Lang }
+  | { view: 'map'; lang: Lang; place?: string }
   | { view: 'about'; lang: Lang }
   | { view: 'not-found'; lang: Lang };
 
@@ -33,6 +33,9 @@ export function resolveHash(hash: string, fallbackLang: Lang): Resolution {
   if (view === 'characters' && id !== undefined && id !== '') {
     return { route: { view: 'profile', lang, id } };
   }
+  if (view === 'map' && id !== undefined && id !== '') {
+    return { route: { view: 'map', lang, place: id } };
+  }
   if (id === undefined && isSimpleView(view)) return { route: { view, lang } };
   return { route: { view: 'not-found', lang } };
 }
@@ -41,6 +44,8 @@ export function toHash(route: Route): string {
   switch (route.view) {
     case 'profile':
       return `#/${route.lang}/characters/${encodeURIComponent(route.id)}`;
+    case 'map':
+      return route.place ? `#/${route.lang}/map/${encodeURIComponent(route.place)}` : `#/${route.lang}/map`;
     case 'not-found':
       return `#/${route.lang}/characters`;
     default:
