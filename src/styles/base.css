@@ -29,6 +29,8 @@
 }
 
 html {
+  /* the header height differs per language; anchoring would shift the scroll main.ts restores */
+  overflow-anchor: none;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }

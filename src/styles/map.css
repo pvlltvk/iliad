@@ -50,13 +50,14 @@
   font-family: var(--font-body);
 }
 
-.map .leaflet-control-attribution {
-  background: rgb(30 23 18 / 0.75);
+.map.leaflet-container .leaflet-control-attribution {
+  background: var(--glaze);
   color: var(--clay-pale);
 }
 
 .map .leaflet-control-attribution a {
   color: var(--clay-light);
+  text-decoration: underline;
 }
 
 .map .leaflet-bar a {
