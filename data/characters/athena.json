@@ -1,0 +1,176 @@
+{
+  "id": "athena",
+  "side": "god",
+  "name": {
+    "en": "Athena",
+    "ru": "Афина Паллада",
+    "el": "Αθηνά",
+    "grc": "Ἀθήνη"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.202",
+      "grc": "αἰγιόχοιο Διὸς τέκος",
+      "text": {
+        "en": "child of aegis-bearing Zeus",
+        "ru": "дитя эгидодержавного Зевса",
+        "el": "παιδί του αιγίοχου Δία"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.206",
+      "grc": "γλαυκῶπις Ἀθήνη",
+      "text": {
+        "en": "grey-eyed Athena",
+        "ru": "светлоокая Афина",
+        "el": "η γλαυκόφθαλμη Αθηνά"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.400",
+      "grc": "Παλλὰς Ἀθήνη",
+      "text": {
+        "en": "Pallas Athena",
+        "ru": "Паллада Афина",
+        "el": "η Παλλάδα Αθηνά"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Daughter of Zeus and goddess of war-craft, wisdom and skilled work, who carries her father's terrifying aegis. Like Hera, she is a sworn enemy of Troy, and among the Achaeans she loves the clever and the bold, above all Odysseus and Diomedes.",
+        "ru": "Дочь Зевса, богиня ратного искусства, мудрости и ремёсел, носящая грозную эгиду отца. Как и Гера, она заклятый враг Трои, а среди ахейцев любит умных и отважных, прежде всего Одиссея и Диомеда.",
+        "el": "Κόρη του Δία, θεά της πολεμικής τέχνης, της σοφίας και των χειροτεχνιών, που κρατά την τρομερή αιγίδα του πατέρα της. Όπως η Ήρα, είναι ορκισμένη εχθρά της Τροίας, και από τους Αχαιούς αγαπά τους έξυπνους και τους τολμηρούς, πάνω απ’ όλους τον Οδυσσέα και τον Διομήδη."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.194-222",
+      "text": {
+        "en": "Her first act in the poem is to prevent a killing. As Achilles draws his sword on Agamemnon, she seizes him by his golden hair, visible to him alone, and persuades him to fight with words instead, promising that one day he will receive gifts three times as great.",
+        "ru": "Её первое деяние в поэме — предотвратить убийство. Когда Ахиллес обнажает меч на Агамемнона, она, видимая лишь ему одному, хватает его за русые волосы и убеждает сражаться словами, обещая, что когда-нибудь он получит втрое больше даров.",
+        "el": "Η πρώτη της πράξη στο έπος είναι να αποτρέψει έναν φόνο. Καθώς ο Αχιλλέας τραβά το ξίφος κατά του Αγαμέμνονα, τον πιάνει από τα ξανθά μαλλιά, ορατή μόνο σ’ εκείνον, και τον πείθει να πολεμήσει μόνο με λόγια, υποσχόμενη ότι κάποτε θα πάρει τριπλάσια δώρα."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.1-132",
+      "text": {
+        "en": "In Book 5 she fills Diomedes with strength and daring, kindles fire above his helmet and lifts the mist from his eyes so that he can tell gods from men. She even allows him to wound Aphrodite if the goddess joins the fighting.",
+        "ru": "В пятой песни она вселяет в Диомеда силу и отвагу, зажигает огонь над его шлемом и снимает мглу с его глаз, чтобы он мог отличать богов от людей. Она даже позволяет ему ранить Афродиту, если та вступит в бой.",
+        "el": "Στην πέμπτη ραψωδία γεμίζει τον Διομήδη με δύναμη και τόλμη, ανάβει φωτιά πάνω από το κράνος του και διώχνει την καταχνιά από τα μάτια του, για να ξεχωρίζει τους θεούς από τους ανθρώπους. Του επιτρέπει μάλιστα να πληγώσει την Αφροδίτη, αν η θεά μπει στη μάχη."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 2,
+      "ref": "2.166-182",
+      "text": {
+        "en": "Darts down from Olympus and rouses Odysseus to stop the Achaeans fleeing to their ships.",
+        "ru": "Слетает с Олимпа и побуждает Одиссея остановить ахейцев, бегущих к кораблям.",
+        "el": "Κατεβαίνει ορμητικά από τον Όλυμπο και ξεσηκώνει τον Οδυσσέα να σταματήσει τους Αχαιούς που τρέχουν στα πλοία."
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.86-104",
+      "text": {
+        "en": "Disguised as the Trojan Laodocus, she tempts the archer Pandarus to shoot at Menelaus and break the truce.",
+        "ru": "Приняв облик троянца Лаодока, склоняет лучника Пандара выстрелить в Менелая и нарушить перемирие.",
+        "el": "Με τη μορφή του Τρώα Λαόδοκου, παρασύρει τον τοξότη Πάνδαρο να τοξεύσει τον Μενέλαο και να σπάσει την ανακωχή."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.835-863",
+      "text": {
+        "en": "Takes Sthenelus' place in Diomedes' chariot and drives his spear into Ares, who bellows like ten thousand warriors.",
+        "ru": "Занимает место Сфенела в колеснице Диомеда и направляет его копьё в Арея, и тот ревёт, как десять тысяч воинов.",
+        "el": "Παίρνει τη θέση του Σθένελου στο άρμα του Διομήδη και οδηγεί το δόρυ του στον Άρη, που μουγκρίζει σαν δέκα χιλιάδες πολεμιστές."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.297-311",
+      "text": {
+        "en": "The Trojan women lay a precious robe on the knees of her statue and beg her to break Diomedes' spear; she refuses.",
+        "ru": "Троянки возлагают драгоценный покров на колени её кумира и молят сломить копьё Диомеда, но богиня отвергает мольбу.",
+        "el": "Οι Τρωαδίτισσες ακουμπούν πολύτιμο πέπλο στα γόνατα του αγάλματός της και την ικετεύουν να σπάσει το δόρυ του Διομήδη· εκείνη αρνείται."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.203-206",
+      "text": {
+        "en": "Throws her aegis around Achilles' shoulders and crowns his head with a golden cloud that blazes with fire.",
+        "ru": "Набрасывает на плечи Ахиллеса свою эгиду и окружает его голову золотым облаком, из которого пышет пламя.",
+        "el": "Ρίχνει την αιγίδα της στους ώμους του Αχιλλέα και στεφανώνει το κεφάλι του με χρυσό σύννεφο που φλέγεται."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.403-414",
+      "text": {
+        "en": "In the battle of the gods she fells Ares with a huge boundary stone and mocks him.",
+        "ru": "В битве богов сражает Арея огромным межевым камнем и насмехается над ним.",
+        "el": "Στη μάχη των θεών ρίχνει κάτω τον Άρη με μια τεράστια οροθετική πέτρα και τον περιγελά."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.226-247",
+      "text": {
+        "en": "Taking the form of Hector's brother Deiphobus, she tricks Hector into standing his ground against Achilles.",
+        "ru": "Приняв облик Деифоба, брата Гектора, обманом заставляет Гектора остановиться и принять бой с Ахиллесом.",
+        "el": "Παίρνοντας τη μορφή του Δηίφοβου, αδελφού του Έκτορα, ξεγελά τον Έκτορα ώστε να σταθεί και να αντιμετωπίσει τον Αχιλλέα."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.23-30",
+    "text": {
+      "en": "Her hatred lasts to the end. In the last book, when the other gods pity Hector's corpse and urge that it be stolen away, Athena, like Hera and Poseidon, refuses: she is still angry with Troy because of Paris, who once insulted the goddesses.",
+      "ru": "Её ненависть не угасает до конца. В последней песни, когда прочие боги, жалея тело Гектора, хотят его похитить, Афина, как Гера и Посейдон, противится: она всё ещё гневается на Трою из-за Париса, некогда оскорбившего богинь.",
+      "el": "Το μίσος της κρατά ως το τέλος. Στην τελευταία ραψωδία, όταν οι άλλοι θεοί λυπούνται τον νεκρό Έκτορα και θέλουν να τον κλέψουν, η Αθηνά, όπως η Ήρα και ο Ποσειδώνας, αρνείται: ακόμη οργίζεται με την Τροία εξαιτίας του Πάρη, που κάποτε πρόσβαλε τις θεές."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.207-209",
+      "grc": "ἦλθον ἐγὼ παύσουσα τὸ σὸν μένος, αἴ κε πίθηαι,\nοὐρανόθεν· πρὸ δέ μʼ ἧκε θεὰ λευκώλενος Ἥρη\nἄμφω ὁμῶς θυμῷ φιλέουσά τε κηδομένη τε·",
+      "en": "I come from heaven, if you will hear me, to bid you stay your anger. Juno has sent me, who cares for both of you alike.",
+      "ru": "«Бурный твой гнев укротить я, когда ты бессмертным покорен,\nС неба сошла; ниспослала меня златотронная Гера;\nВас обоих равномерно и любит она, и спасает.",
+      "el": "«Κατέβηκ’ ἀπ’ τὸν οὐρανὸν νὰ παύσω τὴν ὀργήν σου,\nἐὰν μ’ ἀκούσης· μ’ ἔστειλεν ἡ Ἥρα ἡ λευκοχέρα,\nποὺ ὁλόψυχα σᾶς ἀγαπᾶ παρόμοια καὶ τοὺς δύο·"
+    },
+    {
+      "book": 22,
+      "ref": "22.297-299",
+      "grc": "ὢ πόποι ἦ μάλα δή με θεοὶ θάνατόνδε κάλεσσαν·\nΔηΐφοβον γὰρ ἔγωγʼ ἐφάμην ἥρωα παρεῖναι·\nἀλλʼ ὃ μὲν ἐν τείχει, ἐμὲ δʼ ἐξαπάτησεν Ἀθήνη.",
+      "en": "Alas! the gods have lured me on to my destruction. I deemed that the hero Deiphobus was by my side, but he is within the wall, and Minerva has inveigled me…",
+      "ru": "«Горе! к смерти меня всемогущие боги призвали!\nЯ помышлял, что со мною мой брат, Деифоб нестрашимый;\nОн же в стенах илионских: меня обольстила Паллада.",
+      "el": "«Τὸ βλέπω, ὀιμένα, ποὺ οἱ θεοὶ μ’ ἐκάλεσαν στὸν Ἅδην·\nτὸν ἥρωα Δηίφοβον ἐπίστευα κοντά μου\nκι εἶναι στὸ τεῖχος· ἡ Ἀθηνᾶ μ’ ἐτύφλωσε μὲ δόλον."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/athena.webp",
+    "title": {
+      "en": "Athena in the aegis, Attic black-figure Panathenaic prize amphora (Burgon Group), c. 566–565 BC",
+      "ru": "Афина в эгиде, аттическая чернофигурная панафинейская амфора (группа Бургона), ок. 566–565 до н. э.",
+      "el": "Η Αθηνά με την αιγίδα, αττικός μελανόμορφος παναθηναϊκός αμφορέας (ομάδα Burgon), γύρω στο 566–565 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "British Museum, London, 1842,0728.834 (B 130); photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panathenaic_amphora_BM_B130.jpg"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "zeus",
+  "side": "god",
+  "name": {
+    "en": "Zeus",
+    "ru": "Зевс",
+    "el": "Δίας",
+    "grc": "Ζεύς"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.354",
+      "grc": "Ζεὺς ὑψιβρεμέτης",
+      "text": {
+        "en": "Zeus who thunders on high",
+        "ru": "высокогремящий Зевс",
+        "el": "ο Δίας που βροντά από ψηλά"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.511",
+      "grc": "νεφεληγερέτα Ζεύς",
+      "text": {
+        "en": "Zeus the cloud-gatherer",
+        "ru": "Зевс-тучегонитель",
+        "el": "ο νεφελοσυνάχτης Δίας"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.544",
+      "grc": "πατὴρ ἀνδρῶν τε θεῶν τε",
+      "text": {
+        "en": "father of men and gods",
+        "ru": "отец людей и богов",
+        "el": "πατέρας ανθρώπων και θεών"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of Cronos and king of the gods, Zeus rules from the peaks of Olympus as the mightiest of the immortals, lord of thunder and the lightning bolt. He is the brother and husband of Hera and the father of many gods and heroes. Gods and mortals alike call him father, and the other Olympians, however much they grumble, know they are no match for his strength.",
+        "ru": "Сын Крона и царь богов, Зевс правит с вершин Олимпа как сильнейший из бессмертных, владыка грома и молнии. Он брат и супруг Геры, отец многих богов и героев. И боги, и люди зовут его отцом, а прочие олимпийцы, как бы ни роптали, знают, что силой им с ним не сравниться.",
+        "el": "Γιος του Κρόνου και βασιλιάς των θεών, ο Δίας κυβερνά από τις κορυφές του Ολύμπου ως ο ισχυρότερος από τους αθανάτους, κύριος της βροντής και του κεραυνού. Είναι αδελφός και σύζυγος της Ήρας και πατέρας πολλών θεών και ηρώων. Θεοί και άνθρωποι τον αποκαλούν πατέρα, και οι άλλοι Ολύμπιοι, όσο κι αν γκρινιάζουν, ξέρουν ότι δεν μπορούν να αναμετρηθούν μαζί του."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.498-567",
+      "text": {
+        "en": "The opening lines say that all the suffering of the poem fulfils \"the will of Zeus\". When Thetis begs him to avenge the insult to her son Achilles, Zeus agrees to give the Trojans the upper hand until the Achaeans make amends, and seals the promise with a nod. Hera guesses the bargain and reproaches him, but he silences her with threats.",
+        "ru": "Уже в первых строках поэмы сказано, что все её бедствия свершаются по «Зевсовой воле». Когда Фетида молит его отомстить за обиду, нанесённую её сыну Ахиллесу, Зевс соглашается дать перевес троянцам, пока ахейцы не воздадут Ахиллесу должное, и скрепляет обещание кивком. Гера догадывается о сговоре и упрекает мужа, но он заставляет её замолчать угрозами.",
+        "el": "Ήδη οι πρώτοι στίχοι λένε ότι όλα τα δεινά του έπους εκπληρώνουν «τη βουλή του Δία». Όταν η Θέτιδα τον ικετεύει να εκδικηθεί την προσβολή του γιου της Αχιλλέα, ο Δίας δέχεται να δώσει το πάνω χέρι στους Τρώες ώσπου οι Αχαιοί να τιμήσουν τον Αχιλλέα όπως του αξίζει, και επισφραγίζει την υπόσχεση με ένα νεύμα. Η Ήρα μαντεύει τη συμφωνία και τον κατηγορεί, όμως εκείνος τη βάζει στη θέση της με απειλές."
+      }
+    },
+    {
+      "book": 8,
+      "ref": "8.1-77",
+      "text": {
+        "en": "In Book 8 he forbids the gods to take part in the fighting and threatens to hurl anyone who disobeys down to Tartarus. Then he drives to Mount Ida, takes his seat above the plain and steers the battle himself, turning it against the Achaeans.",
+        "ru": "В восьмой песни он запрещает богам вмешиваться в битву и грозит низвергнуть ослушника в Тартар. Затем он мчится на Иду, садится над равниной и сам направляет сражение, обращая его против ахейцев.",
+        "el": "Στην όγδοη ραψωδία απαγορεύει στους θεούς να ανακατευτούν στη μάχη και απειλεί να ρίξει στα Τάρταρα όποιον παρακούσει. Ύστερα πηγαίνει με το άρμα του στην Ίδη, κάθεται πάνω από τον κάμπο και κατευθύνει ο ίδιος τη μάχη, στρέφοντάς την εναντίον των Αχαιών."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.524-530",
+      "text": {
+        "en": "Grants Thetis's prayer with a nod of his dark brows, and great Olympus shakes.",
+        "ru": "Исполняет мольбу Фетиды, кивнув чёрными бровями, и великий Олимп содрогается.",
+        "el": "Δέχεται την ικεσία της Θέτιδας γνέφοντας με τα σκούρα φρύδια του, και ο μέγας Όλυμπος σείεται."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.1-34",
+      "text": {
+        "en": "Sends a deceptive dream to Agamemnon, promising that he can take Troy at once.",
+        "ru": "Посылает Агамемнону обманчивый сон, суля, что тот сейчас же возьмёт Трою.",
+        "el": "Στέλνει στον Αγαμέμνονα ένα απατηλό όνειρο που του υπόσχεται ότι θα κυριέψει αμέσως την Τροία."
+      }
+    },
+    {
+      "book": 8,
+      "ref": "8.68-77",
+      "text": {
+        "en": "At midday he weighs the fates of the two armies on his golden scales; the Achaeans' fate sinks, and from Ida he hurls a blazing bolt among them.",
+        "ru": "В полдень он взвешивает на золотых весах жребии обоих войск; жребий ахейцев склоняется вниз, и Зевс мечет с Иды в их ряды пылающую молнию.",
+        "el": "Το μεσημέρι ζυγίζει στη χρυσή του ζυγαριά τις μοίρες των δύο στρατών· η μοίρα των Αχαιών γέρνει προς τα κάτω, και από την Ίδη ρίχνει ανάμεσά τους φλεγόμενο κεραυνό."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.346-360",
+      "text": {
+        "en": "Seduced by Hera on the summit of Ida, he falls asleep in her arms, and Sleep hurries to tell Poseidon that he is free to help the Achaeans.",
+        "ru": "Соблазнённый Герой на вершине Иды, он засыпает в её объятиях, а Сон спешит сказать Посейдону, что тот может помочь ахейцам.",
+        "el": "Αποπλανημένος από την Ήρα στην κορυφή της Ίδης, αποκοιμιέται στην αγκαλιά της, και ο Ύπνος τρέχει να πει στον Ποσειδώνα ότι μπορεί ελεύθερα να βοηθήσει τους Αχαιούς."
+      }
+    },
+    {
+      "book": 15,
+      "ref": "15.4-33",
+      "text": {
+        "en": "Waking, he sees the Trojans routed and Hector lying stunned, and angrily reminds Hera how he once hung her from the sky with anvils tied to her feet.",
+        "ru": "Проснувшись, он видит бегущих троянцев и поверженного Гектора и в гневе напоминает Гере, как однажды подвесил её в небе с наковальнями на ногах.",
+        "el": "Όταν ξυπνά, βλέπει τους Τρώες να τρέπονται σε φυγή και τον Έκτορα πεσμένο, και θυμίζει οργισμένος στην Ήρα πώς κάποτε την κρέμασε στον ουρανό με αμόνια δεμένα στα πόδια της."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.431-461",
+      "text": {
+        "en": "He longs to snatch his son Sarpedon from death, but gives way when Hera warns that every god would then want to save his own; he honours his son with a shower of bloody raindrops.",
+        "ru": "Он хочет спасти от смерти своего сына Сарпедона, но уступает, когда Гера предупреждает, что тогда и другие боги захотят спасать своих детей; в честь сына он проливает на землю кровавый дождь.",
+        "el": "Θέλει να γλιτώσει από τον θάνατο τον γιο του Σαρπηδόνα, όμως υποχωρεί όταν η Ήρα τον προειδοποιεί ότι τότε κάθε θεός θα θελήσει να σώσει τον δικό του· για να τιμήσει τον γιο του, ρίχνει στη γη ματωμένες σταγόνες."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.4-30",
+      "text": {
+        "en": "Calls the gods to assembly and lets them join the battle on whichever side they wish, fearing that Achilles alone might storm the wall of Troy before its fated time.",
+        "ru": "Созывает богов на совет и позволяет им вступить в бой на чьей угодно стороне: он опасается, что Ахиллес один сокрушит стену Трои прежде назначенного судьбой срока.",
+        "el": "Συγκαλεί τους θεούς σε συνέλευση και τους αφήνει να μπουν στη μάχη με όποια πλευρά θέλουν, γιατί φοβάται μήπως ο Αχιλλέας μόνος του γκρεμίσει το τείχος της Τροίας πριν από την ώρα που όρισε η μοίρα."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.209-213",
+      "text": {
+        "en": "As Achilles chases Hector around the walls, Zeus weighs their fates once more; Hector's sinks toward Hades, and Apollo leaves him.",
+        "ru": "Когда Ахиллес гонит Гектора вокруг стен, Зевс вновь взвешивает их жребии; жребий Гектора клонится к Аиду, и Аполлон покидает его.",
+        "el": "Καθώς ο Αχιλλέας κυνηγά τον Έκτορα γύρω από τα τείχη, ο Δίας ζυγίζει ξανά τις μοίρες τους· του Έκτορα γέρνει προς τον Άδη, και ο Απόλλωνας τον εγκαταλείπει."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.104-119",
+    "text": {
+      "en": "In the last book Zeus puts an end to the outrage against Hector's body. He has Thetis tell Achilles that the gods are angry and that he must give the body back for ransom, and he resolves to send Iris to Priam to bring the gifts.",
+      "ru": "В последней песни Зевс кладёт конец надругательствам над телом Гектора. Он велит Фетиде передать Ахиллесу, что боги гневаются и что тело надо отдать за выкуп, и решает послать Ириду к Приаму, чтобы тот привёз дары.",
+      "el": "Στην τελευταία ραψωδία ο Δίας βάζει τέλος στον εξευτελισμό του νεκρού Έκτορα. Αναθέτει στη Θέτιδα να πει στον Αχιλλέα ότι οι θεοί είναι οργισμένοι και ότι πρέπει να επιστρέψει το σώμα με λύτρα, και αποφασίζει να στείλει την Ίριδα στον Πρίαμο για να φέρει τα δώρα."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.528-530",
+      "grc": "ἦ καὶ κυανέῃσιν ἐπʼ ὀφρύσι νεῦσε Κρονίων·\nἀμβρόσιαι δʼ ἄρα χαῖται ἐπερρώσαντο ἄνακτος\nκρατὸς ἀπʼ ἀθανάτοιο· μέγαν δʼ ἐλέλιξεν Ὄλυμπον.",
+      "en": "As he spoke the son of Saturn bowed his dark brows, and the ambrosial locks swayed on his immortal head, till vast Olympus reeled.",
+      "ru": "Рек, и во знаменье черными Зевс помавает бровями:\nБыстро власы благовонные вверх поднялись у Кронида\nОкрест бессмертной главы, и потрясся Олимп многохолмный…",
+      "el": "Εἶπε, τὰ μαῦρα φρύδια του χαμήλωσε ὁ Κρονίδης,\nἔκλινε ἀπὸ τ’ ἀθάνατο κεφάλι τοῦ κυρίου\nἡ θεία κόμη καὶ ὁ τρανὸς ὁ Ὄλυμπος ἐσείσθη."
+    },
+    {
+      "book": 17,
+      "ref": "17.445-447",
+      "grc": "ἦ ἵνα δυστήνοισι μετʼ ἀνδράσιν ἄλγεʼ ἔχητον;\nοὐ μὲν γάρ τί πού ἐστιν ὀϊζυρώτερον ἀνδρὸς\nπάντων, ὅσσά τε γαῖαν ἔπι πνείει τε καὶ ἕρπει.",
+      "en": "Was it that you might share the sorrows that befall mankind? for of all creatures that live and move upon the earth there is none so pitiable as he is…",
+      "ru": "Разве, чтоб вы с человеками бедными скорби познали?\nИбо из тварей, которые дышат и ползают в прахе,\nИстинно в целой вселенной несчастнее нет человека.",
+      "el": "Ἢ γιὰ νὰ πάσχετε καὶ σεῖς μὲ τῶν θνητῶν τὸ γένος;\nΔιότι θλιβερώτερο τοῦ ἀνθρώπου δὲν ὑπάρχει,\nκανέν’ ἀπ’ ὅσα ἐκεῖ στὴν γῆν κινοῦνται καὶ ἀναπνέουν."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/zeus.webp",
+    "title": {
+      "en": "Zeus of Otricoli, Roman marble bust after a Greek original of the 4th century BC",
+      "ru": "Зевс из Отриколи, римский мраморный бюст по греческому оригиналу IV в. до н. э.",
+      "el": "Ο Δίας της Οτρικόλι, ρωμαϊκή μαρμάρινη προτομή κατά ελληνικό πρωτότυπο του 4ου αι. π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musei Vaticani, Museo Pio-Clementino, Inv. 257; photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257_(cropped).jpg"
+  }
+}

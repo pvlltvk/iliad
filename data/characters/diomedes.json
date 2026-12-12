@@ -1,0 +1,169 @@
+{
+  "id": "diomedes",
+  "side": "achaean",
+  "name": {
+    "en": "Diomedes",
+    "ru": "Диомед",
+    "el": "Διομήδης",
+    "grc": "Διομήδης"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 2,
+      "ref": "2.563",
+      "grc": "βοὴν ἀγαθὸς Διομήδης",
+      "text": {
+        "en": "Diomedes of the loud war-cry",
+        "ru": "Диомед, знаменитый воитель",
+        "el": "ο καλός στη μάχη Διομήδης"
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.365",
+      "grc": "ὑπέρθυμον Διομήδεα",
+      "text": {
+        "en": "great-hearted Diomedes",
+        "ru": "Диомед герой",
+        "el": "ο μεγαλόψυχος Διομήδης"
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.401",
+      "grc": "κρατερὸς Διομήδης",
+      "text": {
+        "en": "mighty Diomedes",
+        "ru": "храбрый Диомед",
+        "el": "ο δυνατός Διομήδης"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of Tydeus and king of Argos, Diomedes is the youngest of the great Achaean captains, with his father's fierce reputation to live up to. He fights with a young man's directness and says what he thinks.",
+        "ru": "Сын Тидея и царь Аргоса, Диомед — самый молодой из великих ахейских вождей, и ему надо жить под стать грозной славе отца. Он сражается с юношеской прямотой и говорит что думает.",
+        "el": "Γιος του Τυδέα και βασιλιάς του Άργους, ο Διομήδης είναι ο νεότερος από τους μεγάλους αρχηγούς των Αχαιών και πρέπει να φανεί αντάξιος της άγριας φήμης του πατέρα του. Μάχεται με την ευθύτητα του νέου και λέει ό,τι σκέφτεται."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.1-8",
+      "text": {
+        "en": "Athena fills him with fresh strength and daring so that he stands out among the Argives. For a long stretch of the poem he carries the fighting almost alone, cutting down Trojans in one rush after another.",
+        "ru": "Афина наполняет его новой силой и дерзостью, чтобы он выделялся среди аргивян. На долгом отрезке поэмы он почти в одиночку несёт на себе битву, снова и снова врезаясь в ряды троянцев.",
+        "el": "Η Αθηνά τον γεμίζει με νέα δύναμη και τόλμη, ώστε να ξεχωρίζει ανάμεσα στους Αργείους. Για ένα μεγάλο μέρος της ποίησης σηκώνει σχεδόν μόνος του τη μάχη, θερίζοντας Τρώες σε επιθέσεις διαδοχικές."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.31-62",
+      "text": {
+        "en": "He is blunt but respected. He tells Agamemnon to his face that he is wrong to talk of sailing home, and the army cheers. Old Nestor grants that he is best in counsel among men his age, while gently reminding him he is still young.",
+        "ru": "Он прям, но его уважают. Агамемнону в лицо он говорит, что тот неправ, толкуя о бегстве домой, и войско приветствует его. Старый Нестор признаёт, что он лучший советчик среди сверстников, но мягко напоминает, что он ещё молод.",
+        "el": "Είναι ευθύς, αλλά σεβαστός. Λέει κατάμουτρα στον Αγαμέμνονα ότι κάνει λάθος που μιλά για επιστροφή στην πατρίδα, κι ο στρατός τον επευφημεί. Ο γερο-Νέστορας παραδέχεται ότι είναι ο καλύτερος σε συμβουλές ανάμεσα στους συνομήλικούς του, υπενθυμίζοντάς του όμως με ευγένεια ότι είναι ακόμη νέος."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 4,
+      "ref": "4.365-418",
+      "text": {
+        "en": "Agamemnon taunts him for falling short of his father. Diomedes answers nothing, then silences his friend Sthenelus, who protests: the king, he says, will have the glory if Troy falls and the grief if the Achaeans lose.",
+        "ru": "Агамемнон попрекает его тем, что он не дотягивает до отца. Диомед ничего не отвечает, а затем велит замолчать другу Сфенелу, который возмущается: царю достанется слава, если падёт Троя, и горе, если ахейцы проиграют.",
+        "el": "Ο Αγαμέμνονας τον μειώνει ότι δεν φτάνει τον πατέρα του. Ο Διομήδης δεν απαντά και μετά ησυχάζει τον φίλο του Σθένελο που διαμαρτύρεται: ο βασιλιάς, λέει, θα έχει τη δόξα αν πέσει η Τροία και τη θλίψη αν χάσουν οι Αχαιοί."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.330-346",
+      "text": {
+        "en": "He wounds Aphrodite as she carries her son Aeneas from the field. She drops him and flees screaming to Olympus.",
+        "ru": "Он ранит Афродиту, когда та выносит с поля боя своего сына Энея. Она бросает его и с криком бежит на Олимп.",
+        "el": "Πληγώνει την Αφροδίτη την ώρα που βγάζει από τη μάχη τον γιο της τον Αινεία. Εκείνη τον αφήνει να πέσει και φεύγει ουρλιάζοντας προς τον Όλυμπο."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.855-867",
+      "text": {
+        "en": "With Athena steering his spear, he wounds Ares himself. The god bellows like nine or ten thousand men and rises to heaven in a cloud.",
+        "ru": "Афина направляет его копьё, и он ранит самого Ареса. Бог ревёт, как девять или десять тысяч мужей, и в облаке уносится на небо.",
+        "el": "Με την Αθηνά να οδηγεί το δόρυ του, πληγώνει τον ίδιο τον Άρη. Ο θεός βρυχάται σαν εννιά ή δέκα χιλιάδες άντρες και ανεβαίνει στον ουρανό μέσα σε σύννεφο."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.119-236",
+      "text": {
+        "en": "He meets the Lycian Glaucus on the field and learns that their grandfathers were guest-friends. They refuse to fight and swap armour, gold for bronze.",
+        "ru": "На поле боя он встречает ликийца Главка и узнаёт, что их деды были гостеприимцами друг другу. Они отказываются биться и меняются доспехами — золото на медь.",
+        "el": "Στο πεδίο της μάχης συναντά τον Λύκιο Γλαύκο και μαθαίνει ότι οι παππούδες τους ήταν ξένοι φίλοι. Αρνούνται να πολεμήσουν και ανταλλάσσουν πανοπλίες, χρυσές με χάλκινες."
+      }
+    },
+    {
+      "book": 10,
+      "ref": "10.219-579",
+      "text": {
+        "en": "Volunteering for a night raid with Odysseus, he helps catch and kill the Trojan spy Dolon, then slaughters sleeping Thracians in their camp and drives off the horses of their king Rhesus.",
+        "ru": "Вызвавшись с Одиссеем в ночную вылазку, он помогает поймать и убить троянского лазутчика Долона, затем режет спящих фракийцев в их лагере и угоняет коней их царя Реса.",
+        "el": "Προσφέρεται με τον Οδυσσέα για νυχτερινή εξόρμηση, βοηθά να πιάσουν και να σκοτώσουν τον Τρώα κατάσκοπο Δόλωνα και ύστερα σφάζει Θράκες που κοιμούνται στο στρατόπεδό τους και παίρνει τα άλογα του βασιλιά τους Ρήσου."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.369-400",
+      "text": {
+        "en": "Paris, hiding behind a gravestone, shoots him through the foot. Diomedes jeers that it is a scratch from a coward who fights like a woman, but the wound takes him out of the battle.",
+        "ru": "Парис, прячась за надгробным столбом, пронзает ему стрелой стопу. Диомед насмехается: это царапина труса, воюющего, как женщина, но рана выводит его из боя.",
+        "el": "Ο Πάρης, κρυμμένος πίσω από μια επιτύμβια στήλη, τον πετυχαίνει με βέλος στο πόδι. Ο Διομήδης χλευάζει ότι είναι γδάρσιμο από δειλό που πολεμά σαν γυναίκα, όμως το τραύμα τον βγάζει από τη μάχη."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.499-538",
+      "text": {
+        "en": "At the funeral games he wins the chariot race, and Achilles awards him first prize.",
+        "ru": "На погребальных играх он выигрывает состязание колесниц, и Ахиллес присуждает ему первую награду.",
+        "el": "Στους ταφικούς αγώνες κερδίζει την αρματοδρομία και ο Αχιλλέας του απονέμει το πρώτο έπαθλο."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.798-825",
+    "text": {
+      "en": "The Iliad never kills him. He ends the poem alive, honoured at the funeral games, and his armed contest with Ajax is stopped before either man is hurt. In Book 5, Dione warns that a mortal who fights the gods does not live long to come home; that warning is left unfulfilled by the poem.",
+      "ru": "«Илиада» его не убивает. Он завершает поэму живым, почтённым на погребальных играх, и его вооружённый поединок с Аяксом прекращают, пока никто не ранен. В пятой песни Диона предостерегает, что смертному, который сражается с богами, недолго жить и возвращаться домой; в поэме это предупреждение не исполняется.",
+      "el": "Η Ιλιάδα δεν τον σκοτώνει. Τελειώνει την ποίηση ζωντανός, τιμημένος στους ταφικούς αγώνες, και η ένοπλη αναμέτρησή του με τον Αίαντα διακόπτεται προτού πληγωθεί κανείς. Στην πέμπτη ραψωδία η Διώνη προειδοποιεί ότι θνητός που πολεμά τους θεούς δεν ζει πολύ για να γυρίσει σπίτι· η ποίηση αφήνει την προειδοποίηση αυτή ανεκπλήρωτη."
+    }
+  },
+  "quotes": [
+    {
+      "book": 9,
+      "ref": "9.46-49",
+      "grc": "εἰς ὅ κέ περ Τροίην διαπέρσομεν. εἰ δὲ καὶ αὐτοὶ\nφευγόντων σὺν νηυσὶ φίλην ἐς πατρίδα γαῖαν·\nνῶϊ δʼ ἐγὼ Σθένελός τε μαχησόμεθʼ εἰς ὅ κε τέκμωρ\nἸλίου εὕρωμεν· σὺν γὰρ θεῷ εἰλήλουθμεν.",
+      "en": "…till we have sacked Troy. Nay though these too should turn homeward with their ships, Sthenelus and myself will still fight on till we reach the goal of Ilius, for heaven was with us when we came.",
+      "ru": "Трои пока не разрушим во прах! но когда и другие…\nПусть их бегут с кораблями к любезным отечества землям!\nЯ и Сфенел остаемся и будем сражаться, доколе\nТрои конца не найдем; и надеюся, с богом пришли мы!",
+      "el": "Πλὴν ἄλλοι ἀνδράγαθοι Ἀχαιοὶ θὰ μείνουν ὡς τὸ τέλος,\nτὴν Τροίαν νὰ πορθήσωμεν· καὶ τοῦτοι πάλι ἄς φύγουν,\nἂν θέλουν, στὴν πατρίδα τους, καὶ στὸν ἀγώνα μόνος\nθὰ μείνω μὲ τὸν Σθένελον, ὥσπου νὰ πέσ’ ἡ Τροία,\nὅπως μᾶς ἔστειλεν ἐδῶ τῶν ἀθανάτων γνώμη."
+    }
+  ],
+  "image": {
+    "book": 10,
+    "ref": "10.494-497",
+    "file": "images/characters/diomedes.webp",
+    "title": {
+      "en": "Diomedes and Odysseus attacking the sleeping Rhesus, Chalcidian black-figure neck amphora (Inscription Painter), c. 540 BC",
+      "ru": "Диомед и Одиссей нападают на спящего Реса, халкидская чернофигурная амфора (Художник надписей), ок. 540 до н. э.",
+      "el": "Ο Διομήδης και ο Οδυσσέας επιτίθενται στον κοιμισμένο Ρήσο, χαλκιδικός μελανόμορφος αμφορέας (Ζωγράφος των Επιγραφών), γύρω στο 540 π.Χ."
+    },
+    "sourceId": "getty-open-content",
+    "credit": "J. Paul Getty Museum, Los Angeles, 96.AE.1",
+    "license": "CC0 (Getty's Open Content Program)",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Getty_open_image_attributed-to-the-inscription-painter-chalcidian-black-figure-neck-amphora-greek-chalcidian-about-540-bc.jpg"
+  }
+}

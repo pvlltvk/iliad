@@ -1,0 +1,186 @@
+{
+  "id": "aeneas",
+  "side": "trojan",
+  "name": {
+    "en": "Aeneas",
+    "ru": "Эней",
+    "el": "Αινείας",
+    "grc": "Αἰνείας"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 2,
+      "ref": "2.819",
+      "grc": "ἐῢς πάϊς Ἀγχίσαο",
+      "text": {
+        "en": "the brave son of Anchises",
+        "ru": "благородный сын Анхиза",
+        "el": "ο γενναίος γιος του Αγχίση"
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.180",
+      "grc": "Τρώων βουληφόρε χαλκοχιτώνων",
+      "text": {
+        "en": "counsellor of the bronze-clad Trojans",
+        "ru": "советник меднобронных троян",
+        "el": "σύμβουλος των χαλκοθώρακων Τρώων"
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.311",
+      "grc": "ἄναξ ἀνδρῶν Αἰνείας",
+      "text": {
+        "en": "Aeneas, lord of men",
+        "ru": "Эней, повелитель мужей",
+        "el": "ο Αινείας, άρχοντας ανδρών"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of the mortal Anchises and the goddess Aphrodite, Aeneas leads the Dardanians, who live on the slopes of Mount Ida. He comes from a branch of the royal house descended from Dardanus, kin to Priam's line, and after Hector he is the most formidable of the Trojan fighters.",
+        "ru": "Сын смертного Анхиза и богини Афродиты, Эней ведёт дарданцев, живущих на склонах Иды. Он принадлежит к ветви царского рода, восходящей к Дардану и родственной дому Приама, и после Гектора он самый грозный из троянских бойцов.",
+        "el": "Γιος του θνητού Αγχίση και της θεάς Αφροδίτης, ο Αινείας είναι αρχηγός των Δαρδάνων, που ζουν στις πλαγιές της Ίδης. Ανήκει σε έναν κλάδο του βασιλικού οίκου που κατάγεται από τον Δάρδανο, συγγενικό με τη γενιά του Πριάμου, και μετά τον Έκτορα είναι ο πιο φοβερός πολεμιστής των Τρώων."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.297-448",
+      "text": {
+        "en": "The gods watch over him. When he is badly wounded in Book 5, his mother Aphrodite and then Apollo step in to save him, and Apollo has him healed in his own temple.",
+        "ru": "Боги берегут его. Когда в пятой песни он тяжело ранен, спасать его приходят сначала мать, Афродита, а затем Аполлон, который велит исцелить героя в своём храме.",
+        "el": "Οι θεοί τον προστατεύουν. Όταν στην πέμπτη ραψωδία πληγώνεται βαριά, για να τον σώσουν επεμβαίνουν πρώτα η μητέρα του, η Αφροδίτη, και ύστερα ο Απόλλωνας, που φροντίζει να γιατρευτεί στον δικό του ναό."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.293-308",
+      "text": {
+        "en": "He is proud and a little touchy, resentful that Priam does not honour him as he deserves. When he is about to die at the hands of Achilles, it is Poseidon, though he favours the Achaeans, who saves him, because fate has chosen Aeneas to carry on the line of Dardanus.",
+        "ru": "Он горд и обидчив: ему досадно, что Приам не воздаёт ему должной чести. Когда он вот-вот падёт от руки Ахиллеса, его спасает Посейдон, хотя тот и благоволит ахейцам: судьба избрала Энея продолжить род Дардана.",
+        "el": "Είναι περήφανος και κάπως εύθικτος, πικραμένος που ο Πρίαμος δεν τον τιμά όσο του αξίζει. Όταν είναι έτοιμος να σκοτωθεί από το χέρι του Αχιλλέα, τον σώζει ο Ποσειδώνας, αν και ευνοεί τους Αχαιούς, γιατί η μοίρα διάλεξε τον Αινεία να συνεχίσει τη γενιά του Δαρδάνου."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 2,
+      "ref": "2.819-823",
+      "text": {
+        "en": "In the Trojan catalogue he leads the Dardanians: the son Aphrodite bore to Anchises on the slopes of Ida.",
+        "ru": "В перечне троянских сил он ведёт дарданцев — сын, которого Афродита родила Анхизу на склонах Иды.",
+        "el": "Στον κατάλογο των Τρώων είναι αρχηγός των Δαρδάνων: ο γιος που γέννησε η Αφροδίτη στον Αγχίση στις πλαγιές της Ίδης."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.166-296",
+      "text": {
+        "en": "He takes the archer Pandarus into his chariot to stop Diomedes' rampage, but Diomedes kills Pandarus with a spear.",
+        "ru": "Он берёт на колесницу лучника Пандара, чтобы остановить неистовство Диомеда, но Диомед поражает Пандара копьём.",
+        "el": "Παίρνει στο άρμα του τον τοξότη Πάνδαρο για να σταματήσουν τον Διομήδη, όμως ο Διομήδης σκοτώνει τον Πάνδαρο με το δόρυ του."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.297-318",
+      "text": {
+        "en": "Standing guard over Pandarus' body, he is struck on the hip by a boulder; Aphrodite wraps him in her robe and carries him from the fighting.",
+        "ru": "Защищая тело Пандара, он получает удар камнем в бедро; Афродита окутывает его своим покровом и уносит из боя.",
+        "el": "Καθώς προστατεύει το σώμα του Πάνδαρου, τον χτυπά ένας βράχος στον γοφό· η Αφροδίτη τον τυλίγει με το πέπλο της και τον βγάζει από τη μάχη."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.432-448",
+      "text": {
+        "en": "Apollo shields him from Diomedes and sets him down in his temple on Pergamus, where Leto and Artemis heal him.",
+        "ru": "Аполлон заслоняет его от Диомеда и переносит в свой храм на Пергаме, где Лето и Артемида исцеляют героя.",
+        "el": "Ο Απόλλωνας τον προστατεύει από τον Διομήδη και τον μεταφέρει στον ναό του στην Πέργαμο, όπου η Λητώ και η Άρτεμη τον γιατρεύουν."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.458-467",
+      "text": {
+        "en": "Deiphobus finds him standing at the rear, sulking because Priam gives him no honour, and calls him to defend the body of his brother-in-law Alcathous.",
+        "ru": "Деифоб находит его позади войска: Эней держится в стороне, обиженный тем, что Приам его не чтит. Деифоб зовёт его отстоять тело зятя, Алкафоя.",
+        "el": "Ο Δηίφοβος τον βρίσκει στα μετόπισθεν, πικραμένο επειδή ο Πρίαμος δεν τον τιμά, και τον καλεί να υπερασπιστεί το σώμα του γαμπρού του, του Αλκάθοου."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.79-111",
+      "text": {
+        "en": "Apollo, disguised as Priam's son Lycaon, reminds him of his boasts over the wine and goads him into facing Achilles.",
+        "ru": "Аполлон в облике Приамова сына Ликаона напоминает ему о хвастливых речах за чашей и подстрекает выйти против Ахиллеса.",
+        "el": "Ο Απόλλωνας, με τη μορφή του Λυκάονα, γιου του Πριάμου, του θυμίζει τις καυχησιές του στο κρασί και τον σπρώχνει να αντιμετωπίσει τον Αχιλλέα."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.200-258",
+      "text": {
+        "en": "Before they fight, he answers Achilles' taunts by reciting his descent from Zeus through Dardanus, and observes that taunts can be traded without end.",
+        "ru": "Перед схваткой он отвечает на насмешки Ахиллеса, излагая свою родословную от Зевса через Дардана, и замечает, что бранью можно обмениваться без конца.",
+        "el": "Πριν από τη μάχη απαντά στις κοροϊδίες του Αχιλλέα απαριθμώντας την καταγωγή του από τον Δία μέσω του Δαρδάνου, και παρατηρεί ότι οι προσβολές μπορούν να ανταλλάσσονται χωρίς τέλος."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.283-329",
+      "text": {
+        "en": "As Achilles rushes at him with his sword, Poseidon pours mist over Achilles' eyes and flings Aeneas over the ranks to the far edge of the battle.",
+        "ru": "Когда Ахиллес бросается на него с мечом, Посейдон застилает Ахиллесу глаза мглой и перебрасывает Энея через ряды бойцов на дальний край сражения.",
+        "el": "Καθώς ο Αχιλλέας ορμά πάνω του με το ξίφος, ο Ποσειδώνας ρίχνει ομίχλη στα μάτια του Αχιλλέα και πετά τον Αινεία πάνω από τις γραμμές, στην άκρη του πεδίου της μάχης."
+      }
+    }
+  ],
+  "fate": {
+    "book": 20,
+    "ref": "20.302-308",
+    "text": {
+      "en": "Poseidon declares that Aeneas is fated to escape death, so that the line of Dardanus will not perish: he and his children's children will rule the Trojans in time to come.",
+      "ru": "Посейдон возвещает, что Энею суждено избежать гибели, чтобы не пресёкся род Дардана: он и сыновья его сыновей будут царствовать над троянами в грядущие времена.",
+      "el": "Ο Ποσειδώνας διακηρύσσει ότι είναι γραφτό του Αινεία να γλιτώσει τον θάνατο, για να μη χαθεί η γενιά του Δαρδάνου: αυτός και τα παιδιά των παιδιών του θα βασιλεύουν στους Τρώες στους καιρούς που θα έρθουν."
+    }
+  },
+  "quotes": [
+    {
+      "book": 20,
+      "ref": "20.248-250",
+      "grc": "στρεπτὴ δὲ γλῶσσʼ ἐστὶ βροτῶν, πολέες δʼ ἔνι μῦθοι\nπαντοῖοι, ἐπέων δὲ πολὺς νομὸς ἔνθα καὶ ἔνθα.\nὁπποῖόν κʼ εἴπῃσθα ἔπος, τοῖόν κʼ ἐπακούσαις.",
+      "en": "The tongue can run all whithers and talk all wise; it can go here and there, and as a man says, so shall he be gainsaid.",
+      "ru": "Гибок язык человека; речей для него изобильно\nВсяких; поле для слов и сюда и туда беспредельно.\nЧто человеку измолвишь, то от него и услышишь.",
+      "el": "στρεφτή ’ναι ἡ γλώσσα τῶν θνητῶν καὶ πλῆθος ὁμιλίες\nγεννᾶ, κι ἐδῶ κι ἐκεῖ πλατὺς τῶν λόγων εἶναι ὁ τόπος.\nὭστ’ ὅποιον λόγον καὶ ἂν εἰπῆς, ὅμοιον καὶ σὺ θ’ ἀκούσης·"
+    },
+    {
+      "book": 20,
+      "ref": "20.307-308",
+      "grc": "νῦν δὲ δὴ Αἰνείαο βίη Τρώεσσιν ἀνάξει\nκαὶ παίδων παῖδες, τοί κεν μετόπισθε γένωνται.",
+      "en": "…Aeneas shall reign over the Trojans, he and his children’s children that shall be born hereafter.",
+      "ru": "Будет отныне Эней над троянами царствовать мощно,\nОн, и сыны от сынов, имущие поздно родиться.",
+      "el": "καὶ ὅλων τῶν Τρώων ἔπειτα θὰ βασιλεύσ’ ἡ ρώμη\nτοῦ Αἰνείου, καὶ τῶν τέκνων του τὰ τέκνα στὸν αἰώνα."
+    }
+  ],
+  "image": {
+    "book": 20,
+    "ref": "20.300-308",
+    "file": "images/characters/aeneas.webp",
+    "title": {
+      "en": "Aeneas carrying Anchises, with Ascanius and his wife, red-figure amphora from an Etruscan workshop, c. 470 BC",
+      "ru": "Эней несёт Анхиса, рядом Асканий и жена, краснофигурная амфора из этрусской мастерской, ок. 470 до н. э.",
+      "el": "Ο Αινείας μεταφέρει τον Αγχίση, με τον Ασκάνιο και τη σύζυγό του, ερυθρόμορφος αμφορέας από εργαστήριο της Ετρουρίας, γύρω στο 470 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Staatliche Antikensammlungen, Munich; photo: Bibi Saint-Pol",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amphora_Aineias_Ankhises_470_BC_Staatliche_Antikensammlungen.jpg"
+  }
+}

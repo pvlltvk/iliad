@@ -1,0 +1,148 @@
+{
+  "id": "thetis",
+  "side": "god",
+  "name": {
+    "en": "Thetis",
+    "ru": "Фетида",
+    "el": "Θέτιδα",
+    "grc": "Θέτις"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.538",
+      "grc": "ἀργυρόπεζα Θέτις",
+      "text": {
+        "en": "silver-footed Thetis",
+        "ru": "среброногая Фетида",
+        "el": "η αργυρόποδη Θέτιδα"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.538",
+      "grc": "θυγάτηρ ἁλίοιο γέροντος",
+      "text": {
+        "en": "daughter of the Old Man of the Sea",
+        "ru": "дочь морского старца",
+        "el": "κόρη του γέροντα της θάλασσας"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "A sea goddess, daughter of the Old Man of the Sea, who lives in the depths with her sisters the Nereids. She was married to a mortal, King Peleus, and bore him one son, Achilles, whom she loves fiercely.",
+        "ru": "Морская богиня, дочь морского старца, живущая в пучине вместе с сёстрами-нереидами. Её выдали за смертного — царя Пелея, и она родила ему единственного сына, Ахиллеса, которого любит всем сердцем.",
+        "el": "Θαλάσσια θεά, κόρη του γέροντα της θάλασσας, που ζει στα βάθη μαζί με τις αδελφές της, τις Νηρηίδες. Την πάντρεψαν με έναν θνητό, τον βασιλιά Πηλέα, και του χάρισε έναν μοναχογιό, τον Αχιλλέα, που τον αγαπά με όλη της την καρδιά."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.357-427",
+      "text": {
+        "en": "Whenever Achilles calls, she rises from the sea to comfort him. Already in Book 1 she knows that his life will be short, and she weeps over it. She agrees to plead his cause with Zeus, who owes her a debt: she once saved him when Hera, Poseidon and Athena tried to put him in chains.",
+        "ru": "Стоит Ахиллесу позвать, и она поднимается из моря, чтобы утешить его. Уже в первой песни она знает, что век его будет краток, и плачет об этом. Она берётся просить за сына Зевса, который у неё в долгу: однажды она спасла его, когда Гера, Посейдон и Афина хотели его сковать.",
+        "el": "Όποτε τη φωνάζει ο Αχιλλέας, αναδύεται από τη θάλασσα για να τον παρηγορήσει. Ήδη στην πρώτη ραψωδία ξέρει ότι η ζωή του θα είναι σύντομη και κλαίει γι’ αυτό. Αναλαμβάνει να μεσολαβήσει για τον γιο της στον Δία, που της χρωστά χάρη: κάποτε τον έσωσε όταν η Ήρα, ο Ποσειδώνας και η Αθηνά ήθελαν να τον δέσουν."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.35-148",
+      "text": {
+        "en": "When Achilles learns that Patroclus is dead, his cry brings her and the Nereids up from the depths to weep with him. She warns him that his own death will follow soon after Hector's, then hurries to Hephaestus to get him new armour.",
+        "ru": "Когда Ахиллес узнаёт о гибели Патрокла, его крик поднимает её и нереид из глубин, и они рыдают вместе с ним. Фетида предупреждает сына, что его собственная смерть последует вскоре за смертью Гектора, а затем спешит к Гефесту за новыми доспехами.",
+        "el": "Όταν ο Αχιλλέας μαθαίνει ότι σκοτώθηκε ο Πάτροκλος, η κραυγή του φέρνει εκείνη και τις Νηρηίδες από τα βάθη, και θρηνούν μαζί του. Η Θέτιδα τον προειδοποιεί ότι ο δικός του θάνατος θα έρθει λίγο μετά τον θάνατο του Έκτορα, και ύστερα τρέχει στον Ήφαιστο για να του φέρει καινούργια πανοπλία."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.498-530",
+      "text": {
+        "en": "Clasping Zeus's knees on the highest peak of Olympus, she begs him to honour her son until he nods his consent.",
+        "ru": "Обняв колени Зевса на высочайшей вершине Олимпа, молит его почтить её сына, пока он не кивает в знак согласия.",
+        "el": "Αγκαλιάζοντας τα γόνατα του Δία στην πιο ψηλή κορυφή του Ολύμπου, τον ικετεύει να τιμήσει τον γιο της, ώσπου εκείνος γνέφει καταφατικά."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.35-64",
+      "text": {
+        "en": "Hearing her son's terrible cry, she leads the Nereids in lament: she bore the best of heroes, but will never welcome him home again.",
+        "ru": "Услышав страшный крик сына, она начинает плач нереид: она родила лучшего из героев, но никогда больше не встретит его дома.",
+        "el": "Ακούγοντας τη φοβερή κραυγή του γιου της, αρχίζει τον θρήνο των Νηρηίδων: γέννησε τον άριστο των ηρώων, μα δεν θα τον υποδεχτεί ποτέ ξανά στο σπίτι."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.428-461",
+      "text": {
+        "en": "Weeping before Hephaestus, she tells of her sorrows, a mortal husband forced on her and a son doomed to die young, and begs him to make Achilles new armour.",
+        "ru": "Плача перед Гефестом, рассказывает о своих горестях — о навязанном ей смертном муже и о сыне, обречённом на раннюю смерть, — и молит выковать Ахиллесу новые доспехи.",
+        "el": "Κλαίγοντας μπροστά στον Ήφαιστο, του λέει τους καημούς της, τον θνητό άντρα που της επέβαλαν και τον γιο που είναι γραφτό να πεθάνει νέος, και τον ικετεύει να φτιάξει καινούργια πανοπλία για τον Αχιλλέα."
+      }
+    },
+    {
+      "book": 19,
+      "ref": "19.3-39",
+      "text": {
+        "en": "Brings the new armour at dawn and preserves Patroclus's body from decay by dripping ambrosia and nectar into it.",
+        "ru": "На заре приносит новые доспехи и, влив в ноздри Патрокла амброзию и нектар, хранит его тело от тления.",
+        "el": "Φέρνει την αυγή την καινούργια πανοπλία και προφυλάσσει το σώμα του Πατρόκλου από τη φθορά, στάζοντας μέσα του αμβροσία και νέκταρ."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.77-102",
+      "text": {
+        "en": "Summoned to Olympus by Iris, she comes in a dark mourning veil, and Hera herself hands her a golden cup.",
+        "ru": "Вызванная Иридой на Олимп, она приходит под тёмным траурным покрывалом, и сама Гера подаёт ей золотой кубок.",
+        "el": "Όταν η Ίριδα την καλεί στον Όλυμπο, έρχεται με σκούρο πένθιμο πέπλο, και η ίδια η Ήρα της προσφέρει χρυσό κύπελλο."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.120-140",
+    "text": {
+      "en": "Her last act is to bring her son the command of Zeus. Sitting beside him, she urges him to eat and rest, for his own death is near, and tells him to give up Hector's body for ransom. Achilles agrees.",
+      "ru": "Её последнее деяние — передать сыну волю Зевса. Сев рядом, она уговаривает его есть и отдыхать, ведь его собственная смерть близка, и велит отдать тело Гектора за выкуп. Ахиллес соглашается.",
+      "el": "Η τελευταία της πράξη είναι να μεταφέρει στον γιο της την εντολή του Δία. Καθισμένη δίπλα του, τον παροτρύνει να φάει και να ξεκουραστεί, αφού ο θάνατός του είναι κοντά, και του λέει να παραδώσει τον νεκρό Έκτορα με λύτρα. Ο Αχιλλέας συμφωνεί."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.414-416",
+      "grc": "ὤ μοι τέκνον ἐμόν, τί νύ σʼ ἔτρεφον αἰνὰ τεκοῦσα;\nαἴθʼ ὄφελες παρὰ νηυσὶν ἀδάκρυτος καὶ ἀπήμων\nἧσθαι, ἐπεί νύ τοι αἶσα μίνυνθά περ οὔ τι μάλα δήν·",
+      "en": "My son, woe is me that I should have borne or suckled you. Would indeed that you had lived your span free from all sorrow at your ships, for it is all too brief…",
+      "ru": "«Сын мой! Почто я тебя воспитала, рожденного к бедствам!\nДаруй, Зевес, чтобы ты пред судами без слез и печалей\nМог оставаться. Краток твой век, и предел его близок!",
+      "el": "«Υἱέ μου, τί σ’ ἀνάσταινα τὸν πικρογεννημένον;\n῎Αλυπος κὰν καὶ ἀδάκρυτος νὰ κάθοσουν στὲς πρύμνες,\nἀφοῦ δὲν θέλ’ ἡ μοίρα σου πολὺν καιρὸν νὰ ζήσης·"
+    },
+    {
+      "book": 18,
+      "ref": "18.95-96",
+      "grc": "ὠκύμορος δή μοι τέκος ἔσσεαι, οἷʼ ἀγορεύεις·\nαὐτίκα γάρ τοι ἔπειτα μεθʼ Ἕκτορα πότμος ἑτοῖμος.",
+      "en": "Then, my son, is your end near at hand—for your own death awaits you full soon after that of Hector.",
+      "ru": "«Скоро умрешь ты, о сын мой, судя по тому, что вещаешь!\nСкоро за сыном Приама конец и тебе уготован!»",
+      "el": "«Καὶ τότε ὀλιγοήμερος θὰ εἶσαι, ἀγαπητέ μου,\nὅτ’ ὕστερ’ ἀπ’ τὸν Ἕκτορα ἐγγύς σου εἶναι τὸ τέλος»."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/thetis.webp",
+    "title": {
+      "en": "Peleus wrestling Thetis as she turns into a snake, Attic red-figure pelike (Oinanthe Painter), c. 460 BC",
+      "ru": "Пелей борется с Фетидой, обернувшейся змеёй, аттическая краснофигурная пелика (Художник Эйнанты), ок. 460 до н. э.",
+      "el": "Ο Πηλέας παλεύει με τη Θέτιδα που μεταμορφώνεται σε φίδι, αττική ερυθρόμορφη πελίκη (Ζωγράφος της Οινάνθης), γύρω στο 460 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musée du Louvre, Paris, G 373; photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thetis_Peleus_Louvre_G373.jpg"
+  }
+}

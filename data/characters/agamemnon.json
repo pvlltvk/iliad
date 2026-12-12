@@ -1,0 +1,158 @@
+{
+  "id": "agamemnon",
+  "side": "achaean",
+  "name": {
+    "en": "Agamemnon",
+    "ru": "Агамемнон",
+    "el": "Αγαμέμνονας",
+    "grc": "Ἀγαμέμνων"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.102",
+      "grc": "εὐρὺ κρείων Ἀγαμέμνων",
+      "text": {
+        "en": "wide-ruling Agamemnon",
+        "ru": "пространно державный Агамемнон",
+        "el": "ο κραταιός Αγαμέμνονας"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.172",
+      "grc": "ἄναξ ἀνδρῶν Ἀγαμέμνων",
+      "text": {
+        "en": "Agamemnon, king of men",
+        "ru": "Агамемнон, владыка мужей",
+        "el": "ο Αγαμέμνονας, άρχοντας των ανδρών"
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.254",
+      "grc": "Ἀγαμέμνονι ποιμένι λαῶν",
+      "text": {
+        "en": "Agamemnon, shepherd of the people",
+        "ru": "Агамемнон, пастырь народов",
+        "el": "ο Αγαμέμνονας, ποιμένας των λαών"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Agamemnon, son of Atreus and king of rich Mycenae, is the supreme commander of the Greek expedition against Troy. His brother Menelaus is the wronged husband of Helen, and Agamemnon has gathered the kings of Greece and the largest fleet to win her back. The others follow him as the most powerful among them, not as the best fighter.",
+        "ru": "Агамемнон, сын Атрея и царь богатых Микен, — верховный вождь греческого похода на Трою. Его брат Менелай — обманутый муж Елены, и Агамемнон собрал царей Эллады и самый большой флот, чтобы вернуть её. Остальные идут за ним как за самым могущественным из них, а не как за лучшим бойцом.",
+        "el": "Ο Αγαμέμνονας, γιος του Ατρέα και βασιλιάς των πολύχρυσων Μυκηνών, είναι ο αρχηγός της ελληνικής εκστρατείας κατά της Τροίας. Ο αδελφός του ο Μενέλαος είναι ο αδικημένος σύζυγος της Ελένης, και ο Αγαμέμνονας συγκέντρωσε τους βασιλιάδες της Ελλάδας και τον μεγαλύτερο στόλο για να την πάρει πίσω. Οι άλλοι τον ακολουθούν ως τον πιο ισχυρό ανάμεσά τους και όχι ως τον καλύτερο μαχητή."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.118-187",
+      "text": {
+        "en": "His pride starts the quarrel. Forced to give up his own prize, the priest's daughter Chryseis, to end a plague, he demands another and threatens to take Briseis from Achilles. He is brave and truly in command, but he cannot bear to look weak, and his insistence on rank costs the army its best fighter.",
+        "ru": "Ссору начинает его гордость. Чтобы прекратить мор, он вынужден отдать свою добычу, дочь жреца Хрисеиду, и требует взамен другую, грозя отнять Брисеиду у Ахиллеса. Он храбр и по-настоящему властвует над войском, но не выносит вида собственной слабости, и упорство в своём праве лишает ахеян лучшего бойца.",
+        "el": "Η περηφάνια του ξεκινά τον καβγά. Αναγκασμένος να επιστρέψει το δικό του έπαθλο, τη Χρυσηίδα, την κόρη του ιερέα, για να σταματήσει ο λοιμός, ζητά άλλο στη θέση της και απειλεί να πάρει τη Βρισηίδα από τον Αχιλλέα. Είναι γενναίος και πραγματικός αρχηγός, αλλά δεν αντέχει να φανεί αδύναμος, και η εμμονή του στη θέση του στερεί τον στρατό από τον καλύτερο μαχητή του."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.9-148",
+      "text": {
+        "en": "After a bad day he weeps and proposes sailing home, but he does not stay in despair. Admitting that Zeus and his own folly blinded him, he offers Achilles tripods, gold, horses, captive women, Briseis herself untouched, and any of his daughters in marriage.",
+        "ru": "После тяжёлого дня он плачет и предлагает отплыть домой, но не остаётся в отчаянии. Признав, что его ослепили Зевс и собственное безрассудство, он предлагает Ахиллесу треножники, золото, коней, пленниц, нетронутую Брисеиду и в жёны любую из своих дочерей.",
+        "el": "Μετά από μια δύσκολη μέρα κλαίει και προτείνει να φύγουν με τα πλοία, αλλά δεν μένει στην απελπισία. Παραδεχόμενος ότι ο Δίας και η δική του ανοησία τον τύφλωσαν, προσφέρει στον Αχιλλέα τρίποδες, χρυσάφι, άλογα, αιχμάλωτες, την ίδια τη Βρισηίδα ανέγγιχτη και όποια από τις κόρες του θελήσει για γυναίκα."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 2,
+      "ref": "2.110-206",
+      "text": {
+        "en": "To test the army, he claims Zeus has deceived him and urges everyone to sail home. The test works too well: the troops stampede for the ships until Odysseus stops them.",
+        "ru": "Чтобы испытать войско, он говорит, что Зевс обманул его, и призывает всех плыть домой. Испытание удаётся слишком хорошо: воины бегут к кораблям, пока Одиссей не останавливает их.",
+        "el": "Για να δοκιμάσει τον στρατό, λέει ότι ο Δίας τον ξεγέλασε και προτρέπει όλους να φύγουν με τα πλοία. Η δοκιμή πετυχαίνει υπερβολικά: οι άντρες ορμούν στα καράβια, ώσπου τους σταματά ο Οδυσσέας."
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.223-363",
+      "text": {
+        "en": "Walking through the ranks, he praises the eager and scolds the hesitant. When Odysseus snaps back that the charge is unfair, he sees his mistake and takes the words back with a smile.",
+        "ru": "Обходя ряды, он хвалит ревностных и корит робких. Когда Одиссей резко отвечает, что упрёк несправедлив, он понимает свою ошибку и с улыбкой берёт слова назад.",
+        "el": "Περνώντας από τις τάξεις, επαινεί τους πρόθυμους και μαλώνει τους διστακτικούς. Όταν ο Οδυσσέας του απαντά απότομα ότι η κατηγορία είναι άδικη, καταλαβαίνει το λάθος του και παίρνει πίσω τα λόγια του με ένα χαμόγελο."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.91-283",
+      "text": {
+        "en": "In Book 11 he has his finest hour, cutting down Trojans in the front rank until a spear pierces his forearm and the pain forces him from the field.",
+        "ru": "В одиннадцатой песни наступает его лучший час: он косит троянцев в первых рядах, пока копьё не пронзает ему руку и боль не уводит его с поля боя.",
+        "el": "Στην ενδέκατη ραψωδία ζει την καλύτερη στιγμή του: θερίζει Τρώες στην πρώτη γραμμή, ώσπου ένα δόρυ τρυπά τον πήχη του και ο πόνος τον αναγκάζει να φύγει από το πεδίο."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.64-102",
+      "text": {
+        "en": "With the Trojans at the ships he proposes launching the vessels by night. Odysseus rebukes him bitterly for a plan that would end the war in disaster.",
+        "ru": "Когда троянцы у кораблей, он предлагает спустить суда на воду ночью. Одиссей резко упрекает его за замысел, который кончился бы гибелью.",
+        "el": "Με τους Τρώες στα πλοία, προτείνει να ρίξουν τα καράβια στη θάλασσα τη νύχτα. Ο Οδυσσέας τον επιπλήττει πικρά για ένα σχέδιο που θα έφερνε καταστροφή."
+      }
+    },
+    {
+      "book": 19,
+      "ref": "19.78-144",
+      "text": {
+        "en": "At the reconciliation he blames Zeus, Fate and the Fury for the blind folly that made him seize Briseis, then repeats his offer of gifts in full.",
+        "ru": "При примирении он винит Зевса, Судьбу и Эриннию в слепом безрассудстве, заставившем его отнять Брисеиду, и вновь предлагает все дары.",
+        "el": "Στη συμφιλίωση ρίχνει το φταίξιμο στον Δία, στη Μοίρα και στην Ερινύα για την τυφλή ανοησία που τον έκανε να πάρει τη Βρισηίδα, και ξαναπροσφέρει όλα τα δώρα."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.884-897",
+    "text": {
+      "en": "Agamemnon is still alive, and still in command, after the funeral games for Patroclus. There the old quarrel is mended: Achilles courteously names him the best man with the spear, so no contest is needed, and Agamemnon agrees to give the prize to Meriones.",
+      "ru": "Агамемнон жив и по-прежнему предводительствует войском после погребальных игр в честь Патрокла. Там старая ссора улажена: Ахиллес учтиво называет его лучшим в метании копья, и состязание не нужно, а Агамемнон соглашается отдать награду Мериону.",
+      "el": "Ο Αγαμέμνονας είναι ακόμη ζωντανός και αρχηγός του στρατού μετά τους επιτάφιους αγώνες για τον Πάτροκλο. Εκεί η παλιά διαμάχη επουλώνεται: ο Αχιλλέας τον ανακηρύσσει ευγενικά πρώτο στο ακόντιο, έτσι ώστε δεν χρειάζεται αγώνας, και ο Αγαμέμνονας συμφωνεί να δώσει το έπαθλο στον Μηριόνη."
+    }
+  },
+  "quotes": [
+    {
+      "book": 3,
+      "ref": "3.178-179",
+      "grc": "οὗτός γʼ Ἀτρεΐδης εὐρὺ κρείων Ἀγαμέμνων,\nἀμφότερον βασιλεύς τʼ ἀγαθὸς κρατερός τʼ αἰχμητής·",
+      "en": "…Agamemnon, son of Atreus, a good king and a brave soldier…",
+      "ru": "Муж сей есть пространно державный Атрид Агамемнон,\nСлавный в Элладе, как мудрый царь и как доблестный воин.",
+      "el": "Ἐκεῖνος εἶναι ὁ κραταιὸς ᾽Ατρείδης ᾽Αγαμέμνων,\nσυνάμα βασιλιὰς καλὸς καὶ ἀνδρεῖος πολεμάρχος"
+    },
+    {
+      "book": 19,
+      "ref": "19.86-89",
+      "grc": "καί τέ με νεικείεσκον· ἐγὼ δʼ οὐκ αἴτιός εἰμι,\nἀλλὰ Ζεὺς καὶ Μοῖρα καὶ ἠεροφοῖτις Ἐρινύς,\nοἵ τέ μοι εἰν ἀγορῇ φρεσὶν ἔμβαλον ἄγριον ἄτην,\nἤματι τῷ ὅτʼ Ἀχιλλῆος γέρας αὐτὸς ἀπηύρων.",
+      "en": "…it was not I that did it: Jove, and Fate, and Erinys that walks in darkness struck me mad when we were assembled on the day that I took from Achilles the meed that had been awarded to him.",
+      "ru": "Часто винили меня, но не я, о ахейцы, виновен;\nЗевс Эгиох, и Судьба, и бродящая в мраках Эриннис:\nБоги мой ум на совете наполнили мрачною смутой\nВ день злополучный, как я у Пелида похитил награду.",
+      "el": "ἀλλ’ αἴτιος δὲν εἶμ’ ἐγώ· ἀλλὰ εἶναι ὁ Ζεὺς κι ἡ Μοίρα\nκαὶ ἡ νυκτοπλάνητη ᾽Ερινύς, ποὺ τὴν ἀγρίαν Ἄτην\nτότε μέσα στὴ σύνοδον ἐβάλαν εἰς τὸν νοῦν μου,\nκαὶ τοῦ Ἀχιλλέως πῆρα ἐγὼ ὁ ἴδιος τὸ βραβεῖον."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/agamemnon.webp",
+    "title": {
+      "en": "Agamemnon, Talthybios and Epeios (names inscribed), archaic marble relief from Samothrace, c. 560 BC",
+      "ru": "Агамемнон, Талфибий и Эпей (имена вырезаны на камне), архаический мраморный рельеф с Самофракии, ок. 560 до н. э.",
+      "el": "Ο Αγαμέμνονας, ο Ταλθύβιος και ο Επειός (τα ονόματα είναι χαραγμένα), αρχαϊκό μαρμάρινο ανάγλυφο από τη Σαμοθράκη, γύρω στο 560 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musée du Louvre, Paris, Ma 697; photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Relief_Samothrace_Louvre_Ma697.jpg"
+  }
+}
