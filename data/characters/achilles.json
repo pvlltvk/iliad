@@ -1,0 +1,67 @@
+{
+  "id": "achilles",
+  "side": "achaean",
+  "name": { "en": "Achilles", "ru": "Ахиллес", "el": "Αχιλλέας", "grc": "Ἀχιλλεύς" },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.58",
+      "grc": "πόδας ὠκὺς",
+      "text": { "en": "swift-footed", "ru": "быстроногий", "el": "γοργοπόδαρος" }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of the mortal king Peleus and the sea-goddess Thetis, leader of the Myrmidons and the greatest warrior among the Achaeans.",
+        "ru": "Сын смертного царя Пелея и морской богини Фетиды, предводитель мирмидонян и величайший воин среди ахейцев.",
+        "el": "Γιος του θνητού βασιλιά Πηλέα και της θαλάσσιας θεάς Θέτιδας, αρχηγός των Μυρμιδόνων και ο μεγαλύτερος πολεμιστής των Αχαιών."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.149-171",
+      "text": {
+        "en": "Quarrels with Agamemnon over the captive Briseis and withdraws from the fighting.",
+        "ru": "Ссорится с Агамемноном из-за пленницы Брисеиды и отказывается сражаться.",
+        "el": "Φιλονικεί με τον Αγαμέμνονα για την αιχμάλωτη Βρισηίδα και αποσύρεται από τη μάχη."
+      }
+    }
+  ],
+  "fate": {
+    "book": 22,
+    "ref": "22.359-360",
+    "text": {
+      "en": "The dying Hector foretells that Paris and Apollo will kill him at the Scaean Gate.",
+      "ru": "Умирающий Гектор предрекает, что Парис и Аполлон убьют его у Скейских ворот.",
+      "el": "Ο ετοιμοθάνατος Έκτορας προλέγει ότι ο Πάρις και ο Απόλλωνας θα τον σκοτώσουν στις Σκαιές Πύλες."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.1",
+      "grc": "μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος",
+      "en": "Sing, O goddess, the anger of Achilles son of Peleus",
+      "ru": "Гнев, богиня, воспой Ахиллеса, Пелеева сына",
+      "el": "Ψάλλε, θεά, τον τρομερό θυμόν του Αχιλλέως"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/achilles.webp",
+    "title": {
+      "en": "Achilles (sample placeholder)",
+      "ru": "Ахиллес (временный образец)",
+      "el": "Αχιλλέας (προσωρινό δείγμα)"
+    },
+    "sourceId": "met-open-access",
+    "credit": "Sample placeholder, replaced in step 4",
+    "license": "CC0",
+    "sourceUrl": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access"
+  }
+}

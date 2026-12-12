@@ -1,0 +1,22 @@
+[
+  {
+    "id": "phthia",
+    "name": { "en": "Phthia", "ru": "Фтия", "el": "Φθία", "grc": "Φθίη" },
+    "lat": 39.1,
+    "lon": 22.4,
+    "certainty": "probable",
+    "kind": "homeland",
+    "characters": [{ "book": 0, "id": "achilles" }],
+    "mentions": [
+      {
+        "book": 1,
+        "ref": "1.155",
+        "text": {
+          "en": "Achilles' homeland, which he threatens to sail back to.",
+          "ru": "Родина Ахиллеса, куда он грозит уплыть.",
+          "el": "Η πατρίδα του Αχιλλέα, όπου απειλεί να γυρίσει."
+        }
+      }
+    ]
+  }
+]

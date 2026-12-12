@@ -1,0 +1,371 @@
+import { LANGS } from '../lang.ts';
+import { MAX_BOOK, SIDE_COUNTS } from './types.ts';
+
+export type ValidationMode = 'full' | 'partial';
+
+export type IssueCode =
+  | 'schema'
+  | 'duplicate-id'
+  | 'l10n'
+  | 'script'
+  | 'grc'
+  | 'book-range'
+  | 'book-ref'
+  | 'ref-on-background'
+  | 'nfc'
+  | 'coordinates'
+  | 'count'
+  | 'dangling-relation'
+  | 'dangling-place-link'
+  | 'missing-source';
+
+export interface Issue {
+  code: IssueCode;
+  /** JSON-path-like location, e.g. `characters[achilles].quotes[0].ref`. */
+  path: string;
+  message: string;
+}
+
+type Obj = Record<string, unknown>;
+
+const SIDES = Object.keys(SIDE_COUNTS);
+const RELATION_TYPES = ['parent', 'spouse', 'sibling', 'friend', 'enemy', 'patron', 'killed'];
+const CERTAINTIES = ['certain', 'probable', 'disputed'];
+const SOURCE_KINDS = ['text', 'data', 'image', 'tiles', 'font', 'geo', 'library'];
+const ASSET_KINDS = ['font', 'tiles', 'geo', 'library'];
+const COLLECTIONS = ['characters', 'relations', 'places', 'sources'] as const;
+const REF_PATTERN = /^(\d{1,2})\.\d{1,4}(-\d{1,4})?$/;
+const CYRILLIC = /\p{Script=Cyrillic}/u;
+const GREEK = /\p{Script=Greek}/u;
+const LAT_RANGE = [30, 46] as const;
+const LON_RANGE = [12, 45] as const;
+
+const isObj = (value: unknown): value is Obj =>
+  typeof value === 'object' && value !== null && !Array.isArray(value);
+const isBlank = (value: unknown): boolean => typeof value !== 'string' || value.trim() === '';
+
+class Checker {
+  readonly issues: Issue[] = [];
+
+  add(code: IssueCode, path: string, message: string): void {
+    this.issues.push({ code, path, message });
+  }
+
+  string(item: Obj, key: string, path: string): string | undefined {
+    const value = item[key];
+    if (isBlank(value)) {
+      this.add('schema', `${path}.${key}`, 'expected a non-empty string');
+      return undefined;
+    }
+    return value as string;
+  }
+
+  oneOf(item: Obj, key: string, allowed: readonly string[], path: string): void {
+    if (!allowed.includes(item[key] as string)) {
+      this.add('schema', `${path}.${key}`, `expected one of ${allowed.join(', ')}`);
+    }
+  }
+
+  array(item: Obj, key: string, path: string): unknown[] {
+    const value = item[key];
+    if (!Array.isArray(value)) {
+      this.add('schema', `${path}.${key}`, 'expected an array');
+      return [];
+    }
+    return value;
+  }
+
+  object(item: Obj, key: string, path: string): Obj | undefined {
+    const value = item[key];
+    if (!isObj(value)) {
+      this.add('schema', `${path}.${key}`, 'expected an object');
+      return undefined;
+    }
+    return value;
+  }
+
+  localized(value: unknown, path: string): void {
+    if (!isObj(value)) {
+      this.add('l10n', path, 'expected an { en, ru, el } object');
+      return;
+    }
+    for (const lang of LANGS) {
+      if (isBlank(value[lang])) this.add('l10n', `${path}.${lang}`, `missing ${lang} text`);
+    }
+    this.scripts(value, path);
+  }
+
+  scripts(value: Obj, path: string): void {
+    if (!isBlank(value.ru) && !CYRILLIC.test(value.ru as string)) {
+      this.add('script', `${path}.ru`, 'Russian text contains no Cyrillic letters');
+    }
+    if (!isBlank(value.el) && !GREEK.test(value.el as string)) {
+      this.add('script', `${path}.el`, 'Modern Greek text contains no Greek letters');
+    }
+  }
+
+  greek(value: unknown, path: string): void {
+    if (isBlank(value) || !GREEK.test(value as string)) {
+      this.add('grc', path, 'expected Ancient Greek text');
+    }
+  }
+
+  tagged(item: Obj, path: string, options: { requirePoem?: boolean } = {}): void {
+    const { book, ref } = item;
+    if (typeof book !== 'number') {
+      this.add('schema', `${path}.book`, 'book must be a number');
+      return;
+    }
+    if (!Number.isInteger(book) || book < 0 || book > MAX_BOOK) {
+      this.add('book-range', `${path}.book`, `book must be an integer 0–${MAX_BOOK}`);
+      return;
+    }
+    if (options.requirePoem && book === 0) {
+      this.add('book-range', `${path}.book`, 'must come from the poem (book 1–24)');
+    }
+    if (book === 0) {
+      if (ref !== undefined) this.add('ref-on-background', `${path}.ref`, 'background items (book 0) take no ref');
+      return;
+    }
+    if (ref === undefined) {
+      this.add('book-ref', `${path}.ref`, `book ${book} needs a ref`);
+      return;
+    }
+    const match = typeof ref === 'string' ? REF_PATTERN.exec(ref) : null;
+    if (!match) {
+      this.add('book-ref', `${path}.ref`, 'ref must look like "16.818" or "16.818-822"');
+    } else if (Number(match[1]) !== book) {
+      this.add('book-ref', `${path}.ref`, `ref ${ref} does not belong to book ${book}`);
+    }
+  }
+
+  textItem(value: unknown, path: string): void {
+    if (!isObj(value)) {
+      this.add('schema', path, 'expected an object');
+      return;
+    }
+    this.tagged(value, path);
+    this.localized(value.text, `${path}.text`);
+  }
+
+  name(item: Obj, path: string): void {
+    const name = item.name;
+    this.localized(name, `${path}.name`);
+    if (isObj(name)) this.greek(name.grc, `${path}.name.grc`);
+  }
+
+  nfc(value: unknown, path: string): void {
+    if (typeof value === 'string') {
+      if (value !== value.normalize('NFC')) this.add('nfc', path, 'text is not NFC-normalized');
+    } else if (Array.isArray(value)) {
+      value.forEach((entry, index) => this.nfc(entry, `${path}[${index}]`));
+    } else if (isObj(value)) {
+      for (const [key, entry] of Object.entries(value)) this.nfc(entry, `${path}.${key}`);
+    }
+  }
+}
+
+function label(item: unknown, index: number): string {
+  return isObj(item) && typeof item.id === 'string' && item.id !== '' ? item.id : String(index);
+}
+
+function checkCharacter(c: Checker, item: Obj, path: string): void {
+  c.string(item, 'id', path);
+  c.oneOf(item, 'side', SIDES, path);
+  c.name(item, path);
+
+  const firstBook = item.firstBook;
+  if (typeof firstBook !== 'number') {
+    c.add('schema', `${path}.firstBook`, 'firstBook must be a number');
+  } else if (!Number.isInteger(firstBook) || firstBook < 1 || firstBook > MAX_BOOK) {
+    c.add('book-range', `${path}.firstBook`, `firstBook must be an integer 1–${MAX_BOOK}`);
+  }
+
+  c.array(item, 'epithets', path).forEach((epithet, i) => {
+    const p = `${path}.epithets[${i}]`;
+    if (!isObj(epithet)) return c.add('schema', p, 'expected an object');
+    c.tagged(epithet, p);
+    c.greek(epithet.grc, `${p}.grc`);
+    c.localized(epithet.text, `${p}.text`);
+  });
+  c.array(item, 'role', path).forEach((entry, i) => c.textItem(entry, `${path}.role[${i}]`));
+  c.array(item, 'moments', path).forEach((entry, i) => c.textItem(entry, `${path}.moments[${i}]`));
+  if (c.object(item, 'fate', path)) c.textItem(item.fate, `${path}.fate`);
+
+  c.array(item, 'quotes', path).forEach((quote, i) => {
+    const p = `${path}.quotes[${i}]`;
+    if (!isObj(quote)) return c.add('schema', p, 'expected an object');
+    c.tagged(quote, p, { requirePoem: true });
+    c.greek(quote.grc, `${p}.grc`);
+    for (const lang of LANGS) {
+      if (isBlank(quote[lang])) c.add('l10n', `${p}.${lang}`, `missing ${lang} translation`);
+    }
+    c.scripts(quote, p);
+  });
+
+  const image = c.object(item, 'image', path);
+  if (image) {
+    const p = `${path}.image`;
+    c.tagged(image, p);
+    for (const key of ['file', 'sourceId', 'credit', 'license', 'sourceUrl']) c.string(image, key, p);
+    c.localized(image.title, `${p}.title`);
+  }
+}
+
+function checkRelation(c: Checker, item: Obj, path: string): void {
+  c.string(item, 'id', path);
+  c.string(item, 'from', path);
+  c.string(item, 'to', path);
+  c.oneOf(item, 'type', RELATION_TYPES, path);
+  c.tagged(item, path);
+  if (item.note !== undefined) c.localized(item.note, `${path}.note`);
+}
+
+function checkPlace(c: Checker, item: Obj, path: string): void {
+  c.string(item, 'id', path);
+  c.name(item, path);
+  c.oneOf(item, 'certainty', CERTAINTIES, path);
+  c.string(item, 'kind', path);
+
+  for (const [key, [min, max]] of [['lat', LAT_RANGE], ['lon', LON_RANGE]] as const) {
+    const value = item[key];
+    if (typeof value !== 'number') {
+      c.add('schema', `${path}.${key}`, `${key} must be a number`);
+    } else if (!Number.isFinite(value) || value < min || value > max) {
+      c.add('coordinates', `${path}.${key}`, `${key} must be within ${min}–${max}`);
+    }
+  }
+
+  c.array(item, 'characters', path).forEach((link, i) => {
+    const p = `${path}.characters[${i}]`;
+    if (!isObj(link)) return c.add('schema', p, 'expected an object');
+    c.string(link, 'id', p);
+    c.tagged(link, p);
+  });
+  c.array(item, 'mentions', path).forEach((entry, i) => c.textItem(entry, `${path}.mentions[${i}]`));
+  if (item.pleiades !== undefined && isBlank(item.pleiades)) {
+    c.add('schema', `${path}.pleiades`, 'expected a non-empty string');
+  }
+}
+
+function checkSource(c: Checker, item: Obj, path: string): void {
+  for (const key of ['id', 'title', 'author', 'license', 'url']) c.string(item, key, path);
+  c.oneOf(item, 'kind', SOURCE_KINDS, path);
+}
+
+function checkMeta(c: Checker, meta: unknown): Obj[] {
+  if (!isObj(meta)) {
+    c.add('schema', 'meta', 'expected an object');
+    return [];
+  }
+  const reviewed = c.object(meta, 'reviewed', 'meta');
+  if (reviewed) {
+    for (const lang of LANGS) {
+      if (typeof reviewed[lang] !== 'boolean') c.add('schema', `meta.reviewed.${lang}`, 'expected a boolean');
+    }
+  }
+  const assets: Obj[] = [];
+  c.array(meta, 'assets', 'meta').forEach((asset, i) => {
+    const p = `meta.assets[${i}]`;
+    if (!isObj(asset)) return c.add('schema', p, 'expected an object');
+    c.oneOf(asset, 'kind', ASSET_KINDS, p);
+    c.string(asset, 'name', p);
+    c.string(asset, 'sourceId', p);
+    assets.push(asset);
+  });
+  return assets;
+}
+
+const CHECKERS = {
+  characters: checkCharacter,
+  relations: checkRelation,
+  places: checkPlace,
+  sources: checkSource,
+} as const;
+
+export function validateDataset(data: unknown, mode: ValidationMode): Issue[] {
+  const c = new Checker();
+  if (!isObj(data)) {
+    c.add('schema', '$', 'dataset must be an object');
+    return c.issues;
+  }
+
+  const items: Record<(typeof COLLECTIONS)[number], Obj[]> = { characters: [], relations: [], places: [], sources: [] };
+
+  for (const key of COLLECTIONS) {
+    const value = data[key];
+    if (value === undefined) {
+      if (mode === 'full') c.add('schema', key, `${key} is required`);
+      continue;
+    }
+    if (!Array.isArray(value)) {
+      c.add('schema', key, 'expected an array');
+      continue;
+    }
+    const seen = new Set<string>();
+    value.forEach((item, index) => {
+      const path = `${key}[${label(item, index)}]`;
+      if (!isObj(item)) return c.add('schema', path, 'expected an object');
+      if (typeof item.id === 'string') {
+        if (seen.has(item.id)) c.add('duplicate-id', path, `duplicate id "${item.id}"`);
+        seen.add(item.id);
+      }
+      CHECKERS[key](c, item, path);
+      c.nfc(item, path);
+      items[key].push(item);
+    });
+  }
+
+  let assets: Obj[] = [];
+  if (data.meta === undefined) {
+    if (mode === 'full') c.add('schema', 'meta', 'meta is required');
+  } else {
+    assets = checkMeta(c, data.meta);
+    c.nfc(data.meta, 'meta');
+  }
+
+  if (mode === 'full') checkCrossReferences(c, items, assets);
+  return c.issues;
+}
+
+function checkCrossReferences(c: Checker, items: Record<(typeof COLLECTIONS)[number], Obj[]>, assets: Obj[]): void {
+  const { characters, relations, places, sources } = items;
+
+  if (characters.length !== 20) c.add('count', 'characters', `expected 20 characters, found ${characters.length}`);
+  for (const [side, expected] of Object.entries(SIDE_COUNTS)) {
+    const actual = characters.filter((ch) => ch.side === side).length;
+    if (actual !== expected) c.add('count', `characters(side=${side})`, `expected ${expected} ${side} characters, found ${actual}`);
+  }
+
+  const characterIds = new Set(characters.map((ch) => ch.id));
+  relations.forEach((relation, index) => {
+    const path = `relations[${label(relation, index)}]`;
+    for (const end of ['from', 'to'] as const) {
+      if (!characterIds.has(relation[end])) c.add('dangling-relation', `${path}.${end}`, `unknown character "${String(relation[end])}"`);
+    }
+    if (relation.from === relation.to) c.add('dangling-relation', path, 'a relation cannot point to itself');
+  });
+
+  places.forEach((place, index) => {
+    const path = `places[${label(place, index)}]`;
+    (Array.isArray(place.characters) ? place.characters : []).forEach((link, i) => {
+      if (isObj(link) && !characterIds.has(link.id)) {
+        c.add('dangling-place-link', `${path}.characters[${i}].id`, `unknown character "${String(link.id)}"`);
+      }
+    });
+  });
+
+  const sourceIds = new Set(sources.map((s) => s.id));
+  characters.forEach((character, index) => {
+    const image = character.image;
+    if (isObj(image) && !sourceIds.has(image.sourceId)) {
+      c.add('missing-source', `characters[${label(character, index)}].image.sourceId`, `unknown source "${String(image.sourceId)}"`);
+    }
+  });
+  assets.forEach((asset, i) => {
+    if (!sourceIds.has(asset.sourceId)) c.add('missing-source', `meta.assets[${i}].sourceId`, `unknown source "${String(asset.sourceId)}"`);
+  });
+  for (const kind of ASSET_KINDS) {
+    if (!assets.some((asset) => asset.kind === kind)) c.add('missing-source', 'meta.assets', `no ${kind} asset credited`);
+  }
+}
