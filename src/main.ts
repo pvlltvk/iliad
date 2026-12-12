@@ -7,9 +7,9 @@ import { t } from './i18n.ts';
 import { isLang, type Lang } from './lang.ts';
 import { resolveHash, type Route } from './router.ts';
 import { createStore, readLang, resolveLang } from './state.ts';
+import { renderAbout } from './views/about.ts';
 import { renderCharacters } from './views/characters.ts';
 import { renderNotFound } from './views/notFound.ts';
-import { renderPlaceholder } from './views/placeholder.ts';
 import { renderProfile } from './views/profile.ts';
 import './styles/fonts.ts';
 import './styles/base.css';
@@ -17,6 +17,8 @@ import './styles/layout.css';
 import './styles/components.css';
 import './styles/characters.css';
 import './styles/profile.css';
+import './styles/graph.css';
+import './styles/map.css';
 
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) throw new Error('#app element missing');
@@ -30,6 +32,8 @@ const store = createStore(localStorage, resolveLang(null, readLang(localStorage)
 let dataset: Dataset | null = null;
 let currentRoute: Route | null = null;
 let modal: HTMLElement | null = null;
+let cleanup: (() => void) | null = null;
+let renderToken = 0;
 
 function sameScreen(a: Route | null, b: Route): boolean {
   if (!a || a.view !== b.view) return false;
@@ -37,19 +41,33 @@ function sameScreen(a: Route | null, b: Route): boolean {
   return true;
 }
 
-function renderView(route: Route, ctx: ViewContext): void {
+function adopt(result: Promise<() => void>, token: number): void {
+  result.then((dispose) => {
+    if (token === renderToken) cleanup = dispose;
+    else dispose();
+  });
+}
+
+function renderView(route: Route, ctx: ViewContext, token: number): void {
   switch (route.view) {
+    case 'map':
+      adopt(import('./views/map.ts').then((module) => module.renderMap(main, ctx, route.place)), token);
+      break;
+    case 'graph':
+      adopt(import('./views/graph.ts').then((module) => module.renderGraph(main, ctx)), token);
+      break;
     case 'characters':
       renderCharacters(main, ctx);
       break;
     case 'profile':
       renderProfile(main, ctx, route.id);
       break;
+    case 'about':
+      renderAbout(main, ctx);
+      break;
     case 'not-found':
       renderNotFound(main, route.lang);
       break;
-    default:
-      renderPlaceholder(main, t(route.lang, `nav.${route.view}`));
   }
 }
 
@@ -64,6 +82,9 @@ function render(route: Route): void {
   const keepScroll = sameScreen(currentRoute, route);
   const scrollY = window.scrollY;
   currentRoute = route;
+  const token = ++renderToken;
+  cleanup?.();
+  cleanup = null;
 
   const { lang } = route;
   document.documentElement.lang = lang;
@@ -78,7 +99,7 @@ function render(route: Route): void {
     main.replaceChildren();
     if (!modal) modal = openBookModal(lang, store);
   } else if (dataset) {
-    renderView(route, { route, lang, book, dataset, store });
+    renderView(route, { route, lang, book, dataset, store }, token);
   }
 
   window.scrollTo(0, keepScroll ? scrollY : 0);

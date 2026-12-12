@@ -1,0 +1,201 @@
+import type { Core, ElementDefinition, StylesheetJson } from 'cytoscape';
+import type { ViewContext } from '../context.ts';
+import type { RelationType } from '../data/types.ts';
+import { h } from '../dom.ts';
+import { t, type MessageKey } from '../i18n.ts';
+import { characterAppears, filterRelations } from '../spoiler.ts';
+import { COLORS, EDGE_STYLE, RELATION_TYPES, SIDE_FILL, layoutPositions } from './graphStyle.ts';
+import { nameOf, spoilerPlaceholder } from './shared.ts';
+
+const RELATION_LABEL: Record<RelationType, MessageKey> = {
+  parent: 'relation.parent',
+  spouse: 'relation.spouse',
+  sibling: 'relation.sibling',
+  friend: 'relation.friend',
+  enemy: 'relation.enemy',
+  patron: 'relation.patron',
+  killed: 'relation.killed',
+};
+
+function stylesheet(): StylesheetJson {
+  return [
+    {
+      selector: 'node',
+      style: {
+        'background-color': 'data(fill)',
+        'border-color': COLORS.glaze,
+        'border-width': 3,
+        width: 46,
+        height: 46,
+        label: 'data(label)',
+        'text-wrap': 'wrap',
+        'text-valign': 'bottom',
+        'text-margin-y': 6,
+        'font-family': 'Gentium Book Plus, EB Garamond, serif',
+        'font-size': 15,
+        color: COLORS.glaze,
+        'text-background-color': COLORS.slip,
+        'text-background-opacity': 0.85,
+        'text-background-padding': '2px',
+      },
+    },
+    { selector: 'node.trojan', style: { 'border-color': COLORS.clay } },
+    { selector: 'node.unmet', style: { opacity: 0.22, label: 'data(name)' } },
+    { selector: 'node:selected, node.focus', style: { 'border-width': 5, 'border-color': COLORS.wine } },
+    {
+      selector: 'edge',
+      style: {
+        width: 'data(width)',
+        'line-color': 'data(color)',
+        'line-style': 'data(line)' as never,
+        'target-arrow-shape': 'data(arrow)' as never,
+        'target-arrow-color': 'data(color)',
+        'curve-style': 'bezier',
+        opacity: 0.85,
+      },
+    },
+    { selector: 'edge.filtered', style: { display: 'none' } },
+    { selector: '.faded', style: { opacity: 0.12 } },
+  ];
+}
+
+function elements(ctx: ViewContext): ElementDefinition[] {
+  const { dataset, lang, book } = ctx;
+  const positions = layoutPositions(dataset.characters);
+  const nodes: ElementDefinition[] = dataset.characters.map((character) => {
+    const met = characterAppears(character, book);
+    const name = nameOf(character, lang);
+    return {
+      group: 'nodes',
+      data: { id: character.id, name, label: `${name}\n${character.name.grc}`, fill: SIDE_FILL[character.side] },
+      position: positions.get(character.id) ?? { x: 0, y: 0 },
+      classes: `${character.side}${met ? '' : ' unmet'}`,
+      locked: true,
+    };
+  });
+  const edges: ElementDefinition[] = filterRelations(dataset.relations, dataset.characters, book).map((relation) => {
+    const style = EDGE_STYLE[relation.type];
+    return {
+      group: 'edges',
+      data: { id: relation.id, source: relation.from, target: relation.to, type: relation.type, ...style },
+      classes: relation.type,
+    };
+  });
+  return [...nodes, ...edges];
+}
+
+function publishCounts(canvas: HTMLElement, cy: Core): void {
+  const nodes = cy.nodes(':visible').filter((node) => !node.hasClass('unmet'));
+  const edges = cy.edges(':visible');
+  canvas.dataset.nodes = String(nodes.length);
+  canvas.dataset.edges = String(edges.length);
+  const positions: Record<string, { x: number; y: number }> = {};
+  nodes.forEach((node) => {
+    const { x, y } = node.renderedPosition();
+    positions[node.id()] = { x: Math.round(x), y: Math.round(y) };
+  });
+  canvas.dataset.nodePositions = JSON.stringify(positions);
+}
+
+export async function renderGraph(container: HTMLElement, ctx: ViewContext): Promise<() => void> {
+  const { lang, dataset, book } = ctx;
+  const active = new Set<RelationType>(RELATION_TYPES);
+  const canvas = h('div', { class: 'graph-canvas', testid: 'graph-canvas', role: 'img', 'aria-label': t(lang, 'graph.title') });
+
+  const filters = h(
+    'fieldset',
+    { class: 'graph-filters' },
+    h('legend', {}, t(lang, 'graph.filters')),
+    RELATION_TYPES.map((type) => {
+      const input = h('input', { type: 'checkbox', checked: true, testid: `edge-filter-${type}`, value: type });
+      return h('label', { class: `graph-filter graph-filter--${type}` }, input, h('span', { class: 'graph-filter__swatch', 'aria-hidden': 'true' }), t(lang, RELATION_LABEL[type]));
+    }),
+  );
+
+  const list = h(
+    'ul',
+    { class: 'graph-list' },
+    dataset.characters.map((character) => {
+      const met = characterAppears(character, book);
+      return h(
+        'li',
+        {},
+        h(
+          'a',
+          {
+            href: `#/${lang}/characters/${character.id}`,
+            class: `graph-node graph-node--${character.side}${met ? '' : ' graph-node--unmet'}`,
+            testid: `graph-node-${character.id}`,
+          },
+          nameOf(character, lang),
+          ' ',
+          h('span', { lang: 'grc' }, character.name.grc),
+        ),
+        met ? null : spoilerPlaceholder(lang, character.firstBook, 'spoiler.appears'),
+      );
+    }),
+  );
+
+  container.replaceChildren(
+    h(
+      'section',
+      { class: 'graph-view' },
+      h('h1', {}, t(lang, 'graph.title')),
+      h('p', { class: 'page-intro' }, t(lang, 'graph.intro')),
+      filters,
+      canvas,
+      h('p', { class: 'graph-note' }, t(lang, 'graph.hiddenNodes')),
+      h('h2', {}, t(lang, 'graph.list')),
+      list,
+    ),
+  );
+
+  const { default: cytoscape } = await import('cytoscape');
+  if (!canvas.isConnected) return () => {};
+
+  const cy = cytoscape({
+    container: canvas,
+    elements: elements(ctx),
+    style: stylesheet(),
+    layout: { name: 'preset', fit: true, padding: 40 },
+    autoungrabify: true,
+    boxSelectionEnabled: false,
+    minZoom: 0.3,
+    maxZoom: 2.5,
+    wheelSensitivity: 0.25,
+  });
+
+  const refresh = () => publishCounts(canvas, cy);
+  cy.on('tap', 'node', (event) => {
+    location.hash = `#/${lang}/characters/${event.target.id()}`;
+  });
+  cy.on('mouseover', 'node', (event) => {
+    const neighborhood = event.target.closedNeighborhood();
+    cy.elements().not(neighborhood).addClass('faded');
+  });
+  cy.on('mouseout', 'node', () => cy.elements().removeClass('faded'));
+  cy.on('render viewport', refresh);
+
+  filters.addEventListener('change', (event) => {
+    const input = event.target as HTMLInputElement;
+    const type = input.value as RelationType;
+    if (input.checked) active.add(type);
+    else active.delete(type);
+    cy.edges(`.${type}`).toggleClass('filtered', !input.checked);
+    refresh();
+  });
+
+  const onResize = () => {
+    cy.resize();
+    cy.fit(undefined, 40);
+    refresh();
+  };
+  window.addEventListener('resize', onResize);
+  cy.ready(refresh);
+  refresh();
+
+  return () => {
+    window.removeEventListener('resize', onResize);
+    cy.destroy();
+  };
+}

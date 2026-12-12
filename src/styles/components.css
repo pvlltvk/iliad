@@ -108,3 +108,24 @@
   background: var(--clay);
   color: var(--glaze);
 }
+
+.credits {
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.credit__license {
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
+.credit__via {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+}
+
+.about-review {
+  border-left: 4px solid var(--ochre);
+  padding-left: 0.75rem;
+}
