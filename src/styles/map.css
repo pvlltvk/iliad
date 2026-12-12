@@ -7,6 +7,18 @@
   margin-bottom: 0.6rem;
 }
 
+.map-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.map-troad {
+  padding: 0.25rem 0.7rem;
+  font-size: 0.9rem;
+}
+
 .map-toggle {
   display: inline-flex;
   align-items: center;
@@ -103,6 +115,10 @@
   box-shadow: none;
 }
 
+.map--far .place-marker--minor .place-marker__dot {
+  transform: scale(0.55);
+}
+
 .place-marker--legend .place-marker__dot {
   box-shadow: none;
 }
@@ -122,6 +138,35 @@
   color: var(--slip);
   text-shadow: 0 0 3px var(--glaze), 0 0 3px var(--glaze);
   pointer-events: none;
+}
+
+[data-label-pos='left'] > .place-marker__label {
+  left: auto;
+  right: 20px;
+}
+
+[data-label-pos='above'] > .place-marker__label,
+[data-label-pos='below'] > .place-marker__label {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+[data-label-pos='above'] > .place-marker__label {
+  top: auto;
+  bottom: calc(100% + 2px);
+}
+
+[data-label-pos='below'] > .place-marker__label {
+  top: calc(100% + 2px);
+}
+
+.place-marker--label-hidden > .place-marker__label {
+  visibility: hidden;
+}
+
+.place-marker-icon:hover .place-marker--label-hidden > .place-marker__label,
+.place-marker-icon:focus-visible .place-marker--label-hidden > .place-marker__label {
+  visibility: visible;
 }
 
 .place-marker--dimmed {

@@ -5,8 +5,28 @@ import type { Place } from '../data/types.ts';
 import { h } from '../dom.ts';
 import { pickL10n, t } from '../i18n.ts';
 import { filterPlaces, type FilteredPlace } from '../spoiler.ts';
-import { DEFAULT_VIEW, LAND_STYLE, MAP_BOUNDS, TILES, markerHtml } from './mapStyle.ts';
+import { DEFAULT_VIEW, LAND_STYLE, MAP_BOUNDS, SHRINK_BELOW_ZOOM, TILES, TROAD_IDS, labelPriority, markerHtml, stackOffset } from './mapStyle.ts';
 import { nameOf, refLabel, text } from './shared.ts';
+
+interface Rect {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+function labelPositions(cx: number, cy: number, w: number, h: number): { pos: string; rect: Rect }[] {
+  return [
+    { pos: 'right', rect: { x: cx + 12, y: cy - 11, w, h } },
+    { pos: 'left', rect: { x: cx - 12 - w, y: cy - 11, w, h } },
+    { pos: 'above', rect: { x: cx - w / 2, y: cy - 10 - h, w, h } },
+    { pos: 'below', rect: { x: cx - w / 2, y: cy + 10, w, h } },
+  ];
+}
+
+function overlaps(a: Rect, b: Rect): boolean {
+  return a.x < b.x + b.w + 2 && b.x < a.x + a.w + 2 && a.y < b.y + b.h + 1 && b.y < a.y + a.h + 1;
+}
 
 function popupContent(entry: FilteredPlace, ctx: ViewContext): HTMLElement {
   const { place, dimmed } = entry;
@@ -76,10 +96,12 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
   const notice = h('p', { class: 'map-notice', testid: 'tiles-error-notice', role: 'status', hidden: true }, t(lang, 'map.tilesError'));
   const tilesToggle = h('input', { type: 'checkbox', testid: 'tiles-toggle' });
 
+  const troadButton = h('button', { type: 'button', class: 'button map-troad', testid: 'troad-zoom' }, t(lang, 'map.troad'));
+
   const legend = h(
     'div',
     { class: 'map-toolbar' },
-    h('label', { class: 'map-toggle' }, tilesToggle, ' ', t(lang, 'map.tiles')),
+    h('div', { class: 'map-controls' }, h('label', { class: 'map-toggle' }, tilesToggle, ' ', t(lang, 'map.tiles')), troadButton),
     h(
       'ul',
       { class: 'map-legend' },
@@ -145,16 +167,59 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
     const { place, dimmed } = entry;
     const label = pickL10n(place.name, lang).text;
     const marker = L.marker([place.lat, place.lon], {
-      icon: L.divIcon({ className: 'place-marker-icon', html: markerHtml(place.id, place.certainty, dimmed, label), iconSize: [16, 16], iconAnchor: [8, 8] }),
+      icon: L.divIcon({ className: 'place-marker-icon', html: markerHtml(place.id, place.certainty, dimmed, label, place.kind), iconSize: [16, 16], iconAnchor: [8, 8] }),
       title: label,
       alt: label,
       keyboard: true,
       riseOnHover: true,
+      zIndexOffset: stackOffset(place.kind),
     });
     marker.bindPopup(() => popupContent(entry, ctx), { maxWidth: 300, className: 'place-popup-wrapper' });
     marker.addTo(map);
+    marker.getElement()?.setAttribute('aria-label', label);
     markers.set(place.id, marker);
   }
+
+  const troadPoints = dataset.places.filter((place) => TROAD_IDS.includes(place.id)).map((place) => [place.lat, place.lon] as [number, number]);
+  troadButton.addEventListener('click', () => {
+    map.flyToBounds(L.latLngBounds(troadPoints), { padding: [50, 50], duration: 0.6 });
+  });
+
+  const labelOrder = [...entries].sort((a, b) => labelPriority(a.place.kind, a.place.certainty) - labelPriority(b.place.kind, b.place.certainty));
+  const declutterLabels = () => {
+    const size = map.getSize();
+    const placed: Rect[] = [];
+    const items = labelOrder.flatMap(({ place }) => {
+      const icon = markers.get(place.id)?.getElement()?.querySelector<HTMLElement>('.place-marker');
+      const label = icon?.querySelector<HTMLElement>('.place-marker__label');
+      const point = map.latLngToContainerPoint([place.lat, place.lon]);
+      if (!icon || !label) return [];
+      icon.classList.remove('place-marker--label-hidden');
+      if (point.x < -50 || point.y < -50 || point.x > size.x + 50 || point.y > size.y + 50) return [];
+      placed.push({ x: point.x - 8, y: point.y - 8, w: 16, h: 16 });
+      return [{ icon, point, w: label.offsetWidth, h: label.offsetHeight }];
+    });
+    for (const { icon, point, w, h: height } of items) {
+      const candidates = labelPositions(point.x, point.y, w, height);
+      const fit = candidates.find(({ rect }) => !placed.some((other) => overlaps(rect, other)));
+      if (fit) {
+        icon.dataset.labelPos = fit.pos;
+        placed.push(fit.rect);
+      } else {
+        icon.dataset.labelPos = 'right';
+        icon.classList.add('place-marker--label-hidden');
+      }
+    }
+  };
+  map.on('zoomend moveend', declutterLabels);
+  declutterLabels();
+  void document.fonts?.ready.then(() => {
+    if (mapElement.isConnected) declutterLabels();
+  });
+
+  const syncMarkerSize = () => mapElement.classList.toggle('map--far', map.getZoom() < SHRINK_BELOW_ZOOM);
+  map.on('zoomend', syncMarkerSize);
+  syncMarkerSize();
 
   focus = (place) => {
     map.flyTo([place.lat, place.lon], Math.max(map.getZoom(), 7), { duration: 0.6 });

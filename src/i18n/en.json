@@ -51,6 +51,7 @@
   "map.title": "Map",
   "map.intro": "Places named in the poem, from the plain of Troy to the homes of the heroes.",
   "map.tiles": "Ancient terrain",
+  "map.troad": "Plain of Troy",
   "map.tilesError": "The terrain layer could not be loaded. The map still works without it.",
   "map.certainty.certain": "Location certain",
   "map.certainty.probable": "Location probable",

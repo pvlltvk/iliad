@@ -24,8 +24,27 @@ export const TILES = {
   maxNativeZoom: 8,
 };
 
-export function markerHtml(placeId: string, certainty: Certainty, dimmed: boolean, label: string): string {
+const KIND_RANK = ['city', 'region', 'island', 'mountain', 'river', 'sanctuary', 'camp', 'landmark'];
+const MINOR_KINDS = new Set(['camp', 'landmark']);
+
+export const TROAD_IDS = ['troy', 'pergamos', 'scaean-gate', 'achaean-camp', 'simoeis', 'scamander', 'tomb-of-ilus', 'fig-tree', 'batieia'];
+export const SHRINK_BELOW_ZOOM = 9;
+
+export function stackOffset(kind: string): number {
+  const rank = KIND_RANK.indexOf(kind);
+  return (KIND_RANK.length - (rank === -1 ? KIND_RANK.length : rank)) * 10;
+}
+
+const CERTAINTY_RANK: Certainty[] = ['certain', 'probable', 'disputed'];
+
+export function labelPriority(kind: string, certainty: Certainty): number {
+  const rank = KIND_RANK.indexOf(kind);
+  return (rank === -1 ? KIND_RANK.length : rank) * CERTAINTY_RANK.length + CERTAINTY_RANK.indexOf(certainty);
+}
+
+export function markerHtml(placeId: string, certainty: Certainty, dimmed: boolean, label: string, kind: string): string {
   const classes = ['place-marker', `place-marker--${certainty}`];
+  if (MINOR_KINDS.has(kind)) classes.push('place-marker--minor');
   if (dimmed) classes.push('place-marker--dimmed');
   const safeLabel = label.replace(/[&<>"']/g, (char) => `&#${char.charCodeAt(0)};`);
   return `<span class="${classes.join(' ')}" data-testid="map-marker-${placeId}"><span class="place-marker__dot"></span><span class="place-marker__label">${safeLabel}</span></span>`;
