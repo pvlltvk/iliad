@@ -2,7 +2,10 @@ import { langFromBrowser, type Lang } from './lang.ts';
 import { resolveHash, type Route } from './router.ts';
 import { renderNotFound } from './views/notFound.ts';
 import { renderPlaceholder } from './views/placeholder.ts';
+import './styles/fonts.ts';
 import './styles/base.css';
+import './styles/layout.css';
+import './styles/components.css';
 
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) throw new Error('#app element missing');
