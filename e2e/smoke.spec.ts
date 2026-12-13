@@ -10,9 +10,9 @@ function collectPageErrors(page: Page): Error[] {
   return errors;
 }
 
-test('root without a hash redirects to the English characters route', async ({ page }) => {
+test('root without a hash redirects to the English home route', async ({ page }) => {
   await page.goto('/');
-  await expect(page).toHaveURL(/#\/en\/characters$/);
+  await expect(page).toHaveURL(/#\/en$/);
 });
 
 const cardsReady = (page: Page) =>
