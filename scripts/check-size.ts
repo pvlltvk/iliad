@@ -6,6 +6,7 @@ import { gzipSync } from 'node:zlib';
 interface ManifestChunk {
   file: string;
   imports?: string[];
+  dynamicImports?: string[];
   isEntry?: boolean;
 }
 
@@ -28,6 +29,10 @@ const visit = (key: string): void => {
   chunk.imports?.forEach(visit);
 };
 entries.forEach(([key]) => visit(key));
+
+// main.ts requests the data loader at startup on every route; the views are lazy per route.
+const STARTUP_DYNAMIC = /^src\/data\/load\.vite\.ts$/;
+entries.forEach(([, entry]) => entry.dynamicImports?.filter((key) => STARTUP_DYNAMIC.test(key)).forEach(visit));
 
 let total = 0;
 for (const file of initial) {
