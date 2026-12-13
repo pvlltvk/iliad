@@ -1,6 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { basename, join } from 'node:path';
-import type { Issue } from '../src/data/validate.ts';
+import { LANGS } from '../src/lang.ts';
+import type { AssetRequirement, Issue } from '../src/data/validate.ts';
 
 export interface LoadResult {
   data: Record<string, unknown>;
@@ -44,4 +45,31 @@ export function loadDataset(root: string): LoadResult {
   }
 
   return { data, issues };
+}
+
+export function loadDictionaries(dir: string): LoadResult {
+  const issues: Issue[] = [];
+  const data: Record<string, unknown> = {};
+  for (const lang of LANGS) {
+    const file = join(dir, `${lang}.json`);
+    if (!existsSync(file)) {
+      issues.push({ code: 'i18n', path: file, message: 'dictionary file not found' });
+      continue;
+    }
+    const value = readJson(file, issues);
+    if (value !== undefined) data[lang] = value;
+  }
+  return { data, issues };
+}
+
+export function requiredAssets(packageFile: string, publicDir: string): AssetRequirement[] {
+  const { dependencies = {} } = JSON.parse(readFileSync(packageFile, 'utf8')) as { dependencies?: Record<string, string> };
+  const required: AssetRequirement[] = [];
+  for (const name of Object.keys(dependencies)) {
+    if (name.startsWith('@fontsource/')) required.push({ kind: 'font', sourceId: name.slice('@fontsource/'.length) });
+    else if (name === 'leaflet' || name === 'cytoscape') required.push({ kind: 'library', sourceId: name });
+  }
+  if (existsSync(join(publicDir, 'tiles'))) required.push({ kind: 'tiles' });
+  if (existsSync(join(publicDir, 'geo'))) required.push({ kind: 'geo' });
+  return required;
 }

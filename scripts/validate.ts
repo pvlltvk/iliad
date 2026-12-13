@@ -1,21 +1,30 @@
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
-import { validateDataset, type Issue } from '../src/data/validate.ts';
-import { loadDataset } from './load.node.ts';
+import { validateDataset, validateDictionaries, type Issue } from '../src/data/validate.ts';
+import { loadDataset, loadDictionaries, requiredAssets } from './load.node.ts';
 
 const { values } = parseArgs({
   options: {
     partial: { type: 'boolean', default: false },
     data: { type: 'string', default: 'data' },
     public: { type: 'string', default: 'public' },
+    i18n: { type: 'string', default: 'src/i18n' },
+    package: { type: 'string', default: 'package.json' },
   },
 });
 
 const mode = values.partial ? 'partial' : 'full';
 const dataRoot = resolve(values.data);
 const { data, issues: loadIssues } = loadDataset(dataRoot);
-const issues: Issue[] = [...loadIssues, ...validateDataset(data, mode)];
+const { data: dictionaries, issues: dictionaryIssues } = loadDictionaries(resolve(values.i18n));
+const options = { requiredAssets: mode === 'full' ? requiredAssets(resolve(values.package), resolve(values.public)) : [] };
+const issues: Issue[] = [
+  ...loadIssues,
+  ...validateDataset(data, mode, options),
+  ...dictionaryIssues,
+  ...(dictionaryIssues.length === 0 ? validateDictionaries(dictionaries) : []),
+];
 
 if (mode === 'full' && Array.isArray(data.characters)) {
   for (const character of data.characters as { id?: string; image?: { file?: unknown } }[]) {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { SIDE_COUNTS } from './types.ts';
-import type { Character, Dataset, Side } from './types.ts';
-import { validateDataset } from './validate.ts';
+import type { Character, Dataset, Place, Side } from './types.ts';
+import { validateDataset, validateDictionaries } from './validate.ts';
 import type { Issue, IssueCode } from './validate.ts';
 
 type Segment = string | string[];
@@ -21,10 +21,15 @@ function makeCharacter(id: string, side: Side): Character {
     epithets: [
       { grc: 'ποδάρκης', text: { en: 'swift-footed', ru: 'быстроногий', el: 'γοργοπόδαρος' }, book: 1, ref: '1.58' },
     ],
-    role: [{ text: { en: 'Greatest of the Achaean warriors', ru: 'Величайший из ахейских воинов', el: 'Ο μεγαλύτερος των Αχαιών πολεμιστών' }, book: 0 }],
-    moments: [
-      { text: { en: 'Quarrels with Agamemnon', ru: 'Ссорится с Агамемноном', el: 'Τσακώνεται με τον Αγαμέμνονα' }, book: 1, ref: '1.121-129' },
+    role: [
+      { text: { en: 'Greatest of the Achaean warriors', ru: 'Величайший из ахейских воинов', el: 'Ο μεγαλύτερος των Αχαιών πολεμιστών' }, book: 0 },
+      { text: { en: 'Withdraws from the fighting', ru: 'Отходит от битвы', el: 'Αποσύρεται από τη μάχη' }, book: 1, ref: '1.488' },
     ],
+    moments: Array.from({ length: 4 }, (_, i) => ({
+      text: { en: 'Quarrels with Agamemnon', ru: 'Ссорится с Агамемноном', el: 'Τσακώνεται με τον Αγαμέμνονα' },
+      book: 1,
+      ref: `1.${121 + i}-129`,
+    })),
     fate: { text: { en: 'Fate foretold', ru: 'Предсказанная судьба', el: 'Προφητευμένη μοίρα' }, book: 18, ref: '18.96' },
     quotes: [
       {
@@ -45,6 +50,19 @@ function makeCharacter(id: string, side: Side): Character {
       sourceUrl: 'https://example.org/image',
       book: 0,
     },
+  };
+}
+
+function makePlace(id: string): Place {
+  return {
+    id,
+    name: { en: 'Place', ru: 'Место', el: 'Τόπος', grc: 'Τόπος' },
+    lat: 38,
+    lon: 24,
+    certainty: 'probable',
+    kind: 'city',
+    characters: [],
+    mentions: [],
   };
 }
 
@@ -89,6 +107,7 @@ function makeValidDataset(): Dataset {
         characters: [{ id: 'odysseus', book: 2, ref: '2.173' }],
         mentions: [],
       },
+      ...Array.from({ length: 33 }, (_, i) => makePlace(`place-${i + 1}`)),
     ],
     sources: [
       { id: 'src-text', kind: 'text', title: 'Iliad', author: 'Homer', license: 'CC0', url: 'https://example.org/text' },
@@ -132,6 +151,11 @@ function matches(issue: Issue, code: IssueCode, segments: Segment[]): boolean {
 function expectIssue(issues: Issue[], code: IssueCode, ...segments: Segment[]): void {
   const found = issues.some((issue) => matches(issue, code, segments));
   expect(found, `expected ${code} at ${JSON.stringify(segments)}, got ${JSON.stringify(issues)}`).toBe(true);
+}
+
+function expectMessage(issues: Issue[], code: IssueCode, text: string): void {
+  const found = issues.some((issue) => issue.code === code && issue.message.includes(text));
+  expect(found, `expected ${code} mentioning ${text}, got ${JSON.stringify(issues)}`).toBe(true);
 }
 
 function expectNoCode(issues: Issue[], code: IssueCode): void {
@@ -767,5 +791,211 @@ describe('validateDataset: missing-source (full only)', () => {
       d.meta.assets = [{ kind: 'font', name: 'Font', sourceId: 'src-unknown' }];
     });
     expectNoCode(validateDataset(data, 'partial'), 'missing-source');
+  });
+});
+
+describe('validateDataset: source-kind (full only)', () => {
+  it('reports an image whose source is not an image source in full mode', () => {
+    const data = mutated((d) => {
+      achilles(d).image.sourceId = 'src-lib';
+    });
+    expectIssue(validateDataset(data, 'full'), 'source-kind', 'achilles', 'image', 'sourceId');
+  });
+
+  it('reports an asset whose source has a different kind in full mode', () => {
+    const data = mutated((d) => {
+      d.meta.assets[3]!.sourceId = 'src-image';
+    });
+    expectIssue(validateDataset(data, 'full'), 'source-kind', 'assets[3]', 'sourceId');
+  });
+
+  it('does not report source-kind in partial mode', () => {
+    const data = mutated((d) => {
+      achilles(d).image.sourceId = 'src-lib';
+    });
+    expectNoCode(validateDataset(data, 'partial'), 'source-kind');
+  });
+});
+
+describe('validateDataset: required assets (full only)', () => {
+  const requiredAssets = [
+    { kind: 'font', sourceId: 'src-font' },
+    { kind: 'library', sourceId: 'src-lib' },
+    { kind: 'tiles' },
+    { kind: 'geo' },
+  ] as const;
+
+  it('accepts a dataset that credits every required asset', () => {
+    expect(validateDataset(makeValidDataset(), 'full', { requiredAssets: [...requiredAssets] })).toEqual([]);
+  });
+
+  it('reports a shipped library or font without a credit naming its source', () => {
+    for (const required of [requiredAssets[0], requiredAssets[1]]) {
+      const data = mutated((d) => {
+        d.meta.assets = d.meta.assets.filter((asset) => asset.sourceId !== required.sourceId);
+      });
+      const issues = validateDataset(data, 'full', { requiredAssets: [...requiredAssets] });
+      expectMessage(issues, 'missing-source', `credits "${required.sourceId}"`);
+    }
+  });
+
+  it('reports a second library whose credit is missing', () => {
+    const data = mutated((d) => {
+      d.sources.push({ id: 'cytoscape', kind: 'library', title: 'Cytoscape', author: 'Cytoscape', license: 'MIT', url: 'https://example.org/cy' });
+    });
+    const issues = validateDataset(data, 'full', { requiredAssets: [{ kind: 'library', sourceId: 'cytoscape' }] });
+    expectMessage(issues, 'missing-source', 'credits "cytoscape"');
+  });
+
+  it.each(['tiles', 'geo'] as const)('reports a missing %s asset in full mode', (kind) => {
+    const data = mutated((d) => {
+      d.meta.assets = d.meta.assets.filter((asset) => asset.kind !== kind);
+    });
+    expectMessage(validateDataset(data, 'full', { requiredAssets: [...requiredAssets] }), 'missing-source', `no ${kind} asset`);
+  });
+});
+
+describe('validateDataset: profile cardinalities and places (full only)', () => {
+  const cases: [string, string, (c: Character) => void][] = [
+    ['epithets', '0 epithets', (c) => (c.epithets = [])],
+    ['epithets', '4 epithets', (c) => (c.epithets = Array.from({ length: 4 }, () => c.epithets[0]!))],
+    ['role', '1 role paragraph', (c) => (c.role = [c.role[0]!])],
+    ['moments', '3 moments', (c) => (c.moments = c.moments.slice(0, 3))],
+    ['moments', '9 moments', (c) => (c.moments = Array.from({ length: 9 }, () => c.moments[0]!))],
+    ['quotes', '0 quotes', (c) => (c.quotes = [])],
+    ['quotes', '3 quotes', (c) => (c.quotes = Array.from({ length: 3 }, () => c.quotes[0]!))],
+  ];
+
+  it.each(cases)('reports %s out of range with %s', (field, _name, mutate) => {
+    const data = mutated((d) => mutate(achilles(d)));
+    expectIssue(validateDataset(data, 'full'), 'count', 'achilles', field);
+  });
+
+  it.each([
+    ['1 epithet', (c: Character) => (c.epithets = [c.epithets[0]!])],
+    ['3 epithets', (c: Character) => (c.epithets = Array.from({ length: 3 }, () => c.epithets[0]!))],
+    ['8 moments', (c: Character) => (c.moments = Array.from({ length: 8 }, () => c.moments[0]!))],
+    ['2 quotes', (c: Character) => (c.quotes = [c.quotes[0]!, c.quotes[0]!])],
+    ['3 role paragraphs', (c: Character) => (c.role = [c.role[0]!, c.role[1]!, c.role[1]!])],
+  ])('accepts %s', (_name, mutate) => {
+    const data = mutated((d) => mutate(achilles(d)));
+    expect(validateDataset(data, 'full')).toEqual([]);
+  });
+
+  it('reports a first role paragraph that is not background', () => {
+    const data = mutated((d) => {
+      achilles(d).role.reverse();
+    });
+    expectIssue(validateDataset(data, 'full'), 'book-range', 'achilles', 'role[0].book');
+  });
+
+  it.each([34, 46])('reports %i places in full mode', (total) => {
+    const data = mutated((d) => {
+      d.places = Array.from({ length: total }, (_, i) => makePlace(`p-${i}`));
+    });
+    expectIssue(validateDataset(data, 'full'), 'count', 'places');
+  });
+
+  it.each([35, 45])('accepts %i places', (total) => {
+    const data = mutated((d) => {
+      d.places = Array.from({ length: total }, (_, i) => makePlace(`p-${i}`));
+    });
+    expectNoCode(validateDataset(data, 'full'), 'count');
+  });
+
+  it('does not enforce cardinalities in partial mode', () => {
+    const data = mutated((d) => {
+      achilles(d).epithets = [];
+      achilles(d).role = [];
+      achilles(d).quotes = [];
+      d.places = [];
+    });
+    expectNoCode(validateDataset(data, 'partial'), 'count');
+  });
+});
+
+describe('validateDataset: id-format', () => {
+  it.each(['Achilles', 'a_b', 'a b', 'ахилл', 'a/b'])('reports a character id "%s"', (id) => {
+    const data = mutated((d) => {
+      achilles(d).id = id;
+    });
+    expectIssue(validateDataset(data, 'partial'), 'id-format', 'characters', '.id');
+  });
+
+  it('reports a bad relation, place and source id', () => {
+    const data = mutated((d) => {
+      d.relations[0]!.id = 'Rel 1';
+      d.places[0]!.id = 'Troy';
+      d.sources[0]!.id = 'src_text';
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'id-format', relation('Rel 1', 0));
+    expectIssue(issues, 'id-format', place('Troy', 0));
+    expectIssue(issues, 'id-format', source('src_text', 0));
+  });
+});
+
+describe('validateDataset: url', () => {
+  it.each([
+    ['source url', (d: Dataset) => (d.sources[0]!.url = 'http://example.org/text')],
+    ['source url scheme', (d: Dataset) => (d.sources[0]!.url = 'javascript:alert(1)')],
+    ['image sourceUrl', (d: Dataset) => (achilles(d).image.sourceUrl = 'http://example.org/image')],
+    ['pleiades', (d: Dataset) => (d.places[0]!.pleiades = 'ftp://pleiades.stoa.org/places/1')],
+  ])('reports a non-https %s', (_name, mutate) => {
+    expectIssue(validateDataset(mutated(mutate), 'partial'), 'url');
+  });
+
+  it('allows an http url for a tiles source only', () => {
+    const data = mutated((d) => {
+      d.sources[3]!.url = 'http://cawm.lib.uiowa.edu/';
+    });
+    expectNoCode(validateDataset(data, 'partial'), 'url');
+    const other = mutated((d) => {
+      d.sources[4]!.url = 'http://example.org/geo';
+    });
+    expectIssue(validateDataset(other, 'partial'), 'url', source('src-geo', 4));
+  });
+
+  it('accepts an https pleiades url', () => {
+    const data = mutated((d) => {
+      d.places[0]!.pleiades = 'https://pleiades.stoa.org/places/550595';
+    });
+    expectNoCode(validateDataset(data, 'partial'), 'url');
+  });
+});
+
+describe('validateDictionaries', () => {
+  const dictionaries = (): Record<string, Record<string, string>> => ({
+    en: { 'a.title': 'Title', 'a.book': 'Book {n}' },
+    ru: { 'a.title': 'Заголовок', 'a.book': 'Книга {n}' },
+    el: { 'a.title': 'Τίτλος', 'a.book': 'Βιβλίο {n}' },
+  });
+
+  it('accepts matching dictionaries', () => {
+    expect(validateDictionaries(dictionaries())).toEqual([]);
+  });
+
+  it('reports a key missing from one language', () => {
+    const data = dictionaries();
+    delete data.ru!['a.book'];
+    expectIssue(validateDictionaries(data), 'i18n', 'ru', 'a.book');
+  });
+
+  it('reports a blank value', () => {
+    const data = dictionaries();
+    data.el!['a.title'] = '  ';
+    expectIssue(validateDictionaries(data), 'i18n', 'el', 'a.title');
+  });
+
+  it('reports a placeholder mismatch', () => {
+    const data = dictionaries();
+    data.ru!['a.book'] = 'Книга {m}';
+    expectMessage(validateDictionaries(data), 'i18n', 'placeholders differ');
+  });
+
+  it('reports a missing dictionary', () => {
+    const data: Record<string, unknown> = dictionaries();
+    delete data.el;
+    expectIssue(validateDictionaries(data), 'i18n', 'i18n.el');
   });
 });

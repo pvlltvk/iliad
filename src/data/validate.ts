@@ -17,7 +17,21 @@ export type IssueCode =
   | 'count'
   | 'dangling-relation'
   | 'dangling-place-link'
-  | 'missing-source';
+  | 'missing-source'
+  | 'source-kind'
+  | 'id-format'
+  | 'url'
+  | 'i18n';
+
+export interface AssetRequirement {
+  kind: AssetKind;
+  /** When set, the credit must reference exactly this source; otherwise any asset of the kind will do. */
+  sourceId?: string;
+}
+
+export interface ValidationOptions {
+  requiredAssets?: AssetRequirement[];
+}
 
 export interface Issue {
   code: IssueCode;
@@ -32,11 +46,19 @@ const SIDES = Object.keys(SIDE_COUNTS);
 const RELATION_TYPES = ['parent', 'spouse', 'sibling', 'friend', 'enemy', 'patron', 'killed'];
 const CERTAINTIES = ['certain', 'probable', 'disputed'];
 const SOURCE_KINDS = ['text', 'data', 'image', 'tiles', 'font', 'geo', 'library'];
-const ASSET_KINDS = ['font', 'tiles', 'geo', 'library'];
+const ASSET_KINDS = ['font', 'tiles', 'geo', 'library'] as const;
+type AssetKind = (typeof ASSET_KINDS)[number];
 const COLLECTIONS = ['characters', 'relations', 'places', 'sources'] as const;
 const REF_PATTERN = /^(\d{1,2})\.\d{1,4}(-\d{1,4})?$/;
 const CYRILLIC = /\p{Script=Cyrillic}/u;
 const GREEK = /\p{Script=Greek}/u;
+const ID_PATTERN = /^[a-z0-9-]+$/;
+const PLACEHOLDER = /\{(\w+)\}/g;
+const PLACE_COUNT = [35, 45] as const;
+const EPITHET_COUNT = [1, 3] as const;
+const MOMENT_COUNT = [4, 8] as const;
+const QUOTE_COUNT = [1, 2] as const;
+const MIN_ROLE_PARAGRAPHS = 2;
 const LAT_RANGE = [30, 46] as const;
 const LON_RANGE = [12, 45] as const;
 
@@ -58,6 +80,22 @@ class Checker {
       return undefined;
     }
     return value as string;
+  }
+
+  id(item: Obj, path: string): void {
+    const id = this.string(item, 'id', path);
+    if (id !== undefined && !ID_PATTERN.test(id)) {
+      this.add('id-format', `${path}.id`, 'id must match ^[a-z0-9-]+$');
+    }
+  }
+
+  url(item: Obj, key: string, path: string, options: { allowHttp?: boolean } = {}): void {
+    const value = item[key];
+    if (isBlank(value)) return;
+    const pattern = options.allowHttp ? /^https?:\/\/[^\s/]+/ : /^https:\/\/[^\s/]+/;
+    if (!pattern.test(value as string)) {
+      this.add('url', `${path}.${key}`, options.allowHttp ? 'expected an http(s) URL' : 'expected an https:// URL');
+    }
   }
 
   oneOf(item: Obj, key: string, allowed: readonly string[], path: string): void {
@@ -170,7 +208,7 @@ function label(item: unknown, index: number): string {
 }
 
 function checkCharacter(c: Checker, item: Obj, path: string): void {
-  c.string(item, 'id', path);
+  c.id(item, path);
   c.oneOf(item, 'side', SIDES, path);
   c.name(item, path);
 
@@ -208,12 +246,13 @@ function checkCharacter(c: Checker, item: Obj, path: string): void {
     const p = `${path}.image`;
     c.tagged(image, p);
     for (const key of ['file', 'sourceId', 'credit', 'license', 'sourceUrl']) c.string(image, key, p);
+    c.url(image, 'sourceUrl', p);
     c.localized(image.title, `${p}.title`);
   }
 }
 
 function checkRelation(c: Checker, item: Obj, path: string): void {
-  c.string(item, 'id', path);
+  c.id(item, path);
   c.string(item, 'from', path);
   c.string(item, 'to', path);
   c.oneOf(item, 'type', RELATION_TYPES, path);
@@ -222,7 +261,7 @@ function checkRelation(c: Checker, item: Obj, path: string): void {
 }
 
 function checkPlace(c: Checker, item: Obj, path: string): void {
-  c.string(item, 'id', path);
+  c.id(item, path);
   c.name(item, path);
   c.oneOf(item, 'certainty', CERTAINTIES, path);
   c.string(item, 'kind', path);
@@ -246,11 +285,14 @@ function checkPlace(c: Checker, item: Obj, path: string): void {
   if (item.pleiades !== undefined && isBlank(item.pleiades)) {
     c.add('schema', `${path}.pleiades`, 'expected a non-empty string');
   }
+  c.url(item, 'pleiades', path);
 }
 
 function checkSource(c: Checker, item: Obj, path: string): void {
-  for (const key of ['id', 'title', 'author', 'license', 'url']) c.string(item, key, path);
+  c.id(item, path);
+  for (const key of ['title', 'author', 'license', 'url']) c.string(item, key, path);
   c.oneOf(item, 'kind', SOURCE_KINDS, path);
+  c.url(item, 'url', path, { allowHttp: item.kind === 'tiles' });
 }
 
 function checkMeta(c: Checker, meta: unknown): Obj[] {
@@ -283,7 +325,7 @@ const CHECKERS = {
   sources: checkSource,
 } as const;
 
-export function validateDataset(data: unknown, mode: ValidationMode): Issue[] {
+export function validateDataset(data: unknown, mode: ValidationMode, options: ValidationOptions = {}): Issue[] {
   const c = new Checker();
   if (!isObj(data)) {
     c.add('schema', '$', 'dataset must be an object');
@@ -324,17 +366,47 @@ export function validateDataset(data: unknown, mode: ValidationMode): Issue[] {
     c.nfc(data.meta, 'meta');
   }
 
-  if (mode === 'full') checkCrossReferences(c, items, assets);
+  if (mode === 'full') checkCrossReferences(c, items, assets, options.requiredAssets ?? []);
   return c.issues;
 }
 
-function checkCrossReferences(c: Checker, items: Record<(typeof COLLECTIONS)[number], Obj[]>, assets: Obj[]): void {
+function checkCardinality(c: Checker, item: unknown, path: string, [min, max]: readonly [number, number]): void {
+  if (!Array.isArray(item)) return;
+  if (item.length < min || item.length > max) {
+    c.add('count', path, `expected ${min}–${max} entries, found ${item.length}`);
+  }
+}
+
+function checkProfileCardinalities(c: Checker, character: Obj, path: string): void {
+  checkCardinality(c, character.epithets, `${path}.epithets`, EPITHET_COUNT);
+  checkCardinality(c, character.moments, `${path}.moments`, MOMENT_COUNT);
+  checkCardinality(c, character.quotes, `${path}.quotes`, QUOTE_COUNT);
+  const role = character.role;
+  if (!Array.isArray(role)) return;
+  if (role.length < MIN_ROLE_PARAGRAPHS) {
+    c.add('count', `${path}.role`, `expected at least ${MIN_ROLE_PARAGRAPHS} paragraphs, found ${role.length}`);
+  } else if (!isObj(role[0]) || role[0].book !== 0) {
+    c.add('book-range', `${path}.role[0].book`, 'the first role paragraph must be background (book 0)');
+  }
+}
+
+function checkCrossReferences(
+  c: Checker,
+  items: Record<(typeof COLLECTIONS)[number], Obj[]>,
+  assets: Obj[],
+  requiredAssets: AssetRequirement[],
+): void {
   const { characters, relations, places, sources } = items;
 
   if (characters.length !== 20) c.add('count', 'characters', `expected 20 characters, found ${characters.length}`);
   for (const [side, expected] of Object.entries(SIDE_COUNTS)) {
     const actual = characters.filter((ch) => ch.side === side).length;
     if (actual !== expected) c.add('count', `characters(side=${side})`, `expected ${expected} ${side} characters, found ${actual}`);
+  }
+
+  characters.forEach((character, index) => checkProfileCardinalities(c, character, `characters[${label(character, index)}]`));
+  if (places.length < PLACE_COUNT[0] || places.length > PLACE_COUNT[1]) {
+    c.add('count', 'places', `expected ${PLACE_COUNT[0]}–${PLACE_COUNT[1]} places, found ${places.length}`);
   }
 
   const characterIds = new Set(characters.map((ch) => ch.id));
@@ -355,17 +427,70 @@ function checkCrossReferences(c: Checker, items: Record<(typeof COLLECTIONS)[num
     });
   });
 
-  const sourceIds = new Set(sources.map((s) => s.id));
+  const sourceKinds = new Map(sources.map((s) => [s.id, s.kind]));
   characters.forEach((character, index) => {
     const image = character.image;
-    if (isObj(image) && !sourceIds.has(image.sourceId)) {
-      c.add('missing-source', `characters[${label(character, index)}].image.sourceId`, `unknown source "${String(image.sourceId)}"`);
+    if (!isObj(image)) return;
+    const path = `characters[${label(character, index)}].image.sourceId`;
+    if (!sourceKinds.has(image.sourceId)) {
+      c.add('missing-source', path, `unknown source "${String(image.sourceId)}"`);
+    } else if (sourceKinds.get(image.sourceId) !== 'image') {
+      c.add('source-kind', path, `source "${String(image.sourceId)}" is a ${String(sourceKinds.get(image.sourceId))} source, expected image`);
     }
   });
   assets.forEach((asset, i) => {
-    if (!sourceIds.has(asset.sourceId)) c.add('missing-source', `meta.assets[${i}].sourceId`, `unknown source "${String(asset.sourceId)}"`);
+    const path = `meta.assets[${i}].sourceId`;
+    if (!sourceKinds.has(asset.sourceId)) {
+      c.add('missing-source', path, `unknown source "${String(asset.sourceId)}"`);
+    } else if (sourceKinds.get(asset.sourceId) !== asset.kind) {
+      c.add('source-kind', path, `source "${String(asset.sourceId)}" is a ${String(sourceKinds.get(asset.sourceId))} source, expected ${String(asset.kind)}`);
+    }
   });
   for (const kind of ASSET_KINDS) {
     if (!assets.some((asset) => asset.kind === kind)) c.add('missing-source', 'meta.assets', `no ${kind} asset credited`);
   }
+  for (const { kind, sourceId } of requiredAssets) {
+    if (sourceId !== undefined && !assets.some((asset) => asset.kind === kind && asset.sourceId === sourceId)) {
+      c.add('missing-source', 'meta.assets', `no ${kind} asset credits "${sourceId}"`);
+    }
+  }
+}
+
+export function validateDictionaries(dictionaries: Record<string, unknown>): Issue[] {
+  const issues: Issue[] = [];
+  const add = (path: string, message: string): void => {
+    issues.push({ code: 'i18n', path, message });
+  };
+  const placeholders = (text: string): string => [...new Set([...text.matchAll(PLACEHOLDER)].map((m) => m[1]))].sort().join(', ');
+
+  const tables = new Map<string, Obj>();
+  for (const lang of LANGS) {
+    const table = dictionaries[lang];
+    if (isObj(table)) tables.set(lang, table);
+    else add(`i18n.${lang}`, 'expected a dictionary object');
+  }
+
+  const keys = new Set([...tables.values()].flatMap((table) => Object.keys(table)));
+  for (const [lang, table] of tables) {
+    for (const key of [...keys].sort()) {
+      const path = `i18n.${lang}[${key}]`;
+      if (!(key in table)) {
+        add(path, 'key is missing');
+      } else if (isBlank(table[key])) {
+        add(path, 'expected a non-empty string');
+      }
+    }
+  }
+
+  for (const key of [...keys].sort()) {
+    const sets = new Map<string, string>();
+    for (const [lang, table] of tables) {
+      if (!isBlank(table[key])) sets.set(lang, placeholders(table[key] as string));
+    }
+    if (new Set(sets.values()).size > 1) {
+      const detail = [...sets].map(([lang, names]) => `${lang}: {${names}}`).join('; ');
+      add(`i18n[${key}]`, `placeholders differ between languages (${detail})`);
+    }
+  }
+  return issues;
 }
