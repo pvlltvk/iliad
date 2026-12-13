@@ -45,10 +45,39 @@ test('an unknown route shows not-found', async ({ page }) => {
   await expect(page.getByTestId('not-found')).toBeVisible();
 });
 
-test('every character card links to its profile', async ({ page }) => {
+test('every character card links to its own profile', async ({ page }) => {
   await page.goto('/#/en/characters');
   await expect(page.locator('[data-testid^="char-card-"]')).toHaveCount(characters.length);
   for (const { id } of characters) {
-    await expect(page.getByTestId(`char-card-${id}`)).toBeVisible();
+    await expect(page.getByTestId(`char-card-${id}`)).toHaveAttribute('href', `#/en/characters/${id}`);
   }
+});
+
+for (const id of ['achilles', 'hector', 'thetis']) {
+  test(`clicking the ${id} card opens its profile`, async ({ page }) => {
+    await page.goto('/#/en/characters');
+    await page.getByTestId(`char-card-${id}`).click();
+    await expect(page).toHaveURL(new RegExp(`#/en/characters/${id}$`));
+    await expect(page.getByTestId(`profile-${id}`)).toBeVisible();
+  });
+}
+
+const missingRoutes = [
+  '#/en/map/missing',
+  '#/en/characters/missing',
+  '#/ru/characters/%',
+  '#/ru/characters/%E0',
+];
+
+for (const hash of missingRoutes) {
+  test(`${hash} shows not-found`, async ({ page }) => {
+    await page.goto(`/${hash}`);
+    await expect(page.getByTestId('not-found')).toBeVisible();
+  });
+}
+
+test('a known place id on the map route is not not-found', async ({ page }) => {
+  await page.goto('/#/en/map/troy');
+  await expect(page.getByTestId('map')).toBeVisible();
+  await expect(page.getByTestId('not-found')).toHaveCount(0);
 });

@@ -50,6 +50,14 @@ test.describe('language switch on a profile', () => {
     await expect(page.getByTestId('profile-achilles')).toContainText(achilles.name.ru);
   });
 
+  test('the RU profile heading is the approved Gnedich spelling Ахиллес', async ({ page }) => {
+    expect(character('achilles').name.ru).toBe('Ахиллес');
+    await page.goto('/#/ru/characters/achilles');
+    const profile = page.getByTestId('profile-achilles');
+    await expect(profile).toBeVisible();
+    await expect(profile.getByRole('heading', { level: 1 })).toContainText('Ахиллес');
+  });
+
   for (const lang of ['en', 'ru', 'el'] as const) {
     test(`the Ancient Greek name is visible in ${lang}`, async ({ page }) => {
       const achilles = character('achilles');

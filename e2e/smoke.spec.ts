@@ -1,4 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
+import { characters, places } from './data.ts';
+import { presetState, waitForGraph, waitForMap } from './support.ts';
 
 const notFound = (page: Page) => page.getByTestId('not-found');
 
@@ -13,20 +15,35 @@ test('root without a hash redirects to the English characters route', async ({ p
   await expect(page).toHaveURL(/#\/en\/characters$/);
 });
 
-const validRoutes = [
-  { hash: '#/en/characters', lang: 'en' },
-  { hash: '#/ru/characters', lang: 'ru' },
-  { hash: '#/el/characters', lang: 'el' },
-  { hash: '#/en/graph', lang: 'en' },
-  { hash: '#/en/map', lang: 'en' },
-  { hash: '#/en/about', lang: 'en' },
+const cardsReady = (page: Page) =>
+  expect(page.locator('[data-testid^="char-card-"]')).toHaveCount(characters.length);
+
+const validRoutes: { hash: string; lang: string; ready: (page: Page) => Promise<void> }[] = [
+  { hash: '#/en/characters', lang: 'en', ready: cardsReady },
+  { hash: '#/ru/characters', lang: 'ru', ready: cardsReady },
+  { hash: '#/el/characters', lang: 'el', ready: cardsReady },
+  {
+    hash: '#/en/characters/achilles',
+    lang: 'en',
+    ready: (page) => expect(page.getByTestId('profile-achilles')).toBeVisible(),
+  },
+  { hash: '#/en/graph', lang: 'en', ready: waitForGraph },
+  { hash: '#/en/map', lang: 'en', ready: (page) => waitForMap(page, places.length) },
+  {
+    hash: '#/en/about',
+    lang: 'en',
+    ready: (page) => expect(page.locator('[data-testid^="credits-source-"]').first()).toBeVisible(),
+  },
 ];
 
-for (const { hash, lang } of validRoutes) {
-  test(`route ${hash} renders without not-found or page errors`, async ({ page }) => {
+for (const { hash, lang, ready } of validRoutes) {
+  test(`route ${hash} renders its view without not-found or page errors`, async ({ page }) => {
+    await presetState(page, { book: 24 });
     const errors = collectPageErrors(page);
     await page.goto(`/${hash}`);
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
+    await expect(page.getByTestId('book-modal')).toBeHidden();
+    await ready(page);
     await expect(notFound(page)).toHaveCount(0);
     await page.waitForLoadState('networkidle');
     expect(errors.map((error) => error.message)).toEqual([]);
@@ -37,6 +54,14 @@ for (const { hash, lang } of validRoutes) {
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
   });
 }
+
+test('first visit without a saved book shows the modal and no page errors', async ({ page }) => {
+  const errors = collectPageErrors(page);
+  await page.goto('/#/en/characters');
+  await expect(page.getByTestId('book-modal')).toBeVisible();
+  await page.waitForLoadState('networkidle');
+  expect(errors.map((error) => error.message)).toEqual([]);
+});
 
 const unknownRoutes = [
   { name: 'unknown page', hash: '#/en/nope' },

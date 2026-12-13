@@ -1,4 +1,4 @@
-import type { Page } from '@playwright/test';
+import type { Locator, Page } from '@playwright/test';
 import { expect } from '@playwright/test';
 import type { Lang } from '../src/data/types.ts';
 
@@ -71,4 +71,36 @@ export function mainRoutes(firstCharacterId: string, characterCount: number, pla
       ready: (page) => expect(page.locator('[data-testid^="credits-source-"]').first()).toBeVisible(),
     },
   ];
+}
+
+export interface RenderedEdge {
+  id: string;
+  from: string;
+  to: string;
+  type: string;
+}
+
+/** Reads `data-edge-list` on `graph-canvas`: a JSON array of `{ id, from, to, type }` for every visible edge. */
+export async function renderedEdges(page: Page): Promise<RenderedEdge[]> {
+  const raw = await page.getByTestId('graph-canvas').getAttribute('data-edge-list');
+  if (raw === null) return [];
+  return (JSON.parse(raw) as RenderedEdge[]).sort((a, b) => a.id.localeCompare(b.id));
+}
+
+export async function renderedNodeIds(page: Page): Promise<string[]> {
+  const raw = await page.getByTestId('graph-canvas').getAttribute('data-node-positions');
+  return raw === null ? [] : Object.keys(JSON.parse(raw) as Record<string, unknown>).sort();
+}
+
+export async function openPlacePopup(page: Page, placeId: string): Promise<Locator> {
+  await page.getByTestId(`map-marker-${placeId}`).dispatchEvent('click');
+  const popup = page.locator('.leaflet-popup-content');
+  await expect(popup, `${placeId} popup`).toHaveCount(1);
+  return popup;
+}
+
+export async function popupCharacterLinks(popup: Locator): Promise<{ name: string; href: string | null }[]> {
+  return popup.locator('.place-popup__characters a').evaluateAll((anchors) =>
+    anchors.map((a) => ({ name: (a.textContent ?? '').trim(), href: a.getAttribute('href') })),
+  );
 }

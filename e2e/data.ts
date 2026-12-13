@@ -56,3 +56,12 @@ export function hiddenTexts(c: Character, book: number, lang: Lang): string[] {
   for (const q of c.quotes) if (q.book > book) texts.push(q.grc, q[lang]);
   return texts;
 }
+
+export function visibleLinks(place: Place, book: number): Place['characters'] {
+  const firstBook = (id: string) => character(id).firstBook;
+  return place.characters.filter((link) => Math.max(link.book, firstBook(link.id)) <= book);
+}
+
+export function visibleMentions(place: Place, book: number): Place['mentions'] {
+  return place.mentions.filter((mention) => mention.book <= book);
+}

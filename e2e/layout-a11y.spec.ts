@@ -1,5 +1,5 @@
 import AxeBuilder from '@axe-core/playwright';
-import { test, expect } from '@playwright/test';
+import { test, expect, type Page } from '@playwright/test';
 import { characters, places } from './data.ts';
 import { mainRoutes, presetState } from './support.ts';
 
@@ -28,17 +28,31 @@ for (const viewport of viewports) {
   });
 }
 
-test.describe('accessibility at book 24 in English', () => {
-  for (const route of routes) {
-    test(`${route.name} has no serious or critical axe violations`, async ({ page }) => {
-      await presetState(page, { book: 24, lang: 'en' });
-      await page.goto(`/${route.hash}`);
-      await route.ready(page);
-      const { violations } = await new AxeBuilder({ page }).analyze();
-      const blocking = violations
-        .filter((v) => v.impact === 'serious' || v.impact === 'critical')
-        .map((v) => ({ id: v.id, impact: v.impact, nodes: v.nodes.map((n) => n.target.join(' ')) }));
-      expect(blocking).toEqual([]);
-    });
-  }
-});
+const a11yCases = [
+  { book: 24, lang: 'en' as const, label: 'book 24 in English', patroclus: '#/en/characters/patroclus' },
+  { book: 5, lang: 'en' as const, label: 'book 5 in English', patroclus: '#/en/characters/patroclus' },
+  { book: 5, lang: 'ru' as const, label: 'book 5 in Russian', patroclus: '#/ru/characters/patroclus' },
+  { book: 1, lang: 'ru' as const, label: 'book 1 in Russian', patroclus: '#/ru/characters/patroclus' },
+  { book: 24, lang: 'ru' as const, label: 'book 24 in Russian', patroclus: '#/ru/characters/patroclus' },
+];
+
+for (const { book, lang, label, patroclus } of a11yCases) {
+  test.describe(`accessibility at ${label}`, () => {
+    const cases = [
+      ...routes.map((route) => ({ ...route, hash: route.hash.replace('#/en/', `#/${lang}/`) })),
+      { name: 'patroclus profile', hash: patroclus, ready: (page: Page) => expect(page.getByTestId('profile-patroclus')).toBeVisible() },
+    ];
+    for (const route of cases) {
+      test(`${route.name} has no serious or critical axe violations`, async ({ page }) => {
+        await presetState(page, { book, lang });
+        await page.goto(`/${route.hash}`);
+        await route.ready(page);
+        const { violations } = await new AxeBuilder({ page }).analyze();
+        const blocking = violations
+          .filter((v) => v.impact === 'serious' || v.impact === 'critical')
+          .map((v) => ({ id: v.id, impact: v.impact, nodes: v.nodes.map((n) => n.target.join(' ')) }));
+        expect(blocking).toEqual([]);
+      });
+    }
+  });
+}

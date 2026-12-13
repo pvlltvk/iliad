@@ -4,7 +4,7 @@ import { dataset } from './data/load.vite.ts';
 import { characterAppears, filterCharacter, filterPlaces, filterRelations, isVisible } from './spoiler.ts';
 import type { Hidden, HiddenKind } from './spoiler.ts';
 
-const BOOKS = Array.from({ length: 24 }, (_, i) => i + 1);
+const BOOKS = Array.from({ length: 25 }, (_, i) => i);
 const SEEDS = 200;
 const RELATION_TYPES: RelationType[] = ['parent', 'spouse', 'sibling', 'friend', 'enemy', 'patron', 'killed'];
 
@@ -159,7 +159,7 @@ function expectNoSpoilers({ characters, relations, places }: World, n: number): 
       expect(link.book, `${place.id} link at n=${n}`).toBeLessThanOrEqual(n);
       expect(appeared(link.id), `${place.id} link ${link.id} at n=${n}`).toBe(true);
     }
-    expect(dimmed, `${place.id} dimmed at n=${n}`).toBe(place.mentions.length === 0 && place.characters.length === 0);
+    expect(dimmed, `${place.id} dimmed at n=${n}`).toBe(place.mentions.length === 0);
   }
 }
 
@@ -224,7 +224,7 @@ describe('spoiler filters: properties over random datasets', () => {
           const mentions = source.mentions.filter((m) => m.book <= n);
           const links = source.characters.filter((l) => l.book <= n && (firstBooks.get(l.id) ?? Infinity) <= n);
           expect(place).toEqual({ ...source, mentions, characters: links });
-          expect(dimmed).toBe(mentions.length === 0 && links.length === 0);
+          expect(dimmed).toBe(mentions.length === 0);
         });
       }
     }
@@ -355,10 +355,74 @@ describe('spoiler filters: edge cases', () => {
       characters: [{ ...refFor(0), id: 'a' }],
       mentions: [textItem(3)],
     };
-    expect(filterPlaces([place], characters, 2)).toEqual([
-      { place: { ...place, characters: [], mentions: [] }, dimmed: true },
-    ]);
+    const filtered = filterPlaces([place], characters, 2);
+    expect(filtered).toHaveLength(1);
+    expect(filtered[0]).toMatchObject({ place: { ...place, characters: [], mentions: [] }, dimmed: true });
     expect(filterPlaces([place], characters, 4)[0]?.dimmed).toBe(false);
+  });
+
+  it('dims a place with a visible character link but no visible mention', () => {
+    const characters = [withFirstBook('a', 1)];
+    const place: Place = {
+      id: 'opous',
+      name: { en: 'Opous', ru: 'Опунт', el: 'Οποῦς', grc: 'Ὀπόεις' },
+      lat: 0,
+      lon: 0,
+      certainty: 'certain',
+      kind: 'city',
+      characters: [{ ...refFor(0), id: 'a' }],
+      mentions: [textItem(18)],
+    };
+    const [entry] = filterPlaces([place], characters, 5);
+    expect(entry?.place.characters).toEqual(place.characters);
+    expect(entry?.place.mentions).toEqual([]);
+    expect(entry?.dimmed).toBe(true);
+    expect(filterPlaces([place], characters, 18)[0]?.dimmed).toBe(false);
+  });
+
+  it('reports the book of every hidden mention so the view can render reveal placeholders', () => {
+    const characters = [withFirstBook('a', 1)];
+    const place: Place = {
+      id: 'troy',
+      name: { en: 'Troy', ru: 'Троя', el: 'Τροία', grc: 'Ἴλιος' },
+      lat: 0,
+      lon: 0,
+      certainty: 'certain',
+      kind: 'city',
+      characters: [],
+      mentions: [textItem(1), textItem(22), textItem(9)],
+    };
+    const [entry] = filterPlaces([place], characters, 5);
+    expect([...(entry?.hiddenMentionBooks ?? [])].sort((a, b) => a - b)).toEqual([9, 22]);
+    expect(filterPlaces([place], characters, 24)[0]?.hiddenMentionBooks).toEqual([]);
+  });
+
+  it('does not dim a place whose mention is visible even when every character link is hidden', () => {
+    const characters = [withFirstBook('a', 10)];
+    const place: Place = {
+      id: 'troy',
+      name: { en: 'Troy', ru: 'Троя', el: 'Τροία', grc: 'Ἴλιος' },
+      lat: 0,
+      lon: 0,
+      certainty: 'certain',
+      kind: 'city',
+      characters: [{ ...refFor(10), id: 'a' }],
+      mentions: [textItem(1)],
+    };
+    const [entry] = filterPlaces([place], characters, 5);
+    expect(entry?.place.characters).toEqual([]);
+    expect(entry?.dimmed).toBe(false);
+  });
+
+  it('treats reading position 0 as having seen nothing but book-0 items of nobody', () => {
+    const characters = [withFirstBook('a', 1), withFirstBook('b', 1)];
+    expect(filterRelations([relation()], characters, 0)).toEqual([]);
+    expect(characterAppears(characters[0] as Character, 0)).toBe(false);
+    const { visible, hidden } = filterCharacter(characters[0] as Character, 0);
+    expect(visible.role).toEqual([]);
+    expect(visible.fate).toBeUndefined();
+    expect(visible.image).toBeUndefined();
+    expect(hidden.every((entry) => entry.book >= 1)).toBe(true);
   });
 
   it('does not mutate its inputs', () => {
