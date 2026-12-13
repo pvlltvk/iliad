@@ -1,5 +1,6 @@
 .graph-filters {
-  border: 2px solid var(--glaze);
+  border: 3px double var(--glaze);
+  background: var(--clay-1) var(--grain);
   border-radius: var(--radius);
   padding: 0.5rem 0.9rem 0.7rem;
   margin: 0 0 var(--gap);
@@ -34,6 +35,7 @@
 }
 
 .graph-filter--spouse .graph-filter__swatch { border-top: 4px solid var(--ochre); }
+.graph-filter--parent .graph-filter__swatch { border-top: 2px solid var(--glaze); }
 .graph-filter--sibling .graph-filter__swatch { border-top: 2px dotted var(--ink-muted); }
 .graph-filter--friend .graph-filter__swatch { border-top: 3px solid var(--clay); }
 .graph-filter--enemy .graph-filter__swatch { border-top: 2px dashed var(--wine); }
@@ -43,10 +45,11 @@
 .graph-canvas {
   height: clamp(26rem, 70vh, 48rem);
   background:
-    radial-gradient(circle at 50% 45%, rgb(246 234 213 / 0.95), rgb(234 214 181 / 0.95)),
+    var(--grain),
+    radial-gradient(circle at 50% 45%, #f6ead5, #e6c99b 85%),
     var(--slip-deep);
-  border: 3px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--clay-light);
+  border: 4px solid var(--glaze);
+  box-shadow: inset 0 0 0 1px var(--clay), inset 0 0 0 6px var(--slip-deep), inset 0 0 0 7px var(--clay-4), 5px 5px 0 var(--glaze);
   border-radius: var(--radius);
 }
 
@@ -74,6 +77,36 @@
 
 .graph-node {
   text-decoration: none;
+}
+
+.graph-node--trojan::before,
+.graph-node--achaean::before,
+.graph-node--god::before {
+  content: '';
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.4rem;
+  background: var(--glaze);
+  border: 1px solid var(--glaze);
+  vertical-align: 0.05em;
+}
+
+.graph-node--achaean::before {
+  background: var(--clay);
+  border-radius: 50%;
+}
+
+.graph-node--trojan::before {
+  background: var(--rf-black);
+  border-color: var(--clay);
+  border-radius: 2px;
+}
+
+.graph-node--god::before {
+  background: var(--ochre);
+  border-color: var(--glaze);
+  transform: rotate(45deg) scale(0.85);
 }
 
 .graph-list .spoiler-placeholder {

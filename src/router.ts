@@ -1,6 +1,7 @@
 import { isLang, type Lang } from './lang.ts';
 
 export type Route =
+  | { view: 'home'; lang: Lang }
   | { view: 'characters'; lang: Lang }
   | { view: 'profile'; lang: Lang; id: string }
   | { view: 'graph'; lang: Lang }
@@ -33,13 +34,13 @@ export function resolveHash(hash: string, fallbackLang: Lang): Resolution {
     return { route: { view: 'not-found', lang: isLang(rawLang) ? rawLang : fallbackLang } };
   }
 
-  if (segments.length === 0) return { redirect: toHash({ view: 'characters', lang: fallbackLang }) };
+  if (segments.length === 0) return { redirect: toHash({ view: 'home', lang: fallbackLang }) };
 
   const [langSegment, view, id, ...rest] = segments;
   if (!isLang(langSegment)) return { route: { view: 'not-found', lang: fallbackLang } };
   const lang = langSegment;
 
-  if (view === undefined || view === '') return { redirect: toHash({ view: 'characters', lang }) };
+  if (view === undefined || view === '') return { route: { view: 'home', lang } };
   if (rest.length > 0) return { route: { view: 'not-found', lang } };
 
   if (view === 'characters' && id !== undefined && id !== '') {
@@ -54,6 +55,8 @@ export function resolveHash(hash: string, fallbackLang: Lang): Resolution {
 
 export function toHash(route: Route): string {
   switch (route.view) {
+    case 'home':
+      return `#/${route.lang}`;
     case 'profile':
       return `#/${route.lang}/characters/${encodeURIComponent(route.id)}`;
     case 'map':

@@ -133,7 +133,7 @@ export function renderProfile(container: HTMLElement, ctx: ViewContext, id: stri
   const role = section('profile.role', ctx, [
     ...visible.role.map((paragraph) => h('p', {}, text(paragraph.text, lang))),
     ...placeholders(hidden, 'role', ctx),
-  ]);
+  ], 'profile-section--role');
 
   const moments = section('profile.moments', ctx, [
     visible.moments.length

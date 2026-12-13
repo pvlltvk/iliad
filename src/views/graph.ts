@@ -4,7 +4,7 @@ import type { RelationType } from '../data/types.ts';
 import { h } from '../dom.ts';
 import { t, type MessageKey } from '../i18n.ts';
 import { characterAppears, filterRelations } from '../spoiler.ts';
-import { COLORS, EDGE_STYLE, RELATION_TYPES, SIDE_FILL, layoutPositions } from './graphStyle.ts';
+import { COLORS, EDGE_STYLE, RELATION_TYPES, SIDE_FILL, SIDE_SHAPE, layoutPositions } from './graphStyle.ts';
 import { nameOf, nameText, spoilerPlaceholder } from './shared.ts';
 
 const RELATION_LABEL: Record<RelationType, MessageKey> = {
@@ -39,8 +39,10 @@ function stylesheet(): StylesheetJson {
         'text-background-padding': '2px',
       },
     },
-    { selector: 'node.trojan', style: { 'border-color': COLORS.clay } },
-    { selector: 'node:selected, node.focus', style: { 'border-width': 5, 'border-color': COLORS.wine } },
+    { selector: 'node.achaean', style: { shape: SIDE_SHAPE.achaean as never } },
+    { selector: 'node.trojan', style: { 'border-color': COLORS.clay, shape: SIDE_SHAPE.trojan as never } },
+    { selector: 'node.god', style: { 'border-color': COLORS.white, shape: SIDE_SHAPE.god as never } },
+    { selector: 'node:selected, node.focus', style: { 'border-width': 6, 'border-color': COLORS.white, 'border-style': 'double', 'underlay-color': COLORS.wine, 'underlay-opacity': 0.55, 'underlay-padding': 7 } },
     {
       selector: 'edge',
       style: {

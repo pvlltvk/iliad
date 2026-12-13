@@ -1,5 +1,6 @@
-import { bookLabel } from '../books.ts';
+import { bookLabel, bookLetter } from '../books.ts';
 import { h } from '../dom.ts';
+import { band } from '../ornament.ts';
 import { t } from '../i18n.ts';
 import { LANGS, type Lang } from '../lang.ts';
 import { withLang, type Route } from '../router.ts';
@@ -63,19 +64,28 @@ export function renderHeader(container: HTMLElement, route: Route, lang: Lang, s
   const controls = h(
     'div',
     { class: 'site-controls' },
-    book === null ? null : h('label', { class: 'book-select' }, h('span', {}, t(lang, 'book.progress')), select),
+    book === null
+      ? null
+      : h(
+          'label',
+          { class: 'book-select' },
+          h('span', {}, t(lang, 'book.progress')),
+          select,
+          h('span', { class: 'book-chip', lang: 'grc', 'aria-hidden': 'true', testid: 'book-chip' }, bookLetter(book)),
+        ),
     langSwitch,
   );
 
   const brand = h(
     'a',
-    { class: 'site-brand', href: `#/${lang}/characters` },
+    { class: 'site-brand', href: `#/${lang}`, 'aria-current': route.view === 'home' ? 'page' : undefined },
     h('span', { class: 'site-brand__title' }, t(lang, 'site.title')),
     h('span', { class: 'site-brand__grc', lang: 'grc' }, 'Ἰλιάς'),
   );
 
   container.replaceChildren(
     h('div', { class: 'site-header__bar' }, brand, nav, controls),
-    h('div', { class: 'meander', 'aria-hidden': 'true' }),
+    band('chequer', 'band--header-chequer'),
+    band('meander-saltire', 'band--header-key'),
   );
 }

@@ -1,0 +1,100 @@
+.band {
+  height: var(--band-h, 16px);
+  background-color: var(--band-color, var(--glaze));
+  mask-image: var(--o);
+  mask-repeat: repeat-x;
+  mask-position: center;
+  mask-size: auto 100%;
+  flex: none;
+}
+
+.band--meander { --o: var(--o-meander); }
+.band--meander-saltire { --o: var(--o-meander-saltire); }
+.band--wave { --o: var(--o-wave); }
+.band--egg-dart { --o: var(--o-egg-dart); }
+.band--tongues { --o: var(--o-tongues); --band-h: 20px; mask-position: left bottom; }
+.band--palmette { --o: var(--o-palmette); --band-h: 24px; }
+.band--ivy { --o: var(--o-ivy); }
+.band--rosette { --o: var(--o-rosette); }
+.band--chequer { --o: var(--o-chequer); --band-h: 8px; }
+
+.meander {
+  --o: var(--o-meander);
+  --band-color: var(--clay);
+  height: 14px;
+  background-color: var(--band-color);
+  mask-image: var(--o);
+  mask-repeat: repeat-x;
+  mask-position: center;
+  mask-size: auto 100%;
+}
+
+.meander--dark {
+  --band-color: var(--glaze);
+}
+
+.band--header-chequer {
+  --band-color: var(--clay-4);
+  --band-h: 8px;
+}
+
+.band--header-key {
+  --band-color: var(--clay);
+  --band-h: 14px;
+  margin-bottom: 3px;
+}
+
+.band--footer {
+  --band-color: var(--clay);
+  --band-h: 18px;
+  margin-bottom: 1.25rem;
+}
+
+.band--hero {
+  --band-color: var(--clay-2);
+  --band-h: 18px;
+  margin: 0.6rem 0;
+}
+
+.band--hero-base {
+  --band-color: var(--clay-2);
+  --band-h: 22px;
+  margin: 0.6rem 0 0;
+}
+
+.band--proem {
+  --band-color: var(--clay-2);
+  --band-h: 14px;
+}
+
+.book-letter {
+  display: inline-block;
+  min-width: 1.3em;
+  height: 1.3em;
+  line-height: 1.3em;
+  text-align: center;
+  margin-right: 0.35em;
+  font-family: var(--font-display);
+  font-style: normal;
+  font-size: 0.78em;
+  font-weight: 600;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  vertical-align: 0.05em;
+}
+
+.book-chip {
+  display: inline-grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  flex: none;
+  border-radius: 50%;
+  background: var(--clay);
+  color: var(--glaze);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1rem;
+  box-shadow: 0 0 0 2px var(--glaze), 0 0 0 3px var(--clay-2);
+  margin-inline: 0.2rem;
+}

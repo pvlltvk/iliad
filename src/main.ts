@@ -7,18 +7,24 @@ import { t } from './i18n.ts';
 import { isLang, type Lang } from './lang.ts';
 import { resolveHash, type Route } from './router.ts';
 import { createStore, readLang, resolveLang } from './state.ts';
+import { band, installOrnaments } from './ornament.ts';
 import { renderAbout } from './views/about.ts';
 import { renderCharacters } from './views/characters.ts';
+import { renderHome } from './views/home.ts';
 import { renderNotFound } from './views/notFound.ts';
 import { renderProfile } from './views/profile.ts';
 import './styles/fonts.ts';
 import './styles/base.css';
+import './styles/ornament.css';
 import './styles/layout.css';
 import './styles/components.css';
 import './styles/characters.css';
 import './styles/profile.css';
 import './styles/graph.css';
 import './styles/map.css';
+import './styles/home.css';
+
+installOrnaments();
 
 const app = document.querySelector<HTMLDivElement>('#app');
 if (!app) throw new Error('#app element missing');
@@ -82,7 +88,7 @@ function renderView(route: Route, ctx: ViewContext, token: number): void {
 
 function renderFooter(lang: Lang): void {
   footer.replaceChildren(
-    h('div', { class: 'meander meander--dark', 'aria-hidden': 'true' }),
+    band('tongues', 'band--footer'),
     h('p', {}, h('span', { lang: 'grc' }, 'μῆνιν ἄειδε θεὰ'), ' · ', h('a', { href: `#/${lang}/about` }, t(lang, 'nav.about'))),
   );
 }
@@ -104,6 +110,9 @@ function render(route: Route): void {
   const book = store.get().book;
   if (route.view === 'not-found') {
     renderNotFound(main, lang);
+  } else if (route.view === 'home') {
+    renderHome(main, lang, book ?? 0);
+    if (book === null && !modal) modal = openBookModal(lang, store);
   } else if (book === null) {
     main.replaceChildren();
     if (!modal) modal = openBookModal(lang, store);
