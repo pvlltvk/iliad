@@ -44,9 +44,9 @@
     {
       "book": 0,
       "text": {
-        "en": "Daughter of Zeus and the most beautiful woman in the world, Helen was the wife of Menelaus, king of Sparta, until she left with Paris for Troy, abandoning her husband and young daughter. The Achaeans have come to take her back, and the war is now in its ninth year.",
-        "ru": "Дочь Зевса и прекраснейшая из женщин, Елена была женой спартанского царя Менелая, пока не уехала с Парисом в Трою, оставив мужа и маленькую дочь. Ахейцы пришли, чтобы вернуть её, и война идёт уже девятый год.",
-        "el": "Κόρη του Δία και η ωραιότερη γυναίκα του κόσμου, η Ελένη ήταν σύζυγος του Μενελάου, βασιλιά της Σπάρτης, ώσπου έφυγε με τον Πάρη για την Τροία, αφήνοντας πίσω τον άντρα της και τη μικρή κόρη της. Οι Αχαιοί ήρθαν να την πάρουν πίσω, και ο πόλεμος κρατά ήδη εννέα χρόνια."
+        "en": "Daughter of Zeus and the most beautiful woman in the world, Helen was the wife of Menelaus, king of Sparta, until she left for Troy, abandoning her husband and young daughter. The Achaeans have come to take her back, and the war is now in its ninth year.",
+        "ru": "Дочь Зевса и прекраснейшая из женщин, Елена была женой спартанского царя Менелая, пока не уехала в Трою, оставив мужа и маленькую дочь. Ахейцы пришли, чтобы вернуть её, и война идёт уже девятый год.",
+        "el": "Κόρη του Δία και η ωραιότερη γυναίκα του κόσμου, η Ελένη ήταν σύζυγος του Μενελάου, βασιλιά της Σπάρτης, ώσπου έφυγε για την Τροία, αφήνοντας πίσω τον άντρα της και τη μικρή κόρη της. Οι Αχαιοί ήρθαν να την πάρουν πίσω, και ο πόλεμος κρατά ήδη εννέα χρόνια."
       }
     },
     {
@@ -143,7 +143,8 @@
     }
   ],
   "image": {
-    "book": 0,
+    "book": 3,
+    "ref": "3.383-420",
     "file": "images/characters/helen.webp",
     "title": {
       "en": "Helen and Paris, Apulian red-figure bell-krater (Painter of Stockholm 1999), c. 380–370 BC",

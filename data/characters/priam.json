@@ -44,18 +44,18 @@
     {
       "book": 0,
       "text": {
-        "en": "The aged king of Troy, son of Laomedon and husband of Hecuba. He has fathered many sons, among them Hector and Paris. Too old to fight, he watches the war from the city walls.",
-        "ru": "Престарелый царь Трои, сын Лаомедона и супруг Гекубы. У него много сыновей, среди них Гектор и Парис. Слишком старый для битв, он следит за войной со стен города.",
-        "el": "Ο γέρος βασιλιάς της Τροίας, γιος του Λαομέδοντα και σύζυγος της Εκάβης. Έχει πολλούς γιους, ανάμεσά τους τον Έκτορα και τον Πάρη. Πολύ γέρος για να πολεμήσει, παρακολουθεί τον πόλεμο από τα τείχη της πόλης."
+        "en": "The aged king of Troy, son of Laomedon and husband of Hecuba. He has fathered many sons, among them Hector. Too old to fight, he watches the war from the city walls.",
+        "ru": "Престарелый царь Трои, сын Лаомедона и супруг Гекубы. У него много сыновей, среди них Гектор. Слишком старый для битв, он следит за войной со стен города.",
+        "el": "Ο γέρος βασιλιάς της Τροίας, γιος του Λαομέδοντα και σύζυγος της Εκάβης. Έχει πολλούς γιους, ανάμεσά τους τον Έκτορα. Πολύ γέρος για να πολεμήσει, παρακολουθεί τον πόλεμο από τα τείχη της πόλης."
       }
     },
     {
       "book": 3,
       "ref": "3.161-170",
       "text": {
-        "en": "Priam is the gentlest figure in Troy. Though the war began over Helen, he calls her his dear child, seats her beside him on the wall and tells her that the gods, not she, are to blame.",
-        "ru": "Приам — самый кроткий человек в Трое. Хотя война началась из-за Елены, он зовёт её милым дитятей, сажает рядом с собой на стене и говорит, что винить надо богов, а не её.",
-        "el": "Ο Πρίαμος είναι η πιο ήπια μορφή της Τροίας. Αν και ο πόλεμος άρχισε για την Ελένη, τη λέει «παιδί μου», την καθίζει δίπλα του στο τείχος και της λέει ότι φταίνε οι θεοί κι όχι εκείνη."
+        "en": "Priam is the gentlest figure in Troy. Though the war began when his son Paris carried Helen off, he calls her his dear child, seats her beside him on the wall and tells her that the gods, not she, are to blame.",
+        "ru": "Приам — самый кроткий человек в Трое. Хотя война началась, когда его сын Парис увёз Елену, он зовёт её милым дитятей, сажает рядом с собой на стене и говорит, что винить надо богов, а не её.",
+        "el": "Ο Πρίαμος είναι η πιο ήπια μορφή της Τροίας. Αν και ο πόλεμος άρχισε όταν ο γιος του ο Πάρις πήρε την Ελένη, τη λέει «παιδί μου», την καθίζει δίπλα του στο τείχος και της λέει ότι φταίνε οι θεοί κι όχι εκείνη."
       }
     },
     {

@@ -44,9 +44,9 @@
     {
       "book": 0,
       "text": {
-        "en": "Agamemnon, son of Atreus and king of rich Mycenae, is the supreme commander of the Greek expedition against Troy. His brother Menelaus is the wronged husband of Helen, and Agamemnon has gathered the kings of Greece and the largest fleet to win her back. The others follow him as the most powerful among them, not as the best fighter.",
-        "ru": "Агамемнон, сын Атрея и царь богатых Микен, — верховный вождь греческого похода на Трою. Его брат Менелай — обманутый муж Елены, и Агамемнон собрал царей Эллады и самый большой флот, чтобы вернуть её. Остальные идут за ним как за самым могущественным из них, а не как за лучшим бойцом.",
-        "el": "Ο Αγαμέμνονας, γιος του Ατρέα και βασιλιάς των πολύχρυσων Μυκηνών, είναι ο αρχηγός της ελληνικής εκστρατείας κατά της Τροίας. Ο αδελφός του ο Μενέλαος είναι ο αδικημένος σύζυγος της Ελένης, και ο Αγαμέμνονας συγκέντρωσε τους βασιλιάδες της Ελλάδας και τον μεγαλύτερο στόλο για να την πάρει πίσω. Οι άλλοι τον ακολουθούν ως τον πιο ισχυρό ανάμεσά τους και όχι ως τον καλύτερο μαχητή."
+        "en": "Agamemnon, son of Atreus and king of rich Mycenae, is the supreme commander of the Greek expedition against Troy. His brother Menelaus has been wronged, and Agamemnon has gathered the kings of Greece and the largest fleet to avenge him. The others follow him as the most powerful among them, not as the best fighter.",
+        "ru": "Агамемнон, сын Атрея и царь богатых Микен, — верховный вождь греческого похода на Трою. Его брата Менелая жестоко обидели, и Агамемнон собрал царей Эллады и самый большой флот, чтобы отомстить за него. Остальные идут за ним как за самым могущественным из них, а не как за лучшим бойцом.",
+        "el": "Ο Αγαμέμνονας, γιος του Ατρέα και βασιλιάς των πολύχρυσων Μυκηνών, είναι ο αρχηγός της ελληνικής εκστρατείας κατά της Τροίας. Ο αδελφός του ο Μενέλαος έχει αδικηθεί, και ο Αγαμέμνονας συγκέντρωσε τους βασιλιάδες της Ελλάδας και τον μεγαλύτερο στόλο για να τον εκδικηθεί. Οι άλλοι τον ακολουθούν ως τον πιο ισχυρό ανάμεσά τους και όχι ως τον καλύτερο μαχητή."
       }
     },
     {
@@ -73,9 +73,9 @@
       "book": 2,
       "ref": "2.110-206",
       "text": {
-        "en": "To test the army, he claims Zeus has deceived him and urges everyone to sail home. The test works too well: the troops stampede for the ships until Odysseus stops them.",
-        "ru": "Чтобы испытать войско, он говорит, что Зевс обманул его, и призывает всех плыть домой. Испытание удаётся слишком хорошо: воины бегут к кораблям, пока Одиссей не останавливает их.",
-        "el": "Για να δοκιμάσει τον στρατό, λέει ότι ο Δίας τον ξεγέλασε και προτρέπει όλους να φύγουν με τα πλοία. Η δοκιμή πετυχαίνει υπερβολικά: οι άντρες ορμούν στα καράβια, ώσπου τους σταματά ο Οδυσσέας."
+        "en": "To test the army, he claims Zeus has deceived him and urges everyone to sail home, though they came to win Helen back for his brother Menelaus. The test works too well: the troops stampede for the ships until Odysseus stops them.",
+        "ru": "Чтобы испытать войско, он говорит, что Зевс обманул его, и призывает всех плыть домой, хотя они пришли вернуть Елену его брату Менелаю. Испытание удаётся слишком хорошо: воины бегут к кораблям, пока Одиссей не останавливает их.",
+        "el": "Για να δοκιμάσει τον στρατό, λέει ότι ο Δίας τον ξεγέλασε και προτρέπει όλους να φύγουν με τα πλοία, αν και ήρθαν για να πάρουν πίσω την Ελένη για τον αδελφό του τον Μενέλαο. Η δοκιμή πετυχαίνει υπερβολικά: οι άντρες ορμούν στα καράβια, ώσπου τους σταματά ο Οδυσσέας."
       }
     },
     {
