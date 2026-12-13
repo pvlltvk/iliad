@@ -17,7 +17,7 @@ export const places: Place[] = readJson('places.json');
 export const sources: Source[] = readJson('sources.json');
 export const meta: Meta = readJson('meta.json');
 
-export const EXPECTED_CHARACTER_COUNT = 20;
+export const EXPECTED_CHARACTER_COUNT = 32;
 export const MIN_PLACES = 35;
 export const MAX_PLACES = 45;
 export const FINISHED = 24;

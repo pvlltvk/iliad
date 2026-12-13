@@ -1,0 +1,149 @@
+{
+  "id": "hermes",
+  "side": "god",
+  "name": {
+    "en": "Hermes",
+    "ru": "Гермес",
+    "el": "Ερμής",
+    "grc": "Ἑρμείας"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 2,
+      "ref": "2.103",
+      "grc": "διακτόρῳ ἀργεϊφόντῃ",
+      "text": {
+        "en": "the messenger, Argeiphontes (meaning uncertain)",
+        "ru": "вестник, Аргеифонт (значение неясно)",
+        "el": "ο αγγελιοφόρος, ο Αργειφόντης (η σημασία είναι αβέβαιη)"
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.72",
+      "grc": "ἐριούνιος",
+      "text": {
+        "en": "giver of good fortune",
+        "ru": "податель удачи",
+        "el": "ο ευμενής"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Hermes is the son of Zeus, the herald and messenger of the gods, and the guide of travellers and herdsmen. He is quick and clever, and the Olympians trust him with errands no one else can run. Few gods are as useful in a tight spot, and few are as ready to take a risk for a friend.",
+        "ru": "Гермес — сын Зевса, вестник и посланец богов, провожатый путников и пастухов. Он быстр и изворотлив, и олимпийцы доверяют ему поручения, с которыми не справится никто другой. Немногие боги так полезны в трудный час и так охотно рискуют ради друга.",
+        "el": "Ο Ερμής είναι γιος του Δία, ο κήρυκας και αγγελιοφόρος των θεών, και ο οδηγός των ταξιδιωτών και των βοσκών. Είναι γρήγορος και πανούργος, και οι Ολύμπιοι του εμπιστεύονται δουλειές που κανείς άλλος δεν μπορεί να φέρει εις πέρας. Λίγοι θεοί είναι τόσο χρήσιμοι σε δύσκολη στιγμή και τόσο πρόθυμοι να ρισκάρουν για έναν φίλο."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.101-108",
+      "text": {
+        "en": "He first appears as a link in a chain of kingship. The sceptre made by Hephaestus passes from Zeus to Hermes, from Hermes to Pelops, then to Atreus, to Thyestes, and at last to Agamemnon, who rules many islands and all of Argos.",
+        "ru": "Впервые Гермес появляется в поэме как звено в цепи царской власти: скипетр, выкованный Гефестом, переходит от Зевса к Гермесу, от Гермеса к Пелопу, затем к Атрею и Фиесту и наконец к Агамемнону, который владеет многими островами и всем Аргосом.",
+        "el": "Εμφανίζεται για πρώτη φορά ως κρίκος σε μια αλυσίδα βασιλείας. Το σκήπτρο που έφτιαξε ο Ήφαιστος περνά από τον Δία στον Ερμή, από τον Ερμή στον Πέλοπα, ύστερα στον Ατρέα, στον Θυέστη και τελικά στον Αγαμέμνονα, που κυβερνά πολλά νησιά και όλο το Άργος."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.333-339",
+      "text": {
+        "en": "In Book 24 Zeus sends Hermes to guide Priam through the Achaean camp to Achilles. Hermes knows the way, and the old king's journey depends on him.",
+        "ru": "В двадцать четвёртой песни Зевс посылает Гермеса провести Приама через ахейский стан к Ахиллесу. Гермес знает дорогу, и весь путь старика зависит от него.",
+        "el": "Στην τελευταία ραψωδία ο Δίας στέλνει τον Ερμή να οδηγήσει τον Πρίαμο μέσα από το αχαϊκό στρατόπεδο ως τον Αχιλλέα. Ο Ερμής ξέρει τον δρόμο, και το ταξίδι του γέρου εξαρτάται από εκείνον."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 20,
+      "ref": "20.67-75",
+      "text": {
+        "en": "As the gods take their places for battle, Hermes stands against Leto, mother of Apollo.",
+        "ru": "Когда боги занимают места для боя, Гермес выходит против Лето, матери Аполлона.",
+        "el": "Καθώς οι θεοί παίρνουν θέση για τη μάχη, ο Ερμής στέκεται απέναντι στη Λητώ, τη μητέρα του Απόλλωνα."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.497-504",
+      "text": {
+        "en": "Hermes says he will not fight Leto, and Leto gathers up Artemis's fallen bow from the dust and goes back to her daughter.",
+        "ru": "Гермес говорит, что не будет сражаться с Лето, и Лето подбирает упавший из пыли лук Артемиды и возвращается к дочери.",
+        "el": "Ο Ερμής λέει ότι δεν θα πολεμήσει τη Λητώ, και εκείνη σηκώνει από τη σκόνη το τόξο της Άρτεμης που έπεσε και γυρίζει πίσω στην κόρη της."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.107-109",
+      "text": {
+        "en": "For nine days the gods have quarrelled over Hector's body and Achilles' fury, and they urge Hermes to steal the body.",
+        "ru": "Девять дней боги спорят о теле Гектора и о гневе Ахиллеса, и многие советуют Гермесу украсть тело.",
+        "el": "Για εννέα μέρες οι θεοί διαπληκτίζονται για το σώμα του Έκτορα και την οργή του Αχιλλέα, και προτείνουν στον Ερμή να κλέψει το σώμα."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.333-336",
+      "text": {
+        "en": "Zeus commands him to go to Priam and to lead the old king to Achilles' tent.",
+        "ru": "Зевс велит ему идти к Приаму и вести старца к шатру Ахиллеса.",
+        "el": "Ο Δίας τον διατάζει να πάει στον Πρίαμο και να τον οδηγήσει στη σκηνή του Αχιλλέα."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.445-457",
+      "text": {
+        "en": "Hermes sends the Achaean guards to sleep, opens the gate, and takes the old king past the sleeping camp to Achilles' hut.",
+        "ru": "Гермес усыпляет ахейских стражей, отворяет ворота и проводит Приама мимо спящего стана к шатру Ахиллеса.",
+        "el": "Ο Ερμής αποκοιμίζει τους Αχαιούς φρουρούς, ανοίγει την πύλη και οδηγεί τον Πρίαμο μέσα από το στρατόπεδο στη σκηνή του Αχιλλέα."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.460-466",
+      "text": {
+        "en": "At Achilles' hut he tells the old king that he is an immortal god, and he urges him to embrace the knees of Achilles.",
+        "ru": "У шатра Ахиллеса он открывает старцу, что он бессмертный бог, и советует обнять колени Ахиллеса.",
+        "el": "Μπροστά στη σκηνή του Αχιλλέα αποκαλύπτει στον γέρο ότι είναι αθάνατος θεός και τον συμβουλεύει να αγκαλιάσει τα γόνατα του Αχιλλέα."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.692-694",
+    "text": {
+      "en": "After leading Priam as far as the ford of the Xanthus, Hermes goes back up to Olympus. The poem does not show him again.",
+      "ru": "Доведя Приама до брода Ксанфа, Гермес возвращается на Олимп, и поэма больше его не показывает.",
+      "el": "Αφού οδήγησε τον Πρίαμο ως τον πόρο του Ξάνθου, ο Ερμής γυρίζει στον Όλυμπο, και το ποίημα δεν τον δείχνει ξανά."
+    }
+  },
+  "quotes": [
+    {
+      "book": 24,
+      "ref": "24.460-461",
+      "grc": "ὦ γέρον ἤτοι ἐγὼ θεὸς ἄμβροτος εἰλήλουθα\nἙρμείας· σοὶ γάρ με πατὴρ ἅμα πομπὸν ὄπασσεν.",
+      "en": "Sir, it is I, immortal Mercury, that am come with you, for my father sent me to escort you.",
+      "ru": "Бог пред тобою, о старец, бессмертный, с Олимпа нисшедший,\nГермес: отец мой меня тебе ниспослал путеводцем.",
+      "el": "Ἄφθαρτος ἦλθα ἐγὼ θεός, ὦ γέρε, στὸ πλευρό σου,\nὁ ῾Ερμῆς, τί μ’ ἔστειλε ὁδηγὸν νὰ μ’ ἔχης ὁ πατέρας."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/hermes.webp",
+    "title": {
+      "en": "Bronze statuette of Hermes, Greek or Roman, 1st century BC – 2nd century AD",
+      "ru": "Бронзовая статуэтка Гермеса, греческая или римская, I в. до н. э. – II в. н. э.",
+      "el": "Χάλκινο αγαλματίδιο του Ερμή, ελληνικό ή ρωμαϊκό, 1ος αι. π.Χ. – 2ος αι. μ.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "The Metropolitan Museum of Art (Open Access), Commons file MET DP20320",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bronze_statuette_of_Hermes_MET_DP20320.jpg"
+  }
+}

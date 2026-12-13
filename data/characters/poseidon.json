@@ -1,0 +1,158 @@
+{
+  "id": "poseidon",
+  "side": "god",
+  "name": {
+    "en": "Poseidon",
+    "ru": "Посейдаон",
+    "el": "Ποσειδώνας",
+    "grc": "Ποσειδάων"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 7,
+      "ref": "7.445",
+      "grc": "ἐνοσίχθων",
+      "text": {
+        "en": "earth-shaker",
+        "ru": "сотрясатель земли",
+        "el": "ο σειστής της γης"
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.563",
+      "grc": "κυανοχαῖτα",
+      "text": {
+        "en": "dark-maned",
+        "ru": "темногривый",
+        "el": "ο μαυρόχαιτος"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Poseidon is a son of Cronus and Rhea and the brother of Zeus and Hades. When the three brothers divided the world by lot, he won the sea and its depths, and his trident stirs the waters and shakes the earth. He is strong and quick to anger.",
+        "ru": "Посейдаон — сын Крона и Реи, брат Зевса и Аида. Когда три брата делили мир жребием, ему досталось море с его глубинами, и трезубцем он вздымает волны и колеблет землю. Он силён и горяч.",
+        "el": "Ο Ποσειδώνας είναι γιος του Κρόνου και της Ρέας και αδελφός του Δία και του Άδη. Όταν τα τρία αδέλφια μοίρασαν τον κόσμο με κλήρο, εκείνος πήρε τη θάλασσα και τα βάθη της, και με την τρίαινά του ταράζει τα νερά και σείει τη γη. Είναι δυνατός και γρήγορος στην οργή."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.396-406",
+      "text": {
+        "en": "Thetis reminds Zeus how, when Hera, Poseidon and Athena plotted to bind him, she freed him by calling the hundred-handed Briareus up to Olympus. The plot shows how far the gods were ready to turn on Zeus, and Poseidon was one of them.",
+        "ru": "Фетида напоминает Зевсу, как, когда Гера, Посейдаон и Афина замыслили связать его, она освободила его, призвав на Олимп сторукого Бриарея. Этот заговор показывает, как далеко были готовы зайти боги против Зевса, и Посейдаон был среди них.",
+        "el": "Η Θέτιδα θυμίζει στον Δία ότι, όταν η Ήρα, ο Ποσειδώνας και η Αθηνά σχεδίασαν να τον δέσουν, εκείνη τον ελευθέρωσε φέρνοντας στον Όλυμπο τον Βριάρεω με τα εκατό χέρια. Το σχέδιο δείχνει πόσο πρόθυμοι ήταν να στραφούν ενάντια στον Δία, κι ο Ποσειδώνας ήταν ένας από αυτούς."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.355-390",
+      "text": {
+        "en": "While Hera keeps Zeus asleep on Mount Ida, Sleep brings Poseidon word that he is free to help the Achaeans. He takes charge of the Achaean army and leads it into battle, with Hector standing against him.",
+        "ru": "Пока Гера усыпляет Зевса на Иде, Сон приносит Посейдаону весть, что он свободен помогать ахейцам. Он берёт на себя командование ахейским войском и ведёт его в бой, а против него стоит Гектор.",
+        "el": "Όσο η Ήρα κρατά τον Δία αποκοιμισμένο στην Ίδη, ο Ύπνος φέρνει στον Ποσειδώνα το μήνυμα ότι είναι ελεύθερος να βοηθήσει τους Αχαιούς. Εκείνος παίρνει τη διοίκηση του αχαϊκού στρατού και βαδίζει στη μάχη, ενώ απέναντί του στέκεται ο Έκτορας."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 7,
+      "ref": "7.445-455",
+      "text": {
+        "en": "Poseidon complains to Zeus that the Achaeans have built a wall around their ships without offering sacrifice to the gods, and that men will forget the wall he and Apollo built for King Laomedon.",
+        "ru": "Посейдаон упрекает Зевса: ахейцы возвели стену вокруг своих кораблей и не принесли богам жертв, и люди забудут стену, которую он вместе с Аполлоном воздвиг для царя Лаомедонта.",
+        "el": "Παραπονιέται στον Δία ότι οι Αχαιοί έχτισαν τείχος γύρω από τα καράβια τους χωρίς να προσφέρουν θυσίες στους θεούς, και ότι οι άνθρωποι θα ξεχάσουν το τείχος που έφτιαξε εκείνος μαζί με τον Απόλλωνα για τον Λαομέδοντα."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.17-33",
+      "text": {
+        "en": "With Apollo he plans to wash the Achaean wall into the sea. He strikes its foundations with his trident, the rivers of the Trojan plain pour against the rampart, and the wall is levelled and the shore left smooth.",
+        "ru": "Вместе с Аполлоном он замышляет смыть ахейскую стену в море. Трезубцем он бьёт в её основание, реки Троады обрушиваются на вал, и стена разрушена, а берег становится гладким.",
+        "el": "Μαζί με τον Απόλλωνα σχεδιάζει να ρίξει το αχαϊκό τείχος στη θάλασσα. Με την τρίαινα χτυπά τα θεμέλια, τα ποτάμια της Τρωάδας ορμούν πάνω στο τείχος, και η ακτή μένει λεία."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.43-60",
+      "text": {
+        "en": "He comes up out of the sea disguised as a seer and rouses Ajax and the Achaeans, telling them to stand fast against Hector, who rushes at them like fire.",
+        "ru": "Он выходит из моря в облике прорицателя и ободряет Аякса и ахейцев: стойте твёрдо против Гектора, который мчится на них, словно огонь.",
+        "el": "Βγαίνει από τη θάλασσα μεταμφιεσμένος σε μάντη και ενθαρρύνει τον Αίαντα και τους Αχαιούς να μείνουν σταθεροί απέναντι στον Έκτορα, που έρχεται σαν φωτιά."
+      }
+    },
+    {
+      "book": 15,
+      "ref": "15.218-224",
+      "text": {
+        "en": "Zeus orders him out of the fighting. Poseidon leaves the Achaean army and dives into the sea, and Zeus sends Apollo to press on Hector.",
+        "ru": "Зевс велит ему покинуть бой. Посейдаон оставляет ахейское войско и уходит под воду, а Зевс посылает Аполлона поддержать Гектора.",
+        "el": "Ο Δίας τον διατάζει να φύγει από τη μάχη. Ο Ποσειδώνας αφήνει τον αχαϊκό στρατό και βουτά στη θάλασσα, ενώ ο Δίας στέλνει τον Απόλλωνα να ωθήσει τον Έκτορα."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.290-325",
+      "text": {
+        "en": "When Achilles is about to kill Aeneas, Poseidon snatches him out of danger. Aeneas has done nothing to deserve such a death, he says, and Zeus would be angry if the prince were killed.",
+        "ru": "Когда Ахиллес готов сразить Энея, Посейдаон выхватывает его из опасности. Эней ни в чём не виноват, говорит он, и Зевс разгневался бы, если бы царевич погиб.",
+        "el": "Όταν ο Αχιλλέας είναι έτοιμος να σκοτώσει τον Αινεία, ο Ποσειδώνας τον αρπάζει από τον κίνδυνο. Ο Αινείας δεν έχει φταίξει σε τίποτα, λέει, και ο Δίας θα οργιζόταν αν σκοτωνόταν ο πρίγκιπας."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.441-457",
+      "text": {
+        "en": "Poseidon reminds Apollo how the two of them served Laomedon for a year, building Troy's walls, and how the king cheated them of their wages and sent them away.",
+        "ru": "Посейдаон напоминает Аполлону, как они целый год служили Лаомедонту, возводя стены Трои, и как царь обманул их и лишил платы.",
+        "el": "Θυμίζει στον Απόλλωνα πώς υπηρέτησαν ένα χρόνο τον Λαομέδοντα χτίζοντας τα τείχη της Τροίας, και πώς ο βασιλιάς τους στέρησε την αμοιβή και τους διέταξε να φύγουν."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.277-278",
+      "text": {
+        "en": "At the funeral games Achilles recalls that Poseidon gave his father Peleus the immortal horses that now pull his chariot.",
+        "ru": "На погребальных играх Ахиллес вспоминает, что Посейдаон дал его отцу Пелею бессмертных коней, которые теперь везут его колесницу.",
+        "el": "Στους αγώνες της κηδείας ο Αχιλλέας θυμίζει ότι ο Ποσειδώνας χάρισε στον πατέρα του Πηλέα τα αθάνατα άλογα, που τώρα σύρουν το άρμα του."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.25-30",
+    "text": {
+      "en": "Even at the end of the poem Poseidon has not forgiven Troy. When the other gods agree that Hector's body should be spared, he, Hera and Athena still hold their hatred of Ilion and of Priam's people, for the insult Alexander gave the goddesses.",
+      "ru": "Даже в конце поэмы Посейдаон не простил Трою. Когда остальные боги решают пощадить тело Гектора, он вместе с Герой и Афиной по-прежнему ненавидит Илион и народ Приама за обиду, которую Александр нанёс богиням.",
+      "el": "Ακόμα και στο τέλος του ποιήματος ο Ποσειδώνας δεν έχει συγχωρήσει την Τροία. Όταν οι άλλοι θεοί συμφωνούν να γλιτώσει το σώμα του Έκτορα, εκείνος μαζί με την Ήρα και την Αθηνά εξακολουθεί να μισεί το Ίλιο και τον λαό του Πριάμου, εξαιτίας της προσβολής που έκανε ο Αλέξανδρος στις θεές."
+    }
+  },
+  "quotes": [
+    {
+      "book": 15,
+      "ref": "15.187-188",
+      "grc": "τρεῖς γάρ τʼ ἐκ Κρόνου εἰμὲν ἀδελφεοὶ οὓς τέκετο Ῥέα\nΖεὺς καὶ ἐγώ, τρίτατος δʼ Ἀΐδης ἐνέροισιν ἀνάσσων.",
+      "en": "We were three brothers whom Rhea bore to Saturn—Jove, myself, and Hades who rules the world below.",
+      "ru": "Три нас родилося брата от древнего Крона и Реи:\nОн — громодержец, и я, и Аид, преисподних владыка;",
+      "el": "Τρεῖς γεννηθήκαμεν υἱοί, τοῦ Κρόνου καὶ τῆς Ρέας,\nὁ Ζεύς, ἐγὼ καὶ ὁ βασιλεὺς τῶν πεθαμένων Ἅδης."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/poseidon.webp",
+    "title": {
+      "en": "Poseidon with trident and fish, Attic red-figure neck-amphora, ca. 490–470 BC, Würzburg L 502",
+      "ru": "Посейдаон с трезубцем и рыбой; аттическая краснофигурная шейная амфора, ок. 490–470 гг. до н. э., Вюрцбург L 502",
+      "el": "Ο Ποσειδώνας με την τρίαινα και ψάρι· αττική ερυθρόμορφη αμφορέας, περ. 490–470 π.Χ., Βιρτσμπούργκ L 502"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Martin von Wagner Museum, Würzburg, L 502; photo: ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Late_archaic_Attic_red_figure_neck-amphora_-_ARV_195_-_Poseidon_-_man_-_W%C3%BCrzburg_MvWM_L_502_-_03.jpg"
+  }
+}

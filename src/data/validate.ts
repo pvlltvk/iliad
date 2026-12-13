@@ -398,7 +398,10 @@ function checkCrossReferences(
 ): void {
   const { characters, relations, places, sources } = items;
 
-  if (characters.length !== 20) c.add('count', 'characters', `expected 20 characters, found ${characters.length}`);
+  const expectedCharacters = Object.values(SIDE_COUNTS).reduce((sum, count) => sum + count, 0);
+  if (characters.length !== expectedCharacters) {
+    c.add('count', 'characters', `expected ${expectedCharacters} characters, found ${characters.length}`);
+  }
   for (const [side, expected] of Object.entries(SIDE_COUNTS)) {
     const actual = characters.filter((ch) => ch.side === side).length;
     if (actual !== expected) c.add('count', `characters(side=${side})`, `expected ${expected} ${side} characters, found ${actual}`);

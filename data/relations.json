@@ -73,9 +73,9 @@
     "type": "parent",
     "book": 0,
     "note": {
-      "en": "Son of Priam and Hecuba.",
-      "ru": "Сын Приама и Гекубы.",
-      "el": "Γιος του Πριάμου και της Εκάβης."
+      "en": "Son of Priam and his queen.",
+      "ru": "Сын Приама и его царицы.",
+      "el": "Γιος του Πριάμου και της βασίλισσάς του."
     }
   },
   {
@@ -84,6 +84,93 @@
     "to": "paris",
     "type": "parent",
     "book": 0
+  },
+  {
+    "id": "nestor-parent-antilochus",
+    "from": "nestor",
+    "to": "antilochus",
+    "type": "parent",
+    "book": 0,
+    "note": {
+      "en": "Son of Nestor, king of Pylos.",
+      "ru": "Сын Нестора, пилосского царя.",
+      "el": "Γιος του Νέστορα, βασιλιά της Πύλου."
+    }
+  },
+  {
+    "id": "zeus-parent-sarpedon",
+    "from": "zeus",
+    "to": "sarpedon",
+    "type": "parent",
+    "book": 0,
+    "note": {
+      "en": "Sarpedon is the son of Zeus and Laodameia, daughter of Bellerophon.",
+      "ru": "Сарпедон — сын Зевса и Лаодамии, дочери Беллерофонта.",
+      "el": "Ο Σαρπηδόνας είναι γιος του Δία και της Λαοδάμειας, κόρης του Βελλεροφόντη."
+    }
+  },
+  {
+    "id": "hecuba-parent-hector",
+    "from": "hecuba",
+    "to": "hector",
+    "type": "parent",
+    "book": 6,
+    "ref": "6.251-264",
+    "note": {
+      "en": "Hector's mother. She meets him in the city, and the Iliad names her at 6.293 as the one who carries the robe to Athena.",
+      "ru": "Мать Гектора. Она встречает его в городе, а поэма называет её по имени в 6.293, когда она несёт платье Афине.",
+      "el": "Η μητέρα του Έκτορα. Τον συναντά στην πόλη, και το ποίημα την κατονομάζει στο 6.293, όταν φέρνει τον πέπλο στην Αθηνά."
+    }
+  },
+  {
+    "id": "zeus-parent-ares",
+    "from": "zeus",
+    "to": "ares",
+    "type": "parent",
+    "book": 5,
+    "ref": "5.896",
+    "note": {
+      "en": "Zeus calls Ares his offspring, born to his mother for him.",
+      "ru": "Зевс называет Арея своим потомком, которого мать родила ему.",
+      "el": "Ο Δίας λέει ότι ο Άρης είναι απόγονός του, που τον γέννησε η μητέρα του για εκείνον."
+    }
+  },
+  {
+    "id": "hera-parent-ares",
+    "from": "hera",
+    "to": "ares",
+    "type": "parent",
+    "book": 5,
+    "ref": "5.892-896",
+    "note": {
+      "en": "Zeus blames Ares's fierce temper on his mother Hera.",
+      "ru": "Зевс винит в необузданном нраве Арея его мать Геру.",
+      "el": "Ο Δίας αποδίδει το άγριο τσαμπουκά του Άρη στη μητέρα του, την Ήρα."
+    }
+  },
+  {
+    "id": "zeus-parent-hephaestus",
+    "from": "zeus",
+    "to": "hephaestus",
+    "type": "parent",
+    "book": 1,
+    "ref": "1.578"
+  },
+  {
+    "id": "hera-parent-hephaestus",
+    "from": "hera",
+    "to": "hephaestus",
+    "type": "parent",
+    "book": 1,
+    "ref": "1.572"
+  },
+  {
+    "id": "zeus-parent-hermes",
+    "from": "zeus",
+    "to": "hermes",
+    "type": "parent",
+    "book": 24,
+    "ref": "24.333"
   },
   {
     "id": "zeus-spouse-hera",
@@ -126,6 +213,19 @@
       "en": "Helen lives in Troy as Paris's wife, but he took her from Menelaus, and the Achaeans are fighting to win her back.",
       "ru": "В Трое Елена живёт как жена Париса, но он отнял её у Менелая, и ахейцы воюют, чтобы её вернуть.",
       "el": "Στην Τροία η Ελένη ζει ως σύζυγος του Πάρη, όμως εκείνος την πήρε από τον Μενέλαο και οι Αχαιοί πολεμούν για να την πάρουν πίσω."
+    }
+  },
+  {
+    "id": "hecuba-spouse-priam",
+    "from": "hecuba",
+    "to": "priam",
+    "type": "spouse",
+    "book": 24,
+    "ref": "24.193",
+    "note": {
+      "en": "Priam calls to his wife Hecuba and tells her of Zeus's message about ransoming Hector.",
+      "ru": "Приам обращается к своей жене Гекубе и рассказывает о вести Зевса о выкупе Гектора.",
+      "el": "Ο Πρίαμος απευθύνεται στη σύζυγό του Εκάβη και της λέει για το μήνυμα του Δία σχετικά με τη λύτρωση του Έκτορα."
     }
   },
   {
@@ -172,6 +272,18 @@
     }
   },
   {
+    "id": "zeus-sibling-poseidon",
+    "from": "zeus",
+    "to": "poseidon",
+    "type": "sibling",
+    "book": 0,
+    "note": {
+      "en": "Sons of Cronus and Rhea; they divided the world by lot.",
+      "ru": "Сыновья Крона и Реи; они разделили мир жребием.",
+      "el": "Γιοι του Κρόνου και της Ρέας· μοίρασαν τον κόσμο με κλήρο."
+    }
+  },
+  {
     "id": "hector-killed-patroclus",
     "from": "hector",
     "to": "patroclus",
@@ -195,6 +307,19 @@
       "en": "Athena helped Achilles: disguised as Deiphobus she lured Hector into the fight, and she handed Achilles back his spear.",
       "ru": "Афина помогла Ахиллесу: в облике Деифоба она завлекла Гектора в бой и вернула Ахиллесу его копьё.",
       "el": "Η Αθηνά βοήθησε τον Αχιλλέα: με τη μορφή του Δηίφοβου παρέσυρε τον Έκτορα στη μάχη και έδωσε πίσω στον Αχιλλέα το δόρυ του."
+    }
+  },
+  {
+    "id": "patroclus-killed-sarpedon",
+    "from": "patroclus",
+    "to": "sarpedon",
+    "type": "killed",
+    "book": 16,
+    "ref": "16.479-505",
+    "note": {
+      "en": "Patroclus wounds Sarpedon with a spear, and Sarpedon dies.",
+      "ru": "Патрокл ранит Сарпедона копьём, и Сарпедон умирает.",
+      "el": "Ο Πάτροκλος τραυματίζει τον Σαρπηδόνα με λόγχη, και ο Σαρπηδόνας πεθαίνει."
     }
   },
   {
@@ -367,6 +492,64 @@
     }
   },
   {
+    "id": "apollo-patron-calchas",
+    "from": "apollo",
+    "to": "calchas",
+    "type": "patron",
+    "book": 1,
+    "ref": "1.72",
+    "note": {
+      "en": "Apollo gave Calchas his gift of prophecy.",
+      "ru": "Аполлон дал Калхасу дар прорицания.",
+      "el": "Ο Απόλλων του έδωσε το χάρισμα της μαντικής."
+    }
+  },
+  {
+    "id": "ares-patron-hector",
+    "from": "ares",
+    "to": "hector",
+    "type": "patron",
+    "book": 5,
+    "ref": "5.590-592",
+    "note": {
+      "en": "Ares and his companion lead the Trojan ranks as Hector charges.",
+      "ru": "Арей и его спутница ведут троянские ряды, когда Гектор бросается в атаку.",
+      "el": "Ο Άρης και η σύντροφός του οδηγούν τα τρωικά τάγματα όταν ο Έκτορας ορμά στην επίθεση."
+    }
+  },
+  {
+    "id": "poseidon-patron-ajax",
+    "from": "poseidon",
+    "to": "ajax",
+    "type": "patron",
+    "book": 13,
+    "ref": "13.46-48"
+  },
+  {
+    "id": "poseidon-patron-aeneas",
+    "from": "poseidon",
+    "to": "aeneas",
+    "type": "patron",
+    "book": 20,
+    "ref": "20.290-302"
+  },
+  {
+    "id": "hephaestus-patron-achilles",
+    "from": "hephaestus",
+    "to": "achilles",
+    "type": "patron",
+    "book": 18,
+    "ref": "18.609-617"
+  },
+  {
+    "id": "hermes-patron-priam",
+    "from": "hermes",
+    "to": "priam",
+    "type": "patron",
+    "book": 24,
+    "ref": "24.333-336"
+  },
+  {
     "id": "achilles-friend-patroclus",
     "from": "achilles",
     "to": "patroclus",
@@ -528,6 +711,110 @@
       "en": "Nestor welcomes Patroclus into his hut and urges him to bring Achilles back to the fight, or to fight in his place.",
       "ru": "Нестор принимает Патрокла в своём шатре и убеждает его вернуть Ахиллеса в бой или самому сражаться вместо него.",
       "el": "Ο Νέστορας δέχεται τον Πάτροκλο στη σκηνή του και τον παροτρύνει να φέρει τον Αχιλλέα πίσω στη μάχη ή να πολεμήσει ο ίδιος στη θέση του."
+    }
+  },
+  {
+    "id": "achilles-friend-calchas",
+    "from": "achilles",
+    "to": "calchas",
+    "type": "friend",
+    "book": 1,
+    "ref": "1.88-91",
+    "note": {
+      "en": "Achilles swears to protect him from the king’s anger.",
+      "ru": "Ахиллес клянется защитить его от гнева царя.",
+      "el": "Ο Αχιλλέας ορκίζεται να τον προστατέψει από την οργή του βασιλιά."
+    }
+  },
+  {
+    "id": "idomeneus-friend-agamemnon",
+    "from": "idomeneus",
+    "to": "agamemnon",
+    "type": "friend",
+    "book": 4,
+    "ref": "4.266-267",
+    "note": {
+      "en": "Idomeneus promises to be his faithful comrade.",
+      "ru": "Идоменей обещает быть ему верным спутником.",
+      "el": "Ο Ιδομενέας υπόσχεται να είναι πιστός σύντροφός του."
+    }
+  },
+  {
+    "id": "phoenix-friend-achilles",
+    "from": "phoenix",
+    "to": "achilles",
+    "type": "friend",
+    "book": 9,
+    "ref": "9.485-495",
+    "note": {
+      "en": "Phoenix raised Achilles as a boy and was his tutor.",
+      "ru": "Феникс растил Ахиллеса в детстве и был его наставником.",
+      "el": "Ο Φοίνικας μεγάλωσε τον Αχιλλέα όταν ήταν παιδί και ήταν ο δάσκαλός του."
+    }
+  },
+  {
+    "id": "phoenix-friend-odysseus",
+    "from": "phoenix",
+    "to": "odysseus",
+    "type": "friend",
+    "book": 9,
+    "ref": "9.168-170",
+    "note": {
+      "en": "Named with Ajax and Odysseus as the envoys to Achilles.",
+      "ru": "Назван вместе с Аяксом и Одиссеем среди посланцев к Ахиллесу.",
+      "el": "Αναφέρεται μαζί με τον Αίαντα και τον Οδυσσέα ως πρεσβευτής προς τον Αχιλλέα."
+    }
+  },
+  {
+    "id": "achilles-friend-antilochus",
+    "from": "achilles",
+    "to": "antilochus",
+    "type": "friend",
+    "book": 23,
+    "ref": "23.555-556",
+    "note": {
+      "en": "Achilles smiles on Antilochus, his dear companion, and rewards him after the race.",
+      "ru": "Ахиллес улыбается Антилоху, своему любезному соратнику, и награждает его после состязаний.",
+      "el": "Ο Αχιλλέας χαμογελά στον Αντίλοχο, τον αγαπητό του σύντροφο, και τον ανταμείβει μετά τους αγώνες."
+    }
+  },
+  {
+    "id": "sarpedon-friend-glaucus",
+    "from": "sarpedon",
+    "to": "glaucus",
+    "type": "friend",
+    "book": 12,
+    "ref": "12.310-328",
+    "note": {
+      "en": "Fellow Lycian leaders. Sarpedon calls Glaucus his dear friend before the attack on the wall.",
+      "ru": "Ликийские вожди. Сарпедон называет Главка любезным другом перед атакой на стену.",
+      "el": "Συνάρχοντες Λύκιοι. Ο Σαρπηδόνας αποκαλεί τον Γλαύκο αγαπητό φίλο πριν από την επίθεση στο τείχος."
+    }
+  },
+  {
+    "id": "diomedes-friend-glaucus",
+    "from": "diomedes",
+    "to": "glaucus",
+    "type": "friend",
+    "book": 6,
+    "ref": "6.230-236",
+    "note": {
+      "en": "Enemies on the field who find an old guest-friendship and exchange armour.",
+      "ru": "Враги на поле боя, которые узнают о давнем гостеприимстве и меняются доспехами.",
+      "el": "Εχθροί στο πεδίο της μάχης που ανακαλύπτουν παλιά φιλοξενία και ανταλλάσσουν όπλα."
+    }
+  },
+  {
+    "id": "hector-friend-polydamas",
+    "from": "hector",
+    "to": "polydamas",
+    "type": "friend",
+    "book": 18,
+    "ref": "18.250-251",
+    "note": {
+      "en": "Polydamas is Hector's companion, and the two were born on the same night.",
+      "ru": "Полидамас — товарищ Гектора, и оба родились в одну ночь.",
+      "el": "Ο Πολυδάμαντας είναι σύντροφος του Έκτορα, και οι δύο γεννήθηκαν την ίδια νύχτα."
     }
   },
   {
@@ -775,6 +1062,71 @@
       "en": "Their hatred goes back to the judgment of Paris, when he slighted them and praised the goddess who offered him desire.",
       "ru": "Их ненависть восходит к суду Париса, когда он унизил их и превознёс богиню, сулившую ему любовную страсть.",
       "el": "Το μίσος τους ανάγεται στην κρίση του Πάρη, όταν τις πρόσβαλε και επαίνεσε τη θεά που του υποσχέθηκε τον έρωτα."
+    }
+  },
+  {
+    "id": "agamemnon-enemy-calchas",
+    "from": "agamemnon",
+    "to": "calchas",
+    "type": "enemy",
+    "book": 1,
+    "ref": "1.106",
+    "note": {
+      "en": "Agamemnon accuses him of never saying anything good.",
+      "ru": "Агамемнон упрекает его в том, что он никогда не сказал ничего доброго.",
+      "el": "Ο Αγαμέμνονας τον κατηγορεί ότι ποτέ δεν είπε κάτι καλό."
+    }
+  },
+  {
+    "id": "idomeneus-enemy-aeneas",
+    "from": "idomeneus",
+    "to": "aeneas",
+    "type": "enemy",
+    "book": 13,
+    "ref": "13.499-502",
+    "note": {
+      "en": "They fight a duel, and Aeneas throws first.",
+      "ru": "Они сходятся в поединке, и Эней бросает копьё первым.",
+      "el": "Μονομαχούν, και ο Αινείας ρίχνει πρώτος."
+    }
+  },
+  {
+    "id": "ajax-enemy-polydamas",
+    "from": "ajax",
+    "to": "polydamas",
+    "type": "enemy",
+    "book": 14,
+    "ref": "14.453-470",
+    "note": {
+      "en": "Polydamas kills Prothoenor and boasts, and Ajax hurls a spear at him. Polydamas dodges it and Archelochus is killed in his place.",
+      "ru": "Полидамас убивает Протоенора и похваляется, и Аякс бросает в него копьё. Полидамас уклоняется, и вместо него погибает Архелох.",
+      "el": "Ο Πολυδάμαντας σκοτώνει τον Προθοήνορα και καυχιέται, και ο Αίας του ρίχνει το δόρυ. Εκείνος το αποφεύγει, και στη θέση του σκοτώνεται ο Αρχέλοχος."
+    }
+  },
+  {
+    "id": "athena-enemy-ares",
+    "from": "athena",
+    "to": "ares",
+    "type": "enemy",
+    "book": 5,
+    "ref": "5.30-36",
+    "note": {
+      "en": "Athena takes Ares by the hand and leads him out of the fighting.",
+      "ru": "Афина берёт Арея за руку и выводит его из боя.",
+      "el": "Η Αθηνά πιάνει τον Άρη από το χέρι και τον βγάζει από τη μάχη."
+    }
+  },
+  {
+    "id": "ares-enemy-diomedes",
+    "from": "ares",
+    "to": "diomedes",
+    "type": "enemy",
+    "book": 5,
+    "ref": "5.855-859",
+    "note": {
+      "en": "Diomedes, guided by Athena, wounds Ares in the belly.",
+      "ru": "Диомед, направляемый Афиной, ранит Арея в живот.",
+      "el": "Ο Διομήδης, με την καθοδήγηση της Αθηνάς, πληγώνει τον Άρη στην κοιλιά."
     }
   }
 ]

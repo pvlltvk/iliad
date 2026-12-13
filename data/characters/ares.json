@@ -1,0 +1,140 @@
+{
+  "id": "ares",
+  "side": "god",
+  "name": {
+    "en": "Ares",
+    "ru": "Арей",
+    "el": "Άρης",
+    "grc": "Ἄρης"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 5,
+      "ref": "5.507",
+      "grc": "θοῦρος Ἄρης",
+      "text": {
+        "en": "furious Ares",
+        "ru": "неистовый Арей",
+        "el": "ο ορμητικός Άρης"
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.518",
+      "grc": "βροτολοιγὸς",
+      "text": {
+        "en": "man-destroying",
+        "ru": "губитель людей",
+        "el": "ο φονιάς των θνητών"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Ares is the god of war in its raw form: the cry of battle, the spear that kills, and the fury that never ends in peace. He is a son of Zeus and Hera, but he is more at home in slaughter than among the gods on Olympus.",
+        "ru": "Арей — бог войны в его первобытном обличье: боевой клич, копьё, которое убивает, и ярость, которая никогда не кончается миром. Он сын Зевса и Геры, но чувствует себя увереннее в резне, чем среди богов Олимпа.",
+        "el": "Ο Άρης είναι ο θεός του πολέμου στην ωμή του μορφή: η κραυγή της μάχης, το δόρυ που σκοτώνει και η μανία που δεν τελειώνει ποτέ με ειρήνη. Είναι γιος του Δία και της Ήρας, αλλά νιώθει πιο άνετα στη σφαγή παρά ανάμεσα στους θεούς του Ολύμπου."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.851-863",
+      "text": {
+        "en": "In the fifth book Ares charges at Diomedes, and Athena turns his spear aside. Diomedes' spear, guided by Athena, strikes him in the belly, and he roars as loudly as nine or ten thousand men, so that Trojans and Achaeans alike shake with fear.",
+        "ru": "В пятой песни Арей бросается на Диомеда, но Афина отводит его копьё. Копьё Диомеда, направленное Афиной, ранит бога в живот; тот ревёт, как девять или десять тысяч мужей в бою, и троянцы с ахейцами трепещут от страха.",
+        "el": "Στο πέμπτο βιβλίο ο Άρης ορμά εναντίον του Διομήδη, και η Αθηνά εκτρέπει το δόρυ του. Το δόρυ του Διομήδη, με την καθοδήγηση της Αθηνάς, τον πληγώνει στην κοιλιά, κι εκείνος βρυχάται σαν να φωνάζουν εννιά ή δέκα χιλιάδες άνδρες, ώστε Τρώες και Αχαιοί τρέμουν από φόβο."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.391-417",
+      "text": {
+        "en": "In the battle of the gods, Ares attacks Athena first, spearing her aegis. She answers with a stone that fells him across seven plethra. Aphrodite takes his hand and leads him away, groaning, while Athena laughs at his fall.",
+        "ru": "В битве богов Арей первым бросается на Афину и копьём бьёт в эгиду. Она отвечает камнем, который валит его на семь плетров. Афродита берёт его за руку и уводит прочь, стонущего, а Афина смеётся над его падением.",
+        "el": "Στη μάχη των θεών ο Άρης πρώτος επιτίθεται στην Αθηνά και χτυπά με το δόρυ την αιγίδα της. Εκείνη απαντά με μια πέτρα που τον ρίχνει κάτω σε έκταση επτά πλέθρων. Η Αφροδίτη τον πιάνει από το χέρι και τον οδηγεί μακριά, βογκώντας, ενώ η Αθηνά γελά με την πτώση του."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 4,
+      "ref": "4.439-441",
+      "text": {
+        "en": "Ares and Athena together stir the armies on both sides, and with them come Terror, Fear and Strife, the sister and companion of the man-slaying god.",
+        "ru": "Арей и Афина вместе поднимают на бой войска обеих сторон, и с ними идут Ужас, Страх и Распря, сестра и подруга кровавого Арея.",
+        "el": "Ο Άρης και η Αθηνά ξεσηκώνουν από κοινού τους στρατούς των δύο πλευρών, και μαζί τους έρχονται ο Δείμος, ο Φόβος και η Έριδα, αδελφή και σύντροφος του φονικού θεού."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.30-36",
+      "text": {
+        "en": "Athena takes Ares by the hand, calls him man-destroying and blood-stained, and leads him out of the fighting. Let the Trojans and Achaeans fight, she says; the two of them should withdraw.",
+        "ru": "Афина берёт Арея за руку, называет его губителем людей и окровавленным и уводит из боя: пусть троянцы и ахейцы сражаются, а им двоим лучше отступить.",
+        "el": "Η Αθηνά τον πιάνει από το χέρι, τον αποκαλεί φονιά των θνητών και αιματοβαμμένο, και τον βγάζει από τη μάχη: ας παλέψουν Τρώες και Αχαιοί, λέει, κι αυτοί ας αποσυρθούν."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.385-391",
+      "text": {
+        "en": "The poem recalls that Ares was once bound for thirteen months in a bronze jar by the sons of Aloeus, and would have perished there had a stepmother of his captors not sent word of his plight to the swift messenger god.",
+        "ru": "Поэма вспоминает, что Арея когда-то тринадцать месяцев держали связанным в медном сосуде сыновья Алоя, и он погиб бы там, если бы мачеха его пленителей не сообщила о беде быстрому вестнику богов.",
+        "el": "Το ποίημα θυμίζει ότι ο Άρης είχε δεθεί για δεκατρείς μήνες σε χάλκινο πιθάρι από τους γιους του Αλωέα, και θα είχε χαθεί εκεί αν η μητριά των δεσμοφυλάκων του δεν είχε στείλει τα νέα στον γρήγορο θεό-αγγελιοφόρο."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.590-592",
+      "text": {
+        "en": "Hector charges forward and the Trojan ranks follow him, with Ares and his companion, the goddess of war-cries, at their head.",
+        "ru": "Гектор бросается вперёд, и троянские ряды идут за ним; во главе их — Арей и его спутница, богиня боевого крика.",
+        "el": "Ο Έκτορας ορμά μπροστά και τα τρωικά τάγματα τον ακολουθούν, με τον Άρη και τη σύντροφό του, τη θεά του πολεμικού αλαλαγμού, επικεφαλής."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.889-904",
+      "text": {
+        "en": "Zeus rebukes Ares for whining at his side and calls him the most hateful of the gods on Olympus. Then he orders the god of healing to tend him, and the wounds are soothed at once.",
+        "ru": "Зевс упрекает Арея за хныканье у своего ложа и называет его самым ненавистным из богов Олимпа, но велит целителю богов исцелить его, и раны тотчас затихают.",
+        "el": "Ο Δίας τον επιπλήττει επειδή μινύριζε δίπλα του και τον αποκαλεί το μισητότερο από τους θεούς του Ολύμπου. Έπειτα διατάζει τον θεϊκό γιατρό να τον θεραπεύσει, και οι πληγές του γιατρεύονται αμέσως."
+      }
+    }
+  ],
+  "fate": {
+    "book": 21,
+    "ref": "21.406-417",
+    "text": {
+      "en": "Athena's stone brings him down, and Aphrodite leads him out of the battle. The poem does not kill him, for he is immortal; it sends him away wounded and groaning, out of the fighting.",
+      "ru": "Камень Афины валит его наземь, и Афродита уводит его из боя. Поэма не убивает его: он бессмертен, но уходит из битвы раненым и стонущим.",
+      "el": "Η πέτρα της Αθηνάς τον ρίχνει κάτω, και η Αφροδίτη τον βγάζει από τη μάχη. Το ποίημα δεν τον σκοτώνει, αφού είναι αθάνατος· τον στέλνει μακριά πληγωμένο και βογκώντας, έξω από τη μάχη."
+    }
+  },
+  "quotes": [
+    {
+      "book": 5,
+      "ref": "5.889-891",
+      "grc": "μή τί μοι ἀλλοπρόσαλλε παρεζόμενος μινύριζε.\nἔχθιστος δέ μοί ἐσσι θεῶν οἳ Ὄλυμπον ἔχουσιν·\nαἰεὶ γάρ τοι ἔρις τε φίλη πόλεμοί τε μάχαι τε.",
+      "en": "Do not come whining here, Sir Facing-both-ways. I hate you worst of all the gods in Olympus, for you are ever fighting and making mischief.",
+      "ru": "Смолкни, о ты, переметник! не вой, близ меня воссидящий!\nТы ненавистнейший мне меж богов, населяющих небо!\nТолько тебе и приятны вражда, да раздоры, да битвы!",
+      "el": "᾽Εδῶ μὴ κάθεσ᾽, ἄστατε, ὡσὰν παιδὶ νὰ κλαίης·\nκαὶ ἀπ’ τοὺς θεοὺς τοῦ ᾽Ολύμπου σὲ μισῶ μὲ τὴν καρδιά μου,\nὅτι τὴν ἔριδ’ ἀγαπᾶς, τὲς μάχες, τοὺς πολέμους."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/ares.webp",
+    "title": {
+      "en": "Ares Borghese, Roman marble copy of a Greek original, Louvre Ma 866",
+      "ru": "Арей Боргезе, римская мраморная копия греческого оригинала, Лувр, Ma 866",
+      "el": "Ο Άρης Μπορχέζε, ρωμαϊκό μαρμάρινο αντίγραφο ελληνικού πρωτοτύπου, Λούβρο, Ma 866"
+    },
+    "sourceId": "commons-nguyen-ares-cc-by-2-5",
+    "credit": "Musée du Louvre, Ma 866; photo: Marie-Lan Nguyen, CC BY 2.5, via Wikimedia Commons",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ares_Borghese_Louvre_Ma_866_n01.jpg"
+  }
+}

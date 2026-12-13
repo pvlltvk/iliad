@@ -7,9 +7,18 @@ import type { Issue, IssueCode } from './validate.ts';
 type Segment = string | string[];
 
 const CHARACTER_IDS: Record<Side, string[]> = {
-  achaean: ['achilles', 'agamemnon', 'odysseus', 'ajax', 'diomedes', 'nestor', 'patroclus', 'menelaus'],
-  trojan: ['hector', 'paris', 'priam', 'aeneas', 'andromache', 'hecuba'],
-  god: ['zeus', 'hera', 'athena', 'apollo', 'thetis', 'poseidon'],
+  achaean: [
+    'achilles', 'agamemnon', 'odysseus', 'ajax', 'diomedes', 'nestor', 'patroclus', 'menelaus',
+    'calchas', 'idomeneus', 'phoenix', 'antilochus',
+  ],
+  trojan: [
+    'hector', 'paris', 'priam', 'aeneas', 'andromache', 'hecuba',
+    'sarpedon', 'glaucus', 'polydamas', 'helen',
+  ],
+  god: [
+    'zeus', 'hera', 'athena', 'apollo', 'thetis', 'poseidon',
+    'ares', 'hephaestus', 'hermes', 'aphrodite',
+  ],
 };
 
 function makeCharacter(id: string, side: Side): Character {
@@ -175,9 +184,9 @@ describe('validateDataset: valid input', () => {
     expect(validateDataset(makeValidDataset(), 'partial')).toEqual([]);
   });
 
-  it('fixture has 20 characters split 8/6/6', () => {
+  it('fixture has 32 characters split 12/10/10', () => {
     const data = makeValidDataset();
-    expect(data.characters).toHaveLength(20);
+    expect(data.characters).toHaveLength(32);
     for (const side of Object.keys(SIDE_COUNTS) as Side[]) {
       expect(data.characters.filter((c) => c.side === side)).toHaveLength(SIDE_COUNTS[side]);
     }
@@ -684,21 +693,21 @@ describe('validateDataset: coordinates', () => {
 });
 
 describe('validateDataset: count (full only)', () => {
-  it('reports fewer than 20 characters in full mode', () => {
+  it('reports fewer than 32 characters in full mode', () => {
     const data = mutated((d) => {
       d.characters.pop();
     });
     expectIssue(validateDataset(data, 'full'), 'count', 'characters');
   });
 
-  it('reports more than 20 characters in full mode', () => {
+  it('reports more than 32 characters in full mode', () => {
     const data = mutated((d) => {
       d.characters.push(makeCharacter('extra', 'god'));
     });
     expectIssue(validateDataset(data, 'full'), 'count', 'characters');
   });
 
-  it('reports a wrong side split with 20 characters in full mode', () => {
+  it('reports a wrong side split with 32 characters in full mode', () => {
     const data = mutated((d) => {
       d.characters[0]!.side = 'trojan';
     });

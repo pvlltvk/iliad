@@ -118,5 +118,5 @@ export interface Dataset {
   meta: Meta;
 }
 
-export const SIDE_COUNTS: Record<Side, number> = { achaean: 8, trojan: 6, god: 6 };
+export const SIDE_COUNTS: Record<Side, number> = { achaean: 12, trojan: 10, god: 10 };
 export const MAX_BOOK = 24;

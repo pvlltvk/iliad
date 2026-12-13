@@ -1,0 +1,150 @@
+{
+  "id": "hephaestus",
+  "side": "god",
+  "name": {
+    "en": "Hephaestus",
+    "ru": "Гефест",
+    "el": "Ήφαιστος",
+    "grc": "Ἥφαιστος"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.571",
+      "grc": "κλυτοτέχνης",
+      "text": {
+        "en": "famed craftsman",
+        "ru": "славный мастер",
+        "el": "ο ένδοξος τεχνίτης"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.607",
+      "grc": "ἀμφιγυήεις",
+      "text": {
+        "en": "lame",
+        "ru": "хромоногий",
+        "el": "ο χωλός"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Hephaestus is the smith of the gods and the son of Hera. He is lame in both feet, yet his craft has no equal among the immortals: he builds the halls of Olympus and works the bronze and gold that heroes wear. The gods laugh at his limp, but nothing they own is better made than what he makes.",
+        "ru": "Гефест — кузнец богов и сын Геры. Он хром на обе ноги, и всё же ремесло его не знает равных среди бессмертных: он строит чертоги Олимпа и работает бронзой и золотом, из которых куются доспехи героев. Боги смеются над его хромотой, но ничто из их вещей не сделано лучше того, что делает он.",
+        "el": "Ο Ήφαιστος είναι ο σιδεράς των θεών και γιος της Ήρας. Είναι χωλός και στα δύο πόδια, όμως η τέχνη του δεν έχει ισάξιο ανάμεσα στους αθανάτους: χτίζει τα παλάτια του Ολύμπου και δουλεύει τον μπρούντζο και τον χρυσό που φορούν οι ήρωες. Οι θεοί γελούν με το χωλό του βάδισμα, όμως τίποτα από όσα έχουν δεν είναι καλύτερα φτιαγμένο από όσα φτιάχνει εκείνος."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.571-583",
+      "text": {
+        "en": "When Zeus and Hera quarrel at the feast, Hephaestus takes his mother's side and begs her to give way to their father, so that the banquet is not spoiled.",
+        "ru": "Когда на пиру Зевс и Гера ссорятся, Гефест встаёт на сторону матери и просит её уступить отцу, чтобы пир не был испорчен.",
+        "el": "Όταν ο Δίας και η Ήρα τσακώνονται στο συμπόσιο, ο Ήφαιστος παίρνει το μέρος της μητέρας του και την παρακαλεί να υποχωρήσει στον πατέρα, για να μη χαλάσει το γλέντι."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.369-617",
+      "text": {
+        "en": "In Book 18 Thetis comes to his forge to ask for new armour for Achilles. Hephaestus gladly makes a shield, a breastplate, a helmet and greaves, and Thetis carries the finished armour down from Olympus.",
+        "ru": "В восемнадцатой песни Фетида приходит в его кузню просить доспехи для Ахиллеса. Гефест охотно делает щит, нагрудник, шлем и поножи, и Фетида уносит готовое вооружение с Олимпа.",
+        "el": "Στη δέκατη όγδοη ραψωδία η Θέτιδα έρχεται στη σιδηρουργία του για να ζητήσει όπλα για τον Αχιλλέα. Ο Ήφαιστος φτιάχνει με ευχαρίστηση ασπίδα, θώρακα, περικεφαλαία και κνημίδες, και η Θέτιδα κατεβαίνει από τον Όλυμπο με τα έτοιμα όπλα."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.590-594",
+      "text": {
+        "en": "He recalls how Zeus caught him by the foot and flung him from the threshold of heaven. He fell all day, and at sunset came down on Lemnos, where the Sintians nursed him.",
+        "ru": "Он вспоминает, как Зевс схватил его за ногу и сбросил с небесного порога: он падал весь день и на закате упал на Лемнос, где его выходили синтийцы.",
+        "el": "Θυμάται πώς ο Δίας τον άρπαξε από το πόδι και τον πέταξε από το ουράνιο κατώφλι: έπεσε όλη τη μέρα, και όταν έδυσε ο ήλιος προσγειώθηκε στη Λήμνο, όπου τον περιποιήθηκαν οι Σίντιοι."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.607-608",
+      "text": {
+        "en": "He has built a separate house on Olympus for each of the gods, with his clever mind.",
+        "ru": "Он построил каждому из богов его собственный дом на Олимпе, своим изощрённым умом.",
+        "el": "Με το επινοητικό του μυαλό έχει φτιάξει για κάθε θεό το δικό του σπίτι στον Όλυμπο."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.101-108",
+      "text": {
+        "en": "He made the sceptre that passes from Zeus to Hermes, from Hermes to Pelops, and on down the line to Agamemnon.",
+        "ru": "Он выковал скипетр, который переходит от Зевса к Гермесу, от Гермеса к Пелопу и дальше, к Агамемнону.",
+        "el": "Έφτιαξε το σκήπτρο που περνά από τον Δία στον Ερμή, από τον Ερμή στον Πέλοπα, και ως τον Αγαμέμνονα."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.369-383",
+      "text": {
+        "en": "Thetis finds him at work on twenty tripods that will roll about on their own golden wheels.",
+        "ru": "Фетида застаёт его за работой: он делает двадцать треножников, которые сами катятся на золотых колёсах.",
+        "el": "Η Θέτιδα τον βρίσκει στο εργαστήριο, να δουλεύει είκοσι τρίποδες με χρυσούς τροχούς που κυλούν μόνοι τους."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.609-617",
+      "text": {
+        "en": "He finishes the armour for Achilles, and Thetis snatches it up and dives down from snowy Olympus like a hawk.",
+        "ru": "Он заканчивает доспехи для Ахиллеса; Фетида хватает их и, как ястреб, слетает с заснеженного Олимпа.",
+        "el": "Τελειώνει τα όπλα για τον Αχιλλέα· η Θέτιδα τα αρπάζει και κατεβαίνει σαν γεράκι από τον χιονισμένο Όλυμπο."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.330-342",
+      "text": {
+        "en": "Hera orders him to set the river Xanthus on fire, and he sends flames across the plain, burning the trees along its banks.",
+        "ru": "Гера велит ему поджечь Ксанф, и он пускает пламя по равнине, сжигая деревья на его берегах.",
+        "el": "Η Ήρα του ζητά να βάλει φωτιά στον Ξάνθο και στα δέντρα της όχθης του, και εκείνος τα ανάβει."
+      }
+    }
+  ],
+  "fate": {
+    "book": 21,
+    "ref": "21.379-381",
+    "text": {
+      "en": "Hera stops him: at her word he quenches the fire he has turned on the river, and the poem never shows him acting again.",
+      "ru": "Гера останавливает его: по её слову он гасит огонь, которым обжёг реку, и поэма больше не показывает его в действии.",
+      "el": "Η Ήρα τον σταματά: με τον λόγο της σβήνει τη φωτιά που έβαλε στον ποταμό, και το ποίημα δεν τον ξαναδείχνει να δρα."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.591-594",
+      "grc": "ῥῖψε ποδὸς τεταγὼν ἀπὸ βηλοῦ θεσπεσίοιο,\nπᾶν δʼ ἦμαρ φερόμην, ἅμα δʼ ἠελίῳ καταδύντι\nκάππεσον ἐν Λήμνῳ, ὀλίγος δʼ ἔτι θυμὸς ἐνῆεν·\nἔνθά με Σίντιες ἄνδρες ἄφαρ κομίσαντο πεσόντα.",
+      "en": "…he caught me by the foot and flung me from the heavenly threshold. All day long from morn till eve, was I falling, till at sunset I came to ground in the island of Lemnos, and there I lay, with very little life left in me, till the Sintians came and tended me.",
+      "ru": "Ринул, за ногу схватив, и низвергнул с небесного прага:\nНесся стремглав я весь день и с закатом блестящего солнца\nПал на божественный Лемнос, едва сохранивший дыханье.\nТам синтийские мужи меня дружелюбно прияли.",
+      "el": "μ’ ἔπιασε καὶ μ’ ἀπόλυσε τοῦ ᾽Ολύμπου ἀπ’ τὸ κατώφλι.\nὉλημερὶς ἐγύριζα, καὶ ὁ ἥλιος εἶχε δύσει\nὅταν στὴν Λῆμνον ἔπεσα κοντὰ νὰ βγῆ ἡ ψυχή μου·\nκαὶ ἄνθρωποι Σίντιες ἐκεῖ μὲ περιποιηθῆκαν."
+    }
+  ],
+  "image": {
+    "book": 18,
+    "ref": "18.614-617",
+    "file": "images/characters/hephaestus.webp",
+    "title": {
+      "en": "Hephaestus hands Achilles' new armour to Thetis; Attic red-figure kylix by the Foundry Painter, c. 490–480 BC, Berlin F 2294",
+      "ru": "Гефест передаёт Фетиде доспехи Ахиллеса; аттический краснофигурный килик Мастера литейной, около 490–480 гг. до н. э., Берлин F 2294",
+      "el": "Ο Ήφαιστος δίνει στη Θέτιδα την πανοπλία του Αχιλλέα· αττικός ερυθρόμορφος κύλικας του Foundry Painter, περ. 490–480 π.Χ., Βερολίνο F 2294"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Antikensammlung Berlin, F 2294; photo: Bibi Saint-Pol",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hephaistos_Thetis_at_Kylix_by_the_Foundry_Painter_Antikensammlung_Berlin_F2294.jpg"
+  }
+}

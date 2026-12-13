@@ -1,0 +1,148 @@
+{
+  "id": "hecuba",
+  "side": "trojan",
+  "name": {
+    "en": "Hecuba",
+    "ru": "Гекуба",
+    "el": "Εκάβη",
+    "grc": "Ἑκάβη"
+  },
+  "firstBook": 6,
+  "epithets": [
+    {
+      "book": 6,
+      "ref": "6.251",
+      "grc": "ἠπιόδωρος",
+      "text": {
+        "en": "gentle-giving, kindly",
+        "ru": "щедрая и ласковая",
+        "el": "ευγενική και γενναιόδωρη"
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.264",
+      "grc": "πότνια μῆτερ",
+      "text": {
+        "en": "queenly mother",
+        "ru": "царственная матерь",
+        "el": "η σεβαστή μητέρα"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Hecuba is queen of Troy, wife of Priam and mother of many of the city's princes. Her sons Hector and Paris are the best known: Hector is the city's defender, and Paris is the reason the war began. When the poem opens she is already a mother whose household has been drawn into a war she did not choose.",
+        "ru": "Гекуба — царица Трои, жена Приама и мать многих троянских царевичей. Самые известные из её сыновей — Гектор, защитник города, и Парис, из-за которого началась война. К началу поэмы она уже мать, чей дом втянут в войну, которую она не выбирала.",
+        "el": "Η Εκάβη είναι βασίλισσα της Τροίας, γυναίκα του Πριάμου και μητέρα πολλών πριγκίπων της πόλης. Οι πιο γνωστοί από τους γιους της είναι ο Έκτορας, ο υπερασπιστής της πόλης, και ο Πάρης, εξαιτίας του οποίου ξέσπασε ο πόλεμος. Όταν ανοίγει το ποίημα, είναι ήδη μητέρα της οποίας το σπίτι έχει παρασυρθεί σε έναν πόλεμο που δεν διάλεξε."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.286-311",
+      "text": {
+        "en": "When Hector comes back into the city, Hecuba is the one who gathers the older women. She takes the finest robe from her chamber, the embroidered work of Sidonian women that Paris brought home from Sidon, and lays it before Athena with a vow: twelve heifers if the goddess will break Diomedes' spear. Athena shakes her head and refuses.",
+        "ru": "Когда Гектор возвращается в город, именно Гекуба созывает старейших женщин. Она берёт из своей кладовой лучшее платье, узорную работу сидонских мастериц, которое привёз из Сидона Парис, и кладёт его перед Афиной с обетом: двенадцать телиц, если богиня сломит копьё Диомеда. Афина качает головой и отказывает.",
+        "el": "Όταν ο Έκτορας γυρίζει στην πόλη, η Εκάβη είναι εκείνη που καλεί τις μεγαλύτερες γυναίκες. Παίρνει από τον θάλαμό της τον πιο περίτεχνο πέπλο, κέντημα των Σιδονίων γυναικών, που το έφερε από τη Σιδώνα ο Πάρης, και το αφιερώνει στην Αθηνά με έναν όρκο: δώδεκα βόδια, αν η θεά συντρίψει το δόρυ του Διομήδη. Η Αθηνά κουνά το κεφάλι της και αρνείται."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.79-89",
+      "text": {
+        "en": "While Achilles comes on, his mother bares her breast and begs Hector to come inside the wall. She has nursed him, she says, and she begs him to fight from behind the walls. Hector does not turn. He stands his ground, and the dogs at the Achaean ships are the fate she sees for him.",
+        "ru": "Пока Ахиллес приближается, мать обнажает грудь и умоляет Гектора войти за стены. Она вскормила его, говорит она, и просит сражаться из-за стены. Гектор не оборачивается: он стоит на месте, а собаки у ахейских кораблей — та участь, которую она видит для него.",
+        "el": "Καθώς έρχεται ο Αχιλλέας, η μητέρα του γυμνώνει το στήθος και τον παρακαλεί να μπει μέσα στο τείχος. Τον θήλασε, λέει, και τον ικετεύει να πολεμήσει πίσω από τα τείχη. Ο Έκτορας δεν γυρίζει. Στέκεται στη θέση του, και τα σκυλιά στα πλοία των Αχαιών είναι η μοίρα που βλέπει εκείνη για εκείνον."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 6,
+      "ref": "6.251-265",
+      "text": {
+        "en": "Coming to meet him in the city, his mother offers him sweet wine to pour for Zeus and the gods. Hector refuses: wine would unnerve his limbs and make him forget his courage.",
+        "ru": "Выйдя ему навстречу в городе, мать предлагает сладкое вино, чтобы он совершил возлияние Зевсу и богам. Гектор отказывается: вино ослабит его члены и заставит забыть о мужестве.",
+        "el": "Όταν τον συναντά στην πόλη, η μητέρα του του προσφέρει γλυκό κρασί για να κάνει σπονδή στον Δία και στους θεούς. Ο Έκτορας αρνείται: το κρασί θα του χαλαρώσει τα μέλη και θα τον κάνει να ξεχάσει το θάρρος του."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.405-411",
+      "text": {
+        "en": "When Hector lies dead, she tears her hair and throws off her shining veil, crying out at the sight of her son. His father groans, and the people wail through the whole city, as if all Ilios were burning from the citadel down.",
+        "ru": "Когда Гектор мёртв, она рвёт волосы и отбрасывает блестящее покрывало, вскрикивая при виде сына. Отец стонет, а народ плачет по всему городу, словно вся Илион горит от акрополя до основания.",
+        "el": "Όταν ο Έκτορας είναι νεκρός, σκίζει τα μαλλιά της και πετά το λαμπερό της κάλυμμα, φωνάζοντας στη θέα του γιου της. Ο πατέρας οδύρεται, κι όλη η πόλη θρηνεί, σαν να καίγεται ολόκληρη η Ίλιος από την ακρόπολη ως τα θεμέλια."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.430-436",
+      "text": {
+        "en": "She leads the Trojan women in lament. She cries that she is left wretched, since the son who was the city's pride day and night has been taken by death and fate.",
+        "ru": "Она возглавляет плач троянок: несчастная, говорит она, что ей теперь жить, когда сына, гордость города днём и ночью, настигли смерть и судьба.",
+        "el": "Επικεφαλής του θρήνου των Τρωάδων, λέει ότι είναι δυστυχισμένη: τι να ζήσει πια, αφού ο γιος της, που ήταν η καύχηση της πόλης μέρα και νύχτα, το βρήκε ο θάνατος και η μοίρα."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.283-290",
+      "text": {
+        "en": "Priam is about to set out for the Achaean camp to ransom Hector's body. Hecuba brings him wine in a golden cup, so that he can pour a libation to Zeus and pray for a safe return home.",
+        "ru": "Приам собирается в ахейский стан, чтобы выкупить тело Гектора. Гекуба подносит ему вино в золотом кубке, чтобы он совершил возлияние Зевсу и помолился о возвращении домой.",
+        "el": "Ο Πρίαμος ετοιμάζεται να πάει στο στρατόπεδο των Αχαιών για να λυτρώσει το σώμα του Έκτορα. Η Εκάβη του φέρνει κρασί σε χρυσό κύπελλο, για να κάνει σπονδή στον Δία και να προσευχηθεί για ασφαλή επιστροφή στο σπίτι."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.747-749",
+      "text": {
+        "en": "Hecuba leads the lament over the body, calling Hector the dearest of all her sons, who was dear to the gods while he lived.",
+        "ru": "Гекуба ведёт плач над телом: Гектор, любезнейший из всех её сыновей, был дорог богам, пока жил.",
+        "el": "Η Εκάβη οδηγεί τον θρήνο πάνω από το σώμα: ο Έκτορας, ο πιο αγαπημένος από τους γιους της, ήταν αγαπητός στους θεούς όσο ζούσε."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.747-749",
+    "text": {
+      "en": "The Iliad ends with Hector's funeral and does not say what becomes of Hecuba. She outlives her son, and the city still stands when the poem closes. Her own end lies outside the poem.",
+      "ru": "Илиада заканчивается погребением Гектора и не рассказывает о судьбе Гекубы. Она переживает сына, и город ещё стоит, когда поэма заканчивается; её собственный конец лежит за пределами поэмы.",
+      "el": "Η Ιλιάδα τελειώνει με την κηδεία του Έκτορα και δεν λέει τι γίνεται με την Εκάβη. Επιζεί του γιου της, και η πόλη στέκεται ακόμη όταν κλείνει το ποίημα· το δικό της τέλος βρίσκεται έξω από το ποίημα."
+    }
+  },
+  "quotes": [
+    {
+      "book": 22,
+      "ref": "22.82-83",
+      "grc": "Ἕκτορ τέκνον ἐμὸν τάδε τʼ αἴδεο καί μʼ ἐλέησον\nαὐτήν, εἴ ποτέ τοι λαθικηδέα μαζὸν ἐπέσχον·",
+      "en": "Hector, my son, spurn not this breast, but have pity upon me too: if I have ever given you comfort from my own bosom…",
+      "ru": "Сын мой! почти хоть сие, пожалей хоть матери бедной!\nЕсли я детский твой плач утоляла отрадною грудью,",
+      "el": "σεβάσου καὶ λυπήσου ἐμέ· θυμήσου, ὦ ποθητέ μου,\nἂν τὰ παυσίλυπα βυζιὰ σοῦ ἔδωκα μιὰ μέρα·"
+    },
+    {
+      "book": 24,
+      "ref": "24.748-749",
+      "grc": "Ἕκτορ ἐμῷ θυμῷ πάντων πολὺ φίλτατε παίδων,\nἦ μέν μοι ζωός περ ἐὼν φίλος ἦσθα θεοῖσιν·",
+      "en": "dearest to me of all my children. So long as you were alive the gods loved you well…",
+      "ru": "Гектор, из всех мне детей наиболее сердцу любезный!\nБыл у меня и живой ты богам всемогущим любезен;",
+      "el": "Ἕκτορ, ὦ τὸ ἀκριβότερο ἀπ’ ὅλα τὰ παιδιά μου,\nκαὶ ὅταν μοῦ ἐζοῦσες, οἱ θεοί, γλυκέ μου, σ’ ἀγαποῦσαν"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/hecuba.webp",
+    "title": {
+      "en": "Hector arming, with Priam and Hecuba, Attic red-figure amphora by Euthymides, c. 510 BC",
+      "ru": "Гектор вооружается, рядом Приам и Гекуба. Аттическая краснофигурная амфора Эвтимида, ок. 510 до н. э.",
+      "el": "Ο Έκτορας οπλίζεται, με τον Πρίαμο και την Εκάβη. Αττικός ερυθρόμορφος αμφορέας του Ευθυμίδη, γύρω στο 510 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Staatliche Antikensammlungen, Munich, inv. 2307; photo: Bibi Saint-Pol",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hektor_arming_Staatliche_Antikensammlungen_2307.jpg"
+  }
+}

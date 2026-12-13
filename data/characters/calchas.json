@@ -1,0 +1,148 @@
+{
+  "id": "calchas",
+  "side": "achaean",
+  "name": {
+    "en": "Calchas",
+    "ru": "Калхас",
+    "el": "Κάλχας",
+    "grc": "Κάλχας"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.69",
+      "grc": "οἰωνοπόλων ὄχʼ ἄριστος",
+      "text": {
+        "en": "best of bird-readers",
+        "ru": "лучший из птицегадателей",
+        "el": "ο καλύτερος από τους οιωνοσκόπους"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.69",
+      "grc": "Θεστορίδης",
+      "text": {
+        "en": "son of Thestor",
+        "ru": "Фесторид, сын Фестора",
+        "el": "ο γιος του Θέστορα"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Calchas son of Thestor is the seer of the Achaean army. When the leaders need to know what the gods want, they turn to him, and they trust him as much as they fear him, because a word from him can change the mood of a whole army.",
+        "ru": "Калхас, сын Фестора, — прорицатель ахейского войска. Когда вождям нужно знать волю богов, они обращаются к нему; ему доверяют так же, как его боятся, ведь одно его слово способно переменить настроение целого войска.",
+        "el": "Ο Κάλχας, γιος του Θέστορα, είναι ο μάντης του αχαϊκού στρατού. Όταν οι αρχηγοί θέλουν να μάθουν τη θέληση των θεών, απευθύνονται σε εκείνον· τον εμπιστεύονται όσο και τον φοβούνται, γιατί ένας λόγος του μπορεί να αλλάξει τη διάθεση ολόκληρου του στρατού."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.68-100",
+      "text": {
+        "en": "In Book 1 he stands up while the plague is killing the army. He claims to know what is, what has been and what will be, and he has brought the fleet to Troy by the gift Apollo gave him. He speaks only after Achilles swears to protect him from the king, and then he names the cause: the god is angry because Agamemnon has dishonoured his priest.",
+        "ru": "В первой песни он встаёт, когда язва косит войско. Он знает всё, что было, что есть и что будет, и привёл флот к Илиону благодаря дару, который ему дал Феб. Говорить он соглашается лишь после того, как Ахиллес поклянётся защитить его от царя; тогда он называет причину: бог гневен, потому что Агамемнон обесчестил его жреца.",
+        "el": "Στο πρώτο βιβλίο σηκώνεται όταν η νόσος θερίζει τον στρατό. Λέει πως γνωρίζει όσα είναι, όσα έγιναν και όσα θα γίνουν, και ότι οδήγησε τον στόλο στην Τροία με το χάρισμα που του έδωσε ο Απόλλων. Μιλά μόνο αφού ο Αχιλλέας του δώσει όρκο ότι θα τον προστατεύσει από τον βασιλιά· τότε λέει την αιτία: ο θεός οργίζεται επειδή ο Αγαμέμνονας ατίμασε τον ιερέα του."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.308-330",
+      "text": {
+        "en": "In Book 2, while the fleet is still at Aulis, a snake darts out from under the altar up into a plane tree, eats eight sparrow fledglings and their mother, and is turned to stone. Calchas reads it at once: nine years of war, and in the tenth year the city will fall. The army stays and fights on the strength of his word.",
+        "ru": "Во второй песни, пока флот ещё стоит в Авлиде, из-под алтаря змей взвивается на платан, съедает восьмерых птенцов воробьихи вместе с матерью и обращается в камень. Калхас тотчас истолковывает знамение: девять лет войны, а на десятом году падёт город. Войско остаётся сражаться на его слове.",
+        "el": "Στο δεύτερο βιβλίο, ενώ ο στόλος βρίσκεται ακόμη στην Αυλίδα, ένα φίδι ξεπετιέται κάτω από τον βωμό και ανεβαίνει σε έναν πλάτανο, τρώει οκτώ νεοσσούς στρουθού μαζί με τη μητέρα τους και μεταμορφώνεται σε πέτρα. Ο Κάλχας ερμηνεύει αμέσως το σημάδι: εννέα χρόνια πόλεμος, και τον δέκατο χρόνο θα πέσει η πόλη. Ο στρατός μένει και πολεμά με βάση τον λόγο του."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.68-83",
+      "text": {
+        "en": "He stands up to speak of the plague, but first asks Achilles to swear that he will protect him, because the king is powerful and will be angry.",
+        "ru": "Он встаёт, чтобы говорить о язве, но прежде просит Ахиллеса поклясться защитить его: царь силён и разгневается.",
+        "el": "Σηκώνεται να μιλήσει για τη νόσο, αλλά πρώτα ζητά από τον Αχιλλέα να ορκιστεί ότι θα τον προστατεύσει, γιατί ο βασιλιάς είναι ισχυρός και θα οργιστεί."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.84-91",
+      "text": {
+        "en": "Achilles swears by Apollo that no Achaean will lay a hand on Calchas while Achilles lives, not even if the prophet names Agamemnon himself.",
+        "ru": "Ахиллес клянется Аполлоном, что, пока он жив, никто из ахейцев не поднимет руки на Калхаса, даже если тот назовёт Агамемнона.",
+        "el": "Ο Αχιλλέας ορκίζεται στον Απόλλωνα ότι, όσο ζει, κανένας Αχαιός δεν θα ακουμπήσει τον Κάλχα, ακόμη κι αν ο μάντης κατονομάσει τον ίδιο τον Αγαμέμνονα."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.93-100",
+      "text": {
+        "en": "He gives the cause: the god is angry because Agamemnon kept the priest’s daughter and refused the ransom. She must go home to her father without payment, and a sacred hecatomb must be sent to Chryse before the plague lifts.",
+        "ru": "Он называет причину: бог гневен на Агамемнона, который обесчестил жреца, не отдал его дочь и отверг выкуп. Девушку нужно вернуть отцу без платы, а в Хрису отправить священную жертву, и тогда бог смилуется.",
+        "el": "Λέει την αιτία: ο θεός οργίζεται επειδή ο Αγαμέμνονας ατίμασε τον ιερέα, δεν άφησε την κόρη του και απέρριψε τα λύτρα. Η κοπέλα πρέπει να γυρίσει στον πατέρα της χωρίς αντάλλαγμα, και στη Χρύση να σταλεί ιερή εκατόμβη· τότε ο θεός θα μαλακώσει."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.105-108",
+      "text": {
+        "en": "Agamemnon turns on him as a prophet of evil who has never told him anything good.",
+        "ru": "Агамемнон обрушивается на него: вещун бедствий, он никогда не сказал ему ничего доброго.",
+        "el": "Ο Αγαμέμνονας στρέφεται εναντίον του: τον αποκαλεί μάντη κακών, που ποτέ δεν του είπε κάτι καλό."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.45-47",
+      "text": {
+        "en": "In Book 13 a god takes Calchas’ shape and voice to encourage the two Ajaxes at the ships.",
+        "ru": "В тринадцатой песни бог принимает облик и голос Калхаса, чтобы ободрить обоих Аяксов у кораблей.",
+        "el": "Στο δέκατο τρίτο βιβλίο ένας θεός παίρνει τη μορφή και τη φωνή του Κάλχα για να ενθαρρύνει τους δύο Αίαντες στα πλοία."
+      }
+    }
+  ],
+  "fate": {
+    "book": 13,
+    "ref": "13.68-71",
+    "text": {
+      "en": "The Iliad never tells how Calchas dies. The last thing it says about him is that the figure who spoke to the Ajaxes was not the real seer and bird-reader. Later writers tell of a death after a rival seer defeated him, but that is not in Homer.",
+      "ru": "«Илиада» не рассказывает о смерти Калхаса. Последнее, что о нём сказано, — что тот, кто говорил с Аяксами, не был настоящим прорицателем и гадателем по птицам. Позднейшие авторы рассказывают, что он погиб, проиграв спор другому прорицателю, но у Гомера этого нет.",
+      "el": "Η Ιλιάδα δεν λέει πώς πέθανε ο Κάλχας. Το τελευταίο που λέει γι’ αυτόν είναι ότι εκείνος που μίλησε στους Αίαντες δεν ήταν ο πραγματικός μάντης και οιωνοσκόπος. Μεταγενέστεροι συγγραφείς αφηγούνται ότι πέθανε μετά από ήττα σε διαγωνισμό με έναν άλλον μάντη, όμως αυτό δεν υπάρχει στον Όμηρο."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.88-91",
+      "grc": "οὔ τις ἐμεῦ ζῶντος καὶ ἐπὶ χθονὶ δερκομένοιο\nσοὶ κοίλῃς παρὰ νηυσί βαρείας χεῖρας ἐποίσει\nσυμπάντων Δαναῶν, οὐδʼ ἢν Ἀγαμέμνονα εἴπῃς,\nὃς νῦν πολλὸν ἄριστος Ἀχαιῶν εὔχεται εἶναι.",
+      "en": "not a Danaan at our ships shall lay his hand upon you, while I yet live to look upon the face of the earth—no, not though you name Agamemnon himself, who is by far the foremost of the Achaeans.",
+      "ru": "Нет, пред судами никто, покуда живу я и вижу,\nРук на тебя дерзновенных, клянуся, никто не подымет\nВ стане ахеян; хотя бы назвал самого ты Атрида,\nВластию ныне верховной гордящегось в рати ахейской.",
+      "el": "ὅσο ἐγὼ ζῶ κι ἐδῶ στὴν γῆν βλέπω τὸ φῶς τοῦ ἡλίου,\nβαρὺ κανεὶς ἐπάνω σου τὸ χέρι δὲν θὰ βάλη\nτῶν Δαναῶν ὅλων κανείς, καὶ μήτε ὁ ᾽Αγαμέμνων\nποὺ σήμερα τῶν ᾽Αχαιῶν καυχᾶται ὅτ’ εἶναι ὁ πρῶτος."
+    },
+    {
+      "book": 2,
+      "ref": "2.328-329",
+      "grc": "ὣς ἡμεῖς τοσσαῦτʼ ἔτεα πτολεμίξομεν αὖθι,\nτῷ δεκάτῳ δὲ πόλιν αἱρήσομεν εὐρυάγυιαν.",
+      "en": "so shall we fight nine years at Troy, but in the tenth shall take the town.",
+      "ru": "Столько, ахейцы, годов воевать мы под Троею будем;\nНо в десятый разрушим обширную стогнами Трою. —",
+      "el": "κι ἐμεῖς θὰ πολεμήσωμεν αὐτοῦ χρόνους ἐννέα,\nκαὶ ἡ πόλις ἡ πλατύδρομη στὸν δέκατον θὰ πέση."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/calchas.webp",
+    "title": {
+      "en": "Sacrifice of Iphigenia at Aulis: Calchas watches, Agamemnon covers his head, Pompeii wall painting, Naples MAN inv. 9112",
+      "ru": "Жертвоприношение Ифигении: Калхас наблюдает, Агамемнон закрывает голову; фреска из Помпей, Неаполь, MAN, инв. 9112",
+      "el": "Η θυσία της Ιφιγένειας στην Αυλίδα: ο Κάλχας παρακολουθεί, ο Αγαμέμνονας σκεπάζει το κεφάλι του· τοιχογραφία από την Πομπηία, Εθνικό Αρχαιολογικό Μουσείο Νάπολης, inv. 9112"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Museo Archeologico Nazionale di Napoli, inv. 9112; photo: Marie-Lan Nguyen (Jastrow)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresco_Iphigeneia_MAN_Naples.jpg"
+  }
+}
