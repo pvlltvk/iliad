@@ -84,13 +84,26 @@ The site is static, so any static file server works.
 
 ```sh
 npm run build
-DEPLOY_TARGET=user@host:/absolute/path npm run deploy -- --dry-run   # prints the rsync command, sends nothing
-DEPLOY_TARGET=user@host:/absolute/path npm run deploy
+DEPLOY_TARGET=user@host:/srv/iliad npm run deploy -- --dry-run   # prints the rsync command, offline, sends nothing
+DEPLOY_TARGET=user@host:/srv/iliad npm run deploy -- --plan      # rsync -n --itemize-changes: read-only preview against the server
+DEPLOY_TARGET=user@host:/srv/iliad npm run deploy
 ```
 
-`npm run deploy` runs `rsync -avz --delete --exclude=.vite/ dist/` to the target, so files on the server that are not in `dist/` are removed. It exits with code 2 and a message if `DEPLOY_TARGET` is unset or is not `user@host:/path`, or if `dist/index.html` is missing. `--dist <dir>` changes the source folder.
+`npm run deploy` runs `rsync -avz --delete --chmod=D755,F644 --no-owner --no-group --exclude=.vite/` from `dist/` to the target, so files on the server that are not in `dist/` are removed. Because of `--delete`, the script guards the destination:
 
-`deploy/Caddyfile.example` is a Caddy site block: it serves `/srv/iliad` with zstd/gzip, no rewrites (routing is in the URL hash), immutable one-year caching for `/assets/*`, 30-day caching for `/images/*`, `/tiles/*` and `/geo/*`, `no-cache` for the entry page, and security headers including a strict Content-Security-Policy (everything from the same origin). Change the host and root, then `caddy reload`.
+- `DEPLOY_TARGET` must be `user@host:/path`. User is `[A-Za-z0-9._][A-Za-z0-9._-]*`, host is `[A-Za-z0-9][A-Za-z0-9.-]*` (nothing may start with `-`).
+- The remote path is normalized and must have at least two segments (`/srv/iliad`, not `/` or `/srv`), no `.` or `..` segment, and each segment may only contain `[A-Za-z0-9._-]`.
+- A real deploy first runs `ssh user@host test -f <path>/.iliad-deploy-root` and stops if the file is missing. The sentinel is protected from `--delete`. Create it once per server:
+
+  ```sh
+  ssh user@host "mkdir -p /srv/iliad && touch /srv/iliad/.iliad-deploy-root"
+  ```
+
+- `--dist <dir>` changes the source folder (it must not start with `-`).
+
+Invalid input exits with code 2 and a message, as does a missing `dist/index.html`. `--dry-run` and `--plan` skip the sentinel check; `--plan` still connects to the server.
+
+`deploy/Caddyfile.example` is a Caddy site block: it serves `/srv/iliad` with zstd/gzip, no rewrites (routing is in the URL hash), immutable one-year caching for `/assets/*`, 30-day caching for `/images/*`, `/tiles/*` and `/geo/*`, `no-cache` for the entry page, dotfiles (including `.iliad-deploy-root`) are never served, and security headers: a strict Content-Security-Policy (same origin only; inline styles allowed for Cytoscape), HSTS, Permissions-Policy and Cross-Origin-Opener-Policy. Change the host and root, then `caddy reload`.
 
 ## Credits and licences
 
