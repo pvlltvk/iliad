@@ -1,0 +1,176 @@
+{
+  "id": "apollo",
+  "side": "god",
+  "name": {
+    "en": "Apollo",
+    "ru": "Аполлон",
+    "el": "Απόλλωνας",
+    "grc": "Ἀπόλλων"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.14",
+      "grc": "ἑκηβόλου Ἀπόλλωνος",
+      "text": {
+        "en": "Apollo who strikes from afar",
+        "ru": "далекоразящий Аполлон",
+        "el": "ο μακροβόλος Απόλλωνας"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.43",
+      "grc": "Φοῖβος Ἀπόλλων",
+      "text": {
+        "en": "Phoebus Apollo",
+        "ru": "Феб Аполлон",
+        "el": "ο Φοίβος Απόλλωνας"
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.766",
+      "grc": "ἀργυρότοξος Ἀπόλλων",
+      "text": {
+        "en": "Apollo of the silver bow",
+        "ru": "сребролукий Аполлон",
+        "el": "ο Απόλλωνας με το ασημένιο τόξο"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of Zeus and Leto, the archer god of the silver bow. His arrows bring plague and sudden death, yet he is also a healer and the god of prophecy and song. In the war he is the great protector of Troy.",
+        "ru": "Сын Зевса и Леты, бог-стреловержец с серебряным луком. Его стрелы несут мор и внезапную смерть, но он же целитель, бог прорицаний и песен. В этой войне он — великий защитник Трои.",
+        "el": "Γιος του Δία και της Λητούς, ο τοξότης θεός με το ασημένιο τόξο. Τα βέλη του φέρνουν λοιμό και ξαφνικό θάνατο, όμως είναι και θεραπευτής, θεός της μαντείας και του τραγουδιού. Στον πόλεμο είναι ο μεγάλος προστάτης της Τροίας."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.8-53",
+      "text": {
+        "en": "The quarrel at the heart of the poem begins with his anger. When Agamemnon drives away his priest Chryses with insults, Apollo answers the old man's prayer and for nine days shoots plague into the Achaean camp, first at the mules and dogs, then at the men.",
+        "ru": "С его гнева и начинается распря, о которой поёт поэма. Когда Агамемнон с позором прогоняет его жреца Хриса, Аполлон внемлет мольбе старца и девять дней мечет мор в ахейский стан — сперва в мулов и псов, затем в людей.",
+        "el": "Από τη δική του οργή αρχίζει η διαμάχη που τραγουδά το έπος. Όταν ο Αγαμέμνονας διώχνει με προσβολές τον ιερέα του Χρύση, ο Απόλλωνας ακούει την προσευχή του γέροντα και επί εννιά μέρες ρίχνει λοιμό στο στρατόπεδο των Αχαιών, πρώτα στα μουλάρια και στα σκυλιά, ύστερα στους ανθρώπους."
+      }
+    },
+    {
+      "book": 15,
+      "ref": "15.220-366",
+      "text": {
+        "en": "In Book 15 Zeus sends him to put new strength into the wounded Hector. Holding the aegis, Apollo leads the Trojan charge and knocks down the Achaean wall as easily as a child on the beach scatters the sand he has piled up in play.",
+        "ru": "В пятнадцатой песни Зевс посылает его вдохнуть новые силы в раненого Гектора. С эгидой в руках Аполлон ведёт троянцев в атаку и рушит ахейскую стену так же легко, как ребёнок на морском берегу разбрасывает свои игрушки из песка.",
+        "el": "Στη δέκατη πέμπτη ραψωδία ο Δίας τον στέλνει να δώσει νέα δύναμη στον πληγωμένο Έκτορα. Κρατώντας την αιγίδα, ο Απόλλωνας οδηγεί την έφοδο των Τρώων και γκρεμίζει το τείχος των Αχαιών τόσο εύκολα όσο ένα παιδί χαλά στην ακρογιαλιά τα παιχνίδια που έφτιαξε από άμμο."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.450-474",
+      "text": {
+        "en": "Once Chryses has his daughter back and prays again, Apollo ends the plague, and the young Achaeans sing his hymn all day long.",
+        "ru": "Когда Хрис получает назад дочь и вновь молится, Аполлон прекращает мор, и юные ахейцы весь день поют ему хвалебную песнь.",
+        "el": "Όταν ο Χρύσης παίρνει πίσω την κόρη του και προσεύχεται ξανά, ο Απόλλωνας σταματά τον λοιμό, και οι νέοι Αχαιοί του ψάλλουν ύμνους όλη μέρα."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.432-444",
+      "text": {
+        "en": "Shields the wounded Aeneas from Diomedes, beats him back three times and warns him not to think himself the equal of the gods.",
+        "ru": "Укрывает раненого Энея от Диомеда, трижды отражает его натиск и грозно предупреждает не равнять себя с богами.",
+        "el": "Προστατεύει τον πληγωμένο Αινεία από τον Διομήδη, τον απωθεί τρεις φορές και τον προειδοποιεί να μη θεωρεί τον εαυτό του ίσο με τους θεούς."
+      }
+    },
+    {
+      "book": 7,
+      "ref": "7.17-43",
+      "text": {
+        "en": "Agrees with Athena to pause the fighting with a single combat: Hector will challenge the best of the Achaeans.",
+        "ru": "Сговаривается с Афиной прервать битву поединком: Гектор вызовет на бой храбрейшего из ахейцев.",
+        "el": "Συμφωνεί με την Αθηνά να διακοπεί η μάχη με μια μονομαχία: ο Έκτορας θα προκαλέσει τον καλύτερο από τους Αχαιούς."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.698-711",
+      "text": {
+        "en": "Three times Patroclus tries to scale the wall of Troy, and three times Apollo hurls him back, warning that the city is not fated to fall to his spear.",
+        "ru": "Трижды Патрокл пытается взойти на стену Трои, и трижды Аполлон отбрасывает его, предупреждая, что не его копью суждено разрушить город.",
+        "el": "Τρεις φορές ο Πάτροκλος προσπαθεί να ανέβει στο τείχος της Τροίας και τρεις φορές ο Απόλλωνας τον απωθεί, προειδοποιώντας τον ότι δεν είναι γραφτό να πέσει η πόλη από το δικό του δόρυ."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.788-804",
+      "text": {
+        "en": "Hidden in mist, he strikes Patroclus from behind, knocking off his helmet and stripping away his armour, so that Patroclus stands dazed and defenceless.",
+        "ru": "Скрытый туманом, бьёт Патрокла сзади, сбивает с него шлем и срывает доспехи, и Патрокл стоит оглушённый и беззащитный.",
+        "el": "Κρυμμένος στην καταχνιά, χτυπά τον Πάτροκλο από πίσω, του ρίχνει το κράνος και του βγάζει την πανοπλία, κι εκείνος μένει ζαλισμένος και ανυπεράσπιστος."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.443-446",
+      "text": {
+        "en": "Snatches Hector out of Achilles' reach, hiding him in thick mist.",
+        "ru": "Уносит Гектора из-под удара Ахиллеса, окутав его густым туманом.",
+        "el": "Αρπάζει τον Έκτορα μακριά από τον Αχιλλέα, κρύβοντάς τον σε πυκνή καταχνιά."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.7-20",
+      "text": {
+        "en": "Having lured Achilles away from the city in the shape of the Trojan Agenor, he reveals himself and mocks him: a mortal cannot kill a god.",
+        "ru": "Уведя Ахиллеса от города в облике троянца Агенора, он открывается ему и насмехается: смертному не убить бога.",
+        "el": "Αφού παρασύρει τον Αχιλλέα μακριά από την πόλη με τη μορφή του Τρώα Αγήνορα, του φανερώνεται και τον κοροϊδεύει: ένας θνητός δεν μπορεί να σκοτώσει θεό."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.18-54",
+    "text": {
+      "en": "In the last book he protects the dead Hector, covering the body with his golden aegis so that it cannot be torn, and rebukes the gods for siding with Achilles, who has lost all pity and shame.",
+      "ru": "В последней песни он оберегает мёртвого Гектора: покрывает тело золотой эгидой, чтобы его не растерзали, и упрекает богов за то, что они держат сторону Ахиллеса, утратившего всякую жалость и стыд.",
+      "el": "Στην τελευταία ραψωδία προστατεύει τον νεκρό Έκτορα: σκεπάζει το σώμα με τη χρυσή του αιγίδα για να μην ξεσκιστεί, και επιπλήττει τους θεούς επειδή παίρνουν το μέρος του Αχιλλέα, που έχει χάσει κάθε έλεος και ντροπή."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.44-47",
+      "grc": "βῆ δὲ κατʼ Οὐλύμποιο καρήνων χωόμενος κῆρ,\nτόξʼ ὤμοισιν ἔχων ἀμφηρεφέα τε φαρέτρην·\nἔκλαγξαν δʼ ἄρʼ ὀϊστοὶ ἐπʼ ὤμων χωομένοιο,\nαὐτοῦ κινηθέντος· ὃ δʼ ἤϊε νυκτὶ ἐοικώς.",
+      "en": "He came down furious from the summits of Olympus, with his bow and his quiver upon his shoulder, and the arrows rattled on his back with the rage that trembled within him.",
+      "ru": "Быстро с Олимпа вершин устремился, пышущий гневом,\nЛук за плечами неся и колчан, отовсюду закрытый;\nГромко крылатые стрелы, биясь за плечами, звучали\nВ шествии гневного бога: он шествовал, ночи подобный.",
+      "el": "κατέβη ἀπὸ τὲς κορυφὲς τοῦ Ὀλύμπου θυμωμένος,\nμὲ τόξον καὶ μ’ ὁλόκλειστην φᾳρέτραν εἰς τοὺς ὤμους.\n᾽Εβρόντησαν ἐπάνω του τὰ βέλη ὡς ἐκινήθη\nὁ χολωμένος καὶ ὥμοιαζε τὴν νύκτα, ὡς προχωροῦσε."
+    },
+    {
+      "book": 21,
+      "ref": "21.463-466",
+      "grc": "ἔμμεναι, εἰ δὴ σοί γε βροτῶν ἕνεκα πτολεμίξω\nδειλῶν, οἳ φύλλοισιν ἐοικότες ἄλλοτε μέν τε\nζαφλεγέες τελέθουσιν ἀρούρης καρπὸν ἔδοντες,\nἄλλοτε δὲ φθινύθουσιν ἀκήριοι. ἀλλὰ τάχιστα",
+      "en": "…if I were to fight you about a pack of miserable mortals, who come out like leaves in summer and eat the fruit of the field, and presently fall lifeless to the ground.",
+      "ru": "Если б противу тебя ополчался я ради сих смертных,\nБедных созданий, которые, листьям древесным подобно,\nТо появляются пышные, пищей земною питаясь,\nТо погибают, лишаясь дыхания. Нет, Посейдаон,",
+      "el": "ἂν γιὰ τοὺς ἄμοιρους θνητοὺς μὲ σένα πολεμήσω·\nποὺ ὡσὰν τὰ φύλλα πρόσκαιροι πότε φωτιὰ γεμάτοι\nχαίρονται τοὺς καρποὺς τῆς γῆς, καὶ πότε νὰ μαραίνουν\nτοὺς βλέπεις ὥσπου σβήνονται· κι ἐμεῖς ἀπὸ τὴν μάχην"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/apollo.webp",
+    "title": {
+      "en": "Bronze statuette of Apollo, Greek, c. 500 BC",
+      "ru": "Бронзовая статуэтка Аполлона, Греция, ок. 500 до н. э.",
+      "el": "Χάλκινο αγαλμάτιο του Απόλλωνα, ελληνικό, γύρω στο 500 π.Χ."
+    },
+    "sourceId": "met-open-access",
+    "credit": "The Metropolitan Museum of Art, New York, 07.286.91",
+    "license": "CC0 (Met Open Access)",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/247971"
+  }
+}

@@ -1,0 +1,245 @@
+.map-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.map-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+}
+
+.map-troad {
+  padding: 0.25rem 0.7rem;
+  font-size: 0.9rem;
+}
+
+.map-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+
+.map-toggle input {
+  accent-color: var(--clay);
+}
+
+.map-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  font-size: 0.9rem;
+}
+
+.map-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.map-notice {
+  background: var(--clay-pale);
+  border-left: 4px solid var(--wine);
+  padding: 0.4rem 0.75rem;
+  font-size: 0.9rem;
+}
+
+.map {
+  height: clamp(24rem, 68vh, 46rem);
+  border: 3px solid var(--glaze);
+  box-shadow: inset 0 0 0 1px var(--clay), 4px 4px 0 var(--clay);
+  border-radius: var(--radius);
+  background: var(--glaze) !important;
+  font-family: var(--font-body);
+}
+
+.map.leaflet-container .leaflet-control-attribution {
+  background: var(--glaze);
+  color: var(--clay-pale);
+}
+
+.map .leaflet-control-attribution a {
+  color: var(--clay-light);
+  text-decoration: underline;
+}
+
+.map .leaflet-bar a {
+  background: var(--slip);
+  color: var(--glaze);
+  border-color: var(--glaze);
+}
+
+.map-tiles {
+  mix-blend-mode: multiply;
+}
+
+.place-marker-icon {
+  background: none;
+  border: none;
+}
+
+.place-marker {
+  position: relative;
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+}
+
+.place-marker__dot {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--slip);
+  border: 3px solid var(--glaze);
+  box-shadow: 0 0 0 2px var(--slip);
+}
+
+.place-marker--probable .place-marker__dot {
+  background: var(--clay-pale);
+  border-style: double;
+  border-width: 4px;
+}
+
+.place-marker--disputed .place-marker__dot {
+  background: transparent;
+  border: 2px dashed var(--slip);
+  box-shadow: none;
+}
+
+.map--far .place-marker--minor .place-marker__dot {
+  transform: scale(0.55);
+}
+
+.place-marker--legend .place-marker__dot {
+  box-shadow: none;
+}
+
+.place-marker--legend.place-marker--disputed .place-marker__dot {
+  border-color: var(--glaze);
+}
+
+.place-marker__label {
+  position: absolute;
+  left: 20px;
+  top: -3px;
+  white-space: nowrap;
+  font-size: 13px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--slip);
+  text-shadow: 0 0 3px var(--glaze), 0 0 3px var(--glaze);
+  pointer-events: none;
+}
+
+[data-label-pos='left'] > .place-marker__label {
+  left: auto;
+  right: 20px;
+}
+
+[data-label-pos='above'] > .place-marker__label,
+[data-label-pos='below'] > .place-marker__label {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+[data-label-pos='above'] > .place-marker__label {
+  top: auto;
+  bottom: calc(100% + 2px);
+}
+
+[data-label-pos='below'] > .place-marker__label {
+  top: calc(100% + 2px);
+}
+
+.place-marker--label-hidden > .place-marker__label {
+  visibility: hidden;
+}
+
+.place-marker-icon:hover .place-marker--label-hidden > .place-marker__label,
+.place-marker-icon:focus-visible .place-marker--label-hidden > .place-marker__label {
+  visibility: visible;
+}
+
+.place-marker--dimmed .place-marker__dot {
+  opacity: 0.45;
+}
+
+.place-popup-wrapper .leaflet-popup-content-wrapper {
+  background: var(--slip);
+  color: var(--glaze);
+  border: 2px solid var(--glaze);
+  border-radius: var(--radius);
+}
+
+.place-popup h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.place-popup h4 {
+  margin: 0.6rem 0 0.2rem;
+  font-family: var(--font-display);
+  font-variant: small-caps;
+  letter-spacing: 0.04em;
+}
+
+.place-popup p {
+  margin: 0.1rem 0;
+}
+
+.place-popup ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.place-popup__grc {
+  color: var(--ink-muted);
+}
+
+.place-popup__certainty {
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+.place-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--gap) 0 0;
+  columns: 16rem auto;
+  column-gap: 1.5rem;
+}
+
+.place-list li {
+  break-inside: avoid;
+  margin-bottom: 0.3rem;
+}
+
+.place-list__item--dimmed .link-button,
+.place-list__item--dimmed {
+  color: var(--ink-muted);
+}
+
+.link-button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--wine);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+}
+
+.certainty-chip {
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  font-style: italic;
+}

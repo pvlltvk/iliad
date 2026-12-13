@@ -1,0 +1,780 @@
+[
+  {
+    "id": "zeus-parent-athena",
+    "from": "zeus",
+    "to": "athena",
+    "type": "parent",
+    "book": 0
+  },
+  {
+    "id": "zeus-parent-apollo",
+    "from": "zeus",
+    "to": "apollo",
+    "type": "parent",
+    "book": 0,
+    "note": {
+      "en": "Son of Zeus and Leto.",
+      "ru": "Сын Зевса и Леты.",
+      "el": "Γιος του Δία και της Λητώς."
+    }
+  },
+  {
+    "id": "zeus-parent-aphrodite",
+    "from": "zeus",
+    "to": "aphrodite",
+    "type": "parent",
+    "book": 0,
+    "note": {
+      "en": "In Homer her mother is Dione; the birth from sea foam belongs to Hesiod.",
+      "ru": "У Гомера её мать — Диона; рождение из морской пены — это версия Гесиода.",
+      "el": "Στον Όμηρο μητέρα της είναι η Διώνη· η γέννηση από τον αφρό της θάλασσας είναι εκδοχή του Ησιόδου."
+    }
+  },
+  {
+    "id": "zeus-parent-helen",
+    "from": "zeus",
+    "to": "helen",
+    "type": "parent",
+    "book": 0,
+    "note": {
+      "en": "Homer calls Helen the daughter of Zeus; the Iliad does not name her mother.",
+      "ru": "Гомер называет Елену дочерью Зевса; имя её матери в «Илиаде» не названо.",
+      "el": "Ο Όμηρος αποκαλεί την Ελένη κόρη του Δία· η Ιλιάδα δεν κατονομάζει τη μητέρα της."
+    }
+  },
+  {
+    "id": "thetis-parent-achilles",
+    "from": "thetis",
+    "to": "achilles",
+    "type": "parent",
+    "book": 0,
+    "note": {
+      "en": "Son of the sea goddess Thetis and the mortal king Peleus.",
+      "ru": "Сын морской богини Фетиды и смертного царя Пелея.",
+      "el": "Γιος της θαλάσσιας θεάς Θέτιδας και του θνητού βασιλιά Πηλέα."
+    }
+  },
+  {
+    "id": "aphrodite-parent-aeneas",
+    "from": "aphrodite",
+    "to": "aeneas",
+    "type": "parent",
+    "book": 0,
+    "note": {
+      "en": "Aphrodite bore him to the mortal Anchises on the slopes of Mount Ida.",
+      "ru": "Афродита родила его от смертного Анхиза на склонах Иды.",
+      "el": "Η Αφροδίτη τον γέννησε από τον θνητό Αγχίση στις πλαγιές της Ίδης."
+    }
+  },
+  {
+    "id": "priam-parent-hector",
+    "from": "priam",
+    "to": "hector",
+    "type": "parent",
+    "book": 0,
+    "note": {
+      "en": "Son of Priam and Hecuba.",
+      "ru": "Сын Приама и Гекубы.",
+      "el": "Γιος του Πριάμου και της Εκάβης."
+    }
+  },
+  {
+    "id": "priam-parent-paris",
+    "from": "priam",
+    "to": "paris",
+    "type": "parent",
+    "book": 0
+  },
+  {
+    "id": "zeus-spouse-hera",
+    "from": "zeus",
+    "to": "hera",
+    "type": "spouse",
+    "book": 0,
+    "note": {
+      "en": "Hera is both the sister and the wife of Zeus.",
+      "ru": "Гера — одновременно сестра и супруга Зевса.",
+      "el": "Η Ήρα είναι ταυτόχρονα αδελφή και σύζυγος του Δία."
+    }
+  },
+  {
+    "id": "hector-spouse-andromache",
+    "from": "hector",
+    "to": "andromache",
+    "type": "spouse",
+    "book": 0
+  },
+  {
+    "id": "menelaus-spouse-helen",
+    "from": "menelaus",
+    "to": "helen",
+    "type": "spouse",
+    "book": 0,
+    "note": {
+      "en": "Her lawful husband in Sparta, whom she left for Troy.",
+      "ru": "Её законный супруг в Спарте, которого она оставила ради Трои.",
+      "el": "Ο νόμιμος σύζυγός της στη Σπάρτη, τον οποίο εγκατέλειψε για την Τροία."
+    }
+  },
+  {
+    "id": "paris-spouse-helen",
+    "from": "paris",
+    "to": "helen",
+    "type": "spouse",
+    "book": 0,
+    "note": {
+      "en": "Helen lives in Troy as Paris's wife, but he took her from Menelaus, and the Achaeans are fighting to win her back.",
+      "ru": "В Трое Елена живёт как жена Париса, но он отнял её у Менелая, и ахейцы воюют, чтобы её вернуть.",
+      "el": "Στην Τροία η Ελένη ζει ως σύζυγος του Πάρη, όμως εκείνος την πήρε από τον Μενέλαο και οι Αχαιοί πολεμούν για να την πάρουν πίσω."
+    }
+  },
+  {
+    "id": "zeus-sibling-hera",
+    "from": "zeus",
+    "to": "hera",
+    "type": "sibling",
+    "book": 0,
+    "note": {
+      "en": "Both are children of Cronus.",
+      "ru": "Оба — дети Крона.",
+      "el": "Και οι δύο είναι παιδιά του Κρόνου."
+    }
+  },
+  {
+    "id": "agamemnon-sibling-menelaus",
+    "from": "agamemnon",
+    "to": "menelaus",
+    "type": "sibling",
+    "book": 0,
+    "note": {
+      "en": "The two sons of Atreus, the Atreidae.",
+      "ru": "Два сына Атрея, Атриды.",
+      "el": "Οι δύο γιοι του Ατρέα, οι Ατρείδες."
+    }
+  },
+  {
+    "id": "hector-sibling-paris",
+    "from": "hector",
+    "to": "paris",
+    "type": "sibling",
+    "book": 0
+  },
+  {
+    "id": "athena-sibling-apollo",
+    "from": "athena",
+    "to": "apollo",
+    "type": "sibling",
+    "book": 0,
+    "note": {
+      "en": "Half-siblings: both are children of Zeus.",
+      "ru": "Брат и сестра по отцу: оба — дети Зевса.",
+      "el": "Αδέλφια από πατέρα: και οι δύο είναι παιδιά του Δία."
+    }
+  },
+  {
+    "id": "hector-killed-patroclus",
+    "from": "hector",
+    "to": "patroclus",
+    "type": "killed",
+    "book": 16,
+    "ref": "16.818-822",
+    "note": {
+      "en": "Apollo first struck Patroclus and knocked off his armour, and Euphorbus wounded him in the back; Hector gave the fatal spear thrust.",
+      "ru": "Сначала Аполлон ударил Патрокла и сбил с него доспехи, затем Эвфорб ранил его в спину; смертельный удар копьём нанёс Гектор.",
+      "el": "Πρώτα ο Απόλλωνας χτύπησε τον Πάτροκλο και του έριξε την πανοπλία, έπειτα ο Εύφορβος τον τραυμάτισε στην πλάτη· το θανάσιμο χτύπημα με το δόρυ το έδωσε ο Έκτορας."
+    }
+  },
+  {
+    "id": "achilles-killed-hector",
+    "from": "achilles",
+    "to": "hector",
+    "type": "killed",
+    "book": 22,
+    "ref": "22.326-330",
+    "note": {
+      "en": "Athena helped Achilles: disguised as Deiphobus she lured Hector into the fight, and she handed Achilles back his spear.",
+      "ru": "Афина помогла Ахиллесу: в облике Деифоба она завлекла Гектора в бой и вернула Ахиллесу его копьё.",
+      "el": "Η Αθηνά βοήθησε τον Αχιλλέα: με τη μορφή του Δηίφοβου παρέσυρε τον Έκτορα στη μάχη και έδωσε πίσω στον Αχιλλέα το δόρυ του."
+    }
+  },
+  {
+    "id": "hera-patron-achilles",
+    "from": "hera",
+    "to": "achilles",
+    "type": "patron",
+    "book": 1,
+    "ref": "1.55-56",
+    "note": {
+      "en": "Partial: Hera cares for all the Danaans; here she moves Achilles to call the assembly.",
+      "ru": "Частично: Гера печётся обо всех данайцах; здесь она внушает Ахиллесу созвать собрание.",
+      "el": "Μερική: η Ήρα νοιάζεται για όλους τους Δαναούς· εδώ βάζει στον νου του Αχιλλέα να συγκαλέσει συνέλευση."
+    }
+  },
+  {
+    "id": "athena-patron-achilles",
+    "from": "athena",
+    "to": "achilles",
+    "type": "patron",
+    "book": 1,
+    "ref": "1.194-200",
+    "note": {
+      "en": "Sent by Hera, she checks Achilles as he draws his sword against Agamemnon.",
+      "ru": "Посланная Герой, она удерживает Ахиллеса, когда он обнажает меч на Агамемнона.",
+      "el": "Σταλμένη από την Ήρα, συγκρατεί τον Αχιλλέα τη στιγμή που τραβά το ξίφος του κατά του Αγαμέμνονα."
+    }
+  },
+  {
+    "id": "thetis-patron-achilles",
+    "from": "thetis",
+    "to": "achilles",
+    "type": "patron",
+    "book": 1,
+    "ref": "1.357-360",
+    "note": {
+      "en": "As his mother she answers his prayers and carries his cause to Zeus.",
+      "ru": "Как мать, она откликается на его мольбы и несёт его просьбу к Зевсу.",
+      "el": "Ως μητέρα του ακούει τις προσευχές του και μεταφέρει το αίτημά του στον Δία."
+    }
+  },
+  {
+    "id": "zeus-patron-achilles",
+    "from": "zeus",
+    "to": "achilles",
+    "type": "patron",
+    "book": 1,
+    "ref": "1.524-528",
+    "note": {
+      "en": "Partial: at Thetis's plea Zeus nods his promise to honour Achilles by giving the Trojans the upper hand until the Achaeans make amends.",
+      "ru": "Частично: по мольбе Фетиды Зевс кивком обещает почтить Ахиллеса, давая перевес троянцам, пока ахейцы не воздадут ему честь.",
+      "el": "Μερική: μετά την ικεσία της Θέτιδας ο Δίας γνέφει ότι θα τιμήσει τον Αχιλλέα, δίνοντας το πάνω χέρι στους Τρώες ώσπου οι Αχαιοί να τον αποζημιώσουν."
+    }
+  },
+  {
+    "id": "athena-patron-odysseus",
+    "from": "athena",
+    "to": "odysseus",
+    "type": "patron",
+    "book": 2,
+    "ref": "2.169-182",
+    "note": {
+      "en": "She sends Odysseus to stop the army's rush to the ships.",
+      "ru": "Она посылает Одиссея остановить бегство войска к кораблям.",
+      "el": "Στέλνει τον Οδυσσέα να σταματήσει τη φυγή του στρατού προς τα πλοία."
+    }
+  },
+  {
+    "id": "aphrodite-patron-paris",
+    "from": "aphrodite",
+    "to": "paris",
+    "type": "patron",
+    "book": 3,
+    "ref": "3.374-382",
+    "note": {
+      "en": "She snatches Paris out of his duel with Menelaus and sets him down in his bedroom.",
+      "ru": "Она похищает Париса с поединка с Менелаем и переносит его в опочивальню.",
+      "el": "Αρπάζει τον Πάρη από τη μονομαχία με τον Μενέλαο και τον αφήνει στον θάλαμό του."
+    }
+  },
+  {
+    "id": "aphrodite-patron-helen",
+    "from": "aphrodite",
+    "to": "helen",
+    "type": "patron",
+    "book": 3,
+    "ref": "3.413-417",
+    "note": {
+      "en": "A harsh patronage: when Helen resists, Aphrodite threatens her and forces her to go to Paris.",
+      "ru": "Тяжкое покровительство: когда Елена противится, Афродита грозит ей и заставляет идти к Парису.",
+      "el": "Σκληρή προστασία: όταν η Ελένη αντιστέκεται, η Αφροδίτη την απειλεί και την αναγκάζει να πάει στον Πάρη."
+    }
+  },
+  {
+    "id": "athena-patron-menelaus",
+    "from": "athena",
+    "to": "menelaus",
+    "type": "patron",
+    "book": 4,
+    "ref": "4.127-133",
+    "note": {
+      "en": "She turns Pandarus's arrow aside so that it only wounds Menelaus.",
+      "ru": "Она отводит стрелу Пандара, и та лишь ранит Менелая.",
+      "el": "Εκτρέπει το βέλος του Πάνδαρου, ώστε μόνο να τραυματίσει τον Μενέλαο."
+    }
+  },
+  {
+    "id": "athena-patron-diomedes",
+    "from": "athena",
+    "to": "diomedes",
+    "type": "patron",
+    "book": 5,
+    "ref": "5.1-3",
+    "note": {
+      "en": "She fills Diomedes with strength and daring for his great day of battle.",
+      "ru": "Она вселяет в Диомеда силу и отвагу для его великого дня в бою.",
+      "el": "Γεμίζει τον Διομήδη με δύναμη και θάρρος για τη μεγάλη του μέρα στη μάχη."
+    }
+  },
+  {
+    "id": "aphrodite-patron-aeneas",
+    "from": "aphrodite",
+    "to": "aeneas",
+    "type": "patron",
+    "book": 5,
+    "ref": "5.311-318",
+    "note": {
+      "en": "She wraps her wounded son in her arms and carries him out of the battle.",
+      "ru": "Она обвивает раненого сына руками и выносит его из битвы.",
+      "el": "Αγκαλιάζει τον τραυματισμένο γιο της και τον βγάζει από τη μάχη."
+    }
+  },
+  {
+    "id": "apollo-patron-aeneas",
+    "from": "apollo",
+    "to": "aeneas",
+    "type": "patron",
+    "book": 5,
+    "ref": "5.344-346",
+    "note": {
+      "en": "When the wounded Aphrodite drops Aeneas, Apollo hides him in a dark cloud.",
+      "ru": "Когда раненая Афродита роняет Энея, Аполлон укрывает его тёмным облаком.",
+      "el": "Όταν η πληγωμένη Αφροδίτη αφήνει τον Αινεία, ο Απόλλωνας τον κρύβει σε σκοτεινό σύννεφο."
+    }
+  },
+  {
+    "id": "zeus-patron-hector",
+    "from": "zeus",
+    "to": "hector",
+    "type": "patron",
+    "book": 11,
+    "ref": "11.200-209",
+    "note": {
+      "en": "Partial and for a time: through Iris, Zeus promises Hector the power to kill until the sun sets.",
+      "ru": "Частично и на время: через Ириду Зевс обещает Гектору силу разить врагов до заката.",
+      "el": "Μερική και προσωρινή: μέσω της Ίριδας ο Δίας υπόσχεται στον Έκτορα δύναμη να σκοτώνει ως τη δύση του ηλίου."
+    }
+  },
+  {
+    "id": "apollo-patron-hector",
+    "from": "apollo",
+    "to": "hector",
+    "type": "patron",
+    "book": 15,
+    "ref": "15.254-262",
+    "note": {
+      "en": "Sent by Zeus, Apollo revives Hector and promises to clear his way to the ships.",
+      "ru": "Посланный Зевсом, Аполлон возвращает Гектору силы и обещает проложить ему путь к кораблям.",
+      "el": "Σταλμένος από τον Δία, ο Απόλλωνας αναζωογονεί τον Έκτορα και υπόσχεται να του ανοίξει δρόμο ως τα πλοία."
+    }
+  },
+  {
+    "id": "achilles-friend-patroclus",
+    "from": "achilles",
+    "to": "patroclus",
+    "type": "friend",
+    "book": 1,
+    "ref": "1.345"
+  },
+  {
+    "id": "thetis-friend-zeus",
+    "from": "thetis",
+    "to": "zeus",
+    "type": "friend",
+    "book": 1,
+    "ref": "1.500-503",
+    "note": {
+      "en": "Thetis once saved Zeus when the other Olympians tried to bind him; now she calls in that favour.",
+      "ru": "Некогда Фетида спасла Зевса, когда другие олимпийцы хотели его сковать; теперь она просит ответной милости.",
+      "el": "Κάποτε η Θέτιδα έσωσε τον Δία, όταν οι άλλοι Ολύμπιοι ήθελαν να τον δέσουν· τώρα του ζητά να ανταποδώσει τη χάρη."
+    }
+  },
+  {
+    "id": "nestor-friend-agamemnon",
+    "from": "nestor",
+    "to": "agamemnon",
+    "type": "friend",
+    "book": 2,
+    "ref": "2.20-21",
+    "note": {
+      "en": "Nestor is the elder Agamemnon honours most, and his trusted counsellor.",
+      "ru": "Нестор — старец, которого Агамемнон чтит больше всех, и его верный советник.",
+      "el": "Ο Νέστορας είναι ο γέροντας που ο Αγαμέμνονας τιμά περισσότερο από όλους, και ο έμπιστος σύμβουλός του."
+    }
+  },
+  {
+    "id": "menelaus-friend-odysseus",
+    "from": "menelaus",
+    "to": "odysseus",
+    "type": "friend",
+    "book": 3,
+    "ref": "3.205-208",
+    "note": {
+      "en": "Comrades: before the war they came to Troy together as envoys to ask for Helen back.",
+      "ru": "Соратники: ещё до войны они вместе приходили в Трою послами, чтобы потребовать Елену назад.",
+      "el": "Σύντροφοι: πριν από τον πόλεμο ήρθαν μαζί στην Τροία ως πρέσβεις για να ζητήσουν πίσω την Ελένη."
+    }
+  },
+  {
+    "id": "priam-friend-helen",
+    "from": "priam",
+    "to": "helen",
+    "type": "friend",
+    "book": 3,
+    "ref": "3.161-165",
+    "note": {
+      "en": "Her father-in-law: Priam calls her his dear child and blames the gods for the war, not her.",
+      "ru": "Её свёкор: Приам ласково зовёт её дочерью и винит в войне не её, а богов.",
+      "el": "Ο πεθερός της: ο Πρίαμος τη λέει αγαπημένο του παιδί και κατηγορεί για τον πόλεμο τους θεούς, όχι εκείνη."
+    }
+  },
+  {
+    "id": "hera-friend-athena",
+    "from": "hera",
+    "to": "athena",
+    "type": "friend",
+    "book": 4,
+    "ref": "4.20-21",
+    "note": {
+      "en": "Allies against Troy: the two sit side by side, plotting harm for the Trojans.",
+      "ru": "Союзницы против Трои: они сидят рядом и замышляют беды троянцам.",
+      "el": "Σύμμαχες κατά της Τροίας: κάθονται δίπλα δίπλα και σχεδιάζουν κακό για τους Τρώες."
+    }
+  },
+  {
+    "id": "hector-friend-aeneas",
+    "from": "hector",
+    "to": "aeneas",
+    "type": "friend",
+    "book": 6,
+    "ref": "6.75-79",
+    "note": {
+      "en": "Allies and the two foremost Trojan fighters, addressed together by Helenus.",
+      "ru": "Союзники и два лучших бойца троянцев, к которым вместе обращается Гелен.",
+      "el": "Σύμμαχοι και οι δύο κορυφαίοι πολεμιστές των Τρώων, στους οποίους απευθύνεται μαζί ο Έλενος."
+    }
+  },
+  {
+    "id": "hector-friend-helen",
+    "from": "hector",
+    "to": "helen",
+    "type": "friend",
+    "book": 6,
+    "ref": "6.343-358",
+    "note": {
+      "en": "In-laws: Helen speaks to her brother-in-law gently, with bitter self-reproach.",
+      "ru": "Свойственники: Елена говорит с деверем ласково, горько коря себя.",
+      "el": "Συγγενείς εξ αγχιστείας: η Ελένη μιλά στον κουνιάδο της τρυφερά, κατηγορώντας πικρά τον εαυτό της."
+    }
+  },
+  {
+    "id": "diomedes-friend-nestor",
+    "from": "diomedes",
+    "to": "nestor",
+    "type": "friend",
+    "book": 8,
+    "ref": "8.99-116",
+    "note": {
+      "en": "Diomedes rescues Nestor, stranded with a wounded horse, and takes him onto his own chariot.",
+      "ru": "Диомед спасает Нестора, застрявшего с раненым конём, и берёт его на свою колесницу.",
+      "el": "Ο Διομήδης σώζει τον Νέστορα, που είχε ακινητοποιηθεί με ένα πληγωμένο άλογο, και τον παίρνει στο δικό του άρμα."
+    }
+  },
+  {
+    "id": "achilles-friend-ajax",
+    "from": "achilles",
+    "to": "ajax",
+    "type": "friend",
+    "book": 9,
+    "ref": "9.196-198",
+    "note": {
+      "en": "Angry as he is, Achilles greets Ajax and Odysseus on the embassy as the Achaeans dearest to him.",
+      "ru": "Несмотря на свой гнев, Ахиллес встречает пришедших послами Аякса и Одиссея как самых дорогих ему ахейцев.",
+      "el": "Παρά τον θυμό του, ο Αχιλλέας υποδέχεται τον Αίαντα και τον Οδυσσέα, που ήρθαν πρέσβεις, ως τους πιο αγαπητούς του Αχαιούς."
+    }
+  },
+  {
+    "id": "diomedes-friend-odysseus",
+    "from": "diomedes",
+    "to": "odysseus",
+    "type": "friend",
+    "book": 10,
+    "ref": "10.242-247",
+    "note": {
+      "en": "Diomedes chooses Odysseus as his partner for the night raid.",
+      "ru": "Диомед выбирает Одиссея себе в спутники для ночной вылазки.",
+      "el": "Ο Διομήδης διαλέγει τον Οδυσσέα για σύντροφο στη νυχτερινή επιδρομή."
+    }
+  },
+  {
+    "id": "ajax-friend-odysseus",
+    "from": "ajax",
+    "to": "odysseus",
+    "type": "friend",
+    "book": 11,
+    "ref": "11.485-488",
+    "note": {
+      "en": "Comrades in arms: Ajax shields the wounded Odysseus while Menelaus leads him out of the fight.",
+      "ru": "Соратники: Аякс прикрывает раненого Одиссея щитом, пока Менелай выводит его из боя.",
+      "el": "Συμπολεμιστές: ο Αίαντας καλύπτει με την ασπίδα του τον πληγωμένο Οδυσσέα, ενώ ο Μενέλαος τον βγάζει από τη μάχη."
+    }
+  },
+  {
+    "id": "nestor-friend-patroclus",
+    "from": "nestor",
+    "to": "patroclus",
+    "type": "friend",
+    "book": 11,
+    "ref": "11.644-646",
+    "note": {
+      "en": "Nestor welcomes Patroclus into his hut and urges him to bring Achilles back to the fight, or to fight in his place.",
+      "ru": "Нестор принимает Патрокла в своём шатре и убеждает его вернуть Ахиллеса в бой или самому сражаться вместо него.",
+      "el": "Ο Νέστορας δέχεται τον Πάτροκλο στη σκηνή του και τον παροτρύνει να φέρει τον Αχιλλέα πίσω στη μάχη ή να πολεμήσει ο ίδιος στη θέση του."
+    }
+  },
+  {
+    "id": "apollo-enemy-agamemnon",
+    "from": "apollo",
+    "to": "agamemnon",
+    "type": "enemy",
+    "book": 1,
+    "ref": "1.9-12",
+    "note": {
+      "en": "Agamemnon dishonoured Apollo's priest Chryses, so the god sent a plague on the army; his anger lasts until Chryseis is returned.",
+      "ru": "Агамемнон оскорбил Хриса, жреца Аполлона, и бог наслал мор на войско; его гнев длится, пока Хрисеиду не вернут отцу.",
+      "el": "Ο Αγαμέμνονας προσέβαλε τον Χρύση, ιερέα του Απόλλωνα, και ο θεός έστειλε λοιμό στον στρατό· η οργή του κρατά ώσπου να επιστραφεί η Χρυσηίδα."
+    }
+  },
+  {
+    "id": "achilles-enemy-agamemnon",
+    "from": "achilles",
+    "to": "agamemnon",
+    "type": "enemy",
+    "book": 1,
+    "ref": "1.148-152",
+    "note": {
+      "en": "A quarrel between allies over Briseis that drives Achilles out of the fighting; they never change sides.",
+      "ru": "Ссора союзников из-за Брисеиды, после которой Ахиллес отказывается сражаться; на сторону врага никто из них не переходит.",
+      "el": "Διαμάχη ανάμεσα σε συμμάχους για τη Βρισηίδα, που κάνει τον Αχιλλέα να αποσυρθεί από τη μάχη· κανείς τους δεν αλλάζει στρατόπεδο."
+    }
+  },
+  {
+    "id": "menelaus-enemy-paris",
+    "from": "menelaus",
+    "to": "paris",
+    "type": "enemy",
+    "book": 3,
+    "ref": "3.21-28",
+    "note": {
+      "en": "Menelaus spots Paris and rushes at him like a hungry lion, eager to punish the man who wronged him.",
+      "ru": "Менелай замечает Париса и бросается к нему, как голодный лев, жаждая покарать обидчика.",
+      "el": "Ο Μενέλαος βλέπει τον Πάρη και ορμά πάνω του σαν πεινασμένο λιοντάρι, διψώντας να τιμωρήσει αυτόν που τον αδίκησε."
+    }
+  },
+  {
+    "id": "hera-enemy-priam",
+    "from": "hera",
+    "to": "priam",
+    "type": "enemy",
+    "book": 4,
+    "ref": "4.31-36",
+    "note": {
+      "en": "Zeus taunts Hera that only eating Priam and his sons raw would satisfy her hatred of Troy.",
+      "ru": "Зевс упрекает Геру: лишь съев сырыми Приама и его сыновей, она утолила бы свою ненависть к Трое.",
+      "el": "Ο Δίας κατηγορεί την Ήρα ότι μόνο αν έτρωγε ωμούς τον Πρίαμο και τους γιους του θα χόρταινε το μίσος της για την Τροία."
+    }
+  },
+  {
+    "id": "diomedes-enemy-aeneas",
+    "from": "diomedes",
+    "to": "aeneas",
+    "type": "enemy",
+    "book": 5,
+    "ref": "5.302-310",
+    "note": {
+      "en": "Diomedes crushes Aeneas's hip with a huge stone.",
+      "ru": "Диомед огромным камнем раздробляет Энею бедро.",
+      "el": "Ο Διομήδης συντρίβει τον γοφό του Αινεία με μια τεράστια πέτρα."
+    }
+  },
+  {
+    "id": "diomedes-enemy-aphrodite",
+    "from": "diomedes",
+    "to": "aphrodite",
+    "type": "enemy",
+    "book": 5,
+    "ref": "5.334-340",
+    "note": {
+      "en": "Urged on by Athena, Diomedes wounds Aphrodite in the hand as she carries Aeneas away.",
+      "ru": "По наущению Афины Диомед ранит Афродиту в руку, когда та уносит Энея.",
+      "el": "Με την παρότρυνση της Αθηνάς, ο Διομήδης τραυματίζει την Αφροδίτη στο χέρι, καθώς εκείνη απομακρύνει τον Αινεία."
+    }
+  },
+  {
+    "id": "athena-enemy-aphrodite",
+    "from": "athena",
+    "to": "aphrodite",
+    "type": "enemy",
+    "book": 5,
+    "ref": "5.418-425",
+    "note": {
+      "en": "Rivals: Athena mocks the wounded Aphrodite in front of Zeus.",
+      "ru": "Соперницы: Афина насмехается перед Зевсом над раненой Афродитой.",
+      "el": "Αντίζηλες: η Αθηνά κοροϊδεύει μπροστά στον Δία την πληγωμένη Αφροδίτη."
+    }
+  },
+  {
+    "id": "apollo-enemy-diomedes",
+    "from": "apollo",
+    "to": "diomedes",
+    "type": "enemy",
+    "book": 5,
+    "ref": "5.432-444",
+    "note": {
+      "en": "Diomedes charges Aeneas, under Apollo's protection, three times; the god throws him back and warns him not to match himself with gods.",
+      "ru": "Трижды Диомед бросается на Энея, которого защищает Аполлон; бог отбрасывает его и грозно велит не равняться с богами.",
+      "el": "Τρεις φορές ο Διομήδης επιτίθεται στον Αινεία, που τον προστατεύει ο Απόλλωνας· ο θεός τον απωθεί και τον προειδοποιεί να μη συγκρίνεται με τους θεούς."
+    }
+  },
+  {
+    "id": "achilles-enemy-andromache",
+    "from": "achilles",
+    "to": "andromache",
+    "type": "enemy",
+    "book": 6,
+    "ref": "6.414-424",
+    "note": {
+      "en": "She has reason to hate him: Achilles killed her father Eetion and her seven brothers when he sacked Thebe.",
+      "ru": "У неё есть причина его ненавидеть: Ахиллес убил её отца Этиона и семерых братьев, разорив Фивы.",
+      "el": "Έχει λόγο να τον μισεί: ο Αχιλλέας σκότωσε τον πατέρα της Ηετίωνα και τους επτά αδελφούς της, όταν κατέστρεψε τη Θήβη."
+    }
+  },
+  {
+    "id": "ajax-enemy-hector",
+    "from": "ajax",
+    "to": "hector",
+    "type": "enemy",
+    "book": 7,
+    "ref": "7.225-232",
+    "note": {
+      "en": "They fight a formal duel that nightfall breaks off without a winner.",
+      "ru": "Они сходятся в поединке, который ночь прерывает без победителя.",
+      "el": "Μονομαχούν επίσημα, ώσπου η νύχτα διακόπτει τη μονομαχία χωρίς νικητή."
+    }
+  },
+  {
+    "id": "paris-enemy-diomedes",
+    "from": "paris",
+    "to": "diomedes",
+    "type": "enemy",
+    "book": 11,
+    "ref": "11.369-378",
+    "note": {
+      "en": "From behind a grave pillar, Paris shoots Diomedes through the foot and puts him out of the fighting.",
+      "ru": "Укрывшись за надгробным столбом, Парис пронзает стрелой ступню Диомеда и выводит его из боя.",
+      "el": "Κρυμμένος πίσω από μια ταφική στήλη, ο Πάρις τοξεύει τον Διομήδη στο πόδι και τον βγάζει από τη μάχη."
+    }
+  },
+  {
+    "id": "apollo-enemy-patroclus",
+    "from": "apollo",
+    "to": "patroclus",
+    "type": "enemy",
+    "book": 16,
+    "ref": "16.698-711",
+    "note": {
+      "en": "Apollo throws Patroclus back from the walls of Troy and warns him that the city is not fated to fall to him.",
+      "ru": "Аполлон отбрасывает Патрокла от стен Трои и предупреждает, что не ему суждено взять город.",
+      "el": "Ο Απόλλωνας απωθεί τον Πάτροκλο από τα τείχη της Τροίας και τον προειδοποιεί ότι δεν είναι γραφτό να την κυριέψει εκείνος."
+    }
+  },
+  {
+    "id": "achilles-enemy-hector",
+    "from": "achilles",
+    "to": "hector",
+    "type": "enemy",
+    "book": 18,
+    "ref": "18.114-116",
+    "note": {
+      "en": "Achilles resolves to hunt down Hector, the killer of Patroclus, even though his own death must soon follow.",
+      "ru": "Ахиллес решает настичь Гектора, убийцу Патрокла, хотя вскоре за этим последует и его собственная смерть.",
+      "el": "Ο Αχιλλέας αποφασίζει να βρει τον Έκτορα, τον φονιά του Πατρόκλου, παρόλο που σύντομα θα ακολουθήσει ο δικός του θάνατος."
+    }
+  },
+  {
+    "id": "achilles-enemy-aeneas",
+    "from": "achilles",
+    "to": "aeneas",
+    "type": "enemy",
+    "book": 20,
+    "ref": "20.178-194",
+    "note": {
+      "en": "They meet in battle; Achilles taunts Aeneas, reminding him how he once chased him off Mount Ida.",
+      "ru": "Они сходятся в бою; Ахиллес насмехается над Энеем, напоминая, как когда-то гнал его с Иды.",
+      "el": "Συναντιούνται στη μάχη· ο Αχιλλέας περιγελά τον Αινεία, θυμίζοντάς του πώς κάποτε τον κυνήγησε από την Ίδη."
+    }
+  },
+  {
+    "id": "apollo-enemy-achilles",
+    "from": "apollo",
+    "to": "achilles",
+    "type": "enemy",
+    "book": 22,
+    "ref": "22.15-20",
+    "note": {
+      "en": "Apollo, disguised as Agenor, has lured Achilles away from Troy; Achilles calls him the most destructive of gods.",
+      "ru": "Аполлон в облике Агенора увёл Ахиллеса от стен; Ахиллес называет его самым губительным из богов.",
+      "el": "Ο Απόλλωνας, με τη μορφή του Αγήνορα, απομάκρυνε τον Αχιλλέα από τα τείχη· ο Αχιλλέας τον αποκαλεί τον πιο ολέθριο από τους θεούς."
+    }
+  },
+  {
+    "id": "achilles-enemy-priam",
+    "from": "achilles",
+    "to": "priam",
+    "type": "enemy",
+    "book": 22,
+    "ref": "22.38-45",
+    "note": {
+      "en": "Achilles has killed many of Priam's sons, or sold them as slaves to distant islands.",
+      "ru": "Ахиллес убил многих сыновей Приама, а иных продал в рабство на далёкие острова.",
+      "el": "Ο Αχιλλέας έχει σκοτώσει πολλούς γιους του Πριάμου ή τους έχει πουλήσει ως δούλους σε μακρινά νησιά."
+    }
+  },
+  {
+    "id": "athena-enemy-hector",
+    "from": "athena",
+    "to": "hector",
+    "type": "enemy",
+    "book": 22,
+    "ref": "22.226-231",
+    "note": {
+      "en": "Disguised as his brother Deiphobus, Athena tricks Hector into standing against Achilles.",
+      "ru": "Приняв облик его брата Деифоба, Афина обманом заставляет Гектора встретить Ахиллеса.",
+      "el": "Παίρνοντας τη μορφή του αδελφού του Δηίφοβου, η Αθηνά ξεγελά τον Έκτορα ώστε να αντιμετωπίσει τον Αχιλλέα."
+    }
+  },
+  {
+    "id": "hera-enemy-paris",
+    "from": "hera",
+    "to": "paris",
+    "type": "enemy",
+    "book": 24,
+    "ref": "24.25-30",
+    "note": {
+      "en": "Their hatred goes back to the judgment of Paris, when he slighted them and praised the goddess who offered him desire.",
+      "ru": "Их ненависть восходит к суду Париса, когда он унизил их и превознёс богиню, сулившую ему любовную страсть.",
+      "el": "Το μίσος τους ανάγεται στην κρίση του Πάρη, όταν τις πρόσβαλε και επαίνεσε τη θεά που του υποσχέθηκε τον έρωτα."
+    }
+  },
+  {
+    "id": "athena-enemy-paris",
+    "from": "athena",
+    "to": "paris",
+    "type": "enemy",
+    "book": 24,
+    "ref": "24.25-30",
+    "note": {
+      "en": "Their hatred goes back to the judgment of Paris, when he slighted them and praised the goddess who offered him desire.",
+      "ru": "Их ненависть восходит к суду Париса, когда он унизил их и превознёс богиню, сулившую ему любовную страсть.",
+      "el": "Το μίσος τους ανάγεται στην κρίση του Πάρη, όταν τις πρόσβαλε και επαίνεσε τη θεά που του υποσχέθηκε τον έρωτα."
+    }
+  }
+]

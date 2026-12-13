@@ -1,0 +1,168 @@
+{
+  "id": "achilles",
+  "side": "achaean",
+  "name": {
+    "en": "Achilles",
+    "ru": "Ахиллес",
+    "el": "Αχιλλέας",
+    "grc": "Ἀχιλλεύς"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.1",
+      "grc": "Πηληϊάδεω Ἀχιλῆος",
+      "text": {
+        "en": "Achilles, son of Peleus",
+        "ru": "Пелеев сын Ахиллес",
+        "el": "ο Αχιλλέας, γιος του Πηλέα"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.7",
+      "grc": "δῖος Ἀχιλλεύς",
+      "text": {
+        "en": "godlike Achilles",
+        "ru": "божественный Ахиллес",
+        "el": "ο θείος Αχιλλέας"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.58",
+      "grc": "πόδας ὠκὺς Ἀχιλλεύς",
+      "text": {
+        "en": "swift-footed Achilles",
+        "ru": "быстроногий Ахиллес",
+        "el": "ο γοργοπόδης Αχιλλέας"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Achilles is the son of Peleus, a mortal king, and the sea-goddess Thetis, and he is the greatest warrior in the Greek army at Troy. He leads the Myrmidons from Phthia in northern Greece, and no one can outrun him or match him with a spear. Everyone knows he is the best, which is why his pride wounds so easily.",
+        "ru": "Ахиллес — сын смертного царя Пелея и морской богини Фетиды, величайший воин греческого войска под Троей. Он ведёт мирмидонян из Фтии на севере Эллады, и никто не сравнится с ним ни в беге, ни в бою на копьях. Все знают, что он лучший, и потому его гордость так легко ранить.",
+        "el": "Ο Αχιλλέας είναι γιος του θνητού βασιλιά Πηλέα και της θαλάσσιας θεάς Θέτιδας και ο μεγαλύτερος πολεμιστής του ελληνικού στρατού στην Τροία. Ηγείται των Μυρμιδόνων από τη Φθία, στη βόρεια Ελλάδα, και κανείς δεν τον φτάνει ούτε στο τρέξιμο ούτε στη μάχη με το δόρυ. Όλοι ξέρουν ότι είναι ο κορυφαίος, γι’ αυτό και η περηφάνια του πληγώνεται τόσο εύκολα."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.318-356",
+      "text": {
+        "en": "The poem opens on his quarrel with Agamemnon. When the king takes Briseis, the captive woman given to Achilles as his prize, he withdraws from the fighting and asks his mother to have Zeus make the Greeks suffer until they admit how much they need him.",
+        "ru": "Поэма открывается его ссорой с Агамемноном. Когда царь отбирает у него Брисеиду, пленницу, данную ему в награду, Ахиллес отходит от битвы и просит мать убедить Зевса, чтобы ахеяне терпели беды, пока не признают, как они в нём нуждаются.",
+        "el": "Το ποίημα ανοίγει με τον καβγά του με τον Αγαμέμνονα. Όταν ο βασιλιάς του παίρνει τη Βρισηίδα, την αιχμάλωτη που του είχε δοθεί ως έπαθλο, ο Αχιλλέας αποσύρεται από τη μάχη και ζητά από τη μητέρα του να πείσει τον Δία να βασανίσει τους Αχαιούς, ώσπου να παραδεχτούν πόσο τον χρειάζονται."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.307-429",
+      "text": {
+        "en": "In Book 9 envoys offer gifts, and Briseis herself, if he will return. He refuses. Death takes the brave and the idle alike, he says, so what is honour worth? He talks of sailing home, and tells them his mother has foretold two fates: a long, quiet life, or a short one with glory that never fades.",
+        "ru": "В девятой песни послы предлагают ему дары и саму Брисеиду, если он вернётся. Ахиллес отказывает. Смерть настигает и храброго, и праздного, говорит он, — чего же стоит честь? Он думает уплыть домой и признаётся, что мать предсказала ему две судьбы: долгую тихую жизнь или короткую, но с негаснущей славой.",
+        "el": "Στην ένατη ραψωδία πρέσβεις του προσφέρουν δώρα, ακόμη και τη Βρισηίδα, αν επιστρέψει. Εκείνος αρνείται. Ο θάνατος παίρνει τον γενναίο και τον οκνηρό το ίδιο, λέει· τότε τι αξία έχει η τιμή; Μιλά για επιστροφή στο σπίτι και αποκαλύπτει ότι η μητέρα του του προφήτεψε δύο μοίρες: μια μακριά, ήσυχη ζωή ή μια σύντομη με δόξα που δεν σβήνει."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.188-222",
+      "text": {
+        "en": "Furious, he half-draws his sword to kill Agamemnon on the spot. Athena, visible to him alone, seizes him by the hair and persuades him to sheathe it and use words instead.",
+        "ru": "В ярости он наполовину вынимает меч, чтобы тут же убить Агамемнона. Афина, видимая только ему, хватает его за кудри и убеждает вложить клинок в ножны и ограничиться словами.",
+        "el": "Έξαλλος, τραβά το σπαθί του για να σκοτώσει επιτόπου τον Αγαμέμνονα. Η Αθηνά, ορατή μόνο σε εκείνον, τον αρπάζει από τα μαλλιά και τον πείθει να το βάλει στη θήκη και να μιλήσει αντί να χτυπήσει."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.64-100",
+      "text": {
+        "en": "When the Trojans reach the ships, he lends his own armour to Patroclus and sends him out at the head of the Myrmidons, with orders to drive the enemy back and return.",
+        "ru": "Когда троянцы доходят до кораблей, он отдаёт свои доспехи Патроклу и посылает его во главе мирмидонян — отбросить врага и вернуться.",
+        "el": "Όταν οι Τρώες φτάνουν στα πλοία, δίνει τη δική του πανοπλία στον Πάτροκλο και τον στέλνει επικεφαλής των Μυρμιδόνων να απωθήσει τον εχθρό και να γυρίσει πίσω."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.18-93",
+      "text": {
+        "en": "Antilochus brings the news that Patroclus is dead and Hector wears the armour. Achilles pours ash over his head and lies groaning in the dust, then tells Thetis he lives now only to kill Hector.",
+        "ru": "Антилох приносит весть: Патрокл убит, а доспехи на Гекторе. Ахиллес посыпает голову пеплом и, стеня, лежит в пыли, а потом говорит Фетиде, что живёт теперь лишь затем, чтобы убить Гектора.",
+        "el": "Ο Αντίλοχος φέρνει την είδηση: ο Πάτροκλος είναι νεκρός και τα όπλα του τα φορά ο Έκτορας. Ο Αχιλλέας ρίχνει στάχτη στο κεφάλι του και πέφτει βογγώντας στη σκόνη· ύστερα λέει στη Θέτιδα ότι ζει πια μόνο για να σκοτώσει τον Έκτορα."
+      }
+    },
+    {
+      "book": 19,
+      "ref": "19.56-73",
+      "text": {
+        "en": "Before the whole army he ends his wrath and makes peace with Agamemnon, regretting that a quarrel over one woman cost so many Greek lives.",
+        "ru": "Перед всем войском он прекращает гнев и мирится с Агамемноном, жалея, что ссора из-за одной женщины стоила стольких ахейских жизней.",
+        "el": "Μπροστά σε όλο τον στρατό βάζει τέλος στην οργή του και συμφιλιώνεται με τον Αγαμέμνονα, λυπημένος που ένας καβγάς για μία γυναίκα στοίχισε τόσες ζωές Αχαιών."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.321-330",
+      "text": {
+        "en": "In single combat before the walls he kills Hector with a spear-thrust to the throat, where the armour Hector stripped from Patroclus leaves a gap.",
+        "ru": "В поединке перед стенами он убивает Гектора копьём в горло, туда, где доспех, снятый Гектором с Патрокла, оставил просвет.",
+        "el": "Σε μονομαχία μπροστά στα τείχη σκοτώνει τον Έκτορα με χτύπημα του δόρατος στον λαιμό, εκεί όπου η πανοπλία που ο Έκτορας πήρε από τον Πάτροκλο αφήνει ένα κενό."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.468-570",
+      "text": {
+        "en": "Priam slips into his tent by night and kisses the hands that killed his sons. Remembering his own father, Achilles weeps with him, raises him up and agrees to give Hector's body back.",
+        "ru": "Приам ночью входит в его шатёр и целует руки, убившие его сыновей. Вспомнив своего отца, Ахиллес плачет вместе с ним, поднимает старца и соглашается вернуть тело Гектора.",
+        "el": "Ο Πρίαμος μπαίνει νύχτα στη σκηνή του και φιλά τα χέρια που σκότωσαν τους γιους του. Θυμούμενος τον δικό του πατέρα, ο Αχιλλέας κλαίει μαζί του, τον σηκώνει και δέχεται να επιστρέψει τον νεκρό Έκτορα."
+      }
+    }
+  ],
+  "fate": {
+    "book": 22,
+    "ref": "22.355-366",
+    "text": {
+      "en": "Achilles knows he is doomed. Thetis has warned him that his death will follow soon after Hector's, and the dying Hector predicts that Paris and Apollo will destroy him at the Scaean Gates. Achilles answers that he will accept his fate whenever Zeus and the other gods choose to send it.",
+      "ru": "Ахиллес знает, что обречён. Фетида предупреждала, что его гибель последует вскоре за гибелью Гектора, а умирающий Гектор предрекает, что Парис и Аполлон погубят его у Скейских ворот. Ахиллес отвечает, что примет свою участь, когда бы Зевс и остальные боги её ни послали.",
+      "el": "Ο Αχιλλέας ξέρει ότι είναι καταδικασμένος. Η Θέτιδα τον είχε προειδοποιήσει ότι ο θάνατός του θα έρθει λίγο μετά τον θάνατο του Έκτορα, και ο ετοιμοθάνατος Έκτορας προβλέπει ότι ο Πάρης και ο Απόλλωνας θα τον καταστρέψουν στις Σκαιές Πύλες. Εκείνος απαντά ότι θα δεχτεί τη μοίρα του όποτε ο Δίας και οι άλλοι θεοί θελήσουν να τη στείλουν."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.1-4",
+      "grc": "μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος\nοὐλομένην, ἣ μυρίʼ Ἀχαιοῖς ἄλγεʼ ἔθηκε,\nπολλὰς δʼ ἰφθίμους ψυχὰς Ἄϊδι προΐαψεν\nἡρώων, αὐτοὺς δὲ ἑλώρια τεῦχε κύνεσσιν",
+      "en": "Sing, O goddess, the anger of Achilles son of Peleus, that brought countless ills upon the Achaeans. Many a brave soul did it send hurrying down to Hades, and many a hero did it yield a prey to dogs and vultures…",
+      "ru": "Гнев, богиня, воспой Ахиллеса, Пелеева сына,\nГрозный, который ахеянам тысячи бедствий соделал:\nМногие души могучие славных героев низринул\nВ мрачный Аид и самих распростер их в корысть плотоядным",
+      "el": "Ψάλλε, θεά, τὸν τρομερὸν θυμὸν τοῦ Ἀχιλλέως,\nπῶς ἔγινε στοὺς Ἀχαιοὺς ἀρχὴ πολλῶν δακρύων·\nποὺ ἀνδράγαθες ροβόλησε πολλὲς ψυχὲς στὸν Ἅδη\nἡρώων, κι ἔδωκεν αὐτοὺς ἁρπάγματα τῶν σκύλων"
+    },
+    {
+      "book": 9,
+      "ref": "9.312-313",
+      "grc": "ἐχθρὸς γάρ μοι κεῖνος ὁμῶς Ἀΐδαο πύλῃσιν\nὅς χʼ ἕτερον μὲν κεύθῃ ἐνὶ φρεσίν, ἄλλο δὲ εἴπῃ.",
+      "en": "Him do I hate even as the gates of hell who says one thing while he hides another in his heart…",
+      "ru": "Тот ненавистен мне, как врата ненавистного ада,\nКто на душе сокрывает одно, говорит же другое.",
+      "el": "῞Οτι μοῦ εἶναι μισητός, ὅσο τοῦ Ἅδ’ οἱ πύλες,\nκεῖνος ποὺ κρύβει ἄλλο στὸν νοῦν καὶ ἄλλο στὸ χεῖλος ἔχει."
+    }
+  ],
+  "image": {
+    "book": 9,
+    "ref": "9.186-198",
+    "file": "images/characters/achilles.webp",
+    "title": {
+      "en": "The embassy to Achilles: Achilles, Hermes, Phoenix and Odysseus, Attic red-figure cup (Tarquinia Painter), c. 480–470 BC",
+      "ru": "Посольство к Ахиллесу: Ахиллес, Гермес, Феникс и Одиссей, аттическая краснофигурная чаша (Художник из Тарквиний), ок. 480–470 до н. э.",
+      "el": "Η πρεσβεία στον Αχιλλέα: Αχιλλέας, Ερμής, Φοίνικας και Οδυσσέας, αττική ερυθρόμορφη κύλικα (Ζωγράφος της Ταρκυνίας), γύρω στο 480–470 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musée du Louvre, Paris, G 264; photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achilles_embassy_Louvre_G264.jpg"
+  }
+}

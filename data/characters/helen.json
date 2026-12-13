@@ -1,0 +1,159 @@
+{
+  "id": "helen",
+  "side": "trojan",
+  "name": {
+    "en": "Helen",
+    "ru": "Елена",
+    "el": "Ελένη",
+    "grc": "Ἑλένη"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 2,
+      "ref": "2.161",
+      "grc": "Ἀργείην Ἑλένην",
+      "text": {
+        "en": "Argive Helen",
+        "ru": "аргивская Елена",
+        "el": "η Αργεία Ελένη"
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.199",
+      "grc": "Ἑλένη Διὸς ἐκγεγαυῖα",
+      "text": {
+        "en": "Helen, born of Zeus",
+        "ru": "Елена, рождённая Зевсом",
+        "el": "η Ελένη, η κόρη του Δία"
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.228",
+      "grc": "Ἑλένη τανύπεπλος",
+      "text": {
+        "en": "Helen of the trailing robes",
+        "ru": "Елена в длинных одеждах",
+        "el": "η Ελένη με τα μακριά πέπλα"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Daughter of Zeus and the most beautiful woman in the world, Helen was the wife of Menelaus, king of Sparta, until she left for Troy, abandoning her husband and young daughter. The Achaeans have come to take her back, and the war is now in its ninth year.",
+        "ru": "Дочь Зевса и прекраснейшая из женщин, Елена была женой спартанского царя Менелая, пока не уехала в Трою, оставив мужа и маленькую дочь. Ахейцы пришли, чтобы вернуть её, и война идёт уже девятый год.",
+        "el": "Κόρη του Δία και η ωραιότερη γυναίκα του κόσμου, η Ελένη ήταν σύζυγος του Μενελάου, βασιλιά της Σπάρτης, ώσπου έφυγε για την Τροία, αφήνοντας πίσω τον άντρα της και τη μικρή κόρη της. Οι Αχαιοί ήρθαν να την πάρουν πίσω, και ο πόλεμος κρατά ήδη εννέα χρόνια."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.121-180",
+      "text": {
+        "en": "Homer never lets her off lightly, and she judges herself hardest of all. We first meet her at her loom, weaving into a great purple cloth the battles fought for her sake. On the wall the old men of Troy marvel at her beauty, while she calls herself shameless and wishes she had died before following Paris.",
+        "ru": "Гомер не даёт ей лёгкого оправдания, и строже всех она судит себя сама. Впервые мы видим её за ткацким станом: на большом пурпурном полотне она ткёт битвы, которые ведутся из-за неё. На стене троянские старцы дивятся её красоте, а она называет себя бесстыдной и жалеет, что не умерла прежде, чем последовать за Парисом.",
+        "el": "Ο Όμηρος δεν της χαρίζεται, κι εκείνη κρίνει τον εαυτό της πιο αυστηρά απ’ όλους. Την πρωτοσυναντάμε στον αργαλειό, να υφαίνει σε ένα μεγάλο πορφυρό πανί τις μάχες που γίνονται για χάρη της. Στο τείχος οι γέροντες της Τροίας θαυμάζουν την ομορφιά της, κι εκείνη αποκαλεί τον εαυτό της ξεδιάντροπη και εύχεται να είχε πεθάνει πριν ακολουθήσει τον Πάρη."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.343-358",
+      "text": {
+        "en": "She despises Paris and resents Aphrodite, who forces her back to his bed, yet she can escape neither. With Hector she is warm and honest: she calls herself the bane of Troy and says Zeus has given her and Paris an evil fate, so that they will be a song for people still to come.",
+        "ru": "Она презирает Париса и восстаёт против Афродиты, которая силой возвращает её на его ложе, — но вырваться не может. С Гектором она тепла и откровенна: называет себя бедой Трои и говорит, что Зевс судил ей и Парису злую долю, чтобы о них пели грядущие поколения.",
+        "el": "Περιφρονεί τον Πάρη και αντιστέκεται στην Αφροδίτη, που την αναγκάζει να γυρίσει στο κρεβάτι του, όμως δεν μπορεί να ξεφύγει από κανέναν από τους δύο. Με τον Έκτορα είναι ζεστή και ειλικρινής: αποκαλεί τον εαυτό της συμφορά της Τροίας και λέει ότι ο Δίας έδωσε σε εκείνη και στον Πάρη κακή μοίρα, για να τους τραγουδούν οι γενιές που θα έρθουν."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 3,
+      "ref": "3.121-145",
+      "text": {
+        "en": "Iris calls her from her weaving to watch the duel; filled with longing for her former husband and home, she goes to the Scaean Gate in tears.",
+        "ru": "Ирида зовёт её от станка смотреть на поединок; охваченная тоской по прежнему мужу и родине, она в слезах идёт к Скейским воротам.",
+        "el": "Η Ίριδα την καλεί από τον αργαλειό να δει τη μονομαχία· γεμάτη νοσταλγία για τον πρώτο της άντρα και την πατρίδα, πηγαίνει δακρυσμένη στις Σκαιές Πύλες."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.154-160",
+      "text": {
+        "en": "The old men of Troy agree that such a woman is worth the suffering, for she looks like a goddess, yet wish she would sail away before she ruins them all.",
+        "ru": "Троянские старцы признают, что за такую жену не грех страдать, — она подобна богиням, — и всё же желают, чтобы она уплыла, пока не погубила их всех.",
+        "el": "Οι γέροντες της Τροίας παραδέχονται ότι για μια τέτοια γυναίκα αξίζουν τα βάσανα, γιατί μοιάζει με θεά, κι όμως εύχονται να φύγει με τα πλοία πριν τους καταστρέψει όλους."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.161-244",
+      "text": {
+        "en": "She names Agamemnon, Odysseus and Ajax for Priam, and searches the ranks for her brothers Castor and Polydeuces, not knowing that they already lie dead at home in Lacedaemon.",
+        "ru": "Она называет Приаму Агамемнона, Одиссея и Аякса и ищет взглядом своих братьев Кастора и Полидевка, не зная, что они уже покоятся в земле родной Лакедемонии.",
+        "el": "Ονομάζει στον Πρίαμο τον Αγαμέμνονα, τον Οδυσσέα και τον Αίαντα και ψάχνει στις γραμμές τους αδελφούς της, τον Κάστορα και τον Πολυδεύκη, χωρίς να ξέρει ότι είναι ήδη νεκροί στην πατρίδα τους, τη Λακεδαίμονα."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.383-420",
+      "text": {
+        "en": "When Aphrodite orders her to Paris' bed, she rounds on the goddess, but gives in, frightened, when Aphrodite threatens her.",
+        "ru": "Когда Афродита велит ей идти к Парису, она дерзко отвечает богине, но в страхе покоряется её угрозам.",
+        "el": "Όταν η Αφροδίτη τη διατάζει να πάει στο κρεβάτι του Πάρη, τα βάζει με τη θεά, όμως υποχωρεί φοβισμένη μπροστά στις απειλές της."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.343-358",
+      "text": {
+        "en": "When Hector comes to fetch Paris, she invites him to sit and rest, calling herself a scheming dog who has brought evil on them all.",
+        "ru": "Когда Гектор приходит за Парисом, она приглашает его присесть и отдохнуть, называя себя коварной собакой, навлёкшей на всех беду.",
+        "el": "Όταν ο Έκτορας έρχεται να πάρει τον Πάρη, τον καλεί να καθίσει να ξαποστάσει, αποκαλώντας τον εαυτό της κακόβουλη σκύλα που έφερε το κακό σε όλους."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.761-775",
+    "text": {
+      "en": "The Iliad does not say what becomes of her. It last shows her in Troy, the third of the women to lament Hector: in twenty years, she says, he never spoke a harsh word to her, and now no one in Troy is kind to her.",
+      "ru": "«Илиада» не говорит, что станет с Еленой. В последний раз мы видим её в Трое: третьей из женщин она оплакивает Гектора. За двадцать лет, говорит она, он ни разу не сказал ей грубого слова, а теперь во всей Трое нет никого, кто был бы к ней добр.",
+      "el": "Η «Ιλιάδα» δεν λέει τι απέγινε η Ελένη. Την τελευταία φορά τη βλέπουμε στην Τροία, τρίτη από τις γυναίκες που θρηνούν τον Έκτορα: σε είκοσι χρόνια, λέει, δεν της είπε ποτέ σκληρό λόγο, και τώρα κανείς στην Τροία δεν της φέρεται με καλοσύνη."
+    }
+  },
+  "quotes": [
+    {
+      "book": 3,
+      "ref": "3.173-175",
+      "grc": "ὡς ὄφελεν θάνατός μοι ἁδεῖν κακὸς ὁππότε δεῦρο\nυἱέϊ σῷ ἑπόμην θάλαμον γνωτούς τε λιποῦσα\nπαῖδά τε τηλυγέτην καὶ ὁμηλικίην ἐρατεινήν.",
+      "en": "…would that I had chosen death rather than to have come here with your son, far from my bridal chamber, my friends, my darling daughter, and all the companions of my girlhood.",
+      "ru": "Лучше бы горькую смерть предпочесть мне, когда я решилась\nСледовать с сыном твоим, как покинула брачный чертог мой,\nБратьев, и милую дочь, и веселых подруг мне бесценных!",
+      "el": "κάλλιο νὰ εἶχα σκοτωθῆ, παρὰ νὰ φύγ᾽, ὀιμένα,\nμὲ τὸν υἱόν σου, ἀφήνοντας τὸν θάλαμον, τοὺς φίλους,\nτὲς τρυφερές μου ὁμήλικες, τὴν μόνην θυγατέρα·"
+    },
+    {
+      "book": 6,
+      "ref": "6.357-358",
+      "grc": "οἷσιν ἐπὶ Ζεὺς θῆκε κακὸν μόρον, ὡς καὶ ὀπίσσω\nἀνθρώποισι πελώμεθʼ ἀοίδιμοι ἐσσομένοισι.",
+      "en": "…both of whom Jove has doomed to be a theme of song among those that shall be born hereafter.",
+      "ru": "Злую нам участь назначил Кронион, что даже по смерти\nМы оставаться должны на бесславные песни потомкам!",
+      "el": "ὁποὺ μᾶς κακομοίρανε ὁ Ζεὺς διὰ νὰ γενοῦμε\nκαὶ τῶν κατόπι γενεῶν τραγούδι ξακουσμένο."
+    }
+  ],
+  "image": {
+    "book": 3,
+    "ref": "3.383-420",
+    "file": "images/characters/helen.webp",
+    "title": {
+      "en": "Helen and Paris, Apulian red-figure bell-krater (Painter of Stockholm 1999), c. 380–370 BC",
+      "ru": "Елена и Парис, апулийский краснофигурный кратер-колокол (Художник Стокгольма 1999), ок. 380–370 до н. э.",
+      "el": "Η Ελένη και ο Πάρης, απουλιακός ερυθρόμορφος κωδωνόσχημος κρατήρας (Ζωγράφος της Στοκχόλμης 1999), γύρω στο 380–370 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musée du Louvre, Paris, K 6; photo: Bibi Saint-Pol",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Helene_Paris_Louvre_K6.jpg"
+  }
+}

@@ -1,0 +1,131 @@
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid currentColor;
+  border-radius: var(--radius);
+  padding: 0.05rem 0.4rem;
+  color: var(--wine);
+  vertical-align: middle;
+}
+
+.i18n-fallback {
+  text-decoration: underline dotted var(--ochre);
+  text-underline-offset: 0.2em;
+}
+
+.spoiler-placeholder {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  font-style: italic;
+  border: 1px dashed var(--clay-light);
+  background: repeating-linear-gradient(135deg, transparent 0 8px, rgb(200 104 47 / 0.06) 8px 16px);
+  padding: 0.4rem 0.75rem;
+  border-radius: var(--radius);
+}
+
+.spoiler-placeholder::before {
+  content: '';
+  width: 0.9rem;
+  height: 0.9rem;
+  flex: none;
+  background: var(--clay);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 7V5a4 4 0 1 1 8 0v2h1v8H3V7zm2 0h4V5a2 2 0 1 0-4 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgb(30 23 18 / 0.72);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  z-index: 2000;
+}
+
+.modal {
+  background: var(--slip);
+  color: var(--glaze);
+  max-width: 34rem;
+  width: 100%;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  border: 3px solid var(--glaze);
+  outline: 1px solid var(--clay);
+  outline-offset: -8px;
+  padding: 1.75rem 1.5rem 1.5rem;
+  box-shadow: 0 12px 40px rgb(0 0 0 / 0.35);
+}
+
+.modal .meander {
+  margin: -0.5rem 0 1rem;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(3.2rem, 1fr));
+  gap: 0.4rem;
+  margin: 1rem 0;
+}
+
+.book-grid button,
+.button {
+  cursor: pointer;
+  background: var(--clay);
+  color: var(--glaze);
+  border: 1px solid var(--glaze);
+  border-radius: var(--radius);
+  padding: 0.4rem 0.3rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  line-height: 1.1;
+}
+
+.book-grid button small {
+  display: block;
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+.book-grid button:hover,
+.button:hover {
+  background: var(--glaze);
+  color: var(--clay-light);
+}
+
+.button--wide {
+  width: 100%;
+  padding: 0.6rem;
+  background: var(--glaze);
+  color: var(--clay-light);
+}
+
+.button--wide:hover {
+  background: var(--clay);
+  color: var(--glaze);
+}
+
+.credits {
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.credit__license {
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
+.about-review {
+  border-left: 4px solid var(--ochre);
+  padding-left: 0.75rem;
+}
+
+.credit .spoiler-placeholder {
+  display: inline-flex;
+  padding: 0.05rem 0.5rem;
+}

@@ -1,0 +1,83 @@
+.graph-filters {
+  border: 2px solid var(--glaze);
+  border-radius: var(--radius);
+  padding: 0.5rem 0.9rem 0.7rem;
+  margin: 0 0 var(--gap);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+}
+
+.graph-filters legend {
+  font-family: var(--font-display);
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+  padding: 0 0.4rem;
+}
+
+.graph-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.graph-filter input {
+  accent-color: var(--clay);
+}
+
+.graph-filter__swatch {
+  width: 1.6rem;
+  height: 0;
+  border-top: 3px solid var(--glaze);
+}
+
+.graph-filter--spouse .graph-filter__swatch { border-top: 4px solid var(--ochre); }
+.graph-filter--sibling .graph-filter__swatch { border-top: 2px dotted var(--ink-muted); }
+.graph-filter--friend .graph-filter__swatch { border-top: 3px solid var(--clay); }
+.graph-filter--enemy .graph-filter__swatch { border-top: 2px dashed var(--wine); }
+.graph-filter--patron .graph-filter__swatch { border-top: 3px dotted var(--ochre); }
+.graph-filter--killed .graph-filter__swatch { border-top: 5px solid var(--wine); }
+
+.graph-canvas {
+  height: clamp(26rem, 70vh, 48rem);
+  background:
+    radial-gradient(circle at 50% 45%, rgb(246 234 213 / 0.95), rgb(234 214 181 / 0.95)),
+    var(--slip-deep);
+  border: 3px solid var(--glaze);
+  box-shadow: inset 0 0 0 1px var(--clay-light);
+  border-radius: var(--radius);
+}
+
+@media (max-width: 640px) {
+  .graph-canvas {
+    height: clamp(30rem, 78vh, 48rem);
+  }
+}
+
+.graph-note {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.graph-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: 0.4rem 1rem;
+}
+
+.graph-node {
+  text-decoration: none;
+}
+
+.graph-list .spoiler-placeholder {
+  margin: 0.2rem 0 0;
+  font-size: 0.8rem;
+  padding: 0.15rem 0.5rem;
+}

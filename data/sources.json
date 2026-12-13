@@ -1,0 +1,122 @@
+[
+  {
+    "id": "perseus-greek",
+    "kind": "text",
+    "title": "Homer, Iliad, Greek text ed. D. B. Monro & T. W. Allen (OCT 1920), Perseus Digital Library canonical-greekLit tlg0012.tlg001.perseus-grc2",
+    "author": "Homer; Perseus Digital Library",
+    "license": "CC BY-SA 4.0",
+    "url": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml"
+  },
+  {
+    "id": "gnedich-wikisource",
+    "kind": "text",
+    "title": "«Илиада» (Гомер; пер. Н. И. Гнедича, 1829)",
+    "author": "Гомер; пер. Н. И. Гнедич",
+    "license": "Public domain",
+    "url": "https://ru.wikisource.org/wiki/Илиада_(Гомер;_Гнедич)"
+  },
+  {
+    "id": "butler-gutenberg",
+    "kind": "text",
+    "title": "The Iliad, tr. Samuel Butler (1898), Project Gutenberg #2199",
+    "author": "Homer; tr. Samuel Butler",
+    "license": "Public domain",
+    "url": "https://www.gutenberg.org/ebooks/2199"
+  },
+  {
+    "id": "polylas-wikisource",
+    "kind": "text",
+    "title": "Ιλιάδα, μτφ. Ιάκωβος Πολυλάς",
+    "author": "Όμηρος; μτφ. Ιάκωβος Πολυλάς",
+    "license": "Public domain",
+    "url": "https://el.wikisource.org/wiki/Ιλιάδα_(Πολυλάς)"
+  },
+  {
+    "id": "pleiades",
+    "kind": "data",
+    "title": "Pleiades: A Gazetteer of Past Places",
+    "author": "Pleiades contributors (ISAW / AWMC)",
+    "license": "CC BY 3.0",
+    "url": "https://pleiades.stoa.org/"
+  },
+  {
+    "id": "natural-earth",
+    "kind": "geo",
+    "title": "Natural Earth land, clipped and simplified",
+    "author": "Natural Earth",
+    "license": "Public domain",
+    "url": "https://www.naturalearthdata.com/"
+  },
+  {
+    "id": "cawm-awmc",
+    "kind": "tiles",
+    "title": "CAWM/AWMC unlabelled physical tiles of the ancient world (z4–8)",
+    "author": "Consortium of Ancient World Mappers / University of Iowa Libraries",
+    "license": "CC BY 4.0",
+    "url": "http://cawm.lib.uiowa.edu/"
+  },
+  {
+    "id": "met-open-access",
+    "kind": "image",
+    "title": "The Met Open Access",
+    "author": "The Metropolitan Museum of Art",
+    "license": "CC0",
+    "url": "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access"
+  },
+  {
+    "id": "wikimedia-commons",
+    "kind": "image",
+    "title": "Wikimedia Commons photographs of ancient artworks",
+    "author": "Wikimedia Commons contributors",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/"
+  },
+  {
+    "id": "getty-open-content",
+    "kind": "image",
+    "title": "Getty Open Content",
+    "author": "J. Paul Getty Museum",
+    "license": "CC0",
+    "url": "https://www.getty.edu/projects/open-content-program/"
+  },
+  {
+    "id": "commons-nguyen-cc-by-2-5",
+    "kind": "image",
+    "title": "Photo of the Meleager Painter krater (Sacrifice of Nestor at Pylos)",
+    "author": "Marie-Lan Nguyen (Jastrow)",
+    "license": "CC BY 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Sacrifice_Nestor_Pylos_Meleager_Painter_MAN.jpg"
+  },
+  {
+    "id": "eb-garamond",
+    "kind": "font",
+    "title": "EB Garamond typeface",
+    "author": "Georg Duffner, Octavio Pardo",
+    "license": "SIL Open Font License 1.1",
+    "url": "https://github.com/octaviopardo/EBGaramond12"
+  },
+  {
+    "id": "gentium-book-plus",
+    "kind": "font",
+    "title": "Gentium Book Plus typeface",
+    "author": "SIL International",
+    "license": "SIL Open Font License 1.1",
+    "url": "https://software.sil.org/gentium/"
+  },
+  {
+    "id": "leaflet",
+    "kind": "library",
+    "title": "Leaflet",
+    "author": "Volodymyr Agafonkin and contributors",
+    "license": "BSD-2-Clause",
+    "url": "https://leafletjs.com/"
+  },
+  {
+    "id": "cytoscape",
+    "kind": "library",
+    "title": "Cytoscape.js",
+    "author": "The Cytoscape Consortium",
+    "license": "MIT",
+    "url": "https://js.cytoscape.org/"
+  }
+]

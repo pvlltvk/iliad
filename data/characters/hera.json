@@ -1,0 +1,159 @@
+{
+  "id": "hera",
+  "side": "god",
+  "name": {
+    "en": "Hera",
+    "ru": "Гера",
+    "el": "Ήρα",
+    "grc": "Ἥρη"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.55",
+      "grc": "λευκώλενος Ἥρη",
+      "text": {
+        "en": "white-armed Hera",
+        "ru": "белолокотная Гера",
+        "el": "η λευκοχέρα Ήρα"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.551",
+      "grc": "βοῶπις πότνια Ἥρη",
+      "text": {
+        "en": "ox-eyed lady Hera",
+        "ru": "волоокая владычица Гера",
+        "el": "η σεβάσμια Ήρα με τα μεγάλα μάτια"
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.611",
+      "grc": "χρυσόθρονος Ἥρη",
+      "text": {
+        "en": "Hera of the golden throne",
+        "ru": "златотронная Гера",
+        "el": "η χρυσόθρονη Ήρα"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Daughter of Cronos, sister and wife of Zeus, and queen of the gods. She is Troy's most implacable enemy and the Achaeans' most determined champion, ready to cross even her own husband to help them.",
+        "ru": "Дочь Крона, сестра и супруга Зевса, царица богов. Она непримиримый враг Трои и самая упорная заступница ахейцев, готовая ради них перечить даже собственному мужу.",
+        "el": "Κόρη του Κρόνου, αδελφή και σύζυγος του Δία, βασίλισσα των θεών. Είναι η πιο αδιάλλακτη εχθρά της Τροίας και η πιο πεισματική υπερασπίστρια των Αχαιών, έτοιμη για χάρη τους να τα βάλει ακόμη και με τον άντρα της."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.536-567",
+      "text": {
+        "en": "In Book 1 she watches over the Achaeans: she moves Achilles to call an assembly about the plague and sends Athena to stop him when he draws his sword on Agamemnon. When she sees that Thetis has been with Zeus, she guesses their bargain and taunts him, until he orders her to sit in silence.",
+        "ru": "В первой песни Гера печётся об ахейцах: она внушает Ахиллесу созвать собрание из-за мора и посылает Афину удержать его, когда он хватается за меч против Агамемнона. Узнав, что Фетида побывала у Зевса, она догадывается об их уговоре и колко упрекает мужа, пока тот не велит ей сидеть молча.",
+        "el": "Στην πρώτη ραψωδία φροντίζει τους Αχαιούς: βάζει στον νου του Αχιλλέα να συγκαλέσει συνέλευση για τον λοιμό και στέλνει την Αθηνά να τον συγκρατήσει όταν τραβά το ξίφος κατά του Αγαμέμνονα. Όταν καταλαβαίνει ότι η Θέτιδα πήγε στον Δία, μαντεύει τη συμφωνία τους και του μιλά δηκτικά, ώσπου εκείνος τη διατάζει να καθίσει σιωπηλή."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.153-360",
+      "text": {
+        "en": "Since she cannot defy Zeus openly, she turns to guile. In Book 14 she dresses in her finest, borrows Aphrodite's girdle of desire, wins over Sleep and seduces Zeus on Mount Ida, so that Poseidon can rally the Achaeans while her husband sleeps.",
+        "ru": "Не смея открыто идти против Зевса, она прибегает к хитрости. В четырнадцатой песни она наряжается, берёт у Афродиты пояс желания, склоняет на свою сторону Сон и обольщает Зевса на Иде, чтобы, пока муж спит, Посейдон мог ободрить ахейцев.",
+        "el": "Αφού δεν μπορεί να αψηφήσει ανοιχτά τον Δία, καταφεύγει στην πονηριά. Στη δέκατη τέταρτη ραψωδία στολίζεται, δανείζεται από την Αφροδίτη τη ζώνη του πόθου, κερδίζει με το μέρος της τον Ύπνο και αποπλανά τον Δία στην Ίδη, ώστε ο Ποσειδώνας να εμψυχώσει τους Αχαιούς όσο ο άντρας της κοιμάται."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.55-56",
+      "text": {
+        "en": "Pitying the Achaeans dying of the plague, she puts it into Achilles' mind to call an assembly.",
+        "ru": "Жалея ахейцев, гибнущих от мора, внушает Ахиллесу мысль созвать собрание.",
+        "el": "Λυπημένη για τους Αχαιούς που πεθαίνουν από τον λοιμό, βάζει στον Αχιλλέα τη σκέψη να συγκαλέσει συνέλευση."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.155-165",
+      "text": {
+        "en": "When the Achaeans rush to launch their ships for home, she sends Athena to stop them.",
+        "ru": "Когда ахейцы бросаются спускать корабли, чтобы плыть домой, посылает Афину остановить их.",
+        "el": "Όταν οι Αχαιοί τρέχουν να ρίξουν τα πλοία στη θάλασσα για να γυρίσουν στην πατρίδα, στέλνει την Αθηνά να τους σταματήσει."
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.50-54",
+      "text": {
+        "en": "To win Zeus's consent to the ruin of Troy, she offers up her own beloved cities: Argos, Sparta and Mycenae.",
+        "ru": "Чтобы Зевс согласился на гибель Трои, отдаёт ему на расправу свои любимые города — Аргос, Спарту и Микены.",
+        "el": "Για να πάρει τη συγκατάθεση του Δία στον αφανισμό της Τροίας, του παραχωρεί τις αγαπημένες της πόλεις: το Άργος, τη Σπάρτη και τις Μυκήνες."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.711-777",
+      "text": {
+        "en": "Seeing the Achaeans cut down by Ares and Hector, she arms with Athena and drives her own chariot down from Olympus to the battlefield.",
+        "ru": "Видя, как Арей и Гектор истребляют ахейцев, вместе с Афиной снаряжается в бой и сама правит колесницей, спускаясь с Олимпа на поле битвы.",
+        "el": "Βλέποντας τον Άρη και τον Έκτορα να θερίζουν τους Αχαιούς, οπλίζεται μαζί με την Αθηνά και οδηγεί η ίδια το άρμα της από τον Όλυμπο ως το πεδίο της μάχης."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.239-242",
+      "text": {
+        "en": "After Achilles' war cry has scattered the Trojans, she sends the unwilling sun down early, ending the long day of battle.",
+        "ru": "Когда боевой клич Ахиллеса обращает троянцев в бегство, она заставляет неутомимое солнце против воли раньше срока опуститься в Океан, и долгий день битвы кончается.",
+        "el": "Αφού η πολεμική κραυγή του Αχιλλέα σκορπίζει τους Τρώες, στέλνει τον ακούραστο ήλιο, παρά τη θέλησή του, να βασιλέψει νωρίτερα, και η μακριά μέρα της μάχης τελειώνει."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.328-341",
+      "text": {
+        "en": "When the river Scamander rises to drown Achilles, she cries out in fear and sends her son Hephaestus to fight the river with fire.",
+        "ru": "Когда река Скамандр поднимается, чтобы утопить Ахиллеса, Гера в страхе вскрикивает и посылает своего сына Гефеста сразиться с рекой огнём.",
+        "el": "Όταν ο ποταμός Σκάμανδρος φουσκώνει για να πνίξει τον Αχιλλέα, φωνάζει τρομαγμένη και στέλνει τον γιο της τον Ήφαιστο να πολεμήσει τον ποταμό με φωτιά."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.55-63",
+    "text": {
+      "en": "Even at the end she does not relent. When Apollo pleads for Hector's body, she retorts that Hector was only a mortal, nursed at a woman's breast, while Achilles is the son of a goddess whom Hera herself raised and gave in marriage to Peleus.",
+      "ru": "Даже в конце она не смягчается. Когда Аполлон заступается за тело Гектора, Гера возражает: Гектор — простой смертный, вскормленный женской грудью, а Ахиллес — сын богини, которую она сама вырастила и отдала в жёны Пелею.",
+      "el": "Ούτε στο τέλος δεν μαλακώνει. Όταν ο Απόλλωνας μεσολαβεί για το σώμα του Έκτορα, εκείνη απαντά ότι ο Έκτορας ήταν απλός θνητός, θρεμμένος από γυναικείο στήθος, ενώ ο Αχιλλέας είναι γιος θεάς που η ίδια η Ήρα ανέθρεψε και έδωσε για γυναίκα στον Πηλέα."
+    }
+  },
+  "quotes": [
+    {
+      "book": 4,
+      "ref": "4.51-53",
+      "grc": "ἤτοι ἐμοὶ τρεῖς μὲν πολὺ φίλταταί εἰσι πόληες\nἌργός τε Σπάρτη τε καὶ εὐρυάγυια Μυκήνη·\nτὰς διαπέρσαι ὅτʼ ἄν τοι ἀπέχθωνται περὶ κῆρι·",
+      "en": "My own three favourite cities … are Argos, Sparta, and Mycenae. Sack them whenever you may be displeased with them.",
+      "ru": "«Три для меня наипаче любезны ахейские града:\nАргос, холмистая Спарта и град многолюдный Микена.\nИх истреби ты, когда для тебя ненавистными будут;",
+      "el": "« Ἀπ’ ὅλες ὑπεραγαπῶ τρεῖς χῶρες εἰς τὸν κόσμον·\nτὁ ῎Αργος, τὴν πλατύδρομην Μυκήνην καὶ τὴν Σπάρτην·\nκατάστρεψέ τες, ἂν ποτὲ κινήσουν τὴν ὀργήν σου·"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/hera.webp",
+    "title": {
+      "en": "The Campana Hera, Roman marble statue, 2nd century AD",
+      "ru": "Гера Кампана, римская мраморная статуя, II в. н. э.",
+      "el": "Η Ήρα Κάμπανα, ρωμαϊκό μαρμάρινο άγαλμα, 2ος αι. μ.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musée du Louvre, Paris, Ma 2283; photo: Marie-Lan Nguyen",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hera_Campana_Louvre_Ma2283.jpg"
+  }
+}

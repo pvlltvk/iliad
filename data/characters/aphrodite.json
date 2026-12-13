@@ -1,0 +1,167 @@
+{
+  "id": "aphrodite",
+  "side": "god",
+  "name": {
+    "en": "Aphrodite",
+    "ru": "Афродита",
+    "el": "Αφροδίτη",
+    "grc": "Ἀφροδίτη"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 3,
+      "ref": "3.64",
+      "grc": "χρυσέης Ἀφροδίτης",
+      "text": {
+        "en": "golden Aphrodite",
+        "ru": "золотая Афродита",
+        "el": "η χρυσή Αφροδίτη"
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.374",
+      "grc": "Διὸς θυγάτηρ Ἀφροδίτη",
+      "text": {
+        "en": "Aphrodite, daughter of Zeus",
+        "ru": "Зевсова дочь Афродита",
+        "el": "η Αφροδίτη, η κόρη του Δία"
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.424",
+      "grc": "φιλομειδὴς Ἀφροδίτη",
+      "text": {
+        "en": "laughter-loving Aphrodite",
+        "ru": "улыбколюбивая Афродита",
+        "el": "η φιλομειδής Αφροδίτη"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Goddess of love and desire, daughter of Zeus and Dione. She favours the Trojans, and the Trojan leader Aeneas is her own son by the mortal Anchises.",
+        "ru": "Богиня любви и желания, дочь Зевса и Дионы. Она благоволит троянцам, и троянский вождь Эней — её собственный сын от смертного Анхиза.",
+        "el": "Θεά του έρωτα και του πόθου, κόρη του Δία και της Διώνης. Ευνοεί τους Τρώες, και ο Τρώας ηγέτης Αινείας είναι γιος της από τον θνητό Αγχίση."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.374-420",
+      "text": {
+        "en": "In Book 3, as Menelaus drags Paris off by his helmet, she snaps the chin-strap, hides Paris in mist and sets him down in his fragrant bedroom. Then, disguised as an old wool-worker, she summons Helen to him; when Helen refuses, the goddess threatens her into obedience. Paris is her darling, for it was she who gave him Helen.",
+        "ru": "В третьей песни, когда Менелай тащит Париса за шлем, она рвёт ремень у него под подбородком, скрывает Париса во мгле и переносит в благовонную спальню. Затем, приняв облик старой пряхи, зовёт к нему Елену, а когда та противится, угрозами заставляет её покориться. Парис — её любимец, ведь это она дала ему Елену.",
+        "el": "Στην τρίτη ραψωδία, καθώς ο Μενέλαος σέρνει τον Πάρη από το κράνος, εκείνη σπάει το λουρί κάτω από το πηγούνι του, τον κρύβει σε καταχνιά και τον αφήνει στη μυρωμένη κάμαρά του. Ύστερα, με τη μορφή μιας γριάς που έγνεθε μαλλί, καλεί την Ελένη κοντά του, κι όταν εκείνη αρνείται, η θεά την αναγκάζει με απειλές να υπακούσει. Ο Πάρις είναι ο αγαπημένος της, αφού εκείνη του χάρισε την Ελένη."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.311-430",
+      "text": {
+        "en": "War is not her element. In Book 5 she carries her wounded son Aeneas out of the fighting, but Diomedes stabs her wrist and she lets him fall. She flees to Olympus, where her mother Dione comforts her and Zeus gently tells her to leave battles to others.",
+        "ru": "Война — не её стихия. В пятой песни она выносит из боя раненого сына Энея, но Диомед ранит её в руку, и она роняет его. Афродита бежит на Олимп, где мать Диона утешает её, а Зевс ласково советует предоставить битвы другим.",
+        "el": "Ο πόλεμος δεν είναι για εκείνη. Στην πέμπτη ραψωδία βγάζει από τη μάχη τον πληγωμένο γιο της Αινεία, όμως ο Διομήδης την πληγώνει στον καρπό και τον αφήνει να πέσει. Καταφεύγει στον Όλυμπο, όπου η μητέρα της η Διώνη την παρηγορεί και ο Δίας της λέει με καλοσύνη να αφήνει τις μάχες στους άλλους."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 3,
+      "ref": "3.374-382",
+      "text": {
+        "en": "Rescues Paris from his duel with Menelaus and whisks him away to his bedroom in Troy.",
+        "ru": "Спасает Париса от поединка с Менелаем и уносит его в спальню в Трое.",
+        "el": "Σώζει τον Πάρη από τη μονομαχία με τον Μενέλαο και τον μεταφέρει στην κάμαρά του στην Τροία."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.383-420",
+      "text": {
+        "en": "Forces a reluctant Helen to go to Paris, threatening to make her hated by Trojans and Achaeans alike.",
+        "ru": "Принуждает непокорную Елену идти к Парису, грозя сделать её ненавистной и троянцам, и ахейцам.",
+        "el": "Αναγκάζει την απρόθυμη Ελένη να πάει στον Πάρη, απειλώντας ότι θα την κάνει μισητή σε Τρώες και Αχαιούς."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.311-351",
+      "text": {
+        "en": "While shielding Aeneas with her robe, she is wounded in the hand by Diomedes and drops her son.",
+        "ru": "Закрывая Энея своим покровом, получает от Диомеда рану в руку и роняет сына.",
+        "el": "Ενώ σκεπάζει τον Αινεία με τον πέπλο της για να τον προστατέψει, ο Διομήδης την πληγώνει στο χέρι και της πέφτει ο γιος της."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.352-430",
+      "text": {
+        "en": "Borrows Ares' chariot to escape to Olympus, where Dione heals her wound and Zeus smiles at her plight.",
+        "ru": "Взяв колесницу у Арея, спасается на Олимп, где Диона исцеляет её рану, а Зевс с улыбкой наставляет дочь.",
+        "el": "Δανείζεται το άρμα του Άρη και καταφεύγει στον Όλυμπο, όπου η Διώνη γιατρεύει την πληγή της και ο Δίας τη συμβουλεύει χαμογελώντας."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.188-223",
+      "text": {
+        "en": "Lends Hera her embroidered girdle, which holds love, desire and seduction, never guessing that Hera means to use it on Zeus.",
+        "ru": "Даёт Гере свой узорный пояс, в котором заключены любовь, желание и обольщение, не подозревая, что та хочет обмануть им Зевса.",
+        "el": "Δανείζει στην Ήρα το κεντημένο της ζωνάρι, που κλείνει μέσα του τον έρωτα, τον πόθο και την αποπλάνηση, χωρίς να υποψιάζεται ότι εκείνη σκοπεύει να το χρησιμοποιήσει στον Δία."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.416-433",
+      "text": {
+        "en": "Leads the wounded Ares off the battlefield, but Athena strikes her on the breast and knocks her to the ground.",
+        "ru": "Уводит с поля битвы раненого Арея, но Афина ударяет её в грудь и повергает наземь.",
+        "el": "Οδηγεί τον πληγωμένο Άρη έξω από το πεδίο της μάχης, όμως η Αθηνά τη χτυπά στο στήθος και τη ρίχνει κάτω."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.184-187",
+    "text": {
+      "en": "She stays loyal to Troy to the end. After Hector's death she keeps the dogs away from his body day and night and anoints it with ambrosial oil of roses, so that it will not be torn when Achilles drags it.",
+      "ru": "Она остаётся верна Трое до конца. После гибели Гектора она день и ночь отгоняет псов от его тела и умащает его амброзийным розовым маслом, чтобы оно не истерзалось, когда Ахиллес волочит его.",
+      "el": "Μένει πιστή στην Τροία ως το τέλος. Μετά τον θάνατο του Έκτορα διώχνει μέρα και νύχτα τα σκυλιά από το σώμα του και το αλείφει με αμβρόσιο ροδέλαιο, για να μην ξεσκιστεί όταν ο Αχιλλέας το σέρνει."
+    }
+  },
+  "quotes": [
+    {
+      "book": 3,
+      "ref": "3.414-417",
+      "grc": "μή μʼ ἔρεθε σχετλίη, μὴ χωσαμένη σε μεθείω,\nτὼς δέ σʼ ἀπεχθήρω ὡς νῦν ἔκπαγλʼ ἐφίλησα,\nμέσσῳ δʼ ἀμφοτέρων μητίσομαι ἔχθεα λυγρὰ\nΤρώων καὶ Δαναῶν, σὺ δέ κεν κακὸν οἶτον ὄληαι.",
+      "en": "Bold hussy, do not provoke me; if you do, I shall leave you to your fate and hate you as much as I have loved you. I will stir up fierce hatred between Trojans and Achaeans, and you shall come to a bad end.",
+      "ru": "«Смолкни, несчастная! Или, во гневе тебя я оставив,\nТак же могу ненавидеть, как прежде безмерно любила.\nВместе обоих народов, троян и ахеян, свирепство\nЯ на тебя обращу, и погибнешь ты бедственной смертью!»",
+      "el": "« Μὴ μὲ θυμώνης, δύστυχη, μὲ αὐτὰ καὶ μ’ ἀναγκάσης,\nἀφοῦ πολὺ σ’ ἀγάπησα, πολὺ νὰ σὲ μισήσω,\nκαὶ ἰδῆς νὰ σπείρω ἀνάμεσα τῶν Ἀχαιῶν καὶ Τρώων\nἔχθρητες νέες, φοβερὲς καὶ κακοθανατίσης»."
+    },
+    {
+      "book": 5,
+      "ref": "5.428-430",
+      "grc": "οὔ τοι τέκνον ἐμὸν δέδοται πολεμήϊα ἔργα,\nἀλλὰ σύ γʼ ἱμερόεντα μετέρχεο ἔργα γάμοιο,\nταῦτα δʼ Ἄρηϊ θοῷ καὶ Ἀθήνῃ πάντα μελήσει.",
+      "en": "My child … it has not been given you to be a warrior. Attend, henceforth, to your own delightful matrimonial duties, and leave all this fighting to Mars and to Minerva.",
+      "ru": "«Милая дочь! не тебе заповеданы шумные брани.\nТы занимайся делами приятными сладостных браков;\nТе же бурный Арей и Паллада Афина устроят».",
+      "el": "«Τὰ ἔργα τὰ πολεμικά, παιδί μου, δὲν σοῦ ἀνήκουν·\nστοῦ γάμου σὺ τὲς ζηλευτὲς φροντίδες καταγίνου\nκαὶ τ’ ἄλλα ἔχ’ ἡ Ἀθηνᾶ καὶ ὁ μανιωμένος Ἄρης»."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/aphrodite.webp",
+    "title": {
+      "en": "Aphrodite of Melos (the “Venus de Milo”), Hellenistic marble statue, c. 130–100 BC",
+      "ru": "Афродита Милосская («Венера Милосская»), эллинистическая мраморная статуя, ок. 130–100 до н. э.",
+      "el": "Η Αφροδίτη της Μήλου («Αφροδίτη του Λούβρου»), ελληνιστικό μαρμάρινο άγαλμα, γύρω στο 130–100 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musée du Louvre, Paris, Ma 399; photo: Jastrow (Marie-Lan Nguyen)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venus_de_Milo_Louvre_Ma399_n4.jpg"
+  }
+}

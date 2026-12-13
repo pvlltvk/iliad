@@ -1,0 +1,166 @@
+{
+  "id": "patroclus",
+  "side": "achaean",
+  "name": {
+    "en": "Patroclus",
+    "ru": "Патрокл",
+    "el": "Πάτροκλος",
+    "grc": "Πάτροκλος"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.337",
+      "grc": "διογενὲς Πατρόκλεες",
+      "text": {
+        "en": "Patroclus, born of Zeus",
+        "ru": "благородный Патрокл",
+        "el": "Πάτροκλε διογέννητε"
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.605",
+      "grc": "Μενοιτίου ἄλκιμος υἱός",
+      "text": {
+        "en": "brave son of Menoetius",
+        "ru": "Менетиев сын благородный",
+        "el": "ο ανδράγαθος γιος του Μενοιτίου"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of Menoetius, Patroclus is the dearest friend and comrade of Achilles. He has followed him from Phthia to Troy, and he is the one man whom the greatest warrior of the army treats as an equal.",
+        "ru": "Сын Менетия, Патрокл — самый близкий друг и соратник Ахиллеса. Он последовал за ним из Фтии под Трою, и он единственный, кого величайший воин войска считает равным себе.",
+        "el": "Γιος του Μενοίτιου, ο Πάτροκλος είναι ο πιο αγαπητός φίλος και σύντροφος του Αχιλλέα. Τον ακολούθησε από τη Φθία στην Τροία και είναι ο μόνος που ο μεγαλύτερος πολεμιστής του στρατού αντιμετωπίζει ως ίσο του."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.190-220",
+      "text": {
+        "en": "In Book 9 he sits opposite Achilles in silence while his friend sings to the lyre, then helps lay the feast for the envoys when Achilles tells him to. His part in these scenes is quiet service, and Achilles trusts him with it.",
+        "ru": "В девятой песни он молча сидит напротив Ахиллеса, пока друг поёт под лиру, а затем по слову Ахиллеса помогает устроить пир для послов. В этих сценах он лишь тихо служит, и Ахиллес ему доверяет.",
+        "el": "Στην ένατη ραψωδία κάθεται σιωπηλός απέναντι στον Αχιλλέα όσο ο φίλος του τραγουδά με τη λύρα και ύστερα, όταν του το λέει ο Αχιλλέας, βοηθά να στηθεί το τραπέζι για τους πρέσβεις. Ο ρόλος του σε αυτές τις σκηνές είναι η ήσυχη υπηρεσία και ο Αχιλλέας του την εμπιστεύεται."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.2-100",
+      "text": {
+        "en": "In Book 16 he comes to Achilles in tears over the Achaean disaster and asks to go out in his place. If Achilles will not fight, let Patroclus wear his armour and lead the Myrmidons. Achilles agrees, with strict orders: drive the Trojans from the ships, then come back and do not press on toward Troy.",
+        "ru": "В шестнадцатой песни он приходит к Ахиллесу в слезах из-за бедствия ахейцев и просит позволить ему выступить вместо него. Если Ахиллес не хочет сражаться, пусть Патрокл наденет его доспехи и поведёт мирмидонцев. Ахиллес соглашается и строго приказывает: отогнать троянцев от кораблей, вернуться и не рваться к Трое.",
+        "el": "Στη δέκατη έκτη ραψωδία έρχεται στον Αχιλλέα δακρυσμένος για την καταστροφή των Αχαιών και ζητά να βγει στη θέση του. Αν ο Αχιλλέας δεν θέλει να πολεμήσει, ας φορέσει ο Πάτροκλος την πανοπλία του και ας οδηγήσει τους Μυρμιδόνες. Ο Αχιλλέας συμφωνεί, με αυστηρές εντολές: να διώξει τους Τρώες από τα πλοία, να γυρίσει πίσω και να μην προχωρήσει προς την Τροία."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.337-347",
+      "text": {
+        "en": "Ordered by Achilles to hand Briseis to Agamemnon's heralds, he brings her out of the hut and gives her up, an early sign of how willingly he obeys his friend.",
+        "ru": "Ахиллес приказывает ему передать Брисеиду глашатаям Агамемнона, и он выводит её из хижины и отдаёт, — первый знак того, как охотно он повинуется другу.",
+        "el": "Ο Αχιλλέας του διατάζει να παραδώσει τη Βρισηίδα στους κήρυκες του Αγαμέμνονα και εκείνος τη βγάζει από την καλύβα και την παραδίδει, πρώτη ένδειξη του πόσο πρόθυμα υπακούει στον φίλο του."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.596-848",
+      "text": {
+        "en": "Sent to learn who the wounded man in Nestor's chariot is, he is held in Nestor's hut by an enormous speech. On the way back he stops to tend the wounded Eurypylus, cutting out the arrow and easing the pain with a bitter root. Nestor has also reminded him that his father told him to counsel Achilles, who is nobler and stronger but younger.",
+        "ru": "Посланный узнать, кого везёт раненым колесница Нестора, он задерживается в хижине Нестора из-за огромной речи. На обратном пути он останавливается помочь раненому Эврипилу: вырезает стрелу и унимает боль горьким корнем. Нестор к тому же напомнил ему, что отец велел ему наставлять Ахиллеса — более знатного и сильного, но более молодого.",
+        "el": "Στέλνεται να μάθει ποιον μεταφέρει τραυματισμένο το άρμα του Νέστορα και τον κρατά στην καλύβα του ένας τεράστιος λόγος. Στον γυρισμό σταματά να περιθάλψει τον τραυματία Ευρύπυλο, βγάζοντας το βέλος και καταπραΰνοντας τον πόνο με μια πικρή ρίζα. Ο Νέστορας του έχει επίσης θυμίσει ότι ο πατέρας του τού ζήτησε να συμβουλεύει τον Αχιλλέα, που είναι ευγενέστερος και δυνατότερος αλλά νεότερος."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.462-507",
+      "text": {
+        "en": "In his first great fight he kills Sarpedon, the Lycian leader and a son of Zeus, with a spear-thrust that breaks the line.",
+        "ru": "В первой своей большой схватке он убивает ликийского вождя Сарпедона, сына Зевса, ударом копья, который разрывает строй.",
+        "el": "Στη μεγάλη του πρώτη μάχη σκοτώνει τον Σαρπηδόνα, αρχηγό των Λυκίων και γιο του Δία, με μια λογχισιά που σπάζει τη γραμμή."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.684-711",
+      "text": {
+        "en": "Swept along by success, he forgets Achilles' orders and charges at Troy's wall, where Apollo hurls him back three times.",
+        "ru": "Увлечённый успехом, он забывает приказ Ахиллеса и бросается на троянскую стену, но Аполлон трижды отбрасывает его.",
+        "el": "Παρασυρμένος από την επιτυχία, ξεχνά τις εντολές του Αχιλλέα και ορμά στο τείχος της Τροίας, όπου ο Απόλλωνας τον ρίχνει πίσω τρεις φορές."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.1-35",
+      "text": {
+        "en": "Antilochus brings Achilles the news, and Achilles is struck down by grief, tearing at his hair and lying in the dust.",
+        "ru": "Антилох приносит Ахиллесу эту весть, и Ахиллес сражён горем: он рвёт на себе волосы и лежит в пыли.",
+        "el": "Ο Αντίλοχος φέρνει τα νέα στον Αχιλλέα και εκείνος καταρρακώνεται από τον πόνο, τραβώντας τα μαλλιά του και πέφτοντας στη σκόνη."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.65-107",
+      "text": {
+        "en": "His ghost visits the sleeping Achilles, asking for burial and for their bones to be laid together in one golden urn. He recalls how, as a small boy, he killed another child in a quarrel over dice and was taken in by Peleus.",
+        "ru": "Его тень посещает спящего Ахиллеса и просит погребения и чтобы их кости положили вместе в одной золотой урне. Он вспоминает, как мальчиком в ссоре из-за игры в кости убил другого ребёнка и был принят в дом Пелея.",
+        "el": "Η ψυχή του επισκέπτεται τον κοιμισμένο Αχιλλέα και ζητά ταφή και να τοποθετηθούν τα οστά τους μαζί σε μία χρυσή υδρία. Θυμάται πώς, μικρό παιδί, σκότωσε ένα άλλο παιδί σε καβγά για ζάρια και τον δέχτηκε στο σπίτι του ο Πηλέας."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.110-257",
+      "text": {
+        "en": "Achilles buries him with a great pyre, the cut hair of the Myrmidons, and funeral sacrifices, and the army raises a mound over the ashes.",
+        "ru": "Ахиллес хоронит его на огромном костре, с остриженными волосами мирмидонцев и погребальными жертвами, а войско насыпает курган над пеплом.",
+        "el": "Ο Αχιλλέας τον θάβει με μεγάλη πυρά, με τα κομμένα μαλλιά των Μυρμιδόνων και ταφικές θυσίες, κι ο στρατός υψώνει τύμβο πάνω από τις στάχτες."
+      }
+    }
+  ],
+  "fate": {
+    "book": 16,
+    "ref": "16.784-857",
+    "text": {
+      "en": "Stunned by Apollo, stripped of helmet and armour and speared in the back by Euphorbus, he is finished by Hector with a thrust to the belly. Dying, he tells Hector that he too has not long to live, for Achilles will kill him. His soul leaves the body, mourning its lost youth.",
+      "ru": "Оглушённый Аполлоном, лишённый шлема и доспехов и раненый в спину Эвфорбом, он добит Гектором ударом копья в живот. Умирая, он говорит Гектору, что тому тоже недолго жить: его убьёт Ахиллес. Душа покидает тело, оплакивая утраченную юность.",
+      "el": "Ζαλισμένος από τον Απόλλωνα, γυμνός από περικεφαλαία και όπλα και πληγωμένος στην πλάτη από τον Εύφορβο, τον αποτελειώνει ο Έκτορας με λογχισιά στην κοιλιά. Ετοιμοθάνατος λέει στον Έκτορα ότι ούτε εκείνος θα ζήσει πολύ, γιατί θα τον σκοτώσει ο Αχιλλέας. Η ψυχή του φεύγει από το σώμα, θρηνώντας τη χαμένη νιότη."
+    }
+  },
+  "quotes": [
+    {
+      "book": 9,
+      "ref": "9.202-204",
+      "grc": "μείζονα δὴ κρητῆρα Μενοιτίου υἱὲ καθίστα,\nζωρότερον δὲ κέραιε, δέπας δʼ ἔντυνον ἑκάστῳ·\nοἳ γὰρ φίλτατοι ἄνδρες ἐμῷ ὑπέασι μελάθρῳ.",
+      "en": "“Son of Menoetius, set a larger bowl upon the table, mix less water with the wine, and give every man his cup, for these are very dear friends, who are now under my roof.”",
+      "ru": "Чашу поболее, друг Менетид, подай на трапезу;\nЦельного нам раствори и поставь перед каждого кубок:\nМужи, любезные сердцу, собрались под сенью моею!",
+      "el": "Τρανότερον κρατήρα,\nΜενοιτιάδη, στῆσε τους, καὶ με κρασὶ γενναῖο\nσυγκέρνα τον, κι ἑτοίμασε τοῦ καθενὸς ποτήρι.\n῞Οτ’ εἶναι ἄνδρες ἀκριβοὶ στὴν σκέπην μου ἀποκάτω."
+    },
+    {
+      "book": 16,
+      "ref": "16.7-10",
+      "grc": "τίπτε δεδάκρυσαι Πατρόκλεες, ἠΰτε κούρη\nνηπίη, ἥ θʼ ἅμα μητρὶ θέουσʼ ἀνελέσθαι ἀνώγει\nεἱανοῦ ἁπτομένη, καί τʼ ἐσσυμένην κατερύκει,\nδακρυόεσσα δέ μιν ποτιδέρκεται, ὄφρʼ ἀνέληται·",
+      "en": "Why, Patroclus, do you stand there weeping like some silly child that comes running to her mother, and begs to be taken up and carried—she catches hold of her mother’s dress to stay her though she is in a hurry, and looks tearfully up until her mother carries her…",
+      "ru": "Что ты расплакался, друг Менетид? как дева-младенец,\nЕсли, за матерью бегая, на руки просится с плачем,\nЛовит одежду ее, уходящую за полу держит,\nПлачет и в очи глядит, чтобы на руки подняла матерь, —",
+      "el": "῏Ω Πάτροκλε, τί κλαίεις;\nΚοράσι ὁμοιάζεις τρυφερὸ ποὺ ὀπίσω ἀπ’ τὴν μητέρα\nτρέχει καὶ τὴν παρακαλεῖ στὸν κόρφο νὰ τὸ πάρη,\nκαὶ ἀπ’ τὴν ποδιά της τὴν κρατεῖ, ποὺ βιαστικὰ πηγαίνει,\nκαὶ ὡς νὰ τὸ πάρη τὴν κοιτᾶ μὲ μάτια δακρυσμένα·"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/patroclus.webp",
+    "title": {
+      "en": "Achilles bandaging Patroclus, Attic red-figure kylix tondo (Sosias), c. 500 BC",
+      "ru": "Ахиллес перевязывает Патрокла, тондо аттической краснофигурной килики (Сосий), ок. 500 до н. э.",
+      "el": "Ο Αχιλλέας επιδένει τον Πάτροκλο, τόνδο αττικής ερυθρόμορφης κύλικας (Σωσίας), γύρω στο 500 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Antikensammlung, Staatliche Museen zu Berlin, F 2278; photo: Bibi Saint-Pol",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akhilleus_Patroklos_Antikensammlung_Berlin_F2278.jpg"
+  }
+}
