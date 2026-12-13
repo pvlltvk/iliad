@@ -1,0 +1,177 @@
+{
+  "id": "glaucus",
+  "side": "trojan",
+  "name": {
+    "en": "Glaucus",
+    "ru": "Главк",
+    "el": "Γλαύκος",
+    "grc": "Γλαῦκος"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 2,
+      "ref": "2.876",
+      "grc": "ἀμύμων",
+      "text": {
+        "en": "blameless",
+        "ru": "безупречный",
+        "el": "άμεμπτος"
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.119",
+      "grc": "Ἱππολόχοιο πάϊς",
+      "text": {
+        "en": "son of Hippolochus",
+        "ru": "сын Гипполоха",
+        "el": "ο γιος του Ιππόλοχου"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Glaucus, son of Hippolochus, is a Lycian captain who fights beside Sarpedon at Troy.",
+        "ru": "Главк, сын Гипполоха, ликийский военачальник, сражается рядом с Сарпедоном под Троей.",
+        "el": "Ο Γλαύκος, γιος του Ιππόλοχου, είναι Λύκιος αρχηγός που πολεμά στην Τροία δίπλα στον Σαρπηδόνα."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.119-236",
+      "text": {
+        "en": "In Book 6 he meets Diomedes on the open ground. Learning that their grandfathers were guest-friends, they do not fight. Glaucus trades his gold armour for Diomedes's bronze, and Zeus takes his wits away.",
+        "ru": "В шестой песни он встречает Диомеда посреди поля. Узнав, что их деды были связаны гостеприимством, они не сражаются. Главк меняет золотые доспехи на медные доспехи Диомеда, и Зевс лишает его разума.",
+        "el": "Στο έκτο βιβλίο συναντά τον Διομήδη στη μέση του πεδίου. Όταν μαθαίνουν ότι οι παππούδες τους ήταν ξένοι φίλοι, δεν συγκρούονται. Ο Γλαύκος ανταλλάσσει τη χρυσή πανοπλία του με τη χάλκινη του Διομήδη, και ο Δίας του παίρνει το μυαλό."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.310-391",
+      "text": {
+        "en": "Sarpedon urges him to fight in the front rank, and he agrees. Later Teucer's arrow hits his arm as he climbs the wall, and he has to withdraw, while Sarpedon is grieved to see him go.",
+        "ru": "Сарпедон призывает его сражаться в первых рядах, и он соглашается. Позже стрела Тевкра попадает ему в руку, когда он взбирается на стену, и он вынужден отступить; Сарпедон скорбит, видя его уход.",
+        "el": "Ο Σαρπηδόνας τον παροτρύνει να πολεμήσει στην πρώτη γραμμή, και εκείνος συμφωνεί. Αργότερα το βέλος του Τεύκρου τον χτυπά στο χέρι καθώς ανεβαίνει στο τείχος, και πρέπει να υποχωρήσει, ενώ ο Σαρπηδόνας στενοχωριέται που τον βλέπει να φεύγει."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.492-597",
+      "text": {
+        "en": "In Book 16 Sarpedon begs him to fight for his body, and Glaucus leads the Lycians forward, grieving. He kills Bathycles, a wealthy Myrmidon, with a spear.",
+        "ru": "В шестнадцатой песни Сарпедон умоляет его сражаться за его тело, и Главк, скорбя, ведёт ликийцев вперёд. Он копьём убивает Вафиклея, богатого мирмидонца.",
+        "el": "Στο δέκατο έκτο βιβλίο ο Σαρπηδόνας τον παρακαλεί να πολεμήσει για το σώμα του, και ο Γλαύκος, πονεμένος, οδηγεί τους Λύκιους μπροστά. Σκοτώνει με λόγχη τον Βαθυκλή, έναν πλούσιο Μυρμιδόνα."
+      }
+    },
+    {
+      "book": 17,
+      "ref": "17.140-216",
+      "text": {
+        "en": "He rebukes Hector for leaving Sarpedon's body to the Achaeans, and Hector answers him sharply. Later Hector names him among the allies he calls to the fight over Patroclus.",
+        "ru": "Он упрекает Гектора за то, что тот оставил тело Сарпедона ахейцам, и Гектор резко отвечает ему. Позже Гектор называет его среди союзников, которых призывает к бою за тело Патрокла.",
+        "el": "Επιπλήττει τον Έκτορα επειδή άφησε το σώμα του Σαρπηδόνα στους Αχαιούς, και ο Έκτορας του απαντά απότομα. Αργότερα τον ονομάζει ανάμεσα στους συμμάχους που καλεί στη μάχη για το σώμα του Πάτροκλου."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 2,
+      "ref": "2.876-877",
+      "text": {
+        "en": "He is named among the Lycian leaders who come from Xanthus, with Sarpedon as their chief.",
+        "ru": "Он назван среди ликийских вождей, пришедших от Ксанфа, во главе которых стоит Сарпедон.",
+        "el": "Αναφέρεται ανάμεσα στους αρχηγούς των Λυκίων που έρχονται από τον Ξάνθο, με αρχηγό τον Σαρπηδόνα."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.119-151",
+      "text": {
+        "en": "He meets Diomedes in the middle of the field. Asked about his lineage, he answers that men come and go like the leaves of a forest.",
+        "ru": "Он встречает Диомеда посреди поля. На вопрос о роде он отвечает, что люди приходят и уходят, как листья в лесу.",
+        "el": "Συναντά τον Διομήδη στη μέση του πεδίου. Ρωτημένος για τη γενιά του, απαντά ότι οι άνθρωποι έρχονται και φεύγουν σαν τα φύλλα του δάσους."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.230-236",
+      "text": {
+        "en": "He swaps armour with Diomedes, gold for bronze, in a bargain that Zeus makes foolish by taking his wits.",
+        "ru": "Он меняется доспехами с Диомедом: золото за медь, в сделке, которую Зевс делает безрассудной, лишив его разума.",
+        "el": "Ανταλλάσσει όπλα με τον Διομήδη, χρυσό με χαλκό, σε μια συμφωνία που ο Δίας κάνει παράλογη, παίρνοντάς του το μυαλό."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.310-329",
+      "text": {
+        "en": "Sarpedon urges him on and he agrees to lead the Lycians to the wall.",
+        "ru": "Сарпедон призывает его, и он соглашается повести ликийцев к стене.",
+        "el": "Ο Σαρπηδόνας τον ενθαρρύνει, και εκείνος δέχεται να οδηγήσει τους Λύκιους στο τείχος."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.387-391",
+      "text": {
+        "en": "Teucer's arrow strikes his arm as he climbs the wall, and he withdraws out of sight.",
+        "ru": "Стрела Тевкра попадает ему в руку, когда он взбирается на стену, и он уходит, чтобы его не видели.",
+        "el": "Το βέλος του Τεύκρου τον χτυπά στο χέρι καθώς ανεβαίνει στο τείχος, και αποσύρεται για να μην τον δει κανείς."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.492-508",
+      "text": {
+        "en": "Sarpedon begs him to fight harder, to be fierce and to rouse the Lycians. Glaucus is overcome with grief when Sarpedon's voice fails.",
+        "ru": "Сарпедон просит его сражаться яростнее и поднять ликийцев. Главк охвачен горем, когда голос Сарпедона угасает.",
+        "el": "Ο Σαρπηδόνας τον παρακαλεί να πολεμήσει με περισσότερη ορμή και να ξεσηκώσει τους Λύκιους. Ο Γλαύκος κυριεύεται από θλίψη όταν η φωνή του Σαρπηδόνα σβήνει."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.593-597",
+      "text": {
+        "en": "He kills Bathycles with a spear thrust to the chest.",
+        "ru": "Он убивает Вафиклея ударом копья в грудь.",
+        "el": "Σκοτώνει τον Βαθυκλή με λογχισμό στο στήθος."
+      }
+    }
+  ],
+  "fate": {
+    "book": 17,
+    "ref": "17.216",
+    "text": {
+      "en": "The Iliad never records his death. Hector calls him among the allies to fight over Patroclus's body, and after this the poem does not name him again.",
+      "ru": "«Илиада» не рассказывает о его гибели. Гектор призывает его среди союзников сражаться за тело Патрокла, и после этого поэма больше не называет его по имени.",
+      "el": "Η Ιλιάδα δεν καταγράφει ποτέ τον θάνατό του. Ο Έκτορας τον καλεί ανάμεσα στους συμμάχους να πολεμήσουν για το σώμα του Πάτροκλου, και μετά από αυτό το ποίημα δεν τον ονομάζει ξανά."
+    }
+  },
+  "quotes": [
+    {
+      "book": 6,
+      "ref": "6.146-149",
+      "grc": "οἵη περ φύλλων γενεὴ τοίη δὲ καὶ ἀνδρῶν.\nφύλλα τὰ μέν τʼ ἄνεμος χαμάδις χέει, ἄλλα δέ θʼ ὕλη\nτηλεθόωσα φύει, ἔαρος δʼ ἐπιγίγνεται ὥρη·\nὣς ἀνδρῶν γενεὴ ἣ μὲν φύει ἣ δʼ ἀπολήγει.",
+      "en": "Men come and go as leaves year by year upon the trees. Those of autumn the wind sheds upon the ground, but when spring returns the forest buds forth with fresh vines. Even so is it with the generations of mankind, the new spring up as the old are passing away.",
+      "ru": "Листьям в дубравах древесных подобны сыны человеков:\nВетер одни по земле развевает, другие дубрава,\nВновь расцветая, рождает, и с новой весной возрастают;\nТак человеки: сии нарождаются, те погибают.",
+      "el": "Καὶ τῶν θνητῶν ἡ γενεὰ τῶν φύλλων ὁμοιάζει·\nτῶν φύλλων ἄλλα ὁ ἄνεμος χαμαὶ σκορπᾶ καὶ ἄλλα\nφυτρώνουν, ὡς ἡ ἄνοιξη τὰ δένδρ’ ἀναχλωραίνει·\nκαὶ τῶν θνητῶν μιὰ γενεὰ φυτρώνει καὶ ἄλλη παύει."
+    }
+  ],
+  "image": {
+    "book": 6,
+    "ref": "6.230-236",
+    "file": "images/characters/glaucus.webp",
+    "title": {
+      "en": "Diomedes and Glaucus exchange armour. Attic red-figure pelike by the Hasselmann Painter, c. 420 BC",
+      "ru": "Диомед и Главк меняются доспехами. Аттическая краснофигурная пелика мастера Гассельмана, ок. 420 до н. э.",
+      "el": "Ο Διομήδης και ο Γλαύκος ανταλλάσσουν όπλα. Αττική ερυθρόμορφη πελίκη του Χάσελμαν, περ. 420 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Museo Archeologico Regionale di Gela (Nocera collection); photo: Jastrow",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diomedes_Glaucus_MAR_Gela.jpg"
+  }
+}

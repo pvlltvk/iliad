@@ -1,0 +1,159 @@
+{
+  "id": "antilochus",
+  "side": "achaean",
+  "name": {
+    "en": "Antilochus",
+    "ru": "Антилох",
+    "el": "Αντίλοχος",
+    "grc": "Ἀντίλοχος"
+  },
+  "firstBook": 4,
+  "epithets": [
+    {
+      "book": 5,
+      "ref": "5.565",
+      "grc": "μεγαθύμου Νέστορος υἱός",
+      "text": {
+        "en": "son of great-hearted Nestor",
+        "ru": "сын великодушного Нестора",
+        "el": "ο γιος του μεγαθύμου Νέστορα"
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.396",
+      "grc": "μενεχάρμης",
+      "text": {
+        "en": "steadfast in battle",
+        "ru": "стойкий в бою",
+        "el": "σταθερός στη μάχη"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of Nestor, the aged counsellor of Pylos, Antilochus is the younger man of his father's house. He is quick and eager.",
+        "ru": "Сын Нестора, престарелого советника пилосского, Антилох — младший в доме отца. Он быстр и горяч.",
+        "el": "Γιος του Νέστορα, του γέροντα σύμβουλου της Πύλου, ο Αντίλοχος είναι ο νεότερος άντρας του σπιτιού του πατέρα του. Είναι ορμητικός και πρόθυμος."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.565-589",
+      "text": {
+        "en": "In Book 5 he is fighting on his own account. He breaks the elbow of a Trojan charioteer with a thrown stone, kills him with his sword, and drives the captured horses into the Achaean ranks.",
+        "ru": "В пятой песни он сражается уже сам по себе. Камнем он разбивает локоть троянскому вознице, мечом убивает его и гонит захваченных коней в ряды ахейцев.",
+        "el": "Στο πέμπτο βιβλίο πολεμά πια μόνος του. Με μια πέτρα χτυπά τον αγκώνα ενός Τρώα ηνίοχου, τον σκοτώνει με το ξίφος και οδηγεί τα αλόγα που πήρε μέσα στις γραμμές των Αχαιών."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.417-600",
+      "text": {
+        "en": "At the chariot race in honour of Patroclus he takes a narrow gully on the inside, and Menelaus shouts at him to rein in. Antilochus admits that his youth runs ahead of his judgement, and he hands the horse over to Menelaus, whose anger is soothed.",
+        "ru": "На погребальных играх в честь Патрокла в колесничных состязаниях он берёт узкую рытвину по внутренней стороне, и Менелай кричит ему сдержать коней. Антилох признаёт, что молодость обгоняет в нём рассудок, и отдаёт коня Менелаю, гнев которого утихает.",
+        "el": "Στους αγώνες αρμάτων προς τιμήν του Πάτροκλου παίρνει τον στενό αυλάκι από την εσωτερική πλευρά, και ο Μενέλαος του φωνάζει να συγκρατήσει τα άλογα. Ο Αντίλοχος παραδέχεται ότι η νιότη του τρέχει μπροστά από την κρίση του, δίνει το άλογο στον Μενέλαο και η οργή του σιγάζει."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 4,
+      "ref": "4.457-460",
+      "text": {
+        "en": "He is first named in battle. He is the first to kill a Trojan champion, with a spear that pierces the horsehair crest of the helmet and goes into the forehead.",
+        "ru": "Впервые он назван в бою: первым убивает троянского бойца — копьё пробивает конский хохол шлема и входит в лоб.",
+        "el": "Τον συναντάμε πρώτη φορά στη μάχη: είναι ο πρώτος που σκοτώνει έναν Τρώα πρωταθλητή, με λόγχη που περνά από το λοφίο του κράνους και μπαίνει στο μέτωπο."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.580-584",
+      "text": {
+        "en": "He strikes a Trojan charioteer on the elbow with a stone, then finishes him with his sword and takes the reins.",
+        "ru": "Камнем он поражает в локоть троянского возницу, затем добивает его мечом и берёт вожжи.",
+        "el": "Χτυπά με πέτρα στον αγκώνα έναν Τρώα ηνίοχο, τον αποτελειώνει με το ξίφος και πιάνει τα ηνία."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.545-550",
+      "text": {
+        "en": "A Trojan turns to flee and Antilochus cuts the vein that runs along his back to the neck, then strips his armour.",
+        "ru": "Троянец, обернувшись, пытается бежать, но Антилох перерезает жилу, идущую вдоль спины к шее, и снимает с него доспех.",
+        "el": "Ένας Τρώας γυρίζει για να φύγει, και ο Αντίλοχος του κόβει τη φλέβα που τρέχει στη ράχη ως τον αυχένα και του παίρνει την πανοπλία."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.2-34",
+      "text": {
+        "en": "He brings Achilles the news of Patroclus's death, weeping and holding Achilles's hands for fear that Achilles might cut his own throat with iron.",
+        "ru": "Он приносит Ахиллесу весть о гибели Патрокла, плача и держа его за руки, опасаясь, что тот в исступлении пронзит себе горло железом.",
+        "el": "Φέρνει στον Αχιλλέα τα νέα για τον θάνατο του Πάτροκλου, κλαίει και κρατά τα χέρια του, φοβούμενος μήπως εκείνος κόψει με σίδερο τον λαιμό του."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.417-430",
+      "text": {
+        "en": "In the chariot race he takes the inside of a narrow gully where the ground has broken open. Menelaus warns him to slow down, but Antilochus drives harder.",
+        "ru": "В колесничных состязаниях он идёт по внутренней стороне узкой рытвины, где земля разверзлась. Менелай предостерегает его, но Антилох гонит ещё сильнее.",
+        "el": "Στον αγώνα αρμάτων παίρνει την εσωτερική πλευρά ενός στενού αυλακιού, όπου το έδαφος έχει ανοίξει. Ο Μενέλαος τον προειδοποιεί να επιβραδύνει, όμως ο Αντίλοχος οδηγεί ακόμα πιο δυνατά."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.586-600",
+      "text": {
+        "en": "He owns his recklessness, promises the horse to Menelaus, and wins back his goodwill.",
+        "ru": "Он признаёт свою дерзость, обещает коня Менелаю и возвращает себе его расположение.",
+        "el": "Παραδέχεται την απερισκεψία του, υπόσχεται το άλογο στον Μενέλαο και κερδίζει ξανά την εύνοιά του."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.785-797",
+      "text": {
+        "en": "He takes the last prize in the foot race, and Achilles adds half a talent of gold to his reward, saying that his praise will not be meagre.",
+        "ru": "Он получает последний приз в беге, и Ахиллес прибавляет к награде полталанта золота: похвала ему будет не скудной.",
+        "el": "Παίρνει το τελευταίο βραβείο του αγώνα δρόμου, και ο Αχιλλέας προσθέτει στην ανταμοιβή του ημιτάλαντο χρυσού, λέγοντας ότι ο έπαινος που του αξίζει δεν θα είναι φτωχός."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.795-797",
+    "text": {
+      "en": "The Iliad does not tell his death. It ends with him leaving the games rewarded and praised, and the poem says nothing more about him.",
+      "ru": "«Илиада» не рассказывает о его гибели. Он уходит с игр с наградой и похвалой, и поэма больше о нём не говорит.",
+      "el": "Η Ιλιάδα δεν διηγείται τον θάνατό του. Φεύγει από τους αγώνες με ανταμοιβή και έπαινο, και το ποίημα δεν μιλά ξανά για εκείνον."
+    }
+  },
+  "quotes": [
+    {
+      "book": 18,
+      "ref": "18.18-21",
+      "grc": "ὤ μοι Πηλέος υἱὲ δαΐφρονος ἦ μάλα λυγρῆς\nπεύσεαι ἀγγελίης, ἣ μὴ ὤφελλε γενέσθαι.\nκεῖται Πάτροκλος, νέκυος δὲ δὴ ἀμφιμάχονται\nγυμνοῦ· ἀτὰρ τά γε τεύχεʼ ἔχει κορυθαίολος Ἕκτωρ.",
+      "en": "“Alas,” he cried, “son of noble Peleus, I bring you bad tidings, would indeed that they were untrue. Patroclus has fallen, and a fight is raging about his naked body—for Hector holds his armour.”",
+      "ru": "Горе мне, храбрый, любезный Пелид! От меня ты услышишь\nГорькую весть, какой никогда не должно бы свершиться!\nПал наш Патрокл! и уже загорелася битва за тело;\nОн уже наг; совлек все оружие Гектор могучий!",
+      "el": "Μήνυμα, ὀιμένα, θλιβερὸ θὰ μάθης, Ἀχιλλέα,\nποτὲ νὰ μ’ εἶχεν ἀκουσθῆ· κεῖται ὁ Μενοιτιάδης\nὁ Πάτροκλος, καὶ πολεμοῦν εἰς τὸ νεκρόν του σῶμα\nγυμνό, κι ἐπῆρε τ’ ἄρματα ὁ λοφοσείστης Ἕκτωρ."
+    }
+  ],
+  "image": {
+    "book": 18,
+    "ref": "18.2-21",
+    "file": "images/characters/antilochus.webp",
+    "title": {
+      "en": "Achilles mourns Patroclus. Antilochus (left) brings the news of his death. Attic red-figure stamnos, Hephaisteion Painter, c. 480–470 BC",
+      "ru": "Ахиллес оплакивает Патрокла: слева Антилох приносит весть о его гибели. Аттическая краснофигурная станма, Гефестейонский мастер, ок. 480–470 до н. э.",
+      "el": "Ο Αχιλλέας θρηνεί τον Πάτροκλο. Αριστερά ο Αντίλοχος φέρνει τα νέα για τον θάνατό του. Αττική ερυθρόμορφη στάμνα, Ζωγράφος του Ηφαιστείου, περ. 480–470 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Rijksmuseum van Oudheden (RMO); photo: AlexanderVanLoon",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Greek_vase_of_Hephaisteion_Painter_in_RMO_AvL.jpg"
+  }
+}

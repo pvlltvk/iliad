@@ -1,0 +1,140 @@
+{
+  "id": "polydamas",
+  "side": "trojan",
+  "name": {
+    "en": "Polydamas",
+    "ru": "Полидамас",
+    "el": "Πολυδάμαντας",
+    "grc": "Πουλυδάμας"
+  },
+  "firstBook": 11,
+  "epithets": [
+    {
+      "book": 11,
+      "ref": "11.57",
+      "grc": "ἀμύμονα Πουλυδάμαντα",
+      "text": {
+        "en": "blameless Polydamas",
+        "ru": "безупречный Полидамас",
+        "el": "ο άμεμπτος Πολυδάμαντας"
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.249",
+      "grc": "πεπνυμένος",
+      "text": {
+        "en": "sensible, discerning",
+        "ru": "благоразумный",
+        "el": "φρόνιμος"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Polydamas is a Trojan nobleman, son of Panthous, and one of Hector's closest counsellors. He is known for careful judgement: his advice is often sound, even when it is not welcome.",
+        "ru": "Полидамас — троянский вельможа, сын Пантоя, один из ближайших советников Гектора. Он славится рассудительностью: его советы часто разумны, даже когда они неприятны.",
+        "el": "Ο Πολυδάμαντας είναι Τρώας ευγενής, γιος του Πάνθοου, και ένας από τους στενότερους συμβούλους του Έκτορα. Είναι γνωστός για τη σύνεσή του: οι συμβουλές του είναι συχνά σωστές, ακόμη κι όταν δεν είναι ευπρόσδεκτες."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.60-80",
+      "text": {
+        "en": "At the Achaean ditch, Polydamas tells Hector that driving horses across it is folly. The stakes and the wall make it impossible for horsemen to cross or fight there. The chariots should be left with the grooms, and every man should go forward on foot with Hector.",
+        "ru": "У ахейского рва Полидамас говорит Гектору, что гнать коней через него — безрассудство: колья и стена не дают всадникам ни перейти, ни сразиться. Колесницы нужно оставить у возниц, а всем идти вперёд пешими вместе с Гектором.",
+        "el": "Στο χαντάκι των Αχαιών ο Πολυδάμαντας λέει στον Έκτορα ότι είναι παραφροσύνη να το διασχίσουν με τα άλογα. Τα σκόλοπες και το τείχος δεν αφήνουν τους ιππείς ούτε να περάσουν ούτε να πολεμήσουν εκεί. Τα άρματα πρέπει να μείνουν με τους θεράποντες, και όλοι να προχωρήσουν πεζοί μαζί με τον Έκτορα."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.249-286",
+      "text": {
+        "en": "When Achilles has shown himself again and the Trojans gather in fear for an assembly, Polydamas speaks first. The Trojans should go back into the city instead of waiting on the plain by the ships. Hector takes this as an insult and tells him that his counsel no longer pleases him.",
+        "ru": "Когда Ахиллес снова показался и троянцы в страхе собираются на совет, первым заговаривает Полидамас. Троянцам лучше вернуться в город, а не ждать в поле у кораблей. Гектор принимает совет за обиду и отвечает, что его речи ему уже не по нраву.",
+        "el": "Όταν ο Αχιλλέας ξαναφάνηκε και οι Τρώες μαζεύονται με φόβο σε συνέλευση, πρώτος μιλά ο Πολυδάμαντας. Οι Τρώες να γυρίσουν στην πόλη αντί να περιμένουν στον κάμπο κοντά στα πλοία. Ο Έκτορας το παίρνει ως προσβολή και του απαντά ότι οι λόγοι του δεν τον ευχαριστούν πια."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 11,
+      "ref": "11.57",
+      "text": {
+        "en": "Among the Trojan captains gathered on the rise, the poem names Polydamas beside Hector and Aeneas as the leaders of the Trojan side.",
+        "ru": "Среди троянских вождей, собравшихся на холме, поэма называет Полидамаса рядом с Гектором и Энеем.",
+        "el": "Ανάμεσα στους Τρώες αρχηγούς που μαζεύονται στον λόφο, το ποίημα κατονομάζει τον Πολυδάμαντα δίπλα στον Έκτορα και τον Αινεία."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.200-233",
+      "text": {
+        "en": "He reads the omen of an eagle that drops a bleeding snake in the midst of the Trojans as a warning against going on. Hector answers sharply that he no longer says what pleases him.",
+        "ru": "Он толкует знамение: орёл роняет среди троянцев окровавленную змею, и это предупреждение против того, чтобы идти дальше. Гектор резко отвечает, что Полидамас уже не говорит того, что ему мило.",
+        "el": "Ερμηνεύει το σημάδι: ένας αετός ρίχνει στη μέση των Τρώων ένα αιματοβαμμένο φίδι, και το παίρνει ως προειδοποίηση να μην προχωρήσουν. Ο Έκτορας του απαντά απότομα ότι δεν λέει πια ό,τι του αρέσει."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.725-748",
+      "text": {
+        "en": "In the middle of the fighting, Polydamas advises Hector to pull back and call the best men to a council, since the Trojans have scattered among the ships.",
+        "ru": "В разгар боя Полидамас советует Гектору отойти и созвать лучших мужей на совет, ибо троянцы рассеялись по кораблям.",
+        "el": "Στη μέση της μάχης ο Πολυδάμαντας συμβουλεύει τον Έκτορα να υποχωρήσει και να καλέσει τους καλύτερους άνδρες σε συμβούλιο, αφού οι Τρώες έχουν σκορπίσει ανάμεσα στα πλοία."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.449-470",
+      "text": {
+        "en": "Polydamas kills Prothoenor, but when Ajax hurls a spear at him he steps aside, and the spear kills Archelochus instead.",
+        "ru": "Полидамас поражает Протоенора, но когда Аякс бросает в него копьё, он отскакивает в сторону, и копьё поражает вместо него Архелоха.",
+        "el": "Ο Πολυδάμαντας σκοτώνει τον Προθοήνορα, αλλά όταν ο Αίας του ρίχνει το δόρυ, εκείνος παραμερίζει, και το δόρυ σκοτώνει αντί γι’ αυτόν τον Αρχέλοχο."
+      }
+    }
+  ],
+  "fate": {
+    "book": 22,
+    "ref": "22.99-107",
+    "text": {
+      "en": "The Iliad does not kill him. Alone before the gates, Hector imagines that Polydamas will be the first to blame him for ignoring the counsel to lead the army back into the city, and the poem leaves Polydamas alive.",
+      "ru": "Илиада не убивает его. Гектор, один перед воротами, представляет, что первым упрекнёт его Полидамас за то, что он не послушал совета отвести войско в город; поэма оставляет Полидамаса живым.",
+      "el": "Η Ιλιάδα δεν τον σκοτώνει. Ο Έκτορας, μόνος έξω από τις πύλες, φαντάζεται ότι ο Πολυδάμαντας θα είναι ο πρώτος που θα τον κατηγορήσει που δεν άκουσε τη συμβουλή να οδηγήσει τον στρατό πίσω στην πόλη· το ποίημα αφήνει τον Πολυδάμαντα ζωντανό."
+    }
+  },
+  "quotes": [
+    {
+      "book": 18,
+      "ref": "18.254-256",
+      "grc": "ἀμφὶ μάλα φράζεσθε φίλοι· κέλομαι γὰρ ἔγωγε\nἄστυδε νῦν ἰέναι, μὴ μίμνειν ἠῶ δῖαν\nἐν πεδίῳ παρὰ νηυσίν· ἑκὰς δʼ ἀπὸ τείχεός εἰμεν.",
+      "en": "Look to it well, my friends; I would urge you to go back now to your city and not wait here by the ships till morning, for we are far from our walls.",
+      "ru": "Тщательно, други, размыслите; я вам советую ныне ж\nВ град с ополченьем войти, а не ждать Авроры священной\nВ поле, близ самых судов: далеко мы стоим от твердыни.",
+      "el": "Καλὰ σκεφθῆτε ἀγαπητοί· κι ἐγὼ σᾶς συμβουλεύω\nστὴν πόλιν νὰ γυρίσωμεν, ἡ αὐγὴ νὰ μὴ μᾶς ἔβρη\nἐδῶ σιμὰ στὰ πλοῖα τους μακρὰν ἀπὸ τὰ τείχη."
+    },
+    {
+      "book": 22,
+      "ref": "22.100-102",
+      "grc": "Πουλυδάμας μοι πρῶτος ἐλεγχείην ἀναθήσει,\nὅς μʼ ἐκέλευε Τρωσὶ ποτὶ πτόλιν ἡγήσασθαι\nνύχθʼ ὕπο τήνδʼ ὀλοὴν ὅτε τʼ ὤρετο δῖος Ἀχιλλεύς.",
+      "en": "Polydamas will be the first to heap reproach upon me, for it was he that urged me to lead the Trojans back to the city on that awful night when Achilles again came forth",
+      "ru": "Первый Полидамас на меня укоризны положит:\nПолидамас мне советовал ввесть ополчения в город\nВ оную ночь роковую, как вновь Ахиллес ополчился.",
+      "el": "ὁ Πολυδάμας ὄνειδος σ’ ἐμὲ θὰ ρίξη πρῶτος,\nὁποὺ τοὺς Τρῶας μόλεγε στὴν πόλιν νὰ ὁδηγήσω\nτὴν νύκτα ἐκείνην τὴν φρικτήν, ποὺ ἐφάνηκε ὁ Πηλείδης."
+    }
+  ],
+  "image": {
+    "book": 12,
+    "ref": "12.60-79",
+    "file": "images/characters/polydamas.webp",
+    "title": {
+      "en": "Polydamas urges Hector to leave the chariots at the ditch, engraving by Tommaso Piroli after John Flaxman, 1795 (drawing 1793)",
+      "ru": "Полидамас убеждает Гектора оставить колесницы у рва, гравюра Томмазо Пироли по рисунку Джона Флаксмена, 1795 (рисунок 1793)",
+      "el": "Ο Πολυδάμαντας πείθει τον Έκτορα να αφήσει τα άρματα στην τάφρο, χαρακτικό του Τομάζο Πιρόλι από σχέδιο του Τζον Φλάξμαν, 1795 (σχέδιο 1793)"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "John Flaxman, Compositions from the Iliad of Homer, plate 17, engraved by Tommaso Piroli; Foto H.-P.Haack",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:(17)_Flaxman_Ilias_1795,_Zeichnung_1793,_187_x_363_mm.jpg"
+  }
+}

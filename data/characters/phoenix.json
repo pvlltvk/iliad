@@ -1,0 +1,148 @@
+{
+  "id": "phoenix",
+  "side": "achaean",
+  "name": {
+    "en": "Phoenix",
+    "ru": "Феникс",
+    "el": "Φοίνικας",
+    "grc": "Φοῖνιξ"
+  },
+  "firstBook": 9,
+  "epithets": [
+    {
+      "book": 9,
+      "ref": "9.432",
+      "grc": "γέρων ἱππηλάτα Φοῖνιξ",
+      "text": {
+        "en": "old Phoenix, the horse-driver",
+        "ru": "старец Феникс, гонитель коней",
+        "el": "ο γέρος Φοίνικας, ο ιππηλάτης"
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.360",
+      "grc": "ἀντίθεον Φοίνικα",
+      "text": {
+        "en": "godlike Phoenix",
+        "ru": "богоподобный Феникс",
+        "el": "ο θεόμορφος Φοίνικας"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Phoenix is an old man in the Achaean camp, and long ago he was the tutor of Achilles. The bond between them is closer than rank: the old counsellor’s first duty is to the young man he raised.",
+        "ru": "Феникс — старик в ахейском стане, некогда наставник Ахиллеса. Связь между ними сильнее любого чина: старый советник в первую очередь служит тому юноше, которого растил.",
+        "el": "Ο Φοίνικας είναι ένας γέρος στο αχαϊκό στρατόπεδο και πριν από καιρό ήταν δάσκαλος του Αχιλλέα. Ο δεσμός τους είναι βαθύτερος από κάθε αξίωμα: ο γέρος σύμβουλος υπηρετεί πρώτα τον νέο που μεγάλωσε."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.168-170",
+      "text": {
+        "en": "In Book 9 the Achaeans send an embassy to win Achilles back from his anger. Nestor puts Phoenix first in the group, ahead of Ajax and Odysseus, so that the old man can speak to his former charge.",
+        "ru": "В девятой песни ахейцы посылают посольство, чтобы вернуть Ахиллеса из гнева. Нестор ставит Феникса первым в ряду посланцев, впереди Аякса и Одиссея, чтобы старик мог говорить со своим бывшим воспитанником.",
+        "el": "Στο ένατο βιβλίο οι Αχαιοί στέλνουν πρεσβεία για να φέρουν πίσω τον Αχιλλέα από την οργή του. Ο Νέστορας βάζει τον Φοίνικα πρώτο στην ομάδα, μπροστά από τον Αίαντα και τον Οδυσσέα, ώστε ο γέρος να μιλήσει στον πρώην μαθητή του."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.432-457",
+      "text": {
+        "en": "Phoenix pleads with Achilles not to leave him behind. He tells how, as a young man, he fled his father’s house in anger over a concubine, and how his father cursed him, calling on the Erinyes.",
+        "ru": "Феникс умоляет Ахиллеса не оставлять его. Он рассказывает, как в юности, в гневе на отца из-за наложницы, бежал из отцовского дома и был проклят отцом, призвавшим эриний.",
+        "el": "Ο Φοίνικας παρακαλεί τον Αχιλλέα να μην τον αφήσει πίσω. Διηγείται πώς, όταν ήταν νέος, έφυγε από το σπίτι του πατέρα του εξαιτίας μιας παλλακίδας, και πώς ο πατέρας του τον καταράστηκε, καλώντας τις Ερινύες."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 9,
+      "ref": "9.485-495",
+      "text": {
+        "en": "He reminds Achilles how he raised him: he held the boy on his knees, cut his food and held the cup to his lips, and made him a son so that Achilles would one day protect him.",
+        "ru": "Он напоминает Ахиллесу, как растил его: сажал на колени, резал ему еду и подносил кубок к губам, сделал его своим сыном, чтобы тот однажды защитил его.",
+        "el": "Θυμίζει στον Αχιλλέα πώς τον μεγάλωσε: τον κρατούσε στα γόνατα, του έκοβε το φαγητό και του έφερνε το ποτήρι στα χείλη, και τον έκανε γιο του, για να τον προστατέψει κάποτε."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.604-619",
+      "text": {
+        "en": "Achilles rejects Agamemnon’s gifts and tells Phoenix to sleep in his tent that night, and at dawn they will decide whether to sail home or stay.",
+        "ru": "Ахиллес отвергает дары Агамемнона и велит Фениксу переночевать в его шатре, а на заре они решат, плыть ли домой или остаться.",
+        "el": "Ο Αχιλλέας αρνείται τα δώρα του Αγαμέμνονα και λέει στον Φοίνικα να μείνει να κοιμηθεί στη σκηνή του, ενώ το πρωί θα αποφασίσουν αν θα γυρίσουν σπίτι ή θα μείνουν."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.196-199",
+      "text": {
+        "en": "Before the battle Achilles arranges his men in companies, and Phoenix leads the fourth.",
+        "ru": "Перед боем Ахиллес выстраивает своих людей по отрядам, и четвёртым командует Феникс.",
+        "el": "Πριν από τη μάχη ο Αχιλλέας οργανώνει τους άνδρες του σε ομάδες, και την τέταρτη την οδηγεί ο Φοίνικας."
+      }
+    },
+    {
+      "book": 19,
+      "ref": "19.309-312",
+      "text": {
+        "en": "At Achilles’ reconciliation with Agamemnon, Phoenix joins Nestor, Idomeneus and Odysseus in trying to cheer the grieving Achilles.",
+        "ru": "При примирении Ахиллеса с Агамемноном Феникс вместе с Нестором, Идоменеем и Одиссеем старается утешить скорбящего Ахиллеса.",
+        "el": "Στη συμφιλίωση του Αχιλλέα με τον Αγαμέμνονα ο Φοίνικας μαζί με τον Νέστορα, τον Ιδομενέα και τον Οδυσσέα προσπαθεί να παρηγορήσει τον πενθούντα Αχιλλέα."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.358-361",
+      "text": {
+        "en": "At Patroclus’ funeral games Achilles sets Phoenix as umpire at the turning post, to watch the course and report the truth.",
+        "ru": "На погребальных играх в честь Патрокла Ахиллес ставит Феникса судьёй у поворотного столба: тот должен следить за ходом и говорить правду.",
+        "el": "Στα επικήδεια αγωνίσματα του Πάτροκλου ο Αχιλλέας βάζει τον Φοίνικα κριτή στη στροφή του αγώνα, για να παρακολουθεί τον δρόμο και να λέει την αλήθεια."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.358-361",
+    "text": {
+      "en": "His last clear place in the poem is at the funeral games, where he stands as umpire. The Iliad does not say what becomes of him after the funeral, and he does not appear in Book 24.",
+      "ru": "Последнее определённое место, которое он занимает в поэме, — погребальные игры, где он судья. «Илиада» не говорит, что будет с ним после похорон, и в двадцать четвёртой песни он не появляется.",
+      "el": "Η τελευταία καθαρή θέση που έχει στο ποίημα είναι στα επικήδεια αγωνίσματα, όπου είναι κριτής. Η Ιλιάδα δεν λέει τι γίνεται μετά την κηδεία, και δεν εμφανίζεται στο εικοστό τέταρτο βιβλίο."
+    }
+  },
+  "quotes": [
+    {
+      "book": 9,
+      "ref": "9.494-495",
+      "grc": "ἐξ ἐμεῦ· ἀλλὰ σὲ παῖδα θεοῖς ἐπιείκελʼ Ἀχιλλεῦ\nποιεύμην, ἵνα μοί ποτʼ ἀεικέα λοιγὸν ἀμύνῃς.",
+      "en": "I made a son of you, Achilles, that in my hour of need you might protect me.",
+      "ru": "Сыном тебя, Ахиллес, подобный богам, нареку я;\nТы, помышлял я, избавишь меня от беды недостойной.",
+      "el": "καὶ σὲ παιδί μου σ’ ἔκαμα, ἰσόθεε Πηλείδη,\nὥστε ἀπὸ θάνατον κακόν, ἂν τύχη νὰ μὲ σώσης."
+    },
+    {
+      "book": 9,
+      "ref": "9.444-446",
+      "grc": "ὡς ἂν ἔπειτʼ ἀπὸ σεῖο φίλον τέκος οὐκ ἐθέλοιμι\nλείπεσθʼ, οὐδʼ εἴ κέν μοι ὑποσταίη θεὸς αὐτὸς\nγῆρας ἀποξύσας θήσειν νέον ἡβώοντα,",
+      "en": "Therefore, my son, I will not stay here without you—no, not though heaven itself vouchsafe to strip my years from off me…",
+      "ru": "Нет, мой возлюбленный сын, без тебя не могу, не желаю\nЗдесь оставаться, хотя бы сам бог обещал, всемогущий,\nСтарость совлекши, вновь возвратить мне цветущую младость:",
+      "el": "῞Ωστε ἀπὸ σὲ νὰ χωρισθῶ δὲν ἤθελα, παιδί μου,\nκι ἐὰν θεὸς μοῦ ὑπόσχονταν τὸ γῆρας ν’ ἀποξύση\nκᾳὶ νὰ μὲ κάνη ἀκρόνεον, ὡς ἤμουν ὄτε πρῶτα"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/phoenix.webp",
+    "title": {
+      "en": "Briseis and an old bearded man, probably Phoenix, Attic red-figure cup tondo, Louvre G 152",
+      "ru": "Брисеида и старик с бородой, вероятно Феникс; тондо аттической краснофигурной чаши, Лувр G 152",
+      "el": "Η Βρισηίδα και ένας γενειοφόρος γέροντας, πιθανώς ο Φοίνικας· τόνδο αττικής ερυθρόμορφης κύλικας, Λούβρο G 152"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Musée du Louvre, G 152; photo: Bibi Saint-Pol",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Briseis_Phoinix_Louvre_G152.jpg"
+  }
+}

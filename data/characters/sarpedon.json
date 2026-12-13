@@ -1,0 +1,150 @@
+{
+  "id": "sarpedon",
+  "side": "trojan",
+  "name": {
+    "en": "Sarpedon",
+    "ru": "Сарпедон",
+    "el": "Σαρπηδόνας",
+    "grc": "Σαρπηδών"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 5,
+      "ref": "5.629",
+      "grc": "ἀντιθέῳ Σαρπηδόνι",
+      "text": {
+        "en": "godlike Sarpedon",
+        "ru": "богоподобному Сарпедону",
+        "el": "ο θεόμοιος Σαρπηδόνας"
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.199",
+      "grc": "χαλκοκορυστήν",
+      "text": {
+        "en": "armed in bronze",
+        "ru": "в медных доспехах",
+        "el": "οπλισμένος με χαλκό"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Son of Zeus and Laodameia, Sarpedon is the great Lycian leader who came to Troy from the rich land of Lycia, by the river Xanthus, to fight as an ally of the Trojans.",
+        "ru": "Сын Зевса и Лаодамии, Сарпедон — великий ликийский вождь, пришедший под Трою из богатой Ликии, с берегов Ксанфа, как союзник троянцев.",
+        "el": "Γιος του Δία και της Λαοδάμειας, ο Σαρπηδόνας είναι ο μεγάλος αρχηγός των Λυκίων, που ήρθε στην Τροία από την πλούσια Λυκία, κοντά στον ποταμό Ξάνθο, ως σύμμαχος των Τρώων."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.471-493",
+      "text": {
+        "en": "In Book 5 he rebukes Hector for hanging back with his own kin while the allies are left to fight, and orders him to hold the allied captains together.",
+        "ru": "В пятой песни он упрекает Гектора за то, что тот держится лишь при своих родичах, оставив союзников без защиты, и велит ему удерживать вождей союзного войска.",
+        "el": "Στο πέμπτο βιβλίο επιπλήττει τον Έκτορα, γιατί κρατιέται μόνο με τους δικούς του συγγενείς και αφήνει τους συμμάχους χωρίς προστασία, και του ζητά να κρατήσει μαζί τους αρχηγούς των συμμάχων."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.431-505",
+      "text": {
+        "en": "Zeus grieves for him as the Achaeans press in; Sarpedon is struck by Patroclus and dies while calling on Glaucus to fight for his body.",
+        "ru": "Зевс скорбит о нём, когда ахейцы теснят троянцев; Сарпедона поражает Патрокл, и он умирает, призывая Главка сражаться за его тело.",
+        "el": "Ο Δίας θρηνεί για εκείνον καθώς οι Αχαιοί πιέζουν· ο Σαρπηδόνας χτυπιέται από τον Πάτροκλο και πεθαίνει, καλώντας τον Γλαύκο να πολεμήσει για το σώμα του."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 5,
+      "ref": "5.471-493",
+      "text": {
+        "en": "He rebukes Hector, asking where his old strength has gone, and tells him to hold his allies together.",
+        "ru": "Он упрекает Гектора: куда делась прежняя сила? — и велит ему держать союзников вместе.",
+        "el": "Επιπλήττει τον Έκτορα, ρωτώντας πού πήγε η παλιά του δύναμη, και του ζητά να κρατήσει τους συμμάχους μαζί του."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.656-659",
+      "text": {
+        "en": "He kills Tlepolemus, son of Heracles, with a spear thrust through the neck.",
+        "ru": "Он убивает Тлиполема, сына Геракла, ударом копья в шею.",
+        "el": "Σκοτώνει τον Τληπόλεμο, γιο του Ηρακλή, με λογχισμό στον αυχένα."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.310-328",
+      "text": {
+        "en": "He asks Glaucus why the Lycians are so honoured and tells him that they must lead the attack. Death is coming for everyone, so they should go forward and win glory or yield it.",
+        "ru": "Он спрашивает Главка, почему ликийцев так чтут, и говорит, что им надо вести атаку. Смерть близка для всех, поэтому они должны идти вперёд и добыть славу или уступить её.",
+        "el": "Ρωτά τον Γλαύκο γιατί οι Λύκιοι τιμώνται τόσο και του λέει ότι πρέπει να ηγηθούν της επίθεσης. Ο θάνατος καραδοκεί για όλους, γι’ αυτό πρέπει να προχωρήσουν και να κερδίσουν τη δόξα ή να την παραχωρήσουν."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.397-399",
+      "text": {
+        "en": "He takes hold of a battlement with his strong hands and tears it down, so that the wall is left bare and the Trojans have a way through.",
+        "ru": "Он хватается за зубец стены сильными руками и обрушивает его, так что стена открывается и путь троянцам свободен.",
+        "el": "Πιάνει ένα επάλξι με τα δυνατά του χέρια και το ξεριζώνει, έτσι που το τείχος μένει γυμνό και οι Τρώες βρίσκουν δρόμο."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.431-461",
+      "text": {
+        "en": "Zeus pities his son and sheds drops of blood on the earth, knowing that Patroclus will kill him at Troy.",
+        "ru": "Зевс жалеет сына и проливает на землю кровавые капли, зная, что Патрокл убьёт его под Троей.",
+        "el": "Ο Δίας λυπάται τον γιο του και ρίχνει στο χώμα σταγόνες αίματος, γνωρίζοντας ότι ο Πάτροκλος θα τον σκοτώσει στην Τροία."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.479-505",
+      "text": {
+        "en": "Patroclus wounds him with a spear. Sarpedon calls on Glaucus to fight for his body, and dies as the life leaves him.",
+        "ru": "Патрокл поражает его копьём. Сарпедон призывает Главка сражаться за его тело и умирает, когда жизнь покидает его.",
+        "el": "Ο Πάτροκλος τον χτυπά με λόγχη. Ο Σαρπηδόνας καλεί τον Γλαύκο να πολεμήσει για το σώμα του και πεθαίνει καθώς η ζωή τον εγκαταλείπει."
+      }
+    }
+  ],
+  "fate": {
+    "book": 16,
+    "ref": "16.666-683",
+    "text": {
+      "en": "Zeus sends Apollo to wash the body clean and anoint it with ambrosia. Sleep and Death carry him home to rich Lycia, where his kinsmen will bury him with a mound and a stone.",
+      "ru": "Зевс посылает Аполлона очистить тело от крови и умастить амброзией. Сон и Смерть переносят его на родину, в богатую Ликию, где родичи погребут его под курганом и стелой.",
+      "el": "Ο Δίας στέλνει τον Απόλλωνα να καθαρίσει το σώμα και να το αλείψει με αμβροσία. Ο Ύπνος και ο Θάνατος τον μεταφέρουν στην πλούσια Λυκία, όπου οι συγγενείς του θα τον θάψουν με τύμβο και στήλη."
+    }
+  },
+  "quotes": [
+    {
+      "book": 12,
+      "ref": "12.326-328",
+      "grc": "νῦν δʼ ἔμπης γὰρ κῆρες ἐφεστᾶσιν θανάτοιο\nμυρίαι, ἃς οὐκ ἔστι φυγεῖν βροτὸν οὐδʼ ὑπαλύξαι,\nἴομεν ἠέ τῳ εὖχος ὀρέξομεν ἠέ τις ἡμῖν.",
+      "en": "but death in ten thousand shapes hangs ever over our heads, and no man can elude him; therefore let us go forward and either win glory for ourselves, or yield it to another.",
+      "ru": "Но и теперь, как всегда, неисчетные случаи смерти\nНас окружают, и смертному их ни минуть, ни избегнуть.\nВместе вперед! иль на славу кому, иль за славою сами!",
+      "el": "ἀλλ’ ἀφοῦ εἶναι οἱ θάνατοι πολλοὶ καὶ νὰ τοὺς φύγη\nκανεὶς δὲν δύναται θνητός, ἂς πᾶμε καὶ στὴν μάχην\nἄλλοι μ’ ἐμᾶς θὰ καυχηθοῦν ἢ ἐμεῖς θὰ καυχηθοῦμε."
+    }
+  ],
+  "image": {
+    "book": 16,
+    "ref": "16.666-683",
+    "file": "images/characters/sarpedon.webp",
+    "title": {
+      "en": "Hypnos and Thanatos carry the body of Sarpedon. Attic red-figure calyx-krater by Euphronios, c. 510 BC",
+      "ru": "Гипнос и Танатос несут тело Сарпедона. Аттический краснофигурный каликсный кратер Эвфрония, ок. 510 до н. э.",
+      "el": "Ο Ύπνος και ο Θάνατος μεταφέρουν το σώμα του Σαρπηδόνα. Αττικός ερυθρόμορφος καλυκοειδής κρατήρας του Ευφρονίου, περ. 510 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Museo Archeologico Nazionale Cerite, Cerveteri; photo: ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euphronios_-_ARV_14_extra_-_Hypnos_and_Thanatos_carrying_the_body_of_Sarpedon_-_warriors_arming_-_Cerveteri_MAN_-_09.jpg"
+  }
+}

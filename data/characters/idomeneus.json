@@ -1,0 +1,141 @@
+{
+  "id": "idomeneus",
+  "side": "achaean",
+  "name": {
+    "en": "Idomeneus",
+    "ru": "Идоменей",
+    "el": "Ιδομενέας",
+    "grc": "Ἰδομενεύς"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 13,
+      "ref": "13.476",
+      "grc": "δουρικλυτός",
+      "text": {
+        "en": "famed for his spear",
+        "ru": "славный копьём",
+        "el": "ονομαστός για το δόρυ του"
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.265",
+      "grc": "Κρητῶν ἀγὸς",
+      "text": {
+        "en": "leader of the Cretans",
+        "ru": "вождь критян",
+        "el": "αρχηγός των Κρητών"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Idomeneus is king of Crete, a large island with many cities, and one of the Achaean leaders who sailed to Troy with a force of his own. He is no young champion: he is an experienced commander, and he takes pride in his place among the kings.",
+        "ru": "Идоменей — царь Крита, большого острова с многими городами, и один из ахейских вождей, пришедших под Трою со своим войском. Он не юный герой, а опытный полководец, и среди царей он по праву гордится своим местом.",
+        "el": "Ο Ιδομενέας είναι βασιλιάς της Κρήτης, του μεγάλου νησιού με τις πολλές πόλεις, και ένας από τους αρχηγούς των Αχαιών που ήρθαν στην Τροία με δικό τους στρατό. Δεν είναι νέος ήρωας· είναι έμπειρος αρχηγός και δικαιολογημένα υπερήφανος για τη θέση του ανάμεσα στους βασιλιάδες."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.645-652",
+      "text": {
+        "en": "In Homer’s catalogue of ships in Book 2, he leads the Cretans from Knossos, Gortyn and the other cities of the island. He is the first Cretan commander the poem names, and his men sail to Troy with him in a fleet of their own.",
+        "ru": "В перечне кораблей во второй песни он ведёт критян из Кносса, Гортины и других городов острова. Это первый критский вождь, которого называет поэма; его люди плывут под Трою вместе с ним.",
+        "el": "Στον κατάλογο των πλοίων στο δεύτερο βιβλίο οδηγεί τους Κρήτες από την Κνωσό, τη Γόρτυνα και τις άλλες πόλεις του νησιού. Είναι ο πρώτος Κρητικός αρχηγός που αναφέρει το ποίημα, και οι άνδρες του πλέουν στην Τροία μαζί του."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.210-224",
+      "text": {
+        "en": "In Book 13 the fighting reaches the Achaean ships. Idomeneus has just come from a companion who was wounded in the knee and carried off to the surgeons. A god in the voice of Thoas, the Aetolian leader, asks where his threats against the Trojans have gone, and Idomeneus answers that no one there is to blame and every man knows how to fight.",
+        "ru": "В тринадцатой песни бой доходит до кораблей ахейцев. Идоменей только что вышел от товарища, раненного в колено и отнесённого к врачам. Бог, приняв голос Тоанта, этолийского вождя, спрашивает, где его угрозы троянцам; Идоменей отвечает, что здесь никто не виноват и все умеют сражаться.",
+        "el": "Στο δέκατο τρίτο βιβλίο η μάχη φτάνει στα πλοία των Αχαιών. Ο Ιδομενέας μόλις έχει έρθει από έναν σύντροφο τραυματισμένο στο γόνατο, που τον μετέφεραν στους γιατρούς. Ένας θεός, με τη φωνή του Θόαντα, του αρχηγού των Αιτωλών, τον ρωτά πού πήγαν οι απειλές του εναντίον των Τρώων· ο Ιδομενέας απαντά ότι κανείς εδώ δεν φταίει και όλοι ξέρουν να πολεμούν."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 4,
+      "ref": "4.251-267",
+      "text": {
+        "en": "Before the battle Agamemnon walks the line, praising Idomeneus in war and at the feast. Idomeneus answers that he will be a loyal comrade, as he promised.",
+        "ru": "Перед боем Агамемнон обходит строй и хвалит Идоменея и в бою, и за пиром. Тот отвечает, что будет верным спутником, как и обещал.",
+        "el": "Πριν από τη μάχη ο Αγαμέμνονας περνά από τη γραμμή και επαινεί τον Ιδομενέα, στη μάχη και στο συμπόσιο. Εκείνος απαντά ότι θα είναι πιστός σύντροφος, όπως είχε υποσχεθεί."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.362-369",
+      "text": {
+        "en": "He kills Othryoneus, a Trojan ally from Cabesus who came to Troy for the hand of Priam’s daughter Cassandra and promised to drive the Achaeans away.",
+        "ru": "Он убивает Отриона, союзника из Кабеса, который пришёл под Трою ради руки дочери Приама Кассандры и обещал прогнать ахейцев.",
+        "el": "Σκοτώνει τον Οθρυονέα, σύμμαχο από την Καβησό, που είχε έρθει στην Τροία για το χέρι της κόρης του Πριάμου, της Κασσάνδρας, και είχε υποσχεθεί να διώξει τους Αχαιούς."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.499-509",
+      "text": {
+        "en": "In a duel with Aeneas, Aeneas throws first and Idomeneus dodges the spear. Idomeneus then drives his spear into the belly of Oinomaos, and the man falls in the dust.",
+        "ru": "В поединке с Энеем тот бросает копьё первым, но Идоменей уклоняется. Затем он поражает копьём в живот Ойномая, и тот падает в пыль.",
+        "el": "Σε μονομαχία με τον Αινεία ο Αινείας ρίχνει πρώτος το δόρυ, αλλά ο Ιδομενέας το αποφεύγει. Ύστερα χτυπά τον Οινόμαο με λόγχη στην κοιλιά, και εκείνος πέφτει στη σκόνη."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.450-468",
+      "text": {
+        "en": "At Patroclus’ funeral games Idomeneus, sitting high where he has a clear view, is the first to see the horses coming. He thinks other horses are in front, then loses sight of them on the plain.",
+        "ru": "На погребальных играх в честь Патрокла Идоменей, сидя на возвышении с хорошим обзором, первым замечает приближающихся коней. Ему кажется, что впереди другие кони, а потом он теряет их из виду на равнине.",
+        "el": "Στα επικήδεια αγωνίσματα του Πάτροκλου ο Ιδομενέας, καθισμένος ψηλά με καλή θέα, είναι ο πρώτος που βλέπει τα άλογα να έρχονται. Νομίζει ότι μπροστά είναι άλλα άλογα και ύστερα τα χάνει από τα μάτια του στην πεδιάδα."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.473-487",
+      "text": {
+        "en": "Ajax son of Oileus mocks him for his boasting. Idomeneus, angry, offers a wager, a tripod or a cauldron, with Agamemnon as the judge of whose horses are in front.",
+        "ru": "Аякс Оилид насмехается над ним за пустую похвальбу. Идоменей, разгневавшись, предлагает заклад — треножник или котёл, а судьёй пусть будет Агамемнон, чьи кони впереди.",
+        "el": "Ο Αίαντας του Οιλέα τον κοροϊδεύει για τις πολλές κουβέντες του. Ο Ιδομενέας, θυμωμένος, προτείνει στοίχημα, τρίποδα ή λέβητα, με κριτή τον Αγαμέμνονα, για να δείξει ποια άλογα είναι μπροστά."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.888-896",
+    "text": {
+      "en": "The Iliad does not follow him beyond the funeral games. His last mention is in the spear contest, where his attendant Meriones is given the bronze spear, and the poem says nothing about his homecoming.",
+      "ru": "«Илиада» не следует за ним дальше погребальных игр. Последнее упоминание о нём — в состязании копьями, где его спутник Мерион получает бронзовое копьё; о возвращении домой поэма ничего не говорит.",
+      "el": "Η Ιλιάδα δεν τον ακολουθεί πέρα από τα επικήδεια αγωνίσματα. Η τελευταία μνεία του είναι στον αγώνα με δόρατα, όπου ο συνοδός του Μηριόνης παίρνει το χάλκινο δόρυ· για την επιστροφή του στο σπίτι το ποίημα δεν λέει τίποτε."
+    }
+  },
+  "quotes": [
+    {
+      "book": 4,
+      "ref": "4.266-267",
+      "grc": "Ἀτρεΐδη μάλα μέν τοι ἐγὼν ἐρίηρος ἑταῖρος\nἔσσομαι, ὡς τὸ πρῶτον ὑπέστην καὶ κατένευσα·",
+      "en": "I will be a trusty comrade, as I promised you from the first I would be.",
+      "ru": "Славный Атрид, неизменно твоим я остануся другом,\nВерным всегда, как и прежде тебе обещал я и клялся.",
+      "el": "Ἀγαπητόν σου σύντροφον θὰ μ’ ἔχης εἰς τὴν ἄκρην,\nἈτρείδη, ὡς ἔστερξ’ ἀπ’ ἀρχῆς κι ὑπόσχεσιν ἐπῆρα"
+    }
+  ],
+  "image": {
+    "book": 10,
+    "ref": "10.260-265",
+    "file": "images/characters/idomeneus.webp",
+    "title": {
+      "en": "Boar's-tusk helmet from Crete, Late Bronze Age, the kind Meriones lends to Odysseus (Iliad 10)",
+      "ru": "Шлем из клыков кабана с Крита, позднебронзовый век, такой, какой Мерион даёт Одиссею (Илиада, песнь 10)",
+      "el": "Κράνος από δόντια αγριόχοιρου από την Κρήτη, της Ύστερης Εποχής του Χαλκού, του τύπου που δανείζει ο Μηριόνης στον Οδυσσέα (Ιλιάδα 10)"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Archaeological Museum of Heraklion; photo: Eunostos",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restored_Cretan_boar%27s_tusk_helmet,_Archaeological_Museum_of_Heraklion_-_view_from_the_left.jpg"
+  }
+}
