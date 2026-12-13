@@ -4,16 +4,24 @@ export const COLORS = {
   clay: '#c8682f',
   clayLight: '#e09a5f',
   slip: '#f6ead5',
-  glaze: '#1e1712',
-  ochre: '#b9852c',
-  wine: '#8f2f1c',
+  glaze: '#1a1410',
+  rfBlack: '#14100d',
+  ochre: '#c4912f',
+  white: '#f4ecd8',
+  wine: '#7a2318',
   muted: '#6e5a48',
 };
 
 export const SIDE_FILL: Record<Side, string> = {
   achaean: COLORS.clay,
-  trojan: COLORS.glaze,
+  trojan: COLORS.rfBlack,
   god: COLORS.ochre,
+};
+
+export const SIDE_SHAPE: Record<Side, string> = {
+  achaean: 'ellipse',
+  trojan: 'round-rectangle',
+  god: 'round-diamond',
 };
 
 export const RELATION_TYPES: RelationType[] = ['parent', 'spouse', 'sibling', 'friend', 'enemy', 'patron', 'killed'];

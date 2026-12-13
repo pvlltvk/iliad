@@ -74,5 +74,14 @@
   "notFound.title": "Page not found",
   "notFound.body": "Even Odysseus lost his way. Let's go back.",
   "notFound.back": "Back to the characters",
-  "noscript": "This site needs JavaScript."
+  "noscript": "This site needs JavaScript.",
+  "home.tagline": "The wrath, the war and the gods",
+  "home.intro": "A companion for reading Homer's Iliad: profiles of its heroes and gods, a map of its places and a web of who is bound to whom. It is written for first-time readers.",
+  "home.filter": "Say how far you have read, and the site hides everything revealed after that book. You can move the marker whenever you like.",
+  "home.explore": "Where to next",
+  "home.card.characters": "Profiles of the heroes, kings and gods, with their epithets, key moments and words.",
+  "home.card.graph": "A web of family, friendship, enmity and divine favour.",
+  "home.card.map": "Places named in the poem, from the plain of Troy to the homelands of the Greeks.",
+  "home.card.about": "Every text, image and map layer, with its source and licence.",
+  "home.proem": "The poem opens"
 }

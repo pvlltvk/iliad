@@ -11,9 +11,9 @@ export const DEFAULT_VIEW: [[number, number], [number, number]] = [
 ];
 
 export const LAND_STYLE = {
-  color: '#e09a5f',
-  weight: 1,
-  fillColor: '#c8682f',
+  color: '#f4ecd8',
+  weight: 1.2,
+  fillColor: '#b85a28',
   fillOpacity: 1,
   interactive: false,
 };

@@ -48,15 +48,15 @@
 
 .map-notice {
   background: var(--clay-pale);
-  border-left: 4px solid var(--wine);
+  border-left: 4px double var(--wine);
   padding: 0.4rem 0.75rem;
   font-size: 0.9rem;
 }
 
 .map {
   height: clamp(24rem, 68vh, 46rem);
-  border: 3px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--clay), 4px 4px 0 var(--clay);
+  border: 4px solid var(--glaze);
+  box-shadow: inset 0 0 0 1px var(--clay), 5px 5px 0 var(--clay-4);
   border-radius: var(--radius);
   background: var(--glaze) !important;
   font-family: var(--font-body);
@@ -98,9 +98,9 @@
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background: var(--slip);
+  background: var(--white);
   border: 3px solid var(--glaze);
-  box-shadow: 0 0 0 2px var(--slip);
+  box-shadow: 0 0 0 2px var(--white);
 }
 
 .place-marker--probable .place-marker__dot {
@@ -111,7 +111,7 @@
 
 .place-marker--disputed .place-marker__dot {
   background: transparent;
-  border: 2px dashed var(--slip);
+  border: 2px dashed var(--white);
   box-shadow: none;
 }
 
@@ -175,9 +175,24 @@
 
 .place-popup-wrapper .leaflet-popup-content-wrapper {
   background: var(--slip);
+  background-image: var(--sheen), var(--grain);
   color: var(--glaze);
-  border: 2px solid var(--glaze);
+  border: 3px solid var(--glaze);
+  box-shadow: inset 0 0 0 1px var(--clay), 0 3px 14px rgb(0 0 0 / 0.4);
   border-radius: var(--radius);
+}
+
+.place-popup-wrapper .leaflet-popup-tip {
+  background: var(--glaze);
+}
+
+.place-popup h3::after {
+  content: '';
+  display: block;
+  height: 12px;
+  margin-top: 0.15rem;
+  background-color: var(--clay-4);
+  mask: var(--o-meander) repeat-x left center / auto 100%;
 }
 
 .place-popup h3 {

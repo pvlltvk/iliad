@@ -1,4 +1,4 @@
-import { bookLabel } from '../books.ts';
+import { bookLabel, bookLetter } from '../books.ts';
 import type { Character, L10n, LocalizedName } from '../data/types.ts';
 import { h } from '../dom.ts';
 import { localizedSpan, pickL10n, resolveMessage, t, type MessageKey, type Params } from '../i18n.ts';
@@ -24,12 +24,17 @@ export function greekName(name: LocalizedName): HTMLElement {
   return h('span', { class: 'name-grc', lang: 'grc', testid: 'name-grc' }, name.grc);
 }
 
+export function bookLetterMark(book: number): HTMLElement | null {
+  const letter = bookLetter(book);
+  return letter ? h('span', { class: 'book-letter', lang: 'grc', 'aria-hidden': 'true' }, letter) : null;
+}
+
 export function spoilerPlaceholder(lang: Lang, book: number, key: 'spoiler.revealed' | 'spoiler.appears' = 'spoiler.revealed'): HTMLElement {
-  return h('p', { class: 'spoiler-placeholder', testid: 'spoiler-placeholder' }, ui(lang, key, { n: book }));
+  return h('p', { class: 'spoiler-placeholder', testid: 'spoiler-placeholder' }, ui(lang, key, { n: book }), bookLetterMark(book));
 }
 
 export function refLabel(lang: Lang, book: number, ref?: string): HTMLElement {
-  return h('span', { class: 'ref' }, ref ? `${bookLabel(lang, book)} · ${ref}` : bookLabel(lang, book));
+  return h('span', { class: 'ref' }, bookLetterMark(book), ref ? `${bookLabel(lang, book)} · ${ref}` : bookLabel(lang, book));
 }
 
 export function silhouette(side?: Character['side']): HTMLElement {

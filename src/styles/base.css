@@ -1,13 +1,21 @@
 :root {
+  --clay-1: #f1dcb8;
+  --clay-2: #e3a063;
   --clay: #c8682f;
+  --clay-4: #a8481d;
   --clay-light: #e09a5f;
   --clay-pale: #f1d2ac;
   --slip: #f6ead5;
   --slip-deep: #ead6b5;
-  --glaze: #1e1712;
+  --glaze: #1a1410;
   --glaze-soft: #3a2c22;
-  --ochre: #b9852c;
-  --wine: #8f2f1c;
+  --glaze-sheen: #52402f;
+  --rf-black: #14100d;
+  --red: #7a2318;
+  --wine: #7a2318;
+  --white: #f4ecd8;
+  --ochre: #c4912f;
+  --gold-light: #e2bb55;
   --ink-muted: #6e5a48;
   --focus: #1f6f8b;
 
@@ -18,8 +26,8 @@
   --gap: clamp(0.75rem, 2vw, 1.5rem);
   --content-width: 72rem;
 
-  --meander: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='14' viewBox='0 0 24 14'%3E%3Cpath d='M0 12.5H24M0 1.5H24M1 12.5V5.5h7v4H4.5V7.5M12 1.5v8h7v-6h-3.5v3' fill='none' stroke='%23c8682f' stroke-width='1.6'/%3E%3C/svg%3E");
-  --meander-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='14' viewBox='0 0 24 14'%3E%3Cpath d='M0 12.5H24M0 1.5H24M1 12.5V5.5h7v4H4.5V7.5M12 1.5v8h7v-6h-3.5v3' fill='none' stroke='%231e1712' stroke-width='1.6'/%3E%3C/svg%3E");
+  --sheen: linear-gradient(90deg, rgb(0 0 0 / 0.14), rgb(0 0 0 / 0) 12%, rgb(255 244 220 / 0.14) 34%, rgb(255 244 220 / 0) 52%, rgb(0 0 0 / 0) 82%, rgb(0 0 0 / 0.16));
+  --sheen-dark: linear-gradient(90deg, rgb(255 230 190 / 0), rgb(255 230 190 / 0.1) 30%, rgb(255 230 190 / 0) 46%, rgb(0 0 0 / 0.25));
 }
 
 *,
@@ -38,7 +46,8 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--slip);
+  background-color: var(--slip);
+  background-image: var(--grain), linear-gradient(180deg, var(--slip), #f0dfbe 60%, var(--slip-deep));
   color: var(--glaze);
   font-family: var(--font-body);
   font-size: clamp(1.02rem, 0.35vw + 0.95rem, 1.15rem);
@@ -113,17 +122,6 @@ img {
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
   white-space: nowrap;
-}
-
-.meander {
-  height: 14px;
-  background-image: var(--meander);
-  background-repeat: repeat-x;
-  background-position: center;
-}
-
-.meander--dark {
-  background-image: var(--meander-dark);
 }
 
 @media (prefers-reduced-motion: reduce) {

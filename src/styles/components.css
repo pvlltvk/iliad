@@ -49,20 +49,22 @@
 
 .modal {
   background: var(--slip);
+  background-image: var(--sheen), var(--grain);
   color: var(--glaze);
   max-width: 34rem;
   width: 100%;
   max-height: calc(100vh - 2rem);
   overflow-y: auto;
-  border: 3px solid var(--glaze);
-  outline: 1px solid var(--clay);
-  outline-offset: -8px;
+  border: 4px solid var(--glaze);
+  outline: 1px solid var(--clay-4);
+  outline-offset: -9px;
   padding: 1.75rem 1.5rem 1.5rem;
   box-shadow: 0 12px 40px rgb(0 0 0 / 0.35);
 }
 
 .modal .meander {
   margin: -0.5rem 0 1rem;
+  --o: var(--o-meander-saltire);
 }
 
 .book-grid {
@@ -76,8 +78,10 @@
 .button {
   cursor: pointer;
   background: var(--clay);
+  background-image: var(--sheen);
   color: var(--glaze);
   border: 1px solid var(--glaze);
+  box-shadow: inset 0 0 0 1px var(--clay-2);
   border-radius: var(--radius);
   padding: 0.4rem 0.3rem;
   font-family: var(--font-display);
@@ -87,14 +91,14 @@
 
 .book-grid button small {
   display: block;
-  font-size: 0.7rem;
-  opacity: 0.8;
+  font-size: 0.75rem;
 }
 
 .book-grid button:hover,
 .button:hover {
   background: var(--glaze);
   color: var(--clay-light);
+  box-shadow: inset 0 0 0 1px var(--clay);
 }
 
 .button--wide {
@@ -121,11 +125,32 @@
 }
 
 .about-review {
-  border-left: 4px solid var(--ochre);
+  border-left: 4px double var(--glaze);
   padding-left: 0.75rem;
 }
 
 .credit .spoiler-placeholder {
   display: inline-flex;
   padding: 0.05rem 0.5rem;
+}
+
+.about-view > h2,
+.graph-view > h2,
+.map-view > h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.about-view > h2::after {
+  content: '';
+  flex: 1;
+  height: 16px;
+  background-color: var(--glaze);
+  mask: var(--o-ivy) repeat-x left center / auto 100%;
+  opacity: 0.5;
+}
+
+.badge {
+  background: var(--white);
 }
