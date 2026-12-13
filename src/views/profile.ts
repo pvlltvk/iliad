@@ -4,7 +4,7 @@ import { h } from '../dom.ts';
 import { pickL10n, t, type MessageKey } from '../i18n.ts';
 import { filterCharacter, filterPlaces, filterRelations, type Hidden, type HiddenKind } from '../spoiler.ts';
 import { renderNotFound } from './notFound.ts';
-import { greekName, nameOf, portraitImage, refLabel, silhouette, spoilerPlaceholder, text, unreviewedBadge } from './shared.ts';
+import { greekName, nameOf, nameText, portraitImage, refLabel, silhouette, spoilerPlaceholder, text, ui, unreviewedBadge } from './shared.ts';
 
 const FAMILY_TYPES: RelationType[] = ['parent', 'spouse', 'sibling'];
 
@@ -16,7 +16,7 @@ function placeholders(hidden: Hidden[], kind: HiddenKind, ctx: ViewContext): HTM
 function section(title: MessageKey, ctx: ViewContext, content: (HTMLElement | null)[], className = ''): HTMLElement | null {
   const items = content.filter((node) => node !== null);
   if (items.length === 0) return null;
-  return h('section', { class: `profile-section ${className}`.trim() }, h('h2', {}, t(ctx.lang, title)), ...items);
+  return h('section', { class: `profile-section ${className}`.trim() }, h('h2', {}, ui(ctx.lang, title)), ...items);
 }
 
 function relationLabel(relation: Relation, selfId: string): MessageKey {
@@ -36,8 +36,8 @@ function relationLabel(relation: Relation, selfId: string): MessageKey {
 function relationItem(relation: Relation, self: Character, ctx: ViewContext): HTMLElement {
   const otherId = relation.from === self.id ? relation.to : relation.from;
   const other = ctx.dataset.characters.find((character) => character.id === otherId);
-  const label = h('span', { class: 'relation__type' }, t(ctx.lang, relationLabel(relation, self.id)));
-  const link = h('a', { href: `#/${ctx.lang}/characters/${otherId}` }, other ? nameOf(other, ctx.lang) : otherId);
+  const label = h('span', { class: 'relation__type' }, ui(ctx.lang, relationLabel(relation, self.id)));
+  const link = h('a', { href: `#/${ctx.lang}/characters/${otherId}` }, other ? nameText(other, ctx.lang) : otherId);
   return h(
     'li',
     { class: `relation relation--${relation.type}` },
@@ -67,15 +67,15 @@ function figure(character: Character, image: NonNullable<ReturnType<typeof filte
 function unmetProfile(character: Character, ctx: ViewContext): HTMLElement {
   return h(
     'article',
-    { class: `profile profile--${character.side} profile--unmet`, testid: `profile-${character.id}` },
+    { class: 'profile profile--unmet', testid: `profile-${character.id}` },
     h(
       'header',
       { class: 'profile__header' },
-      h('p', { class: 'profile__back' }, h('a', { href: `#/${ctx.lang}/characters` }, '← ', t(ctx.lang, 'profile.back'))),
-      h('h1', {}, nameOf(character, ctx.lang)),
+      h('p', { class: 'profile__back' }, h('a', { href: `#/${ctx.lang}/characters` }, '← ', ui(ctx.lang, 'profile.back'))),
+      h('h1', {}, nameText(character, ctx.lang)),
       greekName(character.name),
     ),
-    silhouette(character.side),
+    silhouette(),
     spoilerPlaceholder(ctx.lang, character.firstBook, 'spoiler.appears'),
   );
 }
@@ -105,9 +105,9 @@ export function renderProfile(container: HTMLElement, ctx: ViewContext, id: stri
   const header = h(
     'header',
     { class: 'profile__header' },
-    h('p', { class: 'profile__back' }, h('a', { href: `#/${lang}/characters` }, '← ', t(lang, 'profile.back'))),
-    h('p', { class: 'profile__side' }, t(lang, `side.${character.side}`)),
-    h('h1', {}, nameOf(character, lang), ' ', unreviewedBadge(lang, dataset.meta.reviewed)),
+    h('p', { class: 'profile__back' }, h('a', { href: `#/${lang}/characters` }, '← ', ui(lang, 'profile.back'))),
+    h('p', { class: 'profile__side' }, ui(lang, `side.${character.side}`)),
+    h('h1', {}, nameText(character, lang), ' ', unreviewedBadge(lang, dataset.meta.reviewed)),
     greekName(character.name),
   );
 
@@ -157,7 +157,7 @@ export function renderProfile(container: HTMLElement, ctx: ViewContext, id: stri
         'blockquote',
         { class: 'quote' },
         h('p', { class: 'quote__grc', lang: 'grc', title: t(lang, 'profile.original') }, quote.grc),
-        h('p', { class: 'quote__translation', lang }, quote[lang]),
+        h('p', { class: 'quote__translation', lang }, text(quote, lang)),
         h('footer', {}, refLabel(lang, quote.book, quote.ref)),
       ),
     ),

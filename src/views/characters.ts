@@ -1,9 +1,9 @@
 import type { ViewContext } from '../context.ts';
 import type { Character, Side } from '../data/types.ts';
+import type { MessageKey } from '../i18n.ts';
 import { h } from '../dom.ts';
-import { t } from '../i18n.ts';
 import { characterAppears, filterCharacter } from '../spoiler.ts';
-import { greekName, nameOf, portraitImage, silhouette, spoilerPlaceholder, text, unreviewedBadge } from './shared.ts';
+import { greekName, nameText, portraitImage, silhouette, spoilerPlaceholder, text, ui, unreviewedBadge } from './shared.ts';
 
 const SIDES: Side[] = ['achaean', 'trojan', 'god'];
 
@@ -23,13 +23,15 @@ function card(character: Character, ctx: ViewContext): HTMLElement {
   const appeared = characterAppears(character, book);
   const { visible } = filterCharacter(character, book);
   const epithet = visible.epithets[0];
-  const portrait = visible.image
-    ? portraitImage(visible.image.file, '', character.side, 300)
-    : silhouette(character.side);
+  const portrait = !appeared
+    ? silhouette()
+    : visible.image
+      ? portraitImage(visible.image.file, '', character.side, 300)
+      : silhouette(character.side);
 
   return h(
     'li',
-    { class: `char-card char-card--${character.side}${appeared ? '' : ' char-card--unmet'}` },
+    { class: appeared ? `char-card char-card--${character.side}` : 'char-card char-card--unmet' },
     h(
       'a',
       { href: `#/${lang}/characters/${character.id}`, testid: `char-card-${character.id}` },
@@ -37,7 +39,7 @@ function card(character: Character, ctx: ViewContext): HTMLElement {
       h(
         'div',
         { class: 'char-card__body' },
-        h('h3', { class: 'char-card__name' }, nameOf(character, lang)),
+        h('h3', { class: 'char-card__name' }, nameText(character, lang)),
         greekName(character.name),
         appeared
           ? epithet
@@ -50,27 +52,35 @@ function card(character: Character, ctx: ViewContext): HTMLElement {
 }
 
 export function renderCharacters(container: HTMLElement, ctx: ViewContext): void {
-  const { lang, dataset } = ctx;
+  const { lang, dataset, book } = ctx;
 
-  const groups = SIDES.map((side) => {
-    const members = dataset.characters
-      .filter((character) => character.side === side)
-      .sort((a, b) => rank(a.id) - rank(b.id) || a.id.localeCompare(b.id));
-    if (members.length === 0) return null;
-    return h(
-      'section',
-      { class: `char-group char-group--${side}`, 'aria-labelledby': `group-${side}` },
-      h('h2', { id: `group-${side}` }, t(lang, `side.${side}`)),
-      h('ul', { class: 'char-grid' }, members.map((character) => card(character, ctx))),
-    );
-  });
+  const byRank = (a: Character, b: Character) => rank(a.id) - rank(b.id) || a.id.localeCompare(b.id);
+  const met = dataset.characters.filter((character) => characterAppears(character, book));
+  const unmet = dataset.characters
+    .filter((character) => !characterAppears(character, book))
+    .sort((a, b) => a.firstBook - b.firstBook || a.id.localeCompare(b.id));
+
+  const group = (key: string, title: MessageKey, members: Character[]) =>
+    members.length === 0
+      ? null
+      : h(
+          'section',
+          { class: `char-group char-group--${key}`, 'aria-labelledby': `group-${key}` },
+          h('h2', { id: `group-${key}` }, ui(lang, title)),
+          h('ul', { class: 'char-grid' }, members.map((character) => card(character, ctx))),
+        );
+
+  const groups = [
+    ...SIDES.map((side) => group(side, `side.${side}`, met.filter((character) => character.side === side).sort(byRank))),
+    group('unmet', 'characters.unmet', unmet),
+  ];
 
   container.replaceChildren(
     h(
       'header',
       { class: 'page-header' },
-      h('h1', {}, t(lang, 'nav.characters'), ' ', unreviewedBadge(lang, dataset.meta.reviewed)),
-      h('p', { class: 'page-intro' }, t(lang, 'site.subtitle')),
+      h('h1', {}, ui(lang, 'nav.characters'), ' ', unreviewedBadge(lang, dataset.meta.reviewed)),
+      h('p', { class: 'page-intro' }, ui(lang, 'site.subtitle')),
     ),
     ...groups.filter((group) => group !== null),
   );

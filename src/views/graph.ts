@@ -5,7 +5,7 @@ import { h } from '../dom.ts';
 import { t, type MessageKey } from '../i18n.ts';
 import { characterAppears, filterRelations } from '../spoiler.ts';
 import { COLORS, EDGE_STYLE, RELATION_TYPES, SIDE_FILL, layoutPositions } from './graphStyle.ts';
-import { nameOf, spoilerPlaceholder } from './shared.ts';
+import { nameOf, nameText, spoilerPlaceholder } from './shared.ts';
 
 const RELATION_LABEL: Record<RelationType, MessageKey> = {
   parent: 'relation.parent',
@@ -40,7 +40,6 @@ function stylesheet(): StylesheetJson {
       },
     },
     { selector: 'node.trojan', style: { 'border-color': COLORS.clay } },
-    { selector: 'node.unmet', style: { opacity: 0.22, label: 'data(name)' } },
     { selector: 'node:selected, node.focus', style: { 'border-width': 5, 'border-color': COLORS.wine } },
     {
       selector: 'edge',
@@ -84,15 +83,15 @@ function frame(cy: Core): void {
 function elements(ctx: ViewContext): ElementDefinition[] {
   const { dataset, lang, book } = ctx;
   const sizes = nodeSizes();
-  const positions = layoutPositions(dataset.characters);
-  const nodes: ElementDefinition[] = dataset.characters.map((character) => {
-    const met = characterAppears(character, book);
+  const met = dataset.characters.filter((character) => characterAppears(character, book));
+  const positions = layoutPositions(met);
+  const nodes: ElementDefinition[] = met.map((character) => {
     const name = nameOf(character, lang);
     return {
       group: 'nodes',
       data: { id: character.id, name, label: `${name}\n${character.name.grc}`, fill: SIDE_FILL[character.side], ...sizes },
       position: positions.get(character.id) ?? { x: 0, y: 0 },
-      classes: `${character.side}${met ? '' : ' unmet'}`,
+      classes: character.side,
       locked: true,
     };
   });
@@ -108,10 +107,13 @@ function elements(ctx: ViewContext): ElementDefinition[] {
 }
 
 function publishCounts(canvas: HTMLElement, cy: Core): void {
-  const nodes = cy.nodes(':visible').filter((node) => !node.hasClass('unmet'));
+  const nodes = cy.nodes(':visible');
   const edges = cy.edges(':visible');
   canvas.dataset.nodes = String(nodes.length);
   canvas.dataset.edges = String(edges.length);
+  canvas.dataset.edgeList = JSON.stringify(
+    edges.map((edge) => ({ id: edge.id(), from: edge.source().id(), to: edge.target().id(), type: edge.data('type') as RelationType })),
+  );
   const positions: Record<string, { x: number; y: number }> = {};
   nodes.forEach((node) => {
     const { x, y } = node.renderedPosition();
@@ -135,10 +137,16 @@ export async function renderGraph(container: HTMLElement, ctx: ViewContext): Pro
     }),
   );
 
+  const listed = [
+    ...dataset.characters.filter((character) => characterAppears(character, book)),
+    ...dataset.characters
+      .filter((character) => !characterAppears(character, book))
+      .sort((a, b) => a.firstBook - b.firstBook || a.id.localeCompare(b.id)),
+  ];
   const list = h(
     'ul',
     { class: 'graph-list' },
-    dataset.characters.map((character) => {
+    listed.map((character) => {
       const met = characterAppears(character, book);
       return h(
         'li',
@@ -147,10 +155,10 @@ export async function renderGraph(container: HTMLElement, ctx: ViewContext): Pro
           'a',
           {
             href: `#/${lang}/characters/${character.id}`,
-            class: `graph-node graph-node--${character.side}${met ? '' : ' graph-node--unmet'}`,
+            class: met ? `graph-node graph-node--${character.side}` : 'graph-node',
             testid: `graph-node-${character.id}`,
           },
-          nameOf(character, lang),
+          nameText(character, lang),
           ' ',
           h('span', { lang: 'grc' }, character.name.grc),
         ),

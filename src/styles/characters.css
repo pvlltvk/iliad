@@ -108,13 +108,18 @@
 }
 
 .char-card--unmet a {
-  filter: grayscale(0.7);
-  opacity: 0.75;
+  background: var(--slip-deep);
+  border-style: dashed;
+  box-shadow: 4px 4px 0 var(--ink-muted);
+}
+
+.char-card--unmet a:hover {
+  box-shadow: 6px 6px 0 var(--ink-muted);
 }
 
 .char-card--unmet .spoiler-placeholder {
   margin: 0.4rem 0 0;
-  background: rgb(246 234 213 / 0.85);
+  background: var(--slip);
 }
 
 .silhouette {

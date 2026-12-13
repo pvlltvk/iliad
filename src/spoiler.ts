@@ -20,8 +20,10 @@ export interface FilteredCharacter {
 
 export interface FilteredPlace {
   place: Place;
-  /** True when no mention and no character link is visible yet. */
+  /** True when no mention is visible yet; character links do not count. */
   dimmed: boolean;
+  /** Books (ascending, unique) in which the currently hidden mentions are revealed. */
+  hiddenMentionBooks: Book[];
 }
 
 /** `n` is the last book the reader has finished (1–24). Book-0 items are always visible. */
@@ -95,13 +97,15 @@ export function filterPlaces(places: Place[], characters: Character[], n: number
   const appearsAt = firstBooks(characters);
   return places.map((place) => {
     const mentions = place.mentions.filter((mention) => isVisible(mention, n));
+    const hiddenMentionBooks = [...new Set(place.mentions.filter((mention) => !isVisible(mention, n)).map((mention) => mention.book))].sort((a, b) => a - b);
     const links = place.characters.filter((link) => {
       const firstBook = appearsAt.get(link.id);
       return firstBook !== undefined && Math.max(link.book, firstBook) <= n;
     });
     return {
       place: { ...place, mentions, characters: links },
-      dimmed: mentions.length === 0 && links.length === 0,
+      dimmed: mentions.length === 0,
+      hiddenMentionBooks,
     };
   });
 }

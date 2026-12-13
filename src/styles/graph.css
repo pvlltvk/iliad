@@ -76,10 +76,6 @@
   text-decoration: none;
 }
 
-.graph-node--unmet {
-  opacity: 0.55;
-}
-
 .graph-list .spoiler-placeholder {
   margin: 0.2rem 0 0;
   font-size: 0.8rem;

@@ -124,3 +124,8 @@
   border-left: 4px solid var(--ochre);
   padding-left: 0.75rem;
 }
+
+.credit .spoiler-placeholder {
+  display: inline-flex;
+  padding: 0.05rem 0.5rem;
+}

@@ -1,11 +1,19 @@
 import { bookLabel } from '../books.ts';
 import type { Character, L10n, LocalizedName } from '../data/types.ts';
 import { h } from '../dom.ts';
-import { localizedSpan, pickL10n, t } from '../i18n.ts';
+import { localizedSpan, pickL10n, resolveMessage, t, type MessageKey, type Params } from '../i18n.ts';
 import type { Lang } from '../lang.ts';
 
 export function text(value: Partial<L10n> | undefined, lang: Lang): HTMLSpanElement {
   return localizedSpan(pickL10n(value, lang), lang);
+}
+
+export function ui(lang: Lang, key: MessageKey, params?: Params): HTMLSpanElement {
+  return localizedSpan(resolveMessage(lang, key, params), lang);
+}
+
+export function nameText(character: Pick<Character, 'name'>, lang: Lang): HTMLSpanElement {
+  return text(character.name, lang);
 }
 
 export function nameOf(character: Pick<Character, 'name'>, lang: Lang): string {
@@ -17,15 +25,15 @@ export function greekName(name: LocalizedName): HTMLElement {
 }
 
 export function spoilerPlaceholder(lang: Lang, book: number, key: 'spoiler.revealed' | 'spoiler.appears' = 'spoiler.revealed'): HTMLElement {
-  return h('p', { class: 'spoiler-placeholder', testid: 'spoiler-placeholder' }, t(lang, key, { n: book }));
+  return h('p', { class: 'spoiler-placeholder', testid: 'spoiler-placeholder' }, ui(lang, key, { n: book }));
 }
 
 export function refLabel(lang: Lang, book: number, ref?: string): HTMLElement {
   return h('span', { class: 'ref' }, ref ? `${bookLabel(lang, book)} · ${ref}` : bookLabel(lang, book));
 }
 
-export function silhouette(side: Character['side']): HTMLElement {
-  return h('div', { class: `silhouette silhouette--${side}`, 'aria-hidden': 'true' });
+export function silhouette(side?: Character['side']): HTMLElement {
+  return h('div', { class: side ? `silhouette silhouette--${side}` : 'silhouette', 'aria-hidden': 'true' });
 }
 
 export function portraitImage(src: string, alt: string, side: Character['side'], size: number, lazy = true): HTMLElement {

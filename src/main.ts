@@ -48,13 +48,22 @@ function adopt(result: Promise<() => void>, token: number): void {
   });
 }
 
+async function lazyRender<M>(token: number, loading: Promise<M>, run: (module: M) => Promise<() => void>): Promise<() => void> {
+  const module = await loading;
+  return token === renderToken ? run(module) : () => {};
+}
+
 function renderView(route: Route, ctx: ViewContext, token: number): void {
   switch (route.view) {
     case 'map':
-      adopt(import('./views/map.ts').then((module) => module.renderMap(main, ctx, route.place)), token);
+      if (route.place && !ctx.dataset.places.some((place) => place.id === route.place)) {
+        renderNotFound(main, ctx.lang);
+        break;
+      }
+      adopt(lazyRender(token, import('./views/map.ts'), (module) => module.renderMap(main, ctx, route.place)), token);
       break;
     case 'graph':
-      adopt(import('./views/graph.ts').then((module) => module.renderGraph(main, ctx)), token);
+      adopt(lazyRender(token, import('./views/graph.ts'), (module) => module.renderGraph(main, ctx)), token);
       break;
     case 'characters':
       renderCharacters(main, ctx);

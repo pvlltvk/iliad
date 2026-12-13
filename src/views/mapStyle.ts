@@ -18,6 +18,9 @@ export const LAND_STYLE = {
   interactive: false,
 };
 
+/** Above the land fill (overlayPane, 400) and below markers (markerPane, 600). */
+export const TERRAIN_PANE = { name: 'terrain', zIndex: 450 };
+
 export const TILES = {
   url: 'tiles/cawm/{z}/{x}/{y}.png',
   minNativeZoom: 4,
@@ -46,6 +49,7 @@ export function markerHtml(placeId: string, certainty: Certainty, dimmed: boolea
   const classes = ['place-marker', `place-marker--${certainty}`];
   if (MINOR_KINDS.has(kind)) classes.push('place-marker--minor');
   if (dimmed) classes.push('place-marker--dimmed');
-  const safeLabel = label.replace(/[&<>"']/g, (char) => `&#${char.charCodeAt(0)};`);
-  return `<span class="${classes.join(' ')}" data-testid="map-marker-${placeId}"><span class="place-marker__dot"></span><span class="place-marker__label">${safeLabel}</span></span>`;
+  const escape = (value: string) => value.replace(/[&<>"']/g, (char) => `&#${char.charCodeAt(0)};`);
+  const safeLabel = escape(label);
+  return `<span class="${classes.join(' ')}" data-testid="map-marker-${escape(placeId)}"><span class="place-marker__dot"></span><span class="place-marker__label">${safeLabel}</span></span>`;
 }

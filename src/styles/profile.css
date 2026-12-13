@@ -53,6 +53,11 @@
   gap: 0.5rem;
 }
 
+.profile__figure .spoiler-placeholder {
+  color: var(--clay-pale);
+  border-color: var(--clay);
+}
+
 .profile__figure img {
   width: 100%;
   border: 1px solid var(--clay);

@@ -5,8 +5,8 @@ import type { Place } from '../data/types.ts';
 import { h } from '../dom.ts';
 import { pickL10n, t } from '../i18n.ts';
 import { filterPlaces, type FilteredPlace } from '../spoiler.ts';
-import { DEFAULT_VIEW, LAND_STYLE, MAP_BOUNDS, SHRINK_BELOW_ZOOM, TILES, TROAD_IDS, labelPriority, markerHtml, stackOffset } from './mapStyle.ts';
-import { nameOf, refLabel, text } from './shared.ts';
+import { DEFAULT_VIEW, LAND_STYLE, MAP_BOUNDS, SHRINK_BELOW_ZOOM, TERRAIN_PANE, TILES, TROAD_IDS, labelPriority, markerHtml, stackOffset } from './mapStyle.ts';
+import { nameText, refLabel, spoilerPlaceholder, text, ui } from './shared.ts';
 
 interface Rect {
   x: number;
@@ -29,7 +29,7 @@ function overlaps(a: Rect, b: Rect): boolean {
 }
 
 function popupContent(entry: FilteredPlace, ctx: ViewContext): HTMLElement {
-  const { place, dimmed } = entry;
+  const { place, dimmed, hiddenMentionBooks } = entry;
   const { lang, dataset } = ctx;
   const characters = place.characters
     .map((link) => dataset.characters.find((character) => character.id === link.id))
@@ -40,26 +40,27 @@ function popupContent(entry: FilteredPlace, ctx: ViewContext): HTMLElement {
     { class: 'place-popup' },
     h('h3', {}, text(place.name, lang)),
     h('p', { class: 'place-popup__grc', lang: 'grc' }, place.name.grc),
-    h('p', { class: `place-popup__certainty place-popup__certainty--${place.certainty}` }, t(lang, `map.certainty.${place.certainty}`)),
-    dimmed ? h('p', { class: 'place-popup__empty' }, t(lang, 'map.nothingYet')) : null,
+    h('p', { class: `place-popup__certainty place-popup__certainty--${place.certainty}` }, ui(lang, `map.certainty.${place.certainty}`)),
+    dimmed ? h('p', { class: 'place-popup__empty' }, ui(lang, 'map.nothingYet')) : null,
     characters.length
       ? h(
           'div',
           {},
-          h('h4', {}, t(lang, 'map.characters')),
+          h('h4', {}, ui(lang, 'map.characters')),
           h(
             'ul',
             { class: 'place-popup__characters' },
-            characters.map((character) => h('li', {}, h('a', { href: `#/${lang}/characters/${character.id}` }, nameOf(character, lang)))),
+            characters.map((character) => h('li', {}, h('a', { href: `#/${lang}/characters/${character.id}` }, nameText(character, lang)))),
           ),
         )
       : null,
-    place.mentions.length
+    place.mentions.length || hiddenMentionBooks.length
       ? h(
           'div',
           {},
-          h('h4', {}, t(lang, 'map.mentions')),
+          h('h4', {}, ui(lang, 'map.mentions')),
           h('ul', { class: 'place-popup__mentions' }, place.mentions.map((mention) => h('li', {}, refLabel(lang, mention.book, mention.ref), ' ', text(mention.text, lang)))),
+          hiddenMentionBooks.map((book) => spoilerPlaceholder(lang, book)),
         )
       : null,
   );
@@ -82,7 +83,7 @@ function placeList(entries: FilteredPlace[], ctx: ViewContext, focus: (place: Pl
         ' ',
         h('span', { lang: 'grc' }, place.name.grc),
         ' ',
-        h('span', { class: `certainty-chip certainty-chip--${place.certainty}` }, t(lang, `map.certainty.${place.certainty}`)),
+        h('span', { class: `certainty-chip certainty-chip--${place.certainty}` }, ui(lang, `map.certainty.${place.certainty}`)),
       ),
     ),
   );
@@ -134,7 +135,15 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
     maxZoom: 11,
     zoomSnap: 0.25,
     attributionControl: true,
+    zoomControl: false,
   });
+  L.control.zoom({ zoomInTitle: t(lang, 'map.zoomIn'), zoomOutTitle: t(lang, 'map.zoomOut') }).addTo(map);
+  map.on('popupopen', (event) => {
+    const close = event.popup.getElement()?.querySelector('.leaflet-popup-close-button');
+    close?.setAttribute('aria-label', t(lang, 'map.closePopup'));
+    close?.setAttribute('title', t(lang, 'map.closePopup'));
+  });
+  map.createPane(TERRAIN_PANE.name).style.zIndex = String(TERRAIN_PANE.zIndex);
   map.attributionControl.setPrefix(false);
   map.attributionControl.addAttribution(`Natural Earth · <a href="#/${lang}/about">${t(lang, 'nav.about')}</a>`);
   map.fitBounds(DEFAULT_VIEW);
@@ -151,13 +160,15 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
     maxNativeZoom: TILES.maxNativeZoom,
     bounds: L.latLngBounds(MAP_BOUNDS),
     opacity: 0.75,
+    pane: TERRAIN_PANE.name,
     className: 'map-tiles',
     attribution: 'CAWM / AWMC, CC BY 4.0',
   });
   tiles.on('tileerror', () => {
-    notice.hidden = false;
+    if (tilesToggle.checked) notice.hidden = false;
   });
   tilesToggle.addEventListener('change', () => {
+    notice.hidden = true;
     if (tilesToggle.checked) tiles.addTo(map);
     else tiles.remove();
   });

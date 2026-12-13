@@ -169,7 +169,7 @@
   visibility: visible;
 }
 
-.place-marker--dimmed {
+.place-marker--dimmed .place-marker__dot {
   opacity: 0.45;
 }
 
@@ -223,8 +223,9 @@
   margin-bottom: 0.3rem;
 }
 
+.place-list__item--dimmed .link-button,
 .place-list__item--dimmed {
-  opacity: 0.55;
+  color: var(--ink-muted);
 }
 
 .link-button {

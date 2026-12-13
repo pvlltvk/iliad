@@ -17,9 +17,21 @@ function isSimpleView(value: string): value is SimpleView {
   return (SIMPLE_VIEWS as readonly string[]).includes(value);
 }
 
+function decodeSegments(path: string): string[] | null {
+  try {
+    return path === '' ? [] : path.split('/').map(decodeURIComponent);
+  } catch {
+    return null;
+  }
+}
+
 export function resolveHash(hash: string, fallbackLang: Lang): Resolution {
   const path = hash.replace(/^#\/?/, '');
-  const segments = path === '' ? [] : path.split('/').map(decodeURIComponent);
+  const segments = decodeSegments(path);
+  if (segments === null) {
+    const rawLang = path.split('/')[0] ?? '';
+    return { route: { view: 'not-found', lang: isLang(rawLang) ? rawLang : fallbackLang } };
+  }
 
   if (segments.length === 0) return { redirect: toHash({ view: 'characters', lang: fallbackLang }) };
 
