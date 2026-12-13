@@ -44,9 +44,9 @@
     {
       "book": 0,
       "text": {
-        "en": "Son of King Priam and Queen Hecuba, Hector is the first warrior of Troy and the commander of its army. His father is too old to fight, so the defence of the city rests on him.",
-        "ru": "Сын царя Приама и царицы Гекубы, Гектор — первый воин Трои и предводитель её войска. Отец слишком стар для битв, и защита города держится на Гекторе.",
-        "el": "Γιος του βασιλιά Πρίαμου και της βασίλισσας Εκάβης, ο Έκτορας είναι ο πρώτος πολεμιστής της Τροίας και αρχηγός του στρατού της. Ο πατέρας του είναι πολύ γέρος για να πολεμήσει, κι έτσι η άμυνα της πόλης στηρίζεται σε εκείνον."
+        "en": "Son of King Priam and the queen of Troy, Hector is the first warrior of Troy and the commander of its army. His father is too old to fight, so the defence of the city rests on him.",
+        "ru": "Сын царя Приама и царицы Трои, Гектор — первый воин Трои и предводитель её войска. Отец слишком стар для битв, и защита города держится на Гекторе.",
+        "el": "Γιος του βασιλιά Πρίαμου και της βασίλισσας της Τροίας, ο Έκτορας είναι ο πρώτος πολεμιστής της Τροίας και αρχηγός του στρατού της. Ο πατέρας του είναι πολύ γέρος για να πολεμήσει, κι έτσι η άμυνα της πόλης στηρίζεται σε εκείνον."
       }
     },
     {
@@ -173,9 +173,9 @@
     "book": 0,
     "file": "images/characters/hector.webp",
     "title": {
-      "en": "Hector arming, with Priam and Hecuba, Attic red-figure amphora (Euthymides), c. 510 BC",
-      "ru": "Гектор облачается в доспехи, рядом Приам и Гекуба, аттическая краснофигурная амфора (Евфимид), ок. 510 до н. э.",
-      "el": "Ο Έκτορας οπλίζεται, με τον Πρίαμο και την Εκάβη, αττικός ερυθρόμορφος αμφορέας (Ευθυμίδης), γύρω στο 510 π.Χ."
+      "en": "Hector arming, with his parents, Attic red-figure amphora (Euthymides), c. 510 BC",
+      "ru": "Гектор облачается в доспехи, рядом его родители, аттическая краснофигурная амфора (Евфимид), ок. 510 до н. э.",
+      "el": "Ο Έκτορας οπλίζεται, με τους γονείς του, αττικός ερυθρόμορφος αμφορέας (Ευθυμίδης), γύρω στο 510 π.Χ."
     },
     "sourceId": "wikimedia-commons",
     "credit": "Staatliche Antikensammlungen, Munich, Inv. 2307; photo: Bibi Saint-Pol",
