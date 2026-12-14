@@ -37,7 +37,7 @@ export function loadDataset(root: string): LoadResult {
     data.characters = characters;
   }
 
-  for (const key of ['books', 'relations', 'places', 'sources', 'meta']) {
+  for (const key of ['books', 'catalogue', 'relations', 'places', 'sources', 'meta']) {
     const file = join(root, `${key}.json`);
     if (!existsSync(file)) continue;
     const value = readJson(file, issues);

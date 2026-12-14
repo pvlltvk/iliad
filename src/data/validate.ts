@@ -19,6 +19,8 @@ export type IssueCode =
   | 'dangling-relation'
   | 'dangling-place-link'
   | 'dangling-book-link'
+  | 'dangling-catalogue-link'
+  | 'catalogue-order'
   | 'missing-source'
   | 'source-kind'
   | 'id-format'
@@ -68,6 +70,16 @@ const QUOTE_COUNT = [1, 2] as const;
 const MIN_ROLE_PARAGRAPHS = 2;
 const LAT_RANGE = [30, 46] as const;
 const LON_RANGE = [12, 45] as const;
+const CATALOGUE_LAT_RANGE = [34, 42] as const;
+const CATALOGUE_LON_RANGE = [19, 29] as const;
+const CATALOGUE_BOOK = 2;
+const CATALOGUE_LINES = [494, 759] as const;
+const CATALOGUE_REF = `${CATALOGUE_BOOK}.${CATALOGUE_LINES[0]}-${CATALOGUE_LINES[1]}`;
+const CATALOGUE_CONTINGENTS = 29;
+const CATALOGUE_SHIPS = 1186;
+
+/** Flipped to true once the full 29-entry data/catalogue.json replaces the stub. */
+export const CATALOGUE_COMPLETE = true;
 
 const isObj = (value: unknown): value is Obj =>
   typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -138,6 +150,12 @@ class Checker {
       if (isBlank(value[lang])) this.add('l10n', `${path}.${lang}`, `missing ${lang} text`);
     }
     this.scripts(value, path);
+  }
+
+  localizedName(value: unknown, path: string): boolean {
+    this.localized(value, path);
+    if (isObj(value)) this.greek(value.grc, `${path}.grc`);
+    return isObj(value);
   }
 
   scripts(value: Obj, path: string): void {
@@ -312,6 +330,92 @@ function checkPlace(c: Checker, item: Obj, path: string): void {
   c.url(item, 'pleiades', path);
 }
 
+function lineRange(ref: unknown): [number, number] | undefined {
+  const match = typeof ref === 'string' ? /^(\d{1,2})\.(\d{1,4})(?:-(\d{1,4}))?$/.exec(ref) : null;
+  if (!match || Number(match[1]) !== CATALOGUE_BOOK) return undefined;
+  const start = Number(match[2]);
+  return [start, match[3] ? Number(match[3]) : start];
+}
+
+function checkContingent(c: Checker, item: Obj, path: string, index: number): void {
+  c.id(item, path);
+  if (item.order !== index + 1) c.add('catalogue-order', `${path}.order`, `expected order ${index + 1}, in Homer's sequence without gaps`);
+  if (!Number.isInteger(item.ships) || (item.ships as number) < 1) c.add('schema', `${path}.ships`, 'ships must be a positive integer');
+  if (c.localizedName(item.people, `${path}.people`)) c.nfc(item.people, `${path}.people`);
+
+  const range = lineRange(item.ref);
+  if (range === undefined) {
+    c.add('book-ref', `${path}.ref`, `ref must look like "${CATALOGUE_BOOK}.494-510"`);
+  } else if (range[0] > range[1] || range[0] < CATALOGUE_LINES[0] || range[1] > CATALOGUE_LINES[1]) {
+    c.add('book-ref', `${path}.ref`, `ref must lie within ${CATALOGUE_REF}`);
+  }
+
+  const leaders = c.array(item, 'leaders', path);
+  if (leaders.length === 0) c.add('count', `${path}.leaders`, 'expected at least one leader');
+  leaders.forEach((leader, i) => {
+    const p = `${path}.leaders[${i}]`;
+    if (!isObj(leader)) return c.add('schema', p, 'expected an object');
+    c.localizedName(leader.name, `${p}.name`);
+    if (leader.characterId !== undefined && isBlank(leader.characterId)) c.add('schema', `${p}.characterId`, 'expected a non-empty string');
+  });
+
+  const home = c.object(item, 'home', path);
+  if (!home) return;
+  const p = `${path}.home`;
+  c.localizedName(home.name, `${p}.name`);
+  for (const [key, [min, max]] of [['lat', CATALOGUE_LAT_RANGE], ['lon', CATALOGUE_LON_RANGE]] as const) {
+    const value = home[key];
+    if (typeof value !== 'number') c.add('schema', `${p}.${key}`, `${key} must be a number`);
+    else if (!Number.isFinite(value) || value < min || value > max) c.add('coordinates', `${p}.${key}`, `${key} must be within ${min}–${max}`);
+  }
+  for (const key of ['placeId', 'pleiades']) {
+    if (home[key] !== undefined && isBlank(home[key])) c.add('schema', `${p}.${key}`, 'expected a non-empty string');
+  }
+  c.url(home, 'pleiades', p);
+}
+
+function checkCatalogue(c: Checker, value: unknown, mode: ValidationMode): Obj | undefined {
+  if (value === undefined) {
+    if (mode === 'full') c.add('schema', 'catalogue', 'catalogue is required');
+    return undefined;
+  }
+  if (!isObj(value)) {
+    c.add('schema', 'catalogue', 'expected an object');
+    return undefined;
+  }
+  if (value.book !== CATALOGUE_BOOK) c.add('schema', 'catalogue.book', `expected ${CATALOGUE_BOOK}`);
+  if (value.ref !== CATALOGUE_REF) c.add('schema', 'catalogue.ref', `expected "${CATALOGUE_REF}"`);
+
+  const contingents = c.array(value, 'contingents', 'catalogue');
+  const seen = new Set<string>();
+  let previousEnd = CATALOGUE_LINES[0] - 1;
+  let ships = 0;
+  contingents.forEach((item, index) => {
+    const path = `catalogue.contingents[${label(item, index)}]`;
+    if (!isObj(item)) return c.add('schema', path, 'expected an object');
+    if (typeof item.id === 'string') {
+      if (seen.has(item.id)) c.add('duplicate-id', path, `duplicate id "${item.id}"`);
+      seen.add(item.id);
+    }
+    checkContingent(c, item, path, index);
+    c.nfc(item, path);
+    const range = lineRange(item.ref);
+    if (range !== undefined) {
+      if (range[0] <= previousEnd) c.add('catalogue-order', `${path}.ref`, `lines overlap or are out of order (previous contingent ends at ${previousEnd})`);
+      previousEnd = Math.max(previousEnd, range[1]);
+    }
+    if (typeof item.ships === 'number') ships += item.ships;
+  });
+
+  if (CATALOGUE_COMPLETE) {
+    if (contingents.length !== CATALOGUE_CONTINGENTS) {
+      c.add('count', 'catalogue.contingents', `expected ${CATALOGUE_CONTINGENTS} contingents, found ${contingents.length}`);
+    }
+    if (ships !== CATALOGUE_SHIPS) c.add('count', 'catalogue.contingents', `expected ${CATALOGUE_SHIPS} ships in total, found ${ships}`);
+  }
+  return value;
+}
+
 function checkSource(c: Checker, item: Obj, path: string): void {
   c.id(item, path);
   for (const key of ['title', 'author', 'license', 'url']) c.string(item, key, path);
@@ -383,6 +487,7 @@ export function validateDataset(data: unknown, mode: ValidationMode, options: Va
   }
 
   const books = checkBooks(c, data.books, mode);
+  const catalogue = checkCatalogue(c, data.catalogue, mode);
 
   let assets: Obj[] = [];
   if (data.meta === undefined) {
@@ -395,8 +500,9 @@ export function validateDataset(data: unknown, mode: ValidationMode, options: Va
   if (mode === 'full') {
     checkCrossReferences(c, items, assets, options.requiredAssets ?? []);
     checkBookReferences(c, books, items.characters, items.places);
+    if (catalogue) checkCatalogueReferences(c, catalogue, items.characters, items.places);
   }
-  if (options.nameForms !== undefined) checkNameRule(c, items, books, options.nameForms);
+  if (options.nameForms !== undefined) checkNameRule(c, items, books, options.nameForms, catalogue);
   return c.issues;
 }
 
@@ -446,6 +552,27 @@ function checkBookReferences(c: Checker, books: Obj[], characters: Obj[], places
   });
 }
 
+function checkCatalogueReferences(c: Checker, catalogue: Obj, characters: Obj[], places: Obj[]): void {
+  const firstBooks = new Map(characters.map((ch) => [ch.id, ch.firstBook]));
+  const placeIds = new Set(places.map((place) => place.id));
+  (Array.isArray(catalogue.contingents) ? catalogue.contingents : []).forEach((item, index) => {
+    if (!isObj(item)) return;
+    const path = `catalogue.contingents[${label(item, index)}]`;
+    (Array.isArray(item.leaders) ? item.leaders : []).forEach((leader, i) => {
+      if (!isObj(leader) || leader.characterId === undefined) return;
+      const first = firstBooks.get(leader.characterId);
+      if (first === undefined) {
+        c.add('dangling-catalogue-link', `${path}.leaders[${i}].characterId`, `unknown character "${String(leader.characterId)}"`);
+      } else if (typeof first === 'number' && first > CATALOGUE_BOOK) {
+        c.add('book-range', `${path}.leaders[${i}].characterId`, `"${String(leader.characterId)}" first appears in book ${first}, after book ${CATALOGUE_BOOK}`);
+      }
+    });
+    if (isObj(item.home) && item.home.placeId !== undefined && !placeIds.has(item.home.placeId)) {
+      c.add('dangling-catalogue-link', `${path}.home.placeId`, `unknown place "${String(item.home.placeId)}"`);
+    }
+  });
+}
+
 interface NameRule {
   id: string;
   firstBook: number;
@@ -490,7 +617,13 @@ function compileNameRules(c: Checker, characters: Obj[], forms: unknown): NameRu
   return rules;
 }
 
-function checkNameRule(c: Checker, items: Record<(typeof COLLECTIONS)[number], Obj[]>, books: Obj[], forms: unknown): void {
+function checkNameRule(
+  c: Checker,
+  items: Record<(typeof COLLECTIONS)[number], Obj[]>,
+  books: Obj[],
+  forms: unknown,
+  catalogue?: Obj,
+): void {
   const rules = compileNameRules(c, items.characters, forms);
   const firstBooks = new Map(rules.map((rule) => [rule.id, rule.firstBook]));
   const bookOf = (item: unknown): number => (isObj(item) && typeof item.book === 'number' ? item.book : 0);
@@ -546,6 +679,16 @@ function checkNameRule(c: Checker, items: Record<(typeof COLLECTIONS)[number], O
     const path = `books[${limit}]`;
     scan(entry.title, `${path}.title`, limit);
     scan(entry.summary, `${path}.summary`, limit);
+  });
+
+  (Array.isArray(catalogue?.contingents) ? catalogue.contingents : []).forEach((item: unknown, index: number) => {
+    if (!isObj(item)) return;
+    const path = `catalogue.contingents[${label(item, index)}]`;
+    scan(item.people, `${path}.people`, CATALOGUE_BOOK);
+    if (isObj(item.home)) scan(item.home.name, `${path}.home.name`, CATALOGUE_BOOK);
+    (Array.isArray(item.leaders) ? item.leaders : []).forEach((leader: unknown, i: number) => {
+      if (isObj(leader)) scan(leader.name, `${path}.leaders[${i}].name`, CATALOGUE_BOOK);
+    });
   });
 
   items.places.forEach((place, index) => {

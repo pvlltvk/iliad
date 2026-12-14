@@ -1,12 +1,14 @@
 import type { Map as LeafletMap, Marker } from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { ViewContext } from '../context.ts';
-import type { Place } from '../data/types.ts';
+import type { Catalogue, Place } from '../data/types.ts';
 import { h } from '../dom.ts';
 import { pickL10n, t } from '../i18n.ts';
 import { filterPlaces, type FilteredPlace } from '../spoiler.ts';
-import { DEFAULT_VIEW, LAND_STYLE, MAP_BOUNDS, SHRINK_BELOW_ZOOM, TERRAIN_PANE, TILES, TROAD_IDS, labelPriority, markerHtml, stackOffset } from './mapStyle.ts';
+import { COMPASS_SVG, DEFAULT_VIEW, LAND_STYLE, MAP_BOUNDS, SHRINK_BELOW_ZOOM, TERRAIN_PANE, TILES, TROAD_IDS, labelPriority, markerHtml, stackOffset } from './mapStyle.ts';
 import { nameText, refLabel, spoilerPlaceholder, text, ui } from './shared.ts';
+
+const CATALOGUE_BOOK = 2;
 
 interface Rect {
   x: number;
@@ -93,11 +95,44 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
   const { lang, dataset, book } = ctx;
   const entries = filterPlaces(dataset.places, dataset.characters, book);
 
-  const mapElement = h('div', { class: 'map', testid: 'map', role: 'region', 'aria-label': t(lang, 'map.title') });
+  const mapElement = h('div', { class: 'map', testid: 'map', role: 'region', 'aria-label': t(lang, 'map.title') }, h('div', { class: 'map-waves', 'aria-hidden': 'true' }));
   const notice = h('p', { class: 'map-notice', testid: 'tiles-error-notice', role: 'status', hidden: true }, t(lang, 'map.tilesError'));
   const tilesToggle = h('input', { type: 'checkbox', testid: 'tiles-toggle' });
 
   const troadButton = h('button', { type: 'button', class: 'button map-troad', testid: 'troad-zoom' }, t(lang, 'map.troad'));
+
+  const catalogueUnlocked = book >= CATALOGUE_BOOK;
+  const catalogueButton = (name: 'play' | 'pause' | 'prev' | 'next' | 'all', extra: Record<string, string | boolean | undefined> = {}) =>
+    h('button', { type: 'button', class: 'button map-catalogue__button', testid: `catalogue-${name}`, disabled: true, ...extra }, t(lang, `catalogue.${name}`));
+  const catalogueControls = {
+    play: catalogueButton('play', { 'aria-describedby': catalogueUnlocked ? undefined : 'catalogue-locked' }),
+    pause: catalogueButton('pause'),
+    prev: catalogueButton('prev'),
+    next: catalogueButton('next'),
+    all: catalogueButton('all', { 'aria-pressed': 'false' }),
+    panelHost: h('div', { class: 'map-catalogue__panel' }),
+  };
+  const catalogueBlock = h(
+    'section',
+    { class: 'map-catalogue', 'aria-label': t(lang, 'catalogue.title') },
+    h('h2', { class: 'map-catalogue__title' }, t(lang, 'catalogue.title')),
+    catalogueUnlocked
+      ? h(
+          'div',
+          { class: 'map-catalogue__controls', role: 'group', 'aria-label': t(lang, 'catalogue.title') },
+          catalogueControls.play,
+          catalogueControls.pause,
+          catalogueControls.prev,
+          catalogueControls.next,
+          catalogueControls.all,
+        )
+      : h(
+          'div',
+          { class: 'map-catalogue__controls' },
+          catalogueControls.play,
+          h('p', { class: 'map-catalogue__locked', id: 'catalogue-locked', testid: 'catalogue-locked' }, t(lang, 'catalogue.locked')),
+        ),
+  );
 
   const legend = h(
     'div',
@@ -112,6 +147,9 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
     ),
   );
 
+  const compass = h('div', { class: 'map-compass', 'aria-hidden': 'true' });
+  compass.innerHTML = COMPASS_SVG;
+
   let focus: (place: Place) => void = () => {};
   container.replaceChildren(
     h(
@@ -120,8 +158,9 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
       h('h1', {}, t(lang, 'map.title')),
       h('p', { class: 'page-intro' }, t(lang, 'map.intro')),
       legend,
+      catalogueBlock,
       notice,
-      mapElement,
+      h('div', { class: 'map-frame' }, mapElement, compass, catalogueControls.panelHost),
       placeList(entries, ctx, (place) => focus(place)),
     ),
   );
@@ -246,7 +285,18 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
 
   const onResize = () => map.invalidateSize();
   window.addEventListener('resize', onResize);
+
+  let disposed = false;
+  let stopCatalogue = () => {};
+  if (catalogueUnlocked) {
+    void Promise.all([import('./catalogue.ts'), import('../../data/catalogue.json')]).then(([module, data]) => {
+      if (!disposed) stopCatalogue = module.mountCatalogue(L, map, ctx, data.default as Catalogue, catalogueControls);
+    });
+  }
+
   return () => {
+    disposed = true;
+    stopCatalogue();
     window.removeEventListener('resize', onResize);
     map.remove();
   };
