@@ -4,8 +4,6 @@ import { describe, expect, it } from 'vitest';
 
 const SRC = import.meta.dirname;
 const SELF = 'palette.test.ts';
-// The integration step removes this list once the graph and map branches have merged.
-const PENDING_ROUND2_FILES = ['graph.css', 'map.css', 'graphStyle.ts', 'mapStyle.ts'];
 
 const MAX_NEUTRAL_CHROMA = 15;
 const HUE_MIN = 15;
@@ -20,16 +18,11 @@ function listFiles(dir: string): string[] {
   });
 }
 
-function isPending(path: string): boolean {
-  return PENDING_ROUND2_FILES.some((name) => path.endsWith(`/${name}`));
-}
-
 const styleFiles = listFiles(join(SRC, 'styles'))
   .filter((path) => path.endsWith('.css'))
-  .concat(listFiles(join(SRC, 'views')).filter((path) => path.endsWith('Style.ts')))
-  .filter((path) => !isPending(path));
+  .concat(listFiles(join(SRC, 'views')).filter((path) => path.endsWith('Style.ts')));
 
-const sourceFiles = listFiles(SRC).filter((path) => /\.(ts|css)$/.test(path) && !path.endsWith(SELF) && !isPending(path));
+const sourceFiles = listFiles(SRC).filter((path) => /\.(ts|css)$/.test(path) && !path.endsWith(SELF));
 
 type Rgb = [number, number, number];
 
