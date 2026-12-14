@@ -1,0 +1,140 @@
+{
+  "id": "hypnos",
+  "side": "god",
+  "name": {
+    "en": "Hypnos",
+    "ru": "Сон",
+    "el": "Ύπνος",
+    "grc": "Ὕπνος"
+  },
+  "firstBook": 14,
+  "epithets": [
+    {
+      "book": 14,
+      "ref": "14.242",
+      "grc": "νήδυμος",
+      "text": {
+        "en": "sweet, soothing",
+        "ru": "усладитель",
+        "el": "ο γλυκός"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Hypnos is the god of sleep. He comes to gods and men alike and loosens their limbs and their cares, and even Zeus can be put to sleep by him.",
+        "ru": "Сон — бог сна. Он приходит к богам и людям одинаково, расслабляет их члены и разгоняет заботы; даже Зевса он способен усыпить.",
+        "el": "Ο Ύπνος είναι ο θεός του ύπνου. Έρχεται εξίσου στους θεούς και στους ανθρώπους και λύνει τα μέλη και τις έγνοιες τους, και ακόμη και ο Δίας μπορεί να κοιμηθεί από αυτόν."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.231-241",
+      "text": {
+        "en": "Hera wants Zeus asleep so that she can lie with him unseen on Ida and turn the war toward the Achaeans. She goes to Lemnos to find Sleep, brother of Death, and offers him a golden throne that Hephaestus will make for him.",
+        "ru": "Гере нужно, чтобы Зевс уснул, чтобы она могла незаметно лечь с ним на Иде и повернуть войну к ахейцам. Она отправляется на Лемнос к Сну, брату Смерти, и предлагает ему золотой трон, который для него сделает Гефест.",
+        "el": "Η Ήρα θέλει τον Δία να κοιμηθεί, ώστε να ξαπλώσει μαζί του αθέατη στην Ίδη και να γείρει τον πόλεμο υπέρ των Αχαιών. Πάει στη Λήμνο να βρει τον Ύπνο, αδελφό του Θανάτου, και του προσφέρει έναν χρυσό θρόνο που θα του φτιάξει ο Ήφαιστος."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.671-683",
+      "text": {
+        "en": "When Sarpedon falls, Zeus orders Apollo to carry him from the field, and Sleep and Death together take up the dead man and carry him away to Lycia, his own country.",
+        "ru": "Когда падает Сарпедон, Зевс велит Аполлону вынести его с поля боя, и Сон вместе со Смертью берут мёртвого и уносят его в Ликию, его страну.",
+        "el": "Όταν πέφτει ο Σαρπηδόνας, ο Δίας διατάζει τον Απόλλωνα να τον μεταφέρει από το πεδίο, και ο Ύπνος μαζί με τον Θάνατο παίρνουν τον νεκρό και τον μεταφέρουν στη Λυκία, στην πατρίδα του."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 14,
+      "ref": "14.231-233",
+      "text": {
+        "en": "Hera finds Sleep on Lemnos beside his brother Death, and hails him as lord of all gods and all men.",
+        "ru": "Гера находит Сна на Лемносе рядом с его братом Смертью и обращается к нему как к владыке всех богов и всех людей.",
+        "el": "Η Ήρα βρίσκει τον Ύπνο στη Λήμνο, δίπλα στον αδελφό του Θάνατο, και τον χαιρετά ως άρχοντα των θεών και των ανθρώπων."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.249-260",
+      "text": {
+        "en": "Sleep refuses. The last time he lulled Zeus at Hera's request, Zeus's mighty son was sailing home from the sack of Troy, and Zeus was so enraged that he hunted for Sleep and would have flung him from the sky into the sea, had Night not protected him.",
+        "ru": "Сон отказывается. В прошлый раз, когда он усыпил Зевса по просьбе Геры, могучий сын Зевса плыл домой после разорения Трои, и Зевс так разгневался, что искал Сна и сбросил бы его с неба в море, если бы Ночь не спасла его.",
+        "el": "Ο Ύπνος αρνείται. Την τελευταία φορά που κοίμισε τον Δία για χάρη της Ήρας, ο ισχυρός γιος του Δία γύριζε από την άλωση της Τροίας, και ο Δίας θύμωσε τόσο που έψαχνε τον Ύπνο και θα τον είχε πετάξει από τον αιθέρα στη θάλασσα, αν δεν τον έσωζε η Νύχτα."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.270-280",
+      "text": {
+        "en": "Sleep asks for an oath on the Styx, sworn with hands on earth and sea by the Titans under the earth. Hera swears, and promises him one of the youngest Graces as his wife.",
+        "ru": "Сон требует клятвы водами Стикса, с рукой на земле и море, перед титанами под землёй. Гера клянётся и обещает ему в жёны одну из младших Харит.",
+        "el": "Ο Ύπνος ζητά όρκο στα νερά της Στυγός, με το ένα χέρι στη γη και το άλλο στη θάλασσα, μπροστά στους Τιτάνες κάτω από τη γη. Η Ήρα ορκίζεται και του υπόσχεται για σύζυγο μια από τις νεότερες Χάριτες."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.286-290",
+      "text": {
+        "en": "Sleep climbs a tall fir on Mount Ida and hides there in the shape of a shrill bird, so that Zeus does not see him before the work is done.",
+        "ru": "Сон взбирается на высокую ель на Иде и прячется там в обличье звонкой птицы, чтобы Зевс не увидел его до того, как дело будет сделано.",
+        "el": "Ο Ύπνος ανεβαίνει σε μια ψηλή ελάτη στην Ίδη και κρύβεται εκεί με τη μορφή ενός διαπεραστικού πουλιού, για να μην τον δει ο Δίας πριν τελειώσει η δουλειά."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.352-356",
+      "text": {
+        "en": "Zeus sleeps on Gargarus, and Sleep runs down to the Achaean ships to tell Poseidon that Zeus is asleep and he may help the Achaeans.",
+        "ru": "Зевс спит на Гаргаре, а Сон бежит к кораблям ахейцев, чтобы сообщить Посейдону, что Зевс уснул и тот может помогать ахейцам.",
+        "el": "Ο Δίας κοιμάται στον Γάργαρο, κι ο Ύπνος τρέχει στα πλοία των Αχαιών να πει στον Ποσειδώνα ότι ο Δίας κοιμάται και μπορεί να βοηθήσει τους Αχαιούς."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.681-683",
+      "text": {
+        "en": "Sleep and Death set Sarpedon's body down in the rich land of Lycia.",
+        "ru": "Сон и Смерть опускают тело Сарпедона на плодородную землю Ликии.",
+        "el": "Ο Ύπνος και ο Θάνατος αφήνουν το σώμα του Σαρπηδόνα στη γόνιμη γη της Λυκίας."
+      }
+    }
+  ],
+  "fate": {
+    "book": 16,
+    "ref": "16.682-683",
+    "text": {
+      "en": "Sleep and Death carry Sarpedon's body to Lycia for burial, and this is the last place in the Iliad where Sleep acts as a god.",
+      "ru": "Сон и Смерть уносят тело Сарпедона в Ликию для погребения, и это последнее место в Илиаде, где Сон действует как бог.",
+      "el": "Ο Ύπνος και ο Θάνατος μεταφέρουν το σώμα του Σαρπηδόνα στη Λυκία για ταφή, και αυτό είναι το τελευταίο σημείο της Ιλιάδας όπου ο Ύπνος δρα ως θεός."
+    }
+  },
+  "quotes": [
+    {
+      "book": 14,
+      "ref": "14.233-234",
+      "grc": "Ὕπνε ἄναξ πάντων τε θεῶν πάντων τʼ ἀνθρώπων,\nἠμὲν δή ποτʼ ἐμὸν ἔπος ἔκλυες, ἠδʼ ἔτι καὶ νῦν",
+      "en": "“Sleep, you who lord it alike over mortals and immortals, if you ever did me a service in times past…”",
+      "ru": "Сон, повелитель всех небожителей, всех земнородных!\nЕсли когда-либо слово мое исполнял ты охотно,",
+      "el": "῟Ω ῞Υπνε, κύριε τῶν θεῶν καὶ τῶν ἀνθρώπων ὅλων,\nὡς καὶ ἄλλη μ’ ἄκουσες φορὰ καὶ τώρα εἰσάκουσέ με·"
+    }
+  ],
+  "image": {
+    "book": 16,
+    "ref": "16.672-683",
+    "file": "images/characters/hypnos.webp",
+    "title": {
+      "en": "Hypnos and Thanatos carry the body of Sarpedon. Attic red-figure calyx-krater by Euphronios, c. 510 BC",
+      "ru": "Гипнос и Танатос несут тело Сарпедона. Аттический краснофигурный каликсный кратер Эвфрония, ок. 510 до н. э.",
+      "el": "Ο Ύπνος και ο Θάνατος μεταφέρουν το σώμα του Σαρπηδόνα. Αττικός ερυθρόμορφος καλυκοειδής κρατήρας του Ευφρονίου, περ. 510 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Museo Archeologico Nazionale Cerite, Cerveteri; photo: ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euphronios_-_ARV_14_extra_-_Hypnos_and_Thanatos_carrying_the_body_of_Sarpedon_-_warriors_arming_-_Cerveteri_MAN_-_09.jpg"
+  }
+}

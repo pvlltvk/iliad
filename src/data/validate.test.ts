@@ -9,15 +9,15 @@ type Segment = string | string[];
 const CHARACTER_IDS: Record<Side, string[]> = {
   achaean: [
     'achilles', 'agamemnon', 'odysseus', 'ajax', 'diomedes', 'nestor', 'patroclus', 'menelaus',
-    'calchas', 'idomeneus', 'phoenix', 'antilochus',
+    'calchas', 'idomeneus', 'phoenix', 'antilochus', 'teucer', 'meriones', 'thersites', 'briseis',
   ],
   trojan: [
     'hector', 'paris', 'priam', 'aeneas', 'andromache', 'hecuba',
-    'sarpedon', 'glaucus', 'polydamas', 'helen',
+    'sarpedon', 'glaucus', 'polydamas', 'helen', 'pandarus', 'antenor', 'deiphobus', 'astyanax',
   ],
   god: [
     'zeus', 'hera', 'athena', 'apollo', 'thetis', 'poseidon',
-    'ares', 'hephaestus', 'hermes', 'aphrodite',
+    'ares', 'hephaestus', 'hermes', 'aphrodite', 'iris', 'artemis', 'leto', 'hypnos',
   ],
 };
 
@@ -184,9 +184,9 @@ describe('validateDataset: valid input', () => {
     expect(validateDataset(makeValidDataset(), 'partial')).toEqual([]);
   });
 
-  it('fixture has 32 characters split 12/10/10', () => {
+  it('fixture has 44 characters split 16/14/14', () => {
     const data = makeValidDataset();
-    expect(data.characters).toHaveLength(32);
+    expect(data.characters).toHaveLength(44);
     for (const side of Object.keys(SIDE_COUNTS) as Side[]) {
       expect(data.characters.filter((c) => c.side === side)).toHaveLength(SIDE_COUNTS[side]);
     }
@@ -693,21 +693,21 @@ describe('validateDataset: coordinates', () => {
 });
 
 describe('validateDataset: count (full only)', () => {
-  it('reports fewer than 32 characters in full mode', () => {
+  it('reports fewer than 44 characters in full mode', () => {
     const data = mutated((d) => {
       d.characters.pop();
     });
     expectIssue(validateDataset(data, 'full'), 'count', 'characters');
   });
 
-  it('reports more than 32 characters in full mode', () => {
+  it('reports more than 44 characters in full mode', () => {
     const data = mutated((d) => {
       d.characters.push(makeCharacter('extra', 'god'));
     });
     expectIssue(validateDataset(data, 'full'), 'count', 'characters');
   });
 
-  it('reports a wrong side split with 32 characters in full mode', () => {
+  it('reports a wrong side split with 44 characters in full mode', () => {
     const data = mutated((d) => {
       d.characters[0]!.side = 'trojan';
     });
@@ -722,6 +722,95 @@ describe('validateDataset: count (full only)', () => {
       d.places = [];
     });
     expectNoCode(validateDataset(data, 'partial'), 'count');
+  });
+});
+
+function nameForms(overrides: Record<string, Partial<Record<'en' | 'ru' | 'el', string>>> = {}): Record<string, Record<string, string>> {
+  const never = '(?!)';
+  const ids = Object.values(CHARACTER_IDS).flat();
+  return Object.fromEntries(ids.map((id) => [id, { en: never, ru: never, el: never, ...overrides[id] }]));
+}
+
+const HECTOR_FORMS = { hector: { en: '(?<!\\p{L})Hector' } };
+
+function character(data: Dataset, id: string): Character {
+  return data.characters.find((c) => c.id === id)!;
+}
+
+describe('validateDataset: name-leak', () => {
+  it('accepts a dataset whose texts respect the name rule', () => {
+    expect(validateDataset(makeValidDataset(), 'full', { nameForms: nameForms(HECTOR_FORMS) })).toEqual([]);
+  });
+
+  it('catches a name used before the character first appears', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      achilles(d).moments[0]!.text.en = 'Quarrels with Hector';
+    });
+    const issues = validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) });
+    expectIssue(issues, 'name-leak', 'characters[achilles].moments[0].text.en');
+    expectMessage(issues, 'name-leak', 'Hector');
+  });
+
+  it('allows the name once the item book reaches the first book', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      const moment = achilles(d).moments[0]!;
+      moment.text.en = 'Quarrels with Hector';
+      moment.book = 6;
+      moment.ref = '6.121-129';
+    });
+    expectNoCode(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak');
+  });
+
+  it('allows a character to name themself in background text', () => {
+    const data = mutated((d) => {
+      const hector = character(d, 'hector');
+      hector.firstBook = 6;
+      hector.role[0]!.text.en = 'Hector, son of Priam';
+    });
+    expectNoCode(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak');
+  });
+
+  it('limits a relation note by the later of its book and both endpoints', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      d.relations[1]!.note = { en: 'Hector watches', ru: 'Смотрит', el: 'Κοιτάζει' };
+    });
+    expectIssue(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak', relation('rel-2', 1));
+    const reached = mutated((d) => {
+      character(d, 'hector').firstBook = 1;
+      d.relations[1]!.note = { en: 'Hector watches', ru: 'Смотрит', el: 'Κοιτάζει' };
+    });
+    expectNoCode(validateDataset(reached, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak');
+  });
+
+  it('checks place mentions against the mention book', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      d.places[0]!.mentions[0]!.text.en = 'Home of Hector';
+    });
+    expectIssue(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak', place('troy', 0));
+  });
+
+  it('reports a character without a name-forms entry', () => {
+    const forms = nameForms();
+    delete forms.hector;
+    expectIssue(validateDataset(makeValidDataset(), 'full', { nameForms: forms }), 'name-leak', 'name-forms[hector]');
+  });
+
+  it('reports a pattern that does not compile', () => {
+    const forms = nameForms({ hector: { ru: '(' } });
+    expectIssue(validateDataset(makeValidDataset(), 'full', { nameForms: forms }), 'name-leak', 'name-forms[hector].ru');
+  });
+
+  it('reports an entry for an unknown character', () => {
+    const forms = { ...nameForms(), nobody: { en: 'x', ru: 'x', el: 'x' } };
+    expectIssue(validateDataset(makeValidDataset(), 'full', { nameForms: forms }), 'name-leak', 'name-forms[nobody]');
+  });
+
+  it('is skipped when no name forms are given', () => {
+    expectNoCode(validateDataset(makeValidDataset(), 'full'), 'name-leak');
   });
 });
 

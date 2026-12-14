@@ -1,0 +1,139 @@
+{
+  "id": "iris",
+  "side": "god",
+  "name": {
+    "en": "Iris",
+    "ru": "Ирида",
+    "el": "Ίριδα",
+    "grc": "Ἶρις"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 2,
+      "ref": "2.786",
+      "grc": "ποδήνεμος ὠκέα Ἶρις",
+      "text": {
+        "en": "Iris, swift as the wind",
+        "ru": "быстроногая Ирида, подобная вихрям",
+        "el": "η Ίρις, γρήγορη σαν τον άνεμο"
+      }
+    },
+    {
+      "book": 8,
+      "ref": "8.398",
+      "grc": "χρυσόπτερον ἀγγελέουσαν",
+      "text": {
+        "en": "the golden-winged messenger",
+        "ru": "златокрылая вестница",
+        "el": "η χρυσόπτερη αγγελιοφόρος"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Iris is a messenger goddess who runs between heaven and earth for Zeus and for Hera. Her name is also the ordinary Greek word for the rainbow, and she moves as fast as the wind. She has no home of her own in the poem; she goes wherever a message must be carried.",
+        "ru": "Ирида — богиня-вестница, которая по поручению Зевса и Геры носится между небом и землёй. Её имя — обычное греческое слово «радуга», а движется она быстрее ветра. В поэме у неё нет собственного дома: она летит туда, куда нужно донести весть.",
+        "el": "Η Ίρις είναι θεά αγγελιοφόρος, που τρέχει ανάμεσα στον ουρανό και τη γη για λογαριασμό του Δία και της Ήρας. Το όνομά της είναι και η συνηθισμένη ελληνική λέξη για το ουράνιο τόξο, και κινείται τόσο γρήγορα όσο ο άνεμος. Στο ποίημα δεν έχει δικό της σπίτι· πηγαίνει όπου πρέπει να μεταφερθεί μια είδηση."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.786-795",
+      "text": {
+        "en": "In Book 2 Zeus sends her to the Trojans with a grievous message. She takes the voice of one of Priam’s sons, a scout posted on a tomb above the plain, and tells the gathered Trojans that the Achaean host is advancing on the city.",
+        "ru": "Во второй песни Зевс посылает её к троянцам с тяжкой вестью. Она принимает голос одного из сыновей Приама, дозорного на кургане над равниной, и говорит собравшимся троянцам, что ахейское войско идёт на город.",
+        "el": "Στη δεύτερη ραψωδία ο Δίας την στέλνει στους Τρώες με ένα βαρύ μήνυμα. Παίρνει τη φωνή ενός από τους γιους του Πριάμου, σκοπού πάνω σε έναν τάφο πάνω από την πεδιάδα, και λέει στους Τρώες που έχουν μαζευτεί ότι ο αχαϊκός στρατός προχωρεί προς την πόλη."
+      }
+    },
+    {
+      "book": 18,
+      "ref": "18.166-176",
+      "text": {
+        "en": "In Book 18 Hera sends her, secretly from Zeus and the other gods, to rouse Achilles to fight for Patroclus’s body. Iris stands before him and tells him that the Trojans, Hector above all, want to drag the body away.",
+        "ru": "В восемнадцатой песни Гера посылает её тайно от Зевса и других богов поднять Ахиллеса на бой за тело Патрокла. Ирида становится перед ним и говорит, что троянцы, а больше всех Гектор, хотят увлечь тело.",
+        "el": "Στην δέκατη όγδοη ραψωδία η Ήρα τη στέλνει κρυφά από τον Δία και τους άλλους θεούς, για να ξεσηκώσει τον Αχιλλέα στη μάχη για το σώμα του Πάτροκλου. Η Ίρις στέκεται μπροστά του και του λέει ότι οι Τρώες, και πάνω από όλους ο Έκτορας, θέλουν να σύρουν το σώμα μακριά."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 3,
+      "ref": "3.121-130",
+      "text": {
+        "en": "Iris goes to Helen in the likeness of her sister-in-law and finds her at the loom, weaving a purple cloth with the battles of Trojans and Achaeans. She calls Helen to come and see the fighting.",
+        "ru": "Ирида приходит к Елене в облике её золовки и застаёт её за станом: та ткёт пурпурный покров с изображением битв троянцев и ахейцев. Она зовёт Елену посмотреть на сражение.",
+        "el": "Η Ίρις πηγαίνει στην Ελένη με τη μορφή της κουνιάδας της και τη βρίσκει στον αργαλειό, να υφαίνει ένα πορφυρό ύφασμα με τις μάχες Τρώων και Αχαιών. Τη καλεί να έρθει να δει τη μάχη."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.185-194",
+      "text": {
+        "en": "Zeus sends Iris to Hector with orders to hold back while Agamemnon is at the front. Once Agamemnon is wounded, Hector will be given the strength to drive the Achaeans back to their ships until sunset.",
+        "ru": "Зевс посылает Ириду к Гектору с приказом отступить, пока Агамемнон в первых рядах. Когда Агамемнон будет ранен, Гектору даруют силу гнать ахейцев к кораблям до заката.",
+        "el": "Ο Δίας στέλνει την Ίριδα στον Έκτορα με εντολή να μείνει πίσω όσο ο Αγαμέμνονας είναι μπροστά. Όταν τραυματιστεί ο Αγαμέμνονας, ο Έκτορας θα πάρει τη δύναμη να διώξει τους Αχαιούς πίσω στα καράβια μέχρι να βασιλέψει ο ήλιος."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.198-206",
+      "text": {
+        "en": "At Patroclus’s pyre Achilles prays to the winds to make the fire catch. Iris hears the prayer and runs to the winds, who are feasting in Zephyrus’s house. She will not sit down, and she turns back toward the Ethiopians.",
+        "ru": "У погребального костра Патрокла Ахиллес молит ветры раздуть огонь. Ирида слышит молитву и бежит к ветрам, которые пируют в доме Зефира. Она не садится и возвращается к эфиопам.",
+        "el": "Στην πυρά του Πάτροκλου ο Αχιλλέας προσεύχεται στους ανέμους να πιάσει η φωτιά. Η Ίρις ακούει την προσευχή και τρέχει στους ανέμους, που γιορτάζουν στο σπίτι του Ζέφυρου. Δεν κάθεται, και γυρίζει πίσω στη γη των Αιθιόπων."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.143-158",
+      "text": {
+        "en": "Zeus sends Iris to Priam to ransom Hector: he is to go alone to the ships, with one old herald to drive the mules and wagon, and to fear nothing, because Hermes will escort him.",
+        "ru": "Зевс посылает Ириду к Приаму с велением выкупить Гектора: идти к кораблям одному, лишь со старым глашатаем, который правит мулами и возом, и ничего не бояться, ибо Гермес поведёт его.",
+        "el": "Ο Δίας στέλνει την Ίριδα στον Πρίαμο για να λυτρώσει τον Έκτορα: να πάει μόνος στα καράβια, με έναν γέρο κήρυκα που θα οδηγεί τα μουλάρια και το άμαξα, και να μη φοβάται τίποτα, γιατί θα τον συνοδέψει ο Ερμής."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.188",
+    "text": {
+      "en": "After she has delivered her message to Priam, Iris leaves his house. This is the last time she appears in the Iliad.",
+      "ru": "Передав свою весть Приаму, Ирида покидает его дом. Это последний раз, когда она появляется в «Илиаде».",
+      "el": "Αφού μεταφέρει το μήνυμά της στον Πρίαμο, η Ίριδα φεύγει από το σπίτι του. Είναι η τελευταία φορά που εμφανίζεται στην Ιλιάδα."
+    }
+  },
+  "quotes": [
+    {
+      "book": 24,
+      "ref": "24.144-145",
+      "grc": "βάσκʼ ἴθι Ἶρι ταχεῖα λιποῦσʼ ἕδος Οὐλύμποιο\nἄγγειλον Πριάμῳ μεγαλήτορι Ἴλιον εἴσω",
+      "en": "“Go,” said he, “fleet Iris, from the mansions of Olympus, and tell King Priam in Ilius, …”",
+      "ru": "«Шествуй, Ирида крылатая, холмы оставив Олимпа;\nВесть в Илионе святом возвести Дарданиду Приаму:",
+      "el": "«Πετάξου ἀπὸ τὸν Ὄλυμπον, ὦ ἀνεμόποδ’ Ἴρις,\nμέσα στὴν Ἴλιον νὰ εἰπῆς τοῦ σεβαστοῦ Πριάμου"
+    },
+    {
+      "book": 11,
+      "ref": "11.186-187",
+      "grc": "βάσκʼ ἴθι Ἶρι ταχεῖα, τὸν Ἕκτορι μῦθον ἐνίσπες·\nὄφρʼ ἂν μέν κεν ὁρᾷ Ἀγαμέμνονα ποιμένα λαῶν",
+      "en": "“Go,” said he, “fleet Iris, and speak thus to Hector—say that so long as he sees Agamemnon heading his men…”",
+      "ru": "«Шествуй, посланница быстрая, Гектору слово поведай:\nДондеже зрит он, что пастырь народа Атрид Агамемнон,",
+      "el": "«Πτερόποδ’ ῎Ιρι, πήγαινε στὸν ῞Εκτορα καὶ εἰπέ του,\nὅσο τὸν Ἀγαμέμνονα θωρεῖ, τὸν πολεμάρχον"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/iris.webp",
+    "title": {
+      "en": "Iris running with a herald’s staff, silver stater of Kaunos, c. 430–410 BC (obverse)",
+      "ru": "Ирида, бегущая с кирикеоном, серебряный статер Каунса, ок. 430–410 до н. э. (аверс)",
+      "el": "Η Ίριδα που τρέχει κρατώντας κηρύκειο, ασημένιος στατήρας της Καύνου, περ. 430–410 π.Χ. (εμπρόσθια όψη)"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Photo: ArchaiOptix (own work); Berlin, Münzkabinett, Staatliche Museen zu Berlin (ikmk object 18216582)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaunos_-_430-410_BC_-_silver_stater_-_Iris_-_cult_image_between_grapes_-_Berlin_MK_AM_18216582.jpg"
+  }
+}
