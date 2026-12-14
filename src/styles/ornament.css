@@ -8,15 +8,8 @@
   flex: none;
 }
 
-.band--meander { --o: var(--o-meander); }
 .band--meander-saltire { --o: var(--o-meander-saltire); }
-.band--wave { --o: var(--o-wave); }
-.band--egg-dart { --o: var(--o-egg-dart); }
 .band--tongues { --o: var(--o-tongues); --band-h: 20px; mask-position: left bottom; }
-.band--palmette { --o: var(--o-palmette); --band-h: 24px; }
-.band--ivy { --o: var(--o-ivy); }
-.band--rosette { --o: var(--o-rosette); }
-.band--chequer { --o: var(--o-chequer); --band-h: 8px; }
 
 .meander {
   --o: var(--o-meander);
@@ -33,38 +26,22 @@
   --band-color: var(--glaze);
 }
 
-.band--header-chequer {
-  --band-color: var(--clay-4);
-  --band-h: 8px;
-}
-
 .band--header-key {
-  --band-color: var(--clay);
+  --band-color: var(--saffron);
   --band-h: 14px;
   margin-bottom: 3px;
 }
 
 .band--footer {
-  --band-color: var(--clay);
+  --band-color: var(--lapis-light);
   --band-h: 18px;
   margin-bottom: 1.25rem;
 }
 
-.band--hero {
-  --band-color: var(--clay-2);
-  --band-h: 18px;
-  margin: 0.6rem 0;
-}
-
 .band--hero-base {
-  --band-color: var(--clay-2);
+  --band-color: var(--saffron);
   --band-h: 22px;
   margin: 0.6rem 0 0;
-}
-
-.band--proem {
-  --band-color: var(--clay-2);
-  --band-h: 14px;
 }
 
 .book-letter {

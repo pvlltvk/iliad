@@ -6,34 +6,30 @@
   margin-bottom: calc(var(--gap) * 2);
 }
 
+.char-group {
+  --group-ink: var(--glaze);
+  --group-rule: var(--clay-4);
+}
+
+.char-group--achaean {
+  --group-ink: var(--side-achaean-deep);
+  --group-rule: var(--side-achaean);
+}
+
+.char-group--trojan {
+  --group-ink: var(--side-trojan-deep);
+  --group-rule: var(--side-trojan);
+}
+
+.char-group--god {
+  --group-ink: var(--side-god-deep);
+  --group-rule: var(--side-god);
+}
+
 .char-group > h2 {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-
-.char-group > h2::after {
-  content: '';
-  flex: 1;
-  height: 16px;
-  background-color: var(--glaze);
-  mask: var(--o-meander) repeat-x left center / auto 100%;
-  opacity: 0.55;
-}
-
-.char-group--trojan > h2::after {
-  mask-image: var(--o-wave);
-}
-
-.char-group--god > h2::after {
-  height: 24px;
-  background-color: var(--ochre);
-  mask-image: var(--o-palmette);
-  opacity: 1;
-}
-
-.char-group--unmet > h2::after {
-  mask-image: var(--o-rosette);
+  color: var(--group-ink);
+  padding-bottom: 0.25rem;
+  border-bottom: 3px solid var(--group-rule);
 }
 
 .char-grid {
@@ -48,102 +44,63 @@
 .char-card a {
   --card-ground: var(--clay);
   --card-ink: var(--glaze);
-  --card-orn: var(--glaze);
-  --card-line: var(--clay-2);
+  --card-frame: var(--glaze);
   position: relative;
   display: flex;
   flex-direction: column;
   height: 100%;
+  padding-top: 8px;
   text-decoration: none;
   color: var(--card-ink);
   background: var(--card-ground);
-  background-image: var(--sheen), var(--grain);
-  border: 3px solid var(--glaze);
+  border: 3px solid var(--card-frame);
   border-radius: var(--radius);
-  box-shadow: inset 0 0 0 1px var(--card-line), 4px 4px 0 var(--glaze);
+  box-shadow: 4px 4px 0 var(--glaze);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.char-card a::before {
-  content: '';
-  display: block;
-  height: 16px;
-  margin: 5px 5px 0;
-  background-color: var(--card-orn);
-  mask: var(--o-meander) repeat-x center / auto 100%;
 }
 
 .char-card a:hover {
   transform: translate(-2px, -2px);
-  box-shadow: inset 0 0 0 1px var(--card-line), 6px 6px 0 var(--glaze);
+  box-shadow: 6px 6px 0 var(--glaze);
   color: var(--card-ink);
 }
 
 .char-card--achaean a {
-  --card-ground: #cf7438;
-}
-
-.char-card--god a {
-  --card-ground: var(--ochre);
-  --card-orn: var(--white);
-  --card-line: var(--white);
-  border-color: var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--white), inset 0 0 0 4px var(--glaze), 4px 4px 0 var(--ochre);
-}
-
-.char-card--god a::before {
-  height: 24px;
-  margin-top: 8px;
-  background-color: var(--glaze);
-  mask-image: var(--o-palmette);
-}
-
-.char-card--god a:hover {
-  box-shadow: inset 0 0 0 1px var(--white), inset 0 0 0 4px var(--glaze), 6px 6px 0 var(--ochre);
+  --card-ground: var(--side-achaean);
+  --card-ink: var(--slip);
+  --card-frame: var(--side-achaean-deep);
 }
 
 .char-card--trojan a {
-  --card-ground: var(--rf-black);
-  --card-ink: var(--clay-pale);
-  --card-orn: var(--clay-2);
-  --card-line: var(--clay);
-  background-image: var(--sheen-dark), var(--grain-light);
-  box-shadow: inset 0 0 0 1px var(--clay), inset 0 0 0 4px var(--rf-black), 4px 4px 0 var(--clay-4);
-  border-color: var(--rf-black);
+  --card-ground: var(--side-trojan);
+  --card-ink: var(--slip);
+  --card-frame: var(--side-trojan-deep);
 }
 
-.char-card--trojan a::before {
-  mask-image: var(--o-wave);
-}
-
-.char-card--trojan a:hover {
-  box-shadow: inset 0 0 0 1px var(--clay), inset 0 0 0 4px var(--rf-black), 6px 6px 0 var(--clay-4);
+.char-card--god a {
+  --card-ground: var(--side-god);
+  --card-ink: var(--glaze);
+  --card-frame: var(--side-god-deep);
 }
 
 .char-card__portrait {
   aspect-ratio: 1;
   overflow: hidden;
-  margin: 5px 8px 0;
-  border: 3px solid var(--glaze);
-  outline: 1px solid var(--clay-2);
-  outline-offset: -5px;
+  margin: 0 8px;
+  border: 3px solid var(--slip);
   background: var(--clay-1);
   display: grid;
   place-items: center;
 }
 
 .char-card--trojan .char-card__portrait {
-  border-color: var(--clay);
   border-radius: 50% 50% 2px 2px / 38% 38% 2px 2px;
-  outline-color: var(--rf-black);
   background: var(--glaze);
 }
 
 .char-card--god .char-card__portrait {
   background: var(--glaze);
   border-radius: 50%;
-  border-color: var(--white);
-  outline-color: var(--glaze);
   margin-inline: 14px;
 }
 
@@ -152,10 +109,6 @@
   height: 100%;
   object-fit: cover;
   filter: sepia(0.35) contrast(1.05);
-}
-
-.char-card--trojan .char-card__portrait img {
-  filter: sepia(0.5) contrast(1.1) brightness(0.95);
 }
 
 .char-card__body {
@@ -183,14 +136,10 @@
 
 .char-card--unmet a {
   background: var(--slip-deep);
-  background-image: var(--grain);
   color: var(--glaze);
+  border-color: var(--glaze);
   border-style: dashed;
   box-shadow: 4px 4px 0 var(--ink-muted);
-}
-
-.char-card--unmet a::before {
-  display: none;
 }
 
 .char-card--unmet a:hover {

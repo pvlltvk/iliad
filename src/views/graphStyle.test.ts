@@ -1,0 +1,251 @@
+import { describe, expect, it } from 'vitest';
+import type { RelationType, Side } from '../data/types.ts';
+import { CANVAS_BACKGROUND, EDGE_STYLE, EGO_METRICS, RELATION_TYPES, bowDistance, egoLayout, labelBox, layoutBounds, layoutPositions, nodeBox, type Box } from './graphStyle.ts';
+
+type Lab = [number, number, number];
+
+function linear(channel: number): number {
+  const c = channel / 255;
+  return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+}
+
+function rgb(hex: string): [number, number, number] {
+  return [1, 3, 5].map((i) => linear(parseInt(hex.slice(i, i + 2), 16))) as [number, number, number];
+}
+
+function luminance(hex: string): number {
+  const [r, g, b] = rgb(hex);
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+function contrast(a: string, b: string): number {
+  const [hi, lo] = [luminance(a), luminance(b)].sort((x, y) => y - x) as [number, number];
+  return (hi + 0.05) / (lo + 0.05);
+}
+
+function lab(hex: string): Lab {
+  const [r, g, b] = rgb(hex);
+  const x = (0.4124564 * r + 0.3575761 * g + 0.1804375 * b) / 0.95047;
+  const y = 0.2126729 * r + 0.7151522 * g + 0.072175 * b;
+  const z = (0.0193339 * r + 0.119192 * g + 0.9503041 * b) / 1.08883;
+  const f = (v: number) => (v > 216 / 24389 ? Math.cbrt(v) : ((24389 / 27) * v + 16) / 116);
+  return [116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z))];
+}
+
+const RAD = Math.PI / 180;
+
+function hueAngle(b: number, a: number): number {
+  if (a === 0 && b === 0) return 0;
+  const angle = Math.atan2(b, a) / RAD;
+  return angle < 0 ? angle + 360 : angle;
+}
+
+function ciede2000(first: string, second: string): number {
+  const [l1, a1, b1] = lab(first);
+  const [l2, a2, b2] = lab(second);
+  const meanChroma = (Math.hypot(a1, b1) + Math.hypot(a2, b2)) / 2;
+  const g = 0.5 * (1 - Math.sqrt(meanChroma ** 7 / (meanChroma ** 7 + 25 ** 7)));
+  const ap1 = (1 + g) * a1;
+  const ap2 = (1 + g) * a2;
+  const c1 = Math.hypot(ap1, b1);
+  const c2 = Math.hypot(ap2, b2);
+  const h1 = hueAngle(b1, ap1);
+  const h2 = hueAngle(b2, ap2);
+
+  let dh = 0;
+  if (c1 * c2 !== 0) {
+    dh = h2 - h1;
+    if (dh > 180) dh -= 360;
+    else if (dh < -180) dh += 360;
+  }
+  const dL = l2 - l1;
+  const dC = c2 - c1;
+  const dH = 2 * Math.sqrt(c1 * c2) * Math.sin((dh * RAD) / 2);
+
+  const meanL = (l1 + l2) / 2;
+  const meanC = (c1 + c2) / 2;
+  let meanH = h1 + h2;
+  if (c1 * c2 !== 0) {
+    if (Math.abs(h1 - h2) > 180) meanH += h1 + h2 < 360 ? 360 : -360;
+    meanH /= 2;
+  }
+  const t =
+    1 -
+    0.17 * Math.cos((meanH - 30) * RAD) +
+    0.24 * Math.cos(2 * meanH * RAD) +
+    0.32 * Math.cos((3 * meanH + 6) * RAD) -
+    0.2 * Math.cos((4 * meanH - 63) * RAD);
+  const rotation = -Math.sin(60 * Math.exp(-(((meanH - 275) / 25) ** 2)) * RAD) * 2 * Math.sqrt(meanC ** 7 / (meanC ** 7 + 25 ** 7));
+  const sl = 1 + (0.015 * (meanL - 50) ** 2) / Math.sqrt(20 + (meanL - 50) ** 2);
+  const sc = 1 + 0.045 * meanC;
+  const sh = 1 + 0.015 * meanC * t;
+  return Math.sqrt((dL / sl) ** 2 + (dC / sc) ** 2 + (dH / sh) ** 2 + rotation * (dC / sc) * (dH / sh));
+}
+
+describe('ciede2000', () => {
+  it('is 0 for equal colours and 100 for black against white', () => {
+    expect(ciede2000('#ffffff', '#ffffff')).toBe(0);
+    expect(ciede2000('#000000', '#ffffff')).toBeCloseTo(100, 0);
+  });
+});
+
+describe('relation edge styles', () => {
+  const colors = RELATION_TYPES.map((type) => ({ type, color: EDGE_STYLE[type].color }));
+
+  it('has a style for each of the 7 relation types', () => {
+    expect(RELATION_TYPES).toHaveLength(7);
+    for (const type of RELATION_TYPES) expect(EDGE_STYLE[type]).toBeDefined();
+  });
+
+  it('keeps every pair of colours at least 20 apart in CIEDE2000', () => {
+    for (let i = 0; i < colors.length; i += 1) {
+      for (let j = i + 1; j < colors.length; j += 1) {
+        const [a, b] = [colors[i], colors[j]];
+        if (!a || !b) continue;
+        expect(ciede2000(a.color, b.color), `${a.type} vs ${b.type}`).toBeGreaterThanOrEqual(20);
+      }
+    }
+  });
+
+  it('keeps every colour at 3:1 or better against the canvas background', () => {
+    for (const { type, color } of colors) {
+      expect(contrast(color, CANVAS_BACKGROUND), type).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it('gives each type a unique pattern and end mark pair', () => {
+    const pairs = RELATION_TYPES.map((type) => `${EDGE_STYLE[type].pattern}|${EDGE_STYLE[type].mark}`);
+    expect(new Set(pairs).size).toBe(RELATION_TYPES.length);
+  });
+
+  it('marks exactly the directional types with an end mark', () => {
+    const marked = RELATION_TYPES.filter((type) => EDGE_STYLE[type].mark !== 'none').sort();
+    expect(marked).toEqual(['killed', 'parent', 'patron']);
+  });
+});
+
+function synthetic(counts: Record<Side, number>): { id: string; side: Side }[] {
+  return (Object.keys(counts) as Side[]).flatMap((side) => Array.from({ length: counts[side] }, (_, i) => ({ id: `${side}-${i}`, side })));
+}
+
+function overlaps(a: Box, b: Box): boolean {
+  return a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
+}
+
+describe.each([
+  { counts: { achaean: 12, trojan: 10, god: 10 } },
+  { counts: { achaean: 16, trojan: 14, god: 14 } },
+])('layoutPositions with $counts', ({ counts }) => {
+  const ids = synthetic(counts);
+  const links = ids.slice(1).map((node, i) => ({ from: ids[i]?.id ?? '', to: node.id }));
+  const entries = [...layoutPositions(ids, links).entries()];
+
+  it('places every node once', () => {
+    expect(entries).toHaveLength(ids.length);
+  });
+
+  it('keeps node centres at least 50 apart', () => {
+    for (let i = 0; i < entries.length; i += 1) {
+      for (let j = i + 1; j < entries.length; j += 1) {
+        const [a, b] = [entries[i], entries[j]];
+        if (!a || !b) continue;
+        expect(Math.hypot(a[1].x - b[1].x, a[1].y - b[1].y), `${a[0]} vs ${b[0]}`).toBeGreaterThanOrEqual(50);
+      }
+    }
+  });
+
+  it('keeps nodes and labels from overlapping each other', () => {
+    const boxes = entries.flatMap(([id, node]) => [
+      { id, box: nodeBox(node) },
+      { id, box: labelBox(node) },
+    ]);
+    for (let i = 0; i < boxes.length; i += 1) {
+      for (let j = i + 1; j < boxes.length; j += 1) {
+        const [a, b] = [boxes[i], boxes[j]];
+        if (!a || !b || a.id === b.id) continue;
+        expect(overlaps(a.box, b.box), `${a.id} vs ${b.id}`).toBe(false);
+      }
+    }
+  });
+});
+
+describe('layoutPositions order', () => {
+  it('is deterministic', () => {
+    const ids = synthetic({ achaean: 5, trojan: 4, god: 3 });
+    expect([...layoutPositions(ids).entries()]).toEqual([...layoutPositions([...ids]).entries()]);
+  });
+
+  it('seats related characters next to each other', () => {
+    const ids = ['a', 'b', 'c', 'd', 'e', 'f'].map((id) => ({ id, side: 'trojan' as const }));
+    const links = [
+      { from: 'a', to: 'd' },
+      { from: 'd', to: 'b' },
+      { from: 'b', to: 'f' },
+    ];
+    const order = [...layoutPositions(ids, links).keys()];
+    expect(order.slice(0, 4).sort()).toEqual(['a', 'b', 'd', 'f']);
+  });
+});
+
+describe('bowDistance', () => {
+  it('bows both directions of an edge towards the centre', () => {
+    const a = { x: 400, y: -100 };
+    const b = { x: 400, y: 100 };
+    const forward = bowDistance(a, b);
+    const backward = bowDistance(b, a);
+    expect(forward).not.toBe(0);
+    expect(Math.sign(forward)).toBe(-Math.sign(backward));
+  });
+});
+
+describe('egoLayout', () => {
+  const neighbours = (count: number) =>
+    Array.from({ length: count }, (_, i) => ({ id: `n-${i}`, type: RELATION_TYPES[(i * 5) % RELATION_TYPES.length] as RelationType }));
+
+  it('is deterministic', () => {
+    expect([...egoLayout({ id: 'c' }, neighbours(9)).entries()]).toEqual([...egoLayout({ id: 'c' }, neighbours(9)).entries()]);
+  });
+
+  it.each([1, 4, 9, 16])('keeps %i neighbours, their labels and the centre from overlapping', (count) => {
+    const layout = egoLayout({ id: 'c' }, neighbours(count));
+    expect(layout.size).toBe(count + 1);
+    const boxes = [...layout.entries()].flatMap(([id, node]) => [
+      { id, box: nodeBox(node, EGO_METRICS) },
+      { id, box: labelBox(node, EGO_METRICS) },
+    ]);
+    for (let i = 0; i < boxes.length; i += 1) {
+      for (let j = i + 1; j < boxes.length; j += 1) {
+        const [a, b] = [boxes[i], boxes[j]];
+        if (!a || !b || a.id === b.id) continue;
+        expect(overlaps(a.box, b.box), `${a.id} vs ${b.id}`).toBe(false);
+      }
+    }
+  });
+
+  it('puts the centre in the middle and the neighbours around it', () => {
+    const layout = egoLayout({ id: 'c' }, neighbours(12));
+    expect(layout.get('c')).toMatchObject({ x: 0, y: 0 });
+    for (const [id, node] of layout) if (id !== 'c') expect(Math.hypot(node.x, node.y)).toBeGreaterThan(EGO_METRICS.node);
+  });
+
+  it('keeps each relation type in one contiguous arc, in legend order', () => {
+    const input = neighbours(16);
+    const layout = egoLayout({ id: 'c' }, input);
+    const typeOf = new Map(input.map((neighbour) => [neighbour.id, neighbour.type]));
+    const clockwise = [...layout.entries()]
+      .filter(([id]) => id !== 'c')
+      .map(([id, node]) => ({ type: typeOf.get(id), angle: (Math.atan2(node.y, node.x) + Math.PI / 2 + 2 * Math.PI) % (2 * Math.PI) }))
+      .sort((a, b) => a.angle - b.angle)
+      .map(({ type }) => type);
+    const runs = clockwise.filter((type, i) => type !== clockwise[i - 1]);
+    expect(new Set(runs).size).toBe(runs.length);
+    const indices = runs.map((type) => RELATION_TYPES.indexOf(type as RelationType));
+    expect(indices).toEqual([...indices].sort((a, b) => a - b));
+  });
+
+  it('is narrow enough for 12 px labels on a 390 px screen with 16 neighbours', () => {
+    const bounds = layoutBounds(egoLayout({ id: 'c' }, neighbours(16)), EGO_METRICS);
+    const zoom = (390 - 2 * 16 - 8) / (bounds.x1 - bounds.x0);
+    expect(EGO_METRICS.fontSize * zoom).toBeGreaterThanOrEqual(12);
+  });
+});

@@ -88,7 +88,7 @@ test('unchecking every filter leaves no edges and keeps the nodes', async ({ pag
   expect((await canvasCounts(page)).nodes).toBe(characters.length);
 });
 
-test('clicking a node on the canvas opens that character', async ({ page }) => {
+test('clicking a node on the canvas focuses that character and offers their profile', async ({ page }) => {
   await page.goto('/#/en/graph');
   await waitForGraph(page);
   const canvas = page.getByTestId('graph-canvas');
@@ -96,7 +96,78 @@ test('clicking a node on the canvas opens that character', async ({ page }) => {
   const positions: unknown = JSON.parse((await canvas.getAttribute('data-node-positions')) ?? '{}');
   const { x, y } = positionOf(positions, 'achilles');
 
+  await expect(page.getByTestId('graph-focus-panel')).toBeHidden();
   await canvas.click({ position: { x, y } });
+  await expect(page).toHaveURL(/#\/en\/graph$/);
+  await expect(page.getByTestId('graph-focus-panel')).toContainText('Achilles');
+  await page.getByTestId('graph-focus-open-profile').click();
   await expect(page).toHaveURL(/#\/en\/characters\/achilles$/);
   await expect(page.getByTestId('profile-achilles')).toBeVisible();
+});
+
+test('the focus select drives the same panel and Escape clears it', async ({ page }) => {
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  await page.getByTestId('graph-focus-select').selectOption('hector');
+  await expect(page.getByTestId('graph-focus-panel')).toContainText('Hector');
+  await expect(page.getByTestId('graph-focus-panel').getByRole('link', { name: 'Andromache' })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(page.getByTestId('graph-focus-panel')).toBeHidden();
+  await expect(page.getByTestId('graph-focus-select')).toHaveValue('');
+});
+
+test.describe('narrow viewport', () => {
+  test.use({ viewport: { width: 390, height: 844 } });
+
+  test('shows the ego network of Achilles with its panel, and the filters and select update it', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    const panel = page.getByTestId('graph-focus-panel');
+    await expect(panel).toBeVisible();
+    await expect(panel).toContainText('Achilles');
+    await expect(page.getByTestId('graph-focus-select')).toHaveValue('achilles');
+    await expect(page.getByTestId('graph-focus-select').locator('option[value=""]')).toHaveCount(0);
+
+    const incident = visibleRelations(24).filter((rel) => rel.from === 'achilles' || rel.to === 'achilles');
+    await expect(page.getByTestId('graph-canvas')).toHaveAttribute('data-edges', String(incident.length));
+    await expect(panel.getByRole('link', { name: 'Hector' }).first()).toBeVisible();
+
+    await page.getByTestId('edge-filter-enemy').uncheck();
+    await expect(panel.getByRole('heading', { name: 'Enemy' })).toHaveCount(0);
+    await expect(page.getByTestId('graph-canvas')).toHaveAttribute(
+      'data-edges',
+      String(incident.filter((rel) => rel.type !== 'enemy').length),
+    );
+    await page.getByTestId('edge-filter-enemy').check();
+    await expect(panel.getByRole('heading', { name: 'Enemy' })).toHaveCount(1);
+
+    await page.getByTestId('graph-focus-select').selectOption('hector');
+    await expect(panel).toContainText('Hector');
+    await expect(page.getByTestId('graph-canvas')).toHaveAttribute(
+      'data-edges',
+      String(visibleRelations(24).filter((rel) => rel.from === 'hector' || rel.to === 'hector').length),
+    );
+  });
+
+  test('tapping a neighbour on the canvas re-centres on it', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    const canvas = page.getByTestId('graph-canvas');
+    await expect(canvas).toHaveAttribute('data-node-positions', /\S/);
+    const positions: unknown = JSON.parse((await canvas.getAttribute('data-node-positions')) ?? '{}');
+    const { x, y } = positionOf(positions, 'hector');
+    await canvas.click({ position: { x: x + 4, y: y + 4 } });
+    await expect(page.getByTestId('graph-focus-select')).toHaveValue('hector');
+    await expect(page.getByTestId('graph-focus-panel')).toContainText('Hector');
+  });
+
+  test('growing the viewport past 640 px switches to the full ring', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await expect(page.getByTestId('graph-canvas')).toHaveAttribute('data-nodes', String(characters.length));
+    await expect(page.getByTestId('graph-focus-panel')).toBeHidden();
+    await page.getByTestId('graph-focus-select').selectOption('hector');
+    await expect(page.getByTestId('graph-focus-panel')).toContainText('Hector');
+  });
 });

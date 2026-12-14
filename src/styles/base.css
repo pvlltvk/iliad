@@ -19,6 +19,43 @@
   --ink-muted: #6e5a48;
   --focus: #1f6f8b;
 
+  --lapis: #2457b0;
+  --lapis-deep: #17386f;
+  --lapis-light: #8fb2e6;
+  --lapis-pale: #dce6f5;
+  --malachite: #1b7f45;
+  --malachite-deep: #145a32;
+  --malachite-light: #8fd1a6;
+  --malachite-pale: #dcebdc;
+  --saffron: #e8a91a;
+  --saffron-deep: #7d6a00;
+  --saffron-pale: #f7e3a8;
+  --rose: #c2185b;
+  --rose-deep: #9c1448;
+  --rose-light: #f0a3bf;
+  --rose-pale: #f6d9e3;
+  --tyrian: #6b2d8f;
+  --tyrian-deep: #4a1c63;
+  --tyrian-light: #cfa9e6;
+  --tyrian-pale: #e9dcf1;
+  --vermilion: #bf4a10;
+
+  --side-achaean: var(--lapis);
+  --side-achaean-deep: var(--lapis-deep);
+  --side-achaean-pale: var(--lapis-pale);
+  --side-trojan: var(--tyrian);
+  --side-trojan-deep: var(--tyrian-deep);
+  --side-trojan-pale: var(--tyrian-pale);
+  --side-god: var(--saffron);
+  --side-god-deep: var(--saffron-deep);
+  --side-god-pale: var(--saffron-pale);
+
+  --link: var(--lapis-deep);
+  --link-hover: var(--tyrian);
+  --action: var(--malachite-deep);
+  --action-hover: var(--lapis-deep);
+  --graph-bg: #ead6b5;
+
   --font-display: 'EB Garamond', 'Gentium Book Plus', Georgia, serif;
   --font-body: 'Gentium Book Plus', 'EB Garamond', Georgia, serif;
 
@@ -83,13 +120,13 @@ p {
 }
 
 a {
-  color: var(--wine);
+  color: var(--link);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
 }
 
 a:hover {
-  color: var(--clay);
+  color: var(--link-hover);
 }
 
 :focus-visible {

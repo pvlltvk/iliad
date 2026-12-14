@@ -5,12 +5,11 @@
 
 .home-hero {
   position: relative;
-  padding: 0.5rem clamp(0.9rem, 3vw, 2rem) 1.2rem;
-  background: var(--glaze);
-  background-image: var(--sheen-dark), var(--grain-light);
-  color: var(--clay-pale);
+  padding: 1.2rem clamp(0.9rem, 3vw, 2rem) 0;
+  background: var(--lapis-deep);
+  color: var(--slip);
   border: 4px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--clay), inset 0 0 0 6px var(--glaze), inset 0 0 0 7px var(--clay-4), 6px 6px 0 var(--clay-4);
+  box-shadow: 6px 6px 0 var(--glaze);
   overflow: hidden;
 }
 
@@ -37,11 +36,10 @@
   height: auto;
   margin: 0 auto;
   padding: 1rem 1rem 0.6rem;
-  background: var(--clay);
-  background-image: var(--sheen), var(--grain);
+  background: var(--saffron);
   border-radius: 50% 50% 2px 2px / 22% 22% 2px 2px;
   box-sizing: content-box;
-  box-shadow: 0 0 0 3px var(--glaze), 0 0 0 4px var(--clay-2);
+  box-shadow: 0 0 0 3px var(--glaze);
 }
 
 @media (min-width: 760px) {
@@ -75,7 +73,7 @@
   letter-spacing: 0.32em;
   line-height: 1;
   color: var(--gold-light);
-  text-shadow: 0 2px 0 var(--clay-4), 0 0 18px rgb(226 187 85 / 0.25);
+  text-shadow: 0 2px 0 var(--glaze);
 }
 
 .home-hero__tagline {
@@ -84,7 +82,7 @@
   font-variant: small-caps;
   font-size: 1.25rem;
   letter-spacing: 0.08em;
-  color: var(--clay-2);
+  color: var(--saffron);
 }
 
 .home-hero__text p {
@@ -97,7 +95,7 @@
   gap: 0.4rem;
   margin: 0;
   font-size: 0.95rem;
-  color: var(--clay-2);
+  color: var(--saffron-pale);
 }
 
 .home-proem {
@@ -107,20 +105,15 @@
   justify-items: center;
   text-align: center;
   padding: 1rem clamp(0.9rem, 3vw, 2rem) 1.1rem;
-  background: var(--glaze);
-  background-image: var(--sheen-dark), var(--grain-light);
+  background: var(--tyrian-deep);
   color: var(--slip);
   border: 4px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--clay), inset 0 0 0 6px var(--glaze), inset 0 0 0 7px var(--clay-4), 6px 6px 0 var(--clay-4);
-}
-
-.home-proem > .band {
-  width: 100%;
+  box-shadow: 6px 6px 0 var(--glaze);
 }
 
 .home-proem h2 {
   margin: 0.4rem 0 0;
-  color: var(--clay-2);
+  color: var(--rose-light);
 }
 
 .home-proem p {
@@ -141,23 +134,14 @@
 
 .home-proem__ref {
   font-size: 0.85rem;
-  color: var(--clay-pale);
+  color: var(--tyrian-pale);
   margin-bottom: 0.4rem;
 }
 
 .home-explore > h2 {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-
-.home-explore > h2::after {
-  content: '';
-  flex: 1;
-  height: 16px;
-  background-color: var(--glaze);
-  mask: var(--o-rosette) repeat-x left center / auto 100%;
-  opacity: 0.6;
+  color: var(--lapis-deep);
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid var(--lapis);
 }
 
 .home-cards {
@@ -170,33 +154,26 @@
 }
 
 .home-card {
-  --card-ground: #cf7438;
-  --card-ink: var(--glaze);
-  --card-orn: var(--glaze);
-  --card-line: var(--clay-2);
+  --card-ground: var(--rose-deep);
+  --card-ink: var(--slip);
+  --card-frame: var(--glaze);
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
   height: 100%;
-  padding: 0.7rem 1rem 1.1rem;
+  padding: 1rem 1rem 1.1rem;
   text-decoration: none;
   color: var(--card-ink);
   background: var(--card-ground);
-  background-image: var(--sheen), var(--grain);
-  border: 3px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--card-line), 4px 4px 0 var(--glaze);
+  border: 3px solid var(--card-frame);
+  box-shadow: 4px 4px 0 var(--glaze);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .home-card:hover {
   color: var(--card-ink);
   transform: translate(-2px, -2px);
-  box-shadow: inset 0 0 0 1px var(--card-line), 6px 6px 0 var(--glaze);
-}
-
-.home-card__band {
-  --band-color: var(--card-orn);
-  margin-bottom: 0.5rem;
+  box-shadow: 6px 6px 0 var(--glaze);
 }
 
 .home-card h3 {
@@ -210,27 +187,23 @@
   margin: 0;
 }
 
-.home-cards li:nth-child(2) .home-card {
-  --card-ground: var(--rf-black);
-  --card-ink: var(--clay-pale);
-  --card-orn: var(--clay-2);
-  --card-line: var(--clay);
-  background-image: var(--sheen-dark), var(--grain-light);
-  box-shadow: inset 0 0 0 1px var(--clay), 4px 4px 0 var(--clay-4);
+.home-cards li:nth-child(1) .home-card {
+  --card-ground: var(--lapis);
+  --card-frame: var(--lapis-deep);
 }
 
-.home-cards li:nth-child(2) .home-card:hover {
-  box-shadow: inset 0 0 0 1px var(--clay), 6px 6px 0 var(--clay-4);
+.home-cards li:nth-child(2) .home-card {
+  --card-ground: var(--tyrian);
+  --card-frame: var(--tyrian-deep);
 }
 
 .home-cards li:nth-child(3) .home-card {
-  --card-ground: var(--ochre);
-  --card-orn: var(--white);
-  --card-line: var(--white);
+  --card-ground: var(--malachite-deep);
+  --card-frame: var(--glaze);
 }
 
 .home-cards li:nth-child(4) .home-card {
-  --card-ground: var(--clay-1);
-  --card-orn: var(--clay-4);
-  --card-line: var(--clay);
+  --card-ground: var(--saffron);
+  --card-ink: var(--glaze);
+  --card-frame: var(--saffron-deep);
 }

@@ -85,7 +85,6 @@ export function renderHeader(container: HTMLElement, route: Route, lang: Lang, s
 
   container.replaceChildren(
     h('div', { class: 'site-header__bar' }, brand, nav, controls),
-    band('chequer', 'band--header-chequer'),
     band('meander-saltire', 'band--header-key'),
   );
 }
