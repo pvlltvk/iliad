@@ -47,6 +47,17 @@ export function loadDataset(root: string): LoadResult {
   return { data, issues };
 }
 
+export function loadNameForms(root: string): LoadResult {
+  const issues: Issue[] = [];
+  const file = join(root, 'name-forms.json');
+  if (!existsSync(file)) {
+    issues.push({ code: 'name-leak', path: file, message: 'name forms file not found' });
+    return { data: {}, issues };
+  }
+  const value = readJson(file, issues);
+  return { data: value === undefined ? {} : { nameForms: value }, issues };
+}
+
 export function loadDictionaries(dir: string): LoadResult {
   const issues: Issue[] = [];
   const data: Record<string, unknown> = {};

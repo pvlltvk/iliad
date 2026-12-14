@@ -1,4 +1,5 @@
 import { LANGS } from '../lang.ts';
+import type { Lang } from '../lang.ts';
 import { MAX_BOOK, SIDE_COUNTS } from './types.ts';
 
 export type ValidationMode = 'full' | 'partial';
@@ -21,7 +22,8 @@ export type IssueCode =
   | 'source-kind'
   | 'id-format'
   | 'url'
-  | 'i18n';
+  | 'i18n'
+  | 'name-leak';
 
 export interface AssetRequirement {
   kind: AssetKind;
@@ -31,6 +33,8 @@ export interface AssetRequirement {
 
 export interface ValidationOptions {
   requiredAssets?: AssetRequirement[];
+  /** Contents of `data/name-forms.json`; when given, the name rule is enforced. */
+  nameForms?: unknown;
 }
 
 export interface Issue {
@@ -367,7 +371,111 @@ export function validateDataset(data: unknown, mode: ValidationMode, options: Va
   }
 
   if (mode === 'full') checkCrossReferences(c, items, assets, options.requiredAssets ?? []);
+  if (options.nameForms !== undefined) checkNameRule(c, items, options.nameForms);
   return c.issues;
+}
+
+interface NameRule {
+  id: string;
+  firstBook: number;
+  patterns: Record<Lang, RegExp>;
+}
+
+function compileNameRules(c: Checker, characters: Obj[], forms: unknown): NameRule[] {
+  if (!isObj(forms)) {
+    c.add('schema', 'name-forms', 'expected an object keyed by character id');
+    return [];
+  }
+  const rules: NameRule[] = [];
+  characters.forEach((character, index) => {
+    const { id, firstBook } = character;
+    if (typeof id !== 'string' || typeof firstBook !== 'number') return;
+    const path = `name-forms[${id}]`;
+    const entry = forms[id];
+    if (!isObj(entry)) {
+      c.add('name-leak', path, `no name forms for character ${label(character, index)}`);
+      return;
+    }
+    const patterns: Partial<Record<Lang, RegExp>> = {};
+    for (const lang of LANGS) {
+      const source = entry[lang];
+      if (isBlank(source)) {
+        c.add('name-leak', `${path}.${lang}`, 'expected a regular expression');
+        continue;
+      }
+      try {
+        patterns[lang] = new RegExp(source as string, 'u');
+      } catch (error) {
+        c.add('name-leak', `${path}.${lang}`, `pattern does not compile: ${(error as Error).message}`);
+      }
+    }
+    if (LANGS.every((lang) => patterns[lang])) rules.push({ id, firstBook, patterns: patterns as Record<Lang, RegExp> });
+  });
+  for (const id of Object.keys(forms)) {
+    if (!characters.some((character) => character.id === id)) {
+      c.add('name-leak', `name-forms[${id}]`, 'no such character');
+    }
+  }
+  return rules;
+}
+
+function checkNameRule(c: Checker, items: Record<(typeof COLLECTIONS)[number], Obj[]>, forms: unknown): void {
+  const rules = compileNameRules(c, items.characters, forms);
+  const firstBooks = new Map(rules.map((rule) => [rule.id, rule.firstBook]));
+  const bookOf = (item: unknown): number => (isObj(item) && typeof item.book === 'number' ? item.book : 0);
+
+  const scan = (text: unknown, path: string, limit: number): void => {
+    if (!isObj(text)) return;
+    for (const lang of LANGS) {
+      const value = text[lang];
+      if (typeof value !== 'string') continue;
+      for (const rule of rules) {
+        if (rule.firstBook <= limit) continue;
+        const match = rule.patterns[lang].exec(value);
+        if (!match) continue;
+        const start = Math.max(0, match.index - 30);
+        const snippet = value.slice(start, match.index + match[0].length + 30);
+        c.add(
+          'name-leak',
+          `${path}.${lang}`,
+          `names ${rule.id} (first in book ${rule.firstBook}) in text limited to book ${limit}: "…${snippet}…"`,
+        );
+      }
+    }
+  };
+
+  items.characters.forEach((character, index) => {
+    const own = typeof character.firstBook === 'number' ? character.firstBook : 0;
+    const path = `characters[${label(character, index)}]`;
+    const scanItem = (item: unknown, itemPath: string, text: unknown): void =>
+      scan(text, itemPath, Math.max(bookOf(item), own));
+    const each = (key: string, textKey: string): void => {
+      const list = character[key];
+      if (!Array.isArray(list)) return;
+      list.forEach((item, i) => scanItem(item, `${path}.${key}[${i}].${textKey}`, isObj(item) ? item[textKey] : undefined));
+    };
+    each('epithets', 'text');
+    each('role', 'text');
+    each('moments', 'text');
+    scanItem(character.fate, `${path}.fate.text`, isObj(character.fate) ? character.fate.text : undefined);
+    scanItem(character.image, `${path}.image.title`, isObj(character.image) ? character.image.title : undefined);
+  });
+
+  items.relations.forEach((relation, index) => {
+    const limit = Math.max(
+      bookOf(relation),
+      firstBooks.get(String(relation.from)) ?? 0,
+      firstBooks.get(String(relation.to)) ?? 0,
+    );
+    scan(relation.note, `relations[${label(relation, index)}].note`, limit);
+  });
+
+  items.places.forEach((place, index) => {
+    if (!Array.isArray(place.mentions)) return;
+    place.mentions.forEach((mention, i) =>
+      scan(isObj(mention) ? mention.text : undefined, `places[${label(place, index)}].mentions[${i}].text`, bookOf(mention)),
+    );
+  });
 }
 
 function checkCardinality(c: Checker, item: unknown, path: string, [min, max]: readonly [number, number]): void {
