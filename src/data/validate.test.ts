@@ -802,6 +802,22 @@ describe('validateDataset: name-leak', () => {
     expectIssue(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak', place('troy', 0));
   });
 
+  it('limits book titles and summaries to the book number', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      d.books[2]!.summary.en = 'Hector is mentioned';
+      d.books[3]!.title.en = 'Hector';
+    });
+    const issues = validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) });
+    expectIssue(issues, 'name-leak', 'books[3].summary.en');
+    expectIssue(issues, 'name-leak', 'books[4].title.en');
+    const reached = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      d.books[5]!.summary.en = 'Hector is mentioned';
+    });
+    expectNoCode(validateDataset(reached, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak');
+  });
+
   it('reports a character without a name-forms entry', () => {
     const forms = nameForms();
     delete forms.hector;
@@ -1141,12 +1157,22 @@ describe('validateDataset: books', () => {
 
   it('reports too many characters or places', () => {
     const data = mutated((d) => {
-      entry(d, 6).characters = Array.from({ length: 9 }, () => 'achilles');
-      entry(d, 6).places = Array.from({ length: 5 }, () => 'troy');
+      entry(d, 6).characters = Array.from({ length: 9 }, (_, i) => `character-${i}`);
+      entry(d, 6).places = Array.from({ length: 5 }, (_, i) => `place-${i}`);
     });
     const issues = validateDataset(data, 'partial');
     expectIssue(issues, 'count', 'books[6].characters');
     expectIssue(issues, 'count', 'books[6].places');
+  });
+
+  it('reports a repeated character or place within one entry', () => {
+    const data = mutated((d) => {
+      entry(d, 6).characters = ['achilles', 'hector', 'achilles'];
+      entry(d, 6).places = ['troy', 'troy'];
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'duplicate-id', 'books[6].characters[2]');
+    expectIssue(issues, 'duplicate-id', 'books[6].places[1]');
   });
 });
 

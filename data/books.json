@@ -19,7 +19,8 @@
       "thetis",
       "athena",
       "calchas",
-      "zeus"
+      "zeus",
+      "briseis"
     ],
     "places": [
       "chryse",
@@ -47,7 +48,8 @@
       "athena",
       "zeus",
       "menelaus",
-      "hector"
+      "hector",
+      "thersites"
     ],
     "places": [
       "achaean-camp",
@@ -74,7 +76,9 @@
       "helen",
       "priam",
       "aphrodite",
-      "agamemnon"
+      "agamemnon",
+      "iris",
+      "antenor"
     ],
     "places": [
       "troy",
@@ -101,7 +105,8 @@
       "menelaus",
       "agamemnon",
       "nestor",
-      "antilochus"
+      "antilochus",
+      "pandarus"
     ],
     "places": [
       "olympus",
@@ -129,7 +134,8 @@
       "aphrodite",
       "ares",
       "apollo",
-      "hector"
+      "hector",
+      "pandarus"
     ],
     "places": [
       "troy",
@@ -157,7 +163,8 @@
       "glaucus",
       "diomedes",
       "paris",
-      "helen"
+      "helen",
+      "astyanax"
     ],
     "places": [
       "troy",
@@ -185,7 +192,8 @@
       "agamemnon",
       "menelaus",
       "priam",
-      "paris"
+      "paris",
+      "antenor"
     ],
     "places": [
       "achaean-camp",
@@ -210,7 +218,9 @@
       "hera",
       "athena",
       "hector",
-      "diomedes"
+      "diomedes",
+      "teucer",
+      "iris"
     ],
     "places": [
       "mount-ida",
@@ -265,7 +275,8 @@
       "nestor",
       "agamemnon",
       "menelaus",
-      "hector"
+      "hector",
+      "meriones"
     ],
     "places": [
       "troy",
@@ -319,7 +330,9 @@
       "glaucus",
       "polydamas",
       "ajax",
-      "zeus"
+      "zeus",
+      "teucer",
+      "deiphobus"
     ],
     "places": [
       "achaean-camp",
@@ -344,7 +357,10 @@
       "zeus",
       "ajax",
       "idomeneus",
-      "hector"
+      "hector",
+      "meriones",
+      "teucer",
+      "deiphobus"
     ],
     "places": [
       "achaean-camp",
@@ -369,7 +385,9 @@
       "zeus",
       "ajax",
       "hector",
-      "poseidon"
+      "poseidon",
+      "hypnos",
+      "teucer"
     ],
     "places": [
       "mount-ida",
@@ -396,7 +414,9 @@
       "hera",
       "apollo",
       "hector",
-      "ajax"
+      "ajax",
+      "iris",
+      "teucer"
     ],
     "places": [
       "mount-ida",
@@ -423,7 +443,8 @@
       "glaucus",
       "apollo",
       "hector",
-      "zeus"
+      "zeus",
+      "teucer"
     ],
     "places": [
       "achaean-camp",
@@ -474,7 +495,8 @@
       "achilles",
       "thetis",
       "athena",
-      "hephaestus"
+      "hephaestus",
+      "iris"
     ],
     "places": [
       "achaean-camp",
@@ -499,7 +521,8 @@
       "agamemnon",
       "odysseus",
       "thetis",
-      "athena"
+      "athena",
+      "briseis"
     ],
     "places": [
       "achaean-camp"
@@ -551,7 +574,9 @@
       "hephaestus",
       "hera",
       "poseidon",
-      "apollo"
+      "apollo",
+      "artemis",
+      "leto"
     ],
     "places": [
       "scamander"
@@ -577,7 +602,8 @@
       "hecuba",
       "athena",
       "andromache",
-      "apollo"
+      "apollo",
+      "deiphobus"
     ],
     "places": [
       "scaean-gate",
@@ -603,7 +629,9 @@
       "antilochus",
       "odysseus",
       "ajax",
-      "nestor"
+      "nestor",
+      "meriones",
+      "teucer"
     ],
     "places": [
       "achaean-camp"
@@ -629,7 +657,8 @@
       "zeus",
       "thetis",
       "hecuba",
-      "andromache"
+      "andromache",
+      "iris"
     ],
     "places": [
       "troy",
