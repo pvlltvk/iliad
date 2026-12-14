@@ -49,10 +49,14 @@ function sameScreen(a: Route | null, b: Route): boolean {
 }
 
 function adopt(result: Promise<() => void>, token: number): void {
-  result.then((dispose) => {
-    if (token === renderToken) cleanup = dispose;
-    else dispose();
-  });
+  result
+    .then((dispose) => {
+      if (token === renderToken) cleanup = dispose;
+      else dispose();
+    })
+    .catch(() => {
+      if (token === renderToken) renderNotFound(main, store.get().lang);
+    });
 }
 
 async function lazyRender<M>(token: number, loading: Promise<M>, run: (module: M) => Promise<() => void>): Promise<() => void> {
