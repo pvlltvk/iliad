@@ -27,7 +27,7 @@
 }
 
 .map-toggle input {
-  accent-color: var(--clay);
+  accent-color: var(--malachite);
 }
 
 .map-legend {
@@ -47,8 +47,8 @@
 }
 
 .map-notice {
-  background: var(--clay-pale);
-  border-left: 4px double var(--wine);
+  background: var(--lapis-pale);
+  border-left: 4px solid var(--lapis);
   padding: 0.4rem 0.75rem;
   font-size: 0.9rem;
 }
@@ -56,7 +56,7 @@
 .map {
   height: clamp(24rem, 68vh, 46rem);
   border: 4px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--clay), 5px 5px 0 var(--clay-4);
+  box-shadow: 5px 5px 0 var(--glaze);
   border-radius: var(--radius);
   background: var(--glaze) !important;
   font-family: var(--font-body);
@@ -64,11 +64,11 @@
 
 .map.leaflet-container .leaflet-control-attribution {
   background: var(--glaze);
-  color: var(--clay-pale);
+  color: var(--slip);
 }
 
 .map .leaflet-control-attribution a {
-  color: var(--clay-light);
+  color: var(--lapis-light);
   text-decoration: underline;
 }
 
@@ -98,13 +98,13 @@
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  background: var(--white);
+  background: var(--saffron);
   border: 3px solid var(--glaze);
   box-shadow: 0 0 0 2px var(--white);
 }
 
 .place-marker--probable .place-marker__dot {
-  background: var(--clay-pale);
+  background: var(--lapis-light);
   border-style: double;
   border-width: 4px;
 }
@@ -189,10 +189,9 @@
 .place-popup h3::after {
   content: '';
   display: block;
-  height: 12px;
+  height: 0;
   margin-top: 0.15rem;
-  background-color: var(--clay-4);
-  mask: var(--o-meander) repeat-x left center / auto 100%;
+  border-bottom: 2px solid var(--lapis);
 }
 
 .place-popup h3 {
@@ -247,7 +246,7 @@
   background: none;
   border: none;
   padding: 0;
-  color: var(--wine);
+  color: var(--link);
   text-decoration: underline;
   text-underline-offset: 0.15em;
   cursor: pointer;

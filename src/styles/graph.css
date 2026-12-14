@@ -1,6 +1,6 @@
 .graph-filters {
-  border: 3px double var(--glaze);
-  background: var(--clay-1) var(--grain);
+  border: 2px solid var(--lapis);
+  background: var(--lapis-pale);
   border-radius: var(--radius);
   padding: 0.5rem 0.9rem 0.7rem;
   margin: 0 0 var(--gap);
@@ -25,37 +25,143 @@
 }
 
 .graph-filter input {
-  accent-color: var(--clay);
+  accent-color: var(--malachite);
 }
 
 .graph-filter__swatch {
-  width: 1.6rem;
-  height: 0;
-  border-top: 3px solid var(--glaze);
+  flex: none;
+  width: 3rem;
+  height: 1.25rem;
 }
 
-.graph-filter--spouse .graph-filter__swatch { border-top: 4px solid var(--ochre); }
-.graph-filter--parent .graph-filter__swatch { border-top: 2px solid var(--glaze); }
-.graph-filter--sibling .graph-filter__swatch { border-top: 2px dotted var(--ink-muted); }
-.graph-filter--friend .graph-filter__swatch { border-top: 3px solid var(--clay); }
-.graph-filter--enemy .graph-filter__swatch { border-top: 2px dashed var(--wine); }
-.graph-filter--patron .graph-filter__swatch { border-top: 3px dotted var(--ochre); }
-.graph-filter--killed .graph-filter__swatch { border-top: 5px solid var(--wine); }
-
 .graph-canvas {
-  height: clamp(26rem, 70vh, 48rem);
-  background:
-    var(--grain),
-    radial-gradient(circle at 50% 45%, #f6ead5, #e6c99b 85%),
-    var(--slip-deep);
+  height: clamp(30rem, 85vh, 54rem);
+  background: radial-gradient(circle at 50% 45%, var(--slip), var(--graph-bg) 90%), var(--graph-bg);
   border: 4px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--clay), inset 0 0 0 6px var(--slip-deep), inset 0 0 0 7px var(--clay-4), 5px 5px 0 var(--glaze);
+  box-shadow: 5px 5px 0 var(--glaze);
   border-radius: var(--radius);
 }
 
 @media (max-width: 640px) {
   .graph-canvas {
-    height: clamp(30rem, 78vh, 48rem);
+    height: clamp(26rem, 70vh, 40rem);
+  }
+}
+
+.graph-focus {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 var(--gap);
+}
+
+.graph-focus select {
+  font: inherit;
+  min-width: 14rem;
+  max-width: 100%;
+  background: var(--slip);
+  color: var(--glaze);
+  border: 2px solid var(--lapis);
+  border-radius: var(--radius);
+  padding: 0.25rem 0.4rem;
+}
+
+.graph-stage {
+  position: relative;
+}
+
+.graph-focus-panel {
+  position: absolute;
+  top: 0.75rem;
+  width: min(20rem, 42%);
+  max-height: calc(100% - 1.5rem);
+  overflow-y: auto;
+  padding: 0.75rem 0.9rem 0.9rem;
+  background: var(--slip);
+  color: var(--glaze);
+  border: 3px solid var(--lapis-deep);
+  box-shadow: 4px 4px 0 var(--glaze);
+  z-index: 5;
+}
+
+.graph-focus-panel[hidden] {
+  display: none;
+}
+
+.graph-focus-panel--right {
+  right: 0.75rem;
+}
+
+.graph-focus-panel--left {
+  left: 0.75rem;
+}
+
+.graph-focus-panel h2 {
+  font-size: 1.25rem;
+  font-variant: normal;
+  margin: 0 0 0.5rem;
+  color: var(--lapis-deep);
+}
+
+.graph-focus-panel h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0.8rem 0 0.2rem;
+  font-size: 1rem;
+  font-variant: small-caps;
+}
+
+.graph-focus-panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 0.2rem;
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.95rem;
+}
+
+.graph-focus-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+}
+
+.graph-focus-panel__actions .button {
+  display: inline-block;
+  padding: 0.3rem 0.7rem;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.graph-focus-panel__actions a.button,
+.graph-focus-panel__actions a.button:hover {
+  color: var(--slip);
+}
+
+.graph-focus-group__note {
+  color: var(--ink-muted);
+}
+
+@media (max-width: 640px) {
+  .graph-focus-panel {
+    position: static;
+    width: auto;
+    max-height: none;
+    margin-top: 0.75rem;
+  }
+
+  .graph-focus select {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .graph-focus {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
   }
 }
 
@@ -93,18 +199,18 @@
 }
 
 .graph-node--achaean::before {
-  background: var(--clay);
+  background: var(--side-achaean);
   border-radius: 50%;
 }
 
 .graph-node--trojan::before {
-  background: var(--rf-black);
-  border-color: var(--clay);
+  background: var(--side-trojan);
+  border-color: var(--glaze);
   border-radius: 2px;
 }
 
 .graph-node--god::before {
-  background: var(--ochre);
+  background: var(--side-god);
   border-color: var(--glaze);
   transform: rotate(45deg) scale(0.85);
 }

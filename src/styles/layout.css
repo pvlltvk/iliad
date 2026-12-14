@@ -5,7 +5,7 @@
   background: var(--glaze) var(--grain-light);
   background-image: var(--grain-light), linear-gradient(180deg, var(--glaze-soft), var(--glaze) 40%, #0f0b08);
   color: var(--slip);
-  box-shadow: 0 2px 0 var(--ochre), 0 4px 10px rgb(26 20 16 / 0.35);
+  box-shadow: 0 2px 0 var(--saffron), 0 4px 10px rgb(26 20 16 / 0.35);
 }
 
 .site-header__bar {
@@ -22,13 +22,13 @@
   display: flex;
   align-items: baseline;
   gap: 0.6rem;
-  color: var(--clay-light);
+  color: var(--gold-light);
   text-decoration: none;
   margin-right: auto;
 }
 
 .site-brand:hover {
-  color: var(--clay-pale);
+  color: var(--saffron-pale);
 }
 
 .site-brand__title {
@@ -64,8 +64,8 @@
 
 .site-nav a:hover,
 .site-nav a[aria-current='page'] {
-  color: var(--clay-light);
-  border-bottom-color: var(--clay);
+  color: var(--saffron);
+  border-bottom-color: var(--saffron);
 }
 
 .site-controls {
@@ -77,8 +77,7 @@
 
 .lang-switch {
   display: inline-flex;
-  border: 1px solid var(--clay);
-  box-shadow: 0 0 0 1px var(--glaze), 0 0 0 2px var(--clay-4);
+  border: 1px solid var(--lapis-light);
   border-radius: var(--radius);
   overflow: hidden;
 }
@@ -93,7 +92,7 @@
 }
 
 .lang-switch a[aria-current='true'] {
-  background: var(--clay);
+  background: var(--saffron);
   color: var(--glaze);
 }
 
@@ -109,7 +108,7 @@
   font: inherit;
   background: var(--glaze-soft);
   color: var(--slip);
-  border: 1px solid var(--clay);
+  border: 1px solid var(--lapis-light);
   border-radius: var(--radius);
   padding: 0.15rem 0.35rem;
 }
@@ -198,14 +197,14 @@ main {
   height: 16px;
   margin-top: 0.7rem;
   max-width: 44rem;
-  background-color: var(--clay-4);
+  background-color: var(--lapis);
   mask: var(--o-wave) repeat-x left center / auto 100%;
 }
 
 .site-footer {
   background: var(--glaze);
   background-image: var(--grain-light), linear-gradient(180deg, #0f0b08, var(--glaze));
-  border-top: 3px solid var(--ochre);
+  border-top: 3px solid var(--saffron);
   color: var(--clay-pale);
   font-size: 0.9rem;
   text-align: center;
@@ -217,7 +216,7 @@ main {
 }
 
 .site-footer a {
-  color: var(--clay-light);
+  color: var(--lapis-light);
 }
 
 .site-footer a:hover {

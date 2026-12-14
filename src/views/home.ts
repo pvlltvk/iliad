@@ -6,11 +6,11 @@ import { band, ornamentPattern, svgEl, type OrnamentName } from '../ornament.ts'
 import { PROEM_GRC, PROEM_TRANSLATION } from '../proem.ts';
 import { bookLetterMark } from './shared.ts';
 
-const CARDS: { view: 'characters' | 'graph' | 'map' | 'about'; title: MessageKey; text: MessageKey; ornament: OrnamentName }[] = [
-  { view: 'characters', title: 'nav.characters', text: 'home.card.characters', ornament: 'meander' },
-  { view: 'graph', title: 'nav.graph', text: 'home.card.graph', ornament: 'palmette' },
-  { view: 'map', title: 'nav.map', text: 'home.card.map', ornament: 'wave' },
-  { view: 'about', title: 'nav.about', text: 'home.card.about', ornament: 'ivy' },
+const CARDS: { view: 'characters' | 'graph' | 'map' | 'about'; title: MessageKey; text: MessageKey }[] = [
+  { view: 'characters', title: 'nav.characters', text: 'home.card.characters' },
+  { view: 'graph', title: 'nav.graph', text: 'home.card.graph' },
+  { view: 'map', title: 'nav.map', text: 'home.card.map' },
+  { view: 'about', title: 'nav.about', text: 'home.card.about' },
 ];
 
 const AMPHORA =
@@ -70,24 +70,21 @@ function proem(lang: Lang): HTMLElement {
   return h(
     'section',
     { class: 'home-proem', testid: 'home-proem', 'aria-labelledby': 'home-proem-title' },
-    band('egg-dart', 'band--proem'),
     h('h2', { id: 'home-proem-title' }, t(lang, 'home.proem')),
     h('p', { class: 'home-proem__grc', lang: 'grc' }, PROEM_GRC),
     h('p', { class: 'home-proem__translation', lang }, translation.text),
     h('p', { class: 'home-proem__ref' }, bookLetterMark(1), `Il. 1.1 · ${translation.credit}`),
-    band('egg-dart', 'band--proem'),
   );
 }
 
 export function renderHome(container: HTMLElement, lang: Lang, book: number): void {
-  const cards = CARDS.map(({ view, title, text, ornament }) =>
+  const cards = CARDS.map(({ view, title, text }) =>
     h(
       'li',
       {},
       h(
         'a',
         { class: 'home-card', href: `#/${lang}/${view}`, testid: `home-link-${view}` },
-        band(ornament, 'home-card__band'),
         h('h3', {}, t(lang, title)),
         h('p', {}, t(lang, text)),
       ),
@@ -101,7 +98,6 @@ export function renderHome(container: HTMLElement, lang: Lang, book: number): vo
       h(
         'header',
         { class: 'home-hero' },
-        band('egg-dart', 'band--hero'),
         h(
           'div',
           { class: 'home-hero__body' },
