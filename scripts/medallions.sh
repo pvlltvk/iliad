@@ -1,0 +1,61 @@
+#!/usr/bin/env bash
+# Regenerates public/images/medallions/{id}.webp from public/images/characters/{id}.webp.
+# Each crop is a square: id x y size, in source pixels.
+set -euo pipefail
+
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+src="$root/public/images/characters"
+out="$root/public/images/medallions"
+mkdir -p "$out"
+
+crops=(
+  "achilles 150 10 280"
+  "aeneas 400 110 330"
+  "agamemnon 170 40 380"
+  "ajax 240 50 360"
+  "andromache 30 60 380"
+  "antenor 140 120 420"
+  "antilochus 120 270 420"
+  "aphrodite 90 80 360"
+  "apollo 260 120 300"
+  "ares 5 30 400"
+  "artemis 150 110 380"
+  "astyanax 280 150 300"
+  "athena 250 170 330"
+  "briseis 330 50 250"
+  "calchas 508 200 360"
+  "deiphobus 240 0 420"
+  "diomedes 150 310 380"
+  "glaucus 90 10 380"
+  "hector 235 120 300"
+  "hecuba 535 105 330"
+  "helen 40 90 400"
+  "hephaestus 50 260 380"
+  "hera 40 30 440"
+  "hermes 230 120 320"
+  "hypnos 60 250 380"
+  "idomeneus 60 20 560"
+  "iris 240 120 480"
+  "leto 240 270 400"
+  "menelaus 50 120 360"
+  "meriones 140 60 380"
+  "nestor 380 200 340"
+  "odysseus 300 180 260"
+  "pandarus 230 20 420"
+  "paris 10 15 500"
+  "patroclus 30 180 400"
+  "phoenix 430 120 420"
+  "polydamas 0 50 340"
+  "poseidon 190 300 340"
+  "priam 210 110 380"
+  "sarpedon 150 520 360"
+  "teucer 90 90 480"
+  "thersites 140 260 420"
+  "thetis 110 140 440"
+  "zeus 110 100 640"
+)
+
+for crop in "${crops[@]}"; do
+  read -r id x y size <<<"$crop"
+  magick "$src/$id.webp" -crop "${size}x${size}+${x}+${y}" +repage -resize 160x160 -quality 80 "$out/$id.webp"
+done

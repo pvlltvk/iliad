@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, type Page } from '@playwright/test';
 import {
   EXPECTED_CHARACTER_COUNT,
   characters,
@@ -114,6 +114,65 @@ test('the focus select drives the same panel and Escape clears it', async ({ pag
   await page.keyboard.press('Escape');
   await expect(page.getByTestId('graph-focus-panel')).toBeHidden();
   await expect(page.getByTestId('graph-focus-select')).toHaveValue('');
+});
+
+async function expectFocusedAtCentre(page: Page, id: string): Promise<void> {
+  const canvas = page.getByTestId('graph-canvas');
+  const box = await canvas.boundingBox();
+  const panelBox = await page.getByTestId('graph-focus-panel').boundingBox();
+  expect(box).not.toBeNull();
+  expect(panelBox).not.toBeNull();
+  const centreX = ((panelBox?.x ?? 0) - (box?.x ?? 0) - 8) / 2;
+  await expect
+    .poll(async () => {
+      const raw = JSON.parse((await canvas.getAttribute('data-node-positions')) ?? '{}') as Record<string, Point>;
+      const at = raw[id];
+      return at ? Math.hypot(at.x - centreX, at.y - (box?.height ?? 0) / 2) : Infinity;
+    })
+    .toBeLessThan(8);
+}
+
+test('focusing Hector lists his connections and glides him to the centre of the area left of the panel', async ({ page }) => {
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  await page.getByTestId('graph-focus-select').selectOption('hector');
+  const panel = page.getByTestId('graph-focus-panel');
+  for (const name of ['Priam', 'Andromache', 'Achilles']) await expect(panel.getByRole('link', { name }).first()).toBeVisible();
+  await expectFocusedAtCentre(page, 'hector');
+  const hectorLinks = new Set(
+    visibleRelations(24)
+      .filter((rel) => rel.from === 'hector' || rel.to === 'hector')
+      .map((rel) => (rel.from === 'hector' ? rel.to : rel.from)),
+  );
+  await expect(page.getByTestId('graph-canvas')).toHaveAttribute('data-nodes', String(hectorLinks.size + 1));
+});
+
+test('tapping a neighbour while focused re-centres on it', async ({ page }) => {
+  await page.goto('/#/en/graph');
+  await waitForGraph(page);
+  await page.getByTestId('graph-focus-select').selectOption('hector');
+  await expectFocusedAtCentre(page, 'hector');
+  const canvas = page.getByTestId('graph-canvas');
+  const positions = JSON.parse((await canvas.getAttribute('data-node-positions')) ?? '{}') as Record<string, Point>;
+  const { x, y } = positionOf(positions, 'priam');
+  await canvas.click({ position: { x, y } });
+  await expect(page.getByTestId('graph-focus-select')).toHaveValue('priam');
+  await expectFocusedAtCentre(page, 'priam');
+});
+
+test.describe('reduced motion', () => {
+  test.use({ reducedMotion: 'reduce' });
+
+  test('focus still works and ends at the centre, and Escape returns to the full ring', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    await expect(page.getByTestId('graph-canvas')).toHaveAttribute('data-nodes', String(characters.length));
+    await page.getByTestId('graph-focus-select').selectOption('hector');
+    await expect(page.getByTestId('graph-focus-panel')).toContainText('Hector');
+    await expectFocusedAtCentre(page, 'hector');
+    await page.keyboard.press('Escape');
+    await expect(page.getByTestId('graph-canvas')).toHaveAttribute('data-nodes', String(characters.length));
+  });
 });
 
 test.describe('narrow viewport', () => {

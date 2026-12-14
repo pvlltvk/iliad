@@ -1,38 +1,51 @@
 import type { RelationType, Side } from '../data/types.ts';
 
 export const COLORS = {
-  clay: '#c8682f',
+  clay: '#c4703a',
   clayLight: '#e09a5f',
-  slip: '#f6ead5',
   glaze: '#1a1410',
-  rfBlack: '#14100d',
-  ochre: '#c4912f',
-  white: '#f4ecd8',
-  wine: '#7a2318',
-  muted: '#6e5a48',
-  lapis: '#2457b0',
-  tyrian: '#6b2d8f',
-  saffron: '#e8a91a',
-  saffronDeep: '#7d6a00',
-  malachite: '#1b7f45',
-  rose: '#c2185b',
-  vermilion: '#bf4a10',
+  glazeSoft: '#3a2c22',
+  cream: '#f4ead6',
+  muted: '#8b7c6d',
 };
 
-/** The darkest point of the `.graph-canvas` background gradient; relation colours are checked against it. */
-export const CANVAS_BACKGROUND = '#ead6b5';
+/** The flat canvas fill; relation colours are checked against it and against the lifted centre. */
+export const CANVAS_BACKGROUND = '#1f1812';
+export const CANVAS_LIFT = '#2b2119';
 
-export const SIDE_FILL: Record<Side, string> = {
-  achaean: COLORS.lapis,
-  trojan: COLORS.tyrian,
-  god: COLORS.saffron,
+export interface SideRim {
+  color: string;
+  width: number;
+  style: 'solid' | 'double';
+  hairline: boolean;
+}
+
+export const SIDE_RIM: Record<Side, SideRim> = {
+  achaean: { color: COLORS.clay, width: 4, style: 'solid', hairline: false },
+  trojan: { color: COLORS.glaze, width: 4, style: 'solid', hairline: true },
+  god: { color: COLORS.cream, width: 5, style: 'double', hairline: false },
 };
 
-export const SIDE_SHAPE: Record<Side, string> = {
-  achaean: 'ellipse',
-  trojan: 'round-rectangle',
-  god: 'round-diamond',
+const SIDE_DISC: Record<Side, { fill: string; ink: string }> = {
+  achaean: { fill: COLORS.clay, ink: COLORS.glaze },
+  trojan: { fill: COLORS.glazeSoft, ink: COLORS.cream },
+  god: { fill: COLORS.cream, ink: COLORS.glaze },
 };
+
+export function medallionUrl(id: string): string {
+  return `images/medallions/${id}.webp`;
+}
+
+/** A flat side-coloured disc with the Greek initial, used when a medallion fails to load. */
+export function fallbackMedallion(side: Side, greekName: string): string {
+  const { fill, ink } = SIDE_DISC[side];
+  const initial = [...greekName.normalize('NFD')][0] ?? '';
+  const svg =
+    `<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">` +
+    `<rect width="160" height="160" fill="${fill}"/>` +
+    `<text x="80" y="108" font-size="92" text-anchor="middle" fill="${ink}" font-family="Gentium Book Plus, EB Garamond, serif">${initial}</text></svg>`;
+  return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+}
 
 export const RELATION_TYPES: RelationType[] = ['parent', 'spouse', 'sibling', 'friend', 'enemy', 'patron', 'killed'];
 
@@ -62,13 +75,13 @@ export interface EdgeStyle {
 }
 
 export const EDGE_STYLE: Record<RelationType, EdgeStyle> = {
-  parent: { color: COLORS.glaze, pattern: 'solid', mark: 'triangle' },
-  spouse: { color: COLORS.tyrian, pattern: 'heavy', mark: 'none' },
-  sibling: { color: COLORS.lapis, pattern: 'dotted', mark: 'none' },
-  friend: { color: COLORS.malachite, pattern: 'long-dash', mark: 'none' },
-  enemy: { color: COLORS.vermilion, pattern: 'short-dash', mark: 'none' },
-  patron: { color: COLORS.saffronDeep, pattern: 'dash-dot', mark: 'triangle-backcurve' },
-  killed: { color: COLORS.rose, pattern: 'bold-dash', mark: 'tee' },
+  parent: { color: '#f4ead6', pattern: 'solid', mark: 'triangle' },
+  spouse: { color: '#e8cf7f', pattern: 'heavy', mark: 'none' },
+  sibling: { color: '#8b7c6d', pattern: 'dotted', mark: 'none' },
+  friend: { color: '#eca455', pattern: 'long-dash', mark: 'none' },
+  enemy: { color: '#c2482f', pattern: 'short-dash', mark: 'none' },
+  patron: { color: '#a06e22', pattern: 'dash-dot', mark: 'triangle-backcurve' },
+  killed: { color: '#dd7a4a', pattern: 'bold-dash', mark: 'tee' },
 };
 
 export interface EdgeData {
@@ -93,20 +106,29 @@ export interface Metrics {
   fontSize: number;
 }
 
-export const RING_METRICS: Metrics = { node: 40, labelWidth: 160, labelHeight: 44, fontSize: 19 };
-export const EGO_METRICS: Metrics = { node: 36, labelWidth: 84, labelHeight: 38, fontSize: 16 };
+export const RING_METRICS: Metrics = { node: 96, labelWidth: 190, labelHeight: 58, fontSize: 23 };
+
+export interface FocusMetrics extends Metrics {
+  centre: number;
+  slot: number;
+  centreLabelHeight: number;
+}
+
+/** Focus layout sizes, in rendered pixels; the view scales them to the current zoom. */
+export const FOCUS_METRICS: FocusMetrics = { node: 58, centre: 88, labelWidth: 112, labelHeight: 18, fontSize: 13, slot: 76, centreLabelHeight: 38 };
+export const FOCUS_NARROW_METRICS: FocusMetrics = { node: 44, centre: 70, labelWidth: 84, labelHeight: 18, fontSize: 13, slot: 52, centreLabelHeight: 38 };
+
+export const LINE_HEIGHT = 1.25;
+const FOCUS_RING_GAP = 14;
 
 const LABEL_GAP = 6;
 const MAX_TIERS = 7;
 const GROUP_GAP_DEGREES = 8;
 const VERTICAL_LABEL_COS = 0.5;
-const EGO_SLOT = 50;
-const EGO_MIN_RADIUS = 95;
-const EGO_ASPECT_X = 0.7;
-const EGO_ASPECT_Y = 1.3;
-const EGO_TYPE_GAP_SLOTS = 0.3;
+const TYPE_GAP_SLOTS = 0.3;
+const SIDE_ORDER: Side[] = ['achaean', 'trojan', 'god'];
 
-const RING = { rx: 740, ry: 480 };
+const RING = { rx: 1000, ry: 480 };
 
 export interface Box {
   x0: number;
@@ -127,6 +149,8 @@ export interface RingNode {
   y: number;
   width: number;
   label: LabelPlacement;
+  size?: number;
+  height?: number;
 }
 
 export interface Link {
@@ -134,14 +158,14 @@ export interface Link {
   to: string;
 }
 
-export function nodeBox({ x, y }: { x: number; y: number }, metrics: Metrics = RING_METRICS): Box {
-  const half = metrics.node / 2;
+export function nodeBox({ x, y, size }: { x: number; y: number; size?: number }, metrics: Metrics = RING_METRICS): Box {
+  const half = (size ?? metrics.node) / 2;
   return { x0: x - half, y0: y - half, x1: x + half, y1: y + half };
 }
 
-export function labelBox({ x, y, label, width }: RingNode, metrics: Metrics = RING_METRICS): Box {
-  const half = metrics.node / 2;
-  const height = metrics.labelHeight;
+export function labelBox({ x, y, label, width, size, height: boxHeight }: RingNode, metrics: Metrics = RING_METRICS): Box {
+  const half = (size ?? metrics.node) / 2;
+  const height = boxHeight ?? metrics.labelHeight;
   if (label.halign === 'center') {
     const x0 = x - width / 2;
     return label.valign === 'top'
@@ -221,14 +245,16 @@ interface Seat {
   width: number;
   vertical: boolean;
   top: boolean;
+  size?: number;
+  height?: number;
 }
 
 /** Puts each label at the first free spot: outward first, then pushed further out in tiers, then beside the node. */
 function placeLabels(seats: Seat[], metrics: Metrics, placed: Box[]): Map<string, RingNode> {
-  const tierStep = metrics.labelHeight + 4;
   const intersects = (a: Box, b: Box) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
   const positions = new Map<string, RingNode>();
-  for (const { id, x, y, width, vertical, top } of seats) {
+  for (const { id, x, y, width, vertical, top, size, height } of seats) {
+    const tierStep = (height ?? metrics.labelHeight) + 4;
     const above: LabelPlacement[] = Array.from({ length: MAX_TIERS }, (_, tier) => ({
       halign: 'center',
       valign: top ? 'top' : 'bottom',
@@ -237,21 +263,21 @@ function placeLabels(seats: Seat[], metrics: Metrics, placed: Box[]): Map<string
     }));
     const beside: LabelPlacement[] = [{ halign: x < 0 ? 'left' : 'right', valign: 'center', marginX: (x < 0 ? -1 : 1) * LABEL_GAP, marginY: 0 }];
     const candidates = vertical ? [...above, ...beside] : [...beside, ...above];
-    const own = nodeBox({ x, y }, metrics);
+    const own = nodeBox({ x, y, size }, metrics);
     const fits = (label: LabelPlacement) => {
-      const box = labelBox({ x, y, label, width }, metrics);
+      const box = labelBox({ x, y, label, width, size, height }, metrics);
       return !placed.some((other) => !(other.x0 === own.x0 && other.y0 === own.y0) && intersects(box, other));
     };
     const label = candidates.find(fits) ?? candidates[0];
     if (!label) continue;
-    placed.push(labelBox({ x, y, label, width }, metrics));
-    positions.set(id, { x, y, width, label });
+    placed.push(labelBox({ x, y, label, width, size, height }, metrics));
+    positions.set(id, { x, y, width, label, ...(size === undefined ? {} : { size }), ...(height === undefined ? {} : { height }) });
   }
   return positions;
 }
 
 /**
- * Deterministic ring layout: gods on the top arc, Trojans then Achaeans clockwise after them. Related characters sit
+ * Deterministic ring layout, spaced evenly along the ellipse: gods on the top arc, Trojans then Achaeans clockwise after them. Related characters sit
  * next to each other, and labels sit outside the ring (above or below near the top and bottom, beside it elsewhere).
  */
 export function layoutPositions(nodes: { id: string; side: Side; labelWidth?: number }[], links: Link[] = []): Map<string, RingNode> {
@@ -272,7 +298,8 @@ export function layoutPositions(nodes: { id: string; side: Side; labelWidth?: nu
     const members = arrange(groups[side], links);
     const span = (available * members.length) / total;
     members.forEach((id, i) => {
-      const t = ((angle + ((i + 0.5) * span) / members.length) * Math.PI) / 180;
+      const turn = (angle + 90 + ((i + 0.5) * span) / members.length) / 360;
+      const t = ellipseParameter(rx, ry, ((turn % 1) + 1) % 1);
       const nx = Math.cos(t) / rx;
       const ny = Math.sin(t) / ry;
       const length = Math.hypot(nx, ny);
@@ -283,14 +310,25 @@ export function layoutPositions(nodes: { id: string; side: Side; labelWidth?: nu
   return placeLabels(seats, metrics, seats.map((seat) => nodeBox(seat, metrics)));
 }
 
-/** Ellipse parameter, measured clockwise from the top, at `fraction` of the perimeter, so equal steps are equally spaced. */
-function ellipseParameter(rx: number, ry: number, fraction: number): number {
+function ellipseLengths(rx: number, ry: number): number[] {
   const steps = 720;
   const lengths = [0];
   for (let i = 1; i <= steps; i += 1) {
     const t = -Math.PI / 2 + ((i - 0.5) / steps) * 2 * Math.PI;
     lengths.push((lengths[i - 1] ?? 0) + Math.hypot(rx * Math.sin(t), ry * Math.cos(t)));
   }
+  return lengths;
+}
+
+function ellipsePerimeter(rx: number, ry: number): number {
+  const lengths = ellipseLengths(rx, ry);
+  return ((lengths[lengths.length - 1] ?? 0) * 2 * Math.PI) / (lengths.length - 1);
+}
+
+/** Ellipse parameter, measured clockwise from the top, at `fraction` of the perimeter, so equal steps are equally spaced. */
+function ellipseParameter(rx: number, ry: number, fraction: number): number {
+  const steps = 720;
+  const lengths = ellipseLengths(rx, ry);
   const target = fraction * (lengths[steps] ?? 1);
   const index = lengths.findIndex((length) => length >= target);
   const before = lengths[index - 1] ?? 0;
@@ -299,46 +337,95 @@ function ellipseParameter(rx: number, ry: number, fraction: number): number {
   return -Math.PI / 2 + ((index - 1 + along) / steps) * 2 * Math.PI;
 }
 
+export const FOCUS_ASPECT_NARROW = 0.4;
+
+/** Ellipse aspect (width over height) for a wide canvas: slightly squarer than the canvas, so labels stay clear of the side panel. */
+export function focusAspect(width: number, height: number): number {
+  return Math.min(1.2, Math.max(0.7, (width / Math.max(height, 1)) * 0.55));
+}
+
 /**
- * Ego layout for narrow screens: the centre node in the middle and its neighbours on a tall ellipse, grouped by relation type
- * in legend order so each type fills one contiguous arc.
+ * Focus layout: the centre node at the origin and its neighbours on an ellipse of the given aspect around it, grouped by
+ * relation type in legend order and then by side, so each type fills one contiguous arc. Sizes follow `metrics` (the
+ * centre is larger than its neighbours) and labels sit outside the ring.
  */
-export function egoLayout(
+export function focusLayout(
   centre: { id: string; labelWidth?: number },
-  neighbours: { id: string; type: RelationType; labelWidth?: number }[],
+  neighbours: { id: string; type: RelationType; side: Side; labelWidth?: number }[],
+  aspect: number,
+  metrics: FocusMetrics = FOCUS_METRICS,
 ): Map<string, RingNode> {
-  const metrics = EGO_METRICS;
   const ordered = neighbours
     .map((neighbour, index) => ({ neighbour, index }))
-    .sort((a, b) => RELATION_TYPES.indexOf(a.neighbour.type) - RELATION_TYPES.indexOf(b.neighbour.type) || a.index - b.index)
+    .sort(
+      (a, b) =>
+        RELATION_TYPES.indexOf(a.neighbour.type) - RELATION_TYPES.indexOf(b.neighbour.type) ||
+        SIDE_ORDER.indexOf(a.neighbour.side) - SIDE_ORDER.indexOf(b.neighbour.side) ||
+        a.index - b.index,
+    )
     .map(({ neighbour }) => neighbour);
   const typeBreaks = ordered.filter((neighbour, i) => i > 0 && neighbour.type !== ordered[i - 1]?.type).length;
-  const slots = ordered.length + typeBreaks * EGO_TYPE_GAP_SLOTS;
-  const radius = Math.max(EGO_MIN_RADIUS, (slots * EGO_SLOT) / (2 * Math.PI));
+  const slots = Math.max(ordered.length + typeBreaks * TYPE_GAP_SLOTS, 1);
+  const clearX = (metrics.centre + metrics.node) / 2 + FOCUS_RING_GAP;
+  const clearY = clearX + metrics.centreLabelHeight + FOCUS_RING_GAP;
+  const scale = Math.max((slots * metrics.slot) / ellipsePerimeter(aspect, 1), clearX / aspect, clearY);
   const widthOf = (labelWidth?: number) => Math.min(labelWidth ?? metrics.labelWidth, metrics.labelWidth);
 
   const seats: Seat[] = [];
   let slot = 0;
   ordered.forEach((neighbour, i) => {
-    if (i > 0 && neighbour.type !== ordered[i - 1]?.type) slot += EGO_TYPE_GAP_SLOTS;
-    const t = ellipseParameter(EGO_ASPECT_X, EGO_ASPECT_Y, (slot + 0.5) / slots);
+    if (i > 0 && neighbour.type !== ordered[i - 1]?.type) slot += TYPE_GAP_SLOTS;
+    const t = ellipseParameter(aspect, 1, (slot + 0.5) / slots);
     slot += 1;
-    const nx = Math.cos(t) / EGO_ASPECT_X;
-    const ny = Math.sin(t) / EGO_ASPECT_Y;
+    const nx = Math.cos(t) / aspect;
+    const ny = Math.sin(t);
     const length = Math.hypot(nx, ny);
     seats.push({
       id: neighbour.id,
-      x: radius * EGO_ASPECT_X * Math.cos(t),
-      y: radius * EGO_ASPECT_Y * Math.sin(t),
+      x: scale * aspect * Math.cos(t),
+      y: scale * Math.sin(t),
       width: widthOf(neighbour.labelWidth),
       vertical: Math.abs(nx / length) <= VERTICAL_LABEL_COS,
       top: ny < 0,
     });
   });
 
-  const centreWidth = widthOf(centre.labelWidth);
-  const centreSeat: Seat = { id: centre.id, x: 0, y: 0, width: centreWidth, vertical: true, top: false };
+  const centreSeat: Seat = { id: centre.id, x: 0, y: 0, width: widthOf(centre.labelWidth), vertical: true, top: false, size: metrics.centre, height: metrics.centreLabelHeight };
   const placed = [nodeBox(centreSeat, metrics), ...seats.map((seat) => nodeBox(seat, metrics))];
   const centred = placeLabels([centreSeat], metrics, placed);
   return new Map([...centred, ...placeLabels(seats, metrics, placed)]);
+}
+
+export interface TextPlacement {
+  halign: LabelPlacement['halign'];
+  valign: LabelPlacement['valign'];
+  marginX: number;
+  marginY: number;
+}
+
+/**
+ * Cytoscape draws one label per node, so the Greek gloss is a second label on a point node at the same position. This
+ * splits a placed label block into the two text placements, `size` being the current node diameter.
+ */
+export function splitLabel(label: LabelPlacement, size: number, lineHeight: number, glossed: boolean): { name: TextPlacement; gloss: TextPlacement } {
+  const half = size / 2;
+  const lines = glossed ? 2 : 1;
+  const { halign, valign, marginX, marginY } = label;
+  if (halign === 'center') {
+    if (valign === 'top') {
+      return {
+        name: { halign, valign, marginX, marginY: marginY - (lines - 1) * lineHeight },
+        gloss: { halign, valign, marginX, marginY: marginY - half },
+      };
+    }
+    return {
+      name: { halign, valign, marginX, marginY },
+      gloss: { halign, valign, marginX, marginY: marginY + half + lineHeight },
+    };
+  }
+  const edge = halign === 'right' ? half : -half;
+  return {
+    name: { halign, valign, marginX, marginY: glossed ? -lineHeight / 2 : 0 },
+    gloss: { halign, valign, marginX: marginX + edge, marginY: lineHeight / 2 },
+  };
 }

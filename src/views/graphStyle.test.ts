@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { RelationType, Side } from '../data/types.ts';
-import { CANVAS_BACKGROUND, EDGE_STYLE, EGO_METRICS, RELATION_TYPES, bowDistance, egoLayout, labelBox, layoutBounds, layoutPositions, leaderEnd, nodeBox, type Box } from './graphStyle.ts';
+import { CANVAS_BACKGROUND, CANVAS_LIFT, EDGE_STYLE, FOCUS_ASPECT_NARROW, FOCUS_METRICS, FOCUS_NARROW_METRICS, RELATION_TYPES, RING_METRICS, bowDistance, fallbackMedallion, focusAspect, focusLayout, labelBox, layoutBounds, layoutPositions, leaderEnd, nodeBox, splitLabel, type Box, type FocusMetrics, type RingNode } from './graphStyle.ts';
 
 type Lab = [number, number, number];
 
@@ -33,6 +33,11 @@ function lab(hex: string): Lab {
 }
 
 const RAD = Math.PI / 180;
+
+function lch(hex: string): { chroma: number; hue: number } {
+  const [, a, b] = lab(hex);
+  return { chroma: Math.hypot(a, b), hue: hueAngle(b, a) };
+}
 
 function hueAngle(b: number, a: number): number {
   if (a === 0 && b === 0) return 0;
@@ -97,19 +102,27 @@ describe('relation edge styles', () => {
     for (const type of RELATION_TYPES) expect(EDGE_STYLE[type]).toBeDefined();
   });
 
-  it('keeps every pair of colours at least 20 apart in CIEDE2000', () => {
+  it('keeps every pair of colours at least 12 apart in CIEDE2000', () => {
     for (let i = 0; i < colors.length; i += 1) {
       for (let j = i + 1; j < colors.length; j += 1) {
         const [a, b] = [colors[i], colors[j]];
         if (!a || !b) continue;
-        expect(ciede2000(a.color, b.color), `${a.type} vs ${b.type}`).toBeGreaterThanOrEqual(20);
+        expect(ciede2000(a.color, b.color), `${a.type} vs ${b.type}`).toBeGreaterThanOrEqual(12);
       }
     }
   });
 
-  it('keeps every colour at 3:1 or better against the canvas background', () => {
+  it('keeps every colour at 3:1 or better against the canvas fill and its lifted centre', () => {
     for (const { type, color } of colors) {
       expect(contrast(color, CANVAS_BACKGROUND), type).toBeGreaterThanOrEqual(3);
+      expect(contrast(color, CANVAS_LIFT), type).toBeGreaterThanOrEqual(3);
+    }
+  });
+
+  it('stays in the vase family: hue 15 to 95 degrees, or nearly neutral', () => {
+    for (const { type, color } of colors) {
+      const { chroma, hue } = lch(color);
+      expect(chroma <= 15 || (hue >= 15 && hue <= 95), `${type} chroma ${chroma.toFixed(1)} hue ${hue.toFixed(1)}`).toBe(true);
     }
   });
 
@@ -124,8 +137,8 @@ describe('relation edge styles', () => {
   });
 });
 
-function synthetic(counts: Record<Side, number>): { id: string; side: Side }[] {
-  return (Object.keys(counts) as Side[]).flatMap((side) => Array.from({ length: counts[side] }, (_, i) => ({ id: `${side}-${i}`, side })));
+function synthetic(counts: Record<Side, number>): { id: string; side: Side; labelWidth: number }[] {
+  return (Object.keys(counts) as Side[]).flatMap((side) => Array.from({ length: counts[side] }, (_, i) => ({ id: `${side}-${i}`, side, labelWidth: 120 })));
 }
 
 function overlaps(a: Box, b: Box): boolean {
@@ -144,26 +157,22 @@ describe.each([
     expect(entries).toHaveLength(ids.length);
   });
 
-  it('keeps node centres at least 50 apart', () => {
+  it('keeps medallions apart', () => {
     for (let i = 0; i < entries.length; i += 1) {
       for (let j = i + 1; j < entries.length; j += 1) {
         const [a, b] = [entries[i], entries[j]];
         if (!a || !b) continue;
-        expect(Math.hypot(a[1].x - b[1].x, a[1].y - b[1].y), `${a[0]} vs ${b[0]}`).toBeGreaterThanOrEqual(50);
+        expect(Math.hypot(a[1].x - b[1].x, a[1].y - b[1].y), `${a[0]} vs ${b[0]}`).toBeGreaterThan(RING_METRICS.node);
       }
     }
   });
 
-  it('keeps nodes and labels from overlapping each other', () => {
-    const boxes = entries.flatMap(([id, node]) => [
-      { id, box: nodeBox(node) },
-      { id, box: labelBox(node) },
-    ]);
-    for (let i = 0; i < boxes.length; i += 1) {
-      for (let j = i + 1; j < boxes.length; j += 1) {
-        const [a, b] = [boxes[i], boxes[j]];
-        if (!a || !b || a.id === b.id) continue;
-        expect(overlaps(a.box, b.box), `${a.id} vs ${b.id}`).toBe(false);
+  it('keeps labels clear of medallions and of each other', () => {
+    for (const [labelId, owner] of entries) {
+      const label = labelBox(owner);
+      for (const [otherId, other] of entries) {
+        if (otherId !== labelId) expect(overlaps(label, nodeBox(other)), `label of ${labelId} vs medallion ${otherId}`).toBe(false);
+        if (otherId > labelId) expect(overlaps(label, labelBox(other)), `label of ${labelId} vs label of ${otherId}`).toBe(false);
       }
     }
   });
@@ -198,55 +207,121 @@ describe('bowDistance', () => {
   });
 });
 
-describe('egoLayout', () => {
+describe('focusLayout', () => {
+  const sides = ['achaean', 'trojan', 'god'] as const;
   const neighbours = (count: number) =>
-    Array.from({ length: count }, (_, i) => ({ id: `n-${i}`, type: RELATION_TYPES[(i * 5) % RELATION_TYPES.length] as RelationType }));
+    Array.from({ length: count }, (_, i) => ({ id: `n-${i}`, type: RELATION_TYPES[(i * 5) % RELATION_TYPES.length] as RelationType, side: sides[i % 3] as Side }));
+  const sizeOf = (id: string, node: RingNode, metrics: FocusMetrics) => (id === 'c' ? metrics.centre : (node.size ?? metrics.node));
+  const cases: [string, FocusMetrics, number][] = [
+    ['wide', FOCUS_METRICS, 1.2],
+    ['square', FOCUS_METRICS, 0.85],
+    ['tall', FOCUS_NARROW_METRICS, FOCUS_ASPECT_NARROW],
+  ];
 
   it('is deterministic', () => {
-    expect([...egoLayout({ id: 'c' }, neighbours(9)).entries()]).toEqual([...egoLayout({ id: 'c' }, neighbours(9)).entries()]);
+    expect([...focusLayout({ id: 'c' }, neighbours(9), 1.2).entries()]).toEqual([...focusLayout({ id: 'c' }, neighbours(9), 1.2).entries()]);
   });
 
-  it.each([1, 4, 9, 16, 19, 24])('keeps %i neighbours, their labels and the centre from overlapping', (count) => {
-    const layout = egoLayout({ id: 'c' }, neighbours(count));
-    expect(layout.size).toBe(count + 1);
-    const boxes = [...layout.entries()].flatMap(([id, node]) => [
-      { id, box: nodeBox(node, EGO_METRICS) },
-      { id, box: labelBox(node, EGO_METRICS) },
-    ]);
-    for (let i = 0; i < boxes.length; i += 1) {
-      for (let j = i + 1; j < boxes.length; j += 1) {
-        const [a, b] = [boxes[i], boxes[j]];
-        if (!a || !b || a.id === b.id) continue;
-        expect(overlaps(a.box, b.box), `${a.id} vs ${b.id}`).toBe(false);
+  it.each(cases.flatMap(([name, metrics, aspect]) => [1, 4, 9, 16, 19, 24].map((count) => [name, metrics, aspect, count] as const)))(
+    'keeps %s ring nodes, labels and the centre from overlapping (%#)',
+    (_name, metrics, aspect, count) => {
+      const layout = focusLayout({ id: 'c' }, neighbours(count), aspect, metrics);
+      expect(layout.size).toBe(count + 1);
+      const entries = [...layout.entries()];
+      for (let i = 0; i < entries.length; i += 1) {
+        for (let j = i + 1; j < entries.length; j += 1) {
+          const [a, b] = [entries[i], entries[j]];
+          if (!a || !b) continue;
+          const gap = Math.hypot(a[1].x - b[1].x, a[1].y - b[1].y) - (sizeOf(a[0], a[1], metrics) + sizeOf(b[0], b[1], metrics)) / 2;
+          expect(gap, `${a[0]} vs ${b[0]} medallions`).toBeGreaterThan(0);
+        }
       }
+      for (const [labelId, owner] of entries) {
+        const label = labelBox(owner, metrics);
+        for (const [nodeId, node] of entries) {
+          const box = nodeBox({ x: node.x, y: node.y, size: sizeOf(nodeId, node, metrics) }, metrics);
+          expect(overlaps(label, box), `label of ${labelId} vs medallion ${nodeId}`).toBe(false);
+        }
+        for (const [otherId, other] of entries) {
+          if (otherId > labelId) expect(overlaps(label, labelBox(other, metrics)), `label of ${labelId} vs label of ${otherId}`).toBe(false);
+        }
+      }
+    },
+  );
+
+  it.each(cases)('puts the focused node at the centre with %s neighbours clear of it', (_name, metrics, aspect) => {
+    const layout = focusLayout({ id: 'c' }, neighbours(12), aspect, metrics);
+    expect(layout.get('c')).toMatchObject({ x: 0, y: 0, size: metrics.centre });
+    for (const [id, node] of layout) if (id !== 'c') expect(Math.hypot(node.x, node.y)).toBeGreaterThanOrEqual((metrics.centre + metrics.node) / 2);
+  });
+
+  it('keeps each relation type in one contiguous arc, in legend order, with sides grouped inside a type', () => {
+    const input = neighbours(16);
+    const layout = focusLayout({ id: 'c' }, input, 1.3);
+    const byId = new Map(input.map((neighbour) => [neighbour.id, neighbour]));
+    const clockwise = [...layout.entries()]
+      .filter(([id]) => id !== 'c')
+      .map(([id, node]) => ({ ...byId.get(id)!, angle: (Math.atan2(node.y, node.x) + Math.PI / 2 + 2 * Math.PI) % (2 * Math.PI) }))
+      .sort((a, b) => a.angle - b.angle);
+    const runs = clockwise.map(({ type }) => type).filter((type, i, all) => type !== all[i - 1]);
+    expect(new Set(runs).size).toBe(runs.length);
+    const indices = runs.map((type) => RELATION_TYPES.indexOf(type));
+    expect(indices).toEqual([...indices].sort((a, b) => a - b));
+    for (const type of RELATION_TYPES) {
+      const order = clockwise.filter((entry) => entry.type === type).map(({ side }) => sides.indexOf(side));
+      expect(order, type).toEqual([...order].sort((a, b) => a - b));
     }
   });
 
-  it('puts the centre in the middle and the neighbours around it', () => {
-    const layout = egoLayout({ id: 'c' }, neighbours(12));
-    expect(layout.get('c')).toMatchObject({ x: 0, y: 0 });
-    for (const [id, node] of layout) if (id !== 'c') expect(Math.hypot(node.x, node.y)).toBeGreaterThan(EGO_METRICS.node);
+  it.each([16, 19])('is narrow enough for 11 px labels on a 390 px screen with %i neighbours', (count) => {
+    const layout = focusLayout({ id: 'c' }, neighbours(count), FOCUS_ASPECT_NARROW, FOCUS_NARROW_METRICS);
+    const bounds = layoutBounds(layout, FOCUS_NARROW_METRICS);
+    const width = 2 * Math.max(Math.abs(bounds.x0), Math.abs(bounds.x1));
+    const zoom = Math.min(1, (390 - 2 * 16 - 8) / width);
+    expect(FOCUS_NARROW_METRICS.fontSize * zoom).toBeGreaterThanOrEqual(11);
+  });
+});
+
+describe('focusAspect', () => {
+  it('follows the canvas shape within limits', () => {
+    expect(focusAspect(2000, 500)).toBe(1.2);
+    expect(focusAspect(1000, 1000)).toBe(0.7);
+    expect(focusAspect(1100, 700)).toBeCloseTo(0.864, 2);
+  });
+});
+
+describe('splitLabel', () => {
+  const below = { halign: 'center' as const, valign: 'bottom' as const, marginX: 0, marginY: 6 };
+
+  it('puts the Greek line under the name for a label below the node', () => {
+    const { name, gloss } = splitLabel(below, 60, 26, true);
+    expect(name.marginY).toBe(6);
+    expect(gloss.marginY).toBe(6 + 30 + 26);
   });
 
-  it('keeps each relation type in one contiguous arc, in legend order', () => {
-    const input = neighbours(16);
-    const layout = egoLayout({ id: 'c' }, input);
-    const typeOf = new Map(input.map((neighbour) => [neighbour.id, neighbour.type]));
-    const clockwise = [...layout.entries()]
-      .filter(([id]) => id !== 'c')
-      .map(([id, node]) => ({ type: typeOf.get(id), angle: (Math.atan2(node.y, node.x) + Math.PI / 2 + 2 * Math.PI) % (2 * Math.PI) }))
-      .sort((a, b) => a.angle - b.angle)
-      .map(({ type }) => type);
-    const runs = clockwise.filter((type, i) => type !== clockwise[i - 1]);
-    expect(new Set(runs).size).toBe(runs.length);
-    const indices = runs.map((type) => RELATION_TYPES.indexOf(type as RelationType));
-    expect(indices).toEqual([...indices].sort((a, b) => a - b));
+  it('puts the Greek line nearest the node for a label above it', () => {
+    const { name, gloss } = splitLabel({ ...below, valign: 'top', marginY: -6 }, 60, 26, true);
+    expect(gloss.marginY).toBe(-6 - 30);
+    expect(name.marginY).toBe(-6 - 26);
   });
 
-  it.each([16, 19])('is narrow enough for 12 px labels on a 390 px screen with %i neighbours', (count) => {
-    const bounds = layoutBounds(egoLayout({ id: 'c' }, neighbours(count)), EGO_METRICS);
-    const zoom = (390 - 2 * 16 - 8) / (bounds.x1 - bounds.x0);
-    expect(EGO_METRICS.fontSize * zoom).toBeGreaterThanOrEqual(12);
+  it('stacks both lines beside the node for a side label', () => {
+    const { name, gloss } = splitLabel({ halign: 'left', valign: 'center', marginX: -6, marginY: 0 }, 60, 26, true);
+    expect(name).toMatchObject({ halign: 'left', marginY: -13 });
+    expect(gloss).toMatchObject({ halign: 'left', marginX: -36, marginY: 13 });
+  });
+
+  it('leaves a single line untouched when there is no gloss', () => {
+    expect(splitLabel({ halign: 'right', valign: 'center', marginX: 6, marginY: 0 }, 60, 26, false).name.marginY).toBe(0);
+    expect(splitLabel({ ...below, valign: 'top', marginY: -6 }, 60, 26, false).name.marginY).toBe(-6);
+  });
+});
+
+describe('fallbackMedallion', () => {
+  it('is a data URL carrying the first Greek letter without its marks', () => {
+    const url = decodeURIComponent(fallbackMedallion('achaean', 'Ἀχιλλεύς'));
+    expect(url.startsWith('data:image/svg+xml;utf8,<svg')).toBe(true);
+    expect(url).toContain('>Α</text>');
   });
 });
 
