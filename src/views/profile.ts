@@ -19,7 +19,7 @@ function section(title: MessageKey, ctx: ViewContext, content: (HTMLElement | nu
   return h('section', { class: `profile-section ${className}`.trim() }, h('h2', {}, ui(ctx.lang, title)), ...items);
 }
 
-function relationLabel(relation: Relation, selfId: string): MessageKey {
+export function relationLabel(relation: Relation, selfId: string): MessageKey {
   const outgoing = relation.from === selfId;
   switch (relation.type) {
     case 'parent':
