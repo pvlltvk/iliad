@@ -153,6 +153,12 @@
   gap: var(--gap);
 }
 
+@media (min-width: 70rem) {
+  .home-cards {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
 .home-card {
   --card-ground: var(--rose-deep);
   --card-ink: var(--slip);

@@ -116,15 +116,16 @@
 @media (max-width: 640px) {
   .site-header {
     --header-row-h: 2.75rem;
-    top: calc(-1 * var(--header-row-h));
+    top: calc(-2 * var(--header-row-h));
   }
 
   .site-header__bar {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
-    grid-template-rows: var(--header-row-h) var(--header-row-h);
+    grid-template-rows: repeat(3, var(--header-row-h));
     grid-template-areas:
-      'brand nav'
+      'brand brand'
+      'nav nav'
       'book lang';
     align-items: center;
     gap: 0 0.5rem;
@@ -151,12 +152,14 @@
     min-width: 0;
     flex-wrap: nowrap;
     align-items: center;
-    overflow-x: auto;
-    scrollbar-width: none;
+    justify-content: space-between;
+    gap: 0 0.5rem;
   }
 
   .site-nav a {
     flex: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
     padding-block: 0.5rem;
   }
 
