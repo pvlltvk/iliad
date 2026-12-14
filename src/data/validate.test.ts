@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { SIDE_COUNTS } from './types.ts';
-import type { BookEntry, Character, Dataset, Place, Side } from './types.ts';
-import { validateDataset, validateDictionaries } from './validate.ts';
+import type { BookEntry, Catalogue, Character, Contingent, Dataset, Place, Side } from './types.ts';
+import { CATALOGUE_COMPLETE, validateDataset, validateDictionaries } from './validate.ts';
 import type { Issue, IssueCode } from './validate.ts';
 
 type Segment = string | string[];
@@ -75,13 +75,35 @@ function makePlace(id: string): Place {
   };
 }
 
-type Fixture = Dataset & { books: BookEntry[] };
+type Fixture = Dataset & { books: BookEntry[]; catalogue: Catalogue };
+
+const CATALOGUE_SHIPS = [50, 30, 40, 40, 40, 50, 12, 80, 100, 60, 90, 60, 40, 40, 12, 40, 80, 9, 3, 30, 50, 40, 11, 7, 30, 40, 40, 22, 40];
+
+function makeContingent(order: number, ref: string, overrides: Partial<Contingent> = {}): Contingent {
+  return {
+    id: `people-${order}`,
+    order,
+    ref,
+    ships: 40,
+    people: { grc: 'Βοιωτοί', en: 'Boeotians', ru: 'Беотяне', el: 'Βοιωτοί' },
+    leaders: [{ characterId: 'ajax', name: { grc: 'Αἴας', en: 'Ajax', ru: 'Аякс', el: 'Αίας' } }],
+    home: { name: { grc: 'Ἰθάκη', en: 'Ithaca', ru: 'Итака', el: 'Ιθάκη' }, lat: 38.36, lon: 20.72, placeId: 'ithaca' },
+    ...overrides,
+  };
+}
 
 function makeValidDataset(): Fixture {
   const characters = (Object.keys(SIDE_COUNTS) as Side[]).flatMap((side) =>
     CHARACTER_IDS[side].map((id) => makeCharacter(id, side)),
   );
   return {
+    catalogue: {
+      book: 2,
+      ref: '2.494-759',
+      contingents: CATALOGUE_SHIPS.map((ships, i) =>
+        makeContingent(i + 1, `2.${494 + i * 9}-${502 + i * 9}`, { ships }),
+      ),
+    },
     books: Array.from({ length: 24 }, (_, i) => ({
       book: i + 1,
       title: { en: 'Plague', ru: 'Мор', el: 'Λοιμός', grc: 'Λοιμός' },
@@ -213,7 +235,7 @@ describe('validateDataset: valid input', () => {
   });
 
   it('reports schema for each missing top-level collection in full mode', () => {
-    for (const key of ['books', 'characters', 'relations', 'places', 'sources', 'meta'] as const) {
+    for (const key of ['books', 'catalogue', 'characters', 'relations', 'places', 'sources', 'meta'] as const) {
       const data: Record<string, unknown> = structuredClone(makeValidDataset()) as unknown as Record<string, unknown>;
       delete data[key];
       expectIssue(validateDataset(data, 'full'), 'schema', key);
@@ -1173,6 +1195,140 @@ describe('validateDataset: books', () => {
     const issues = validateDataset(data, 'partial');
     expectIssue(issues, 'duplicate-id', 'books[6].characters[2]');
     expectIssue(issues, 'duplicate-id', 'books[6].places[1]');
+  });
+});
+
+describe('validateDataset: catalogue', () => {
+  const contingent = (data: Fixture, index: number) => data.catalogue.contingents[index]!;
+
+  it('accepts a catalogue stub in both modes', () => {
+    expect(validateDataset(makeValidDataset(), 'full')).toEqual([]);
+    expect(validateDataset({ catalogue: makeValidDataset().catalogue }, 'partial')).toEqual([]);
+  });
+
+  it('requires the book and the whole-catalogue ref', () => {
+    const data = mutated((d) => {
+      (d.catalogue as { book: number }).book = 3;
+      d.catalogue.ref = '2.494-700';
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'schema', 'catalogue.book');
+    expectIssue(issues, 'schema', 'catalogue.ref');
+  });
+
+  it('reports duplicate ids', () => {
+    const data = mutated((d) => {
+      contingent(d, 1).id = contingent(d, 0).id;
+    });
+    expectIssue(validateDataset(data, 'partial'), 'duplicate-id', 'catalogue.contingents');
+  });
+
+  it('requires order 1..n without gaps', () => {
+    const data = mutated((d) => {
+      contingent(d, 2).order = 4;
+    });
+    expectIssue(validateDataset(data, 'partial'), 'catalogue-order', 'people-3', 'order');
+  });
+
+  it('keeps refs inside 2.494-759, in the Catalogue book', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).ref = '2.480-502';
+      contingent(d, 1).ref = '2.503-800';
+      contingent(d, 2).ref = '3.512-520';
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'book-ref', 'people-1', 'ref');
+    expectIssue(issues, 'book-ref', 'people-2', 'ref');
+    expectIssue(issues, 'book-ref', 'people-3', 'ref');
+  });
+
+  it('rejects overlapping or out-of-order ranges', () => {
+    const data = mutated((d) => {
+      contingent(d, 1).ref = '2.500-511';
+    });
+    expectIssue(validateDataset(data, 'partial'), 'catalogue-order', 'people-2', 'ref');
+  });
+
+  it('rejects non-positive ship counts', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).ships = 0;
+    });
+    expectIssue(validateDataset(data, 'partial'), 'schema', 'people-1', 'ships');
+  });
+
+  it('keeps homes in the Aegean world', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).home.lat = 33;
+      contingent(d, 1).home.lon = 30;
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'coordinates', 'people-1', 'home.lat');
+    expectIssue(issues, 'coordinates', 'people-2', 'home.lon');
+  });
+
+  it('requires localized names with Greek', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).people.ru = '';
+      contingent(d, 1).leaders[0]!.name.grc = 'Ajax';
+      contingent(d, 2).home.name.el = '';
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'l10n', 'people-1', 'people.ru');
+    expectIssue(issues, 'grc', 'people-2', 'leaders[0].name.grc');
+    expectIssue(issues, 'l10n', 'people-3', 'home.name.el');
+  });
+
+  it('requires NFC strings', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).people.en = 'Boeotians'.replace('o', 'o\u0301');
+    });
+    expectIssue(validateDataset(data, 'partial'), 'nfc', 'people-1');
+  });
+
+  it('requires https pleiades urls', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).home.pleiades = 'http://pleiades.stoa.org/places/1';
+    });
+    expectIssue(validateDataset(data, 'partial'), 'url', 'people-1', 'home.pleiades');
+  });
+
+  it('checks characterId and placeId in full mode', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).leaders[0]!.characterId = 'nobody';
+      contingent(d, 1).home.placeId = 'nowhere';
+    });
+    expect(validateDataset(data, 'partial')).toEqual([]);
+    const issues = validateDataset(data, 'full');
+    expectIssue(issues, 'dangling-catalogue-link', 'people-1', 'leaders[0].characterId');
+    expectIssue(issues, 'dangling-catalogue-link', 'people-2', 'home.placeId');
+  });
+
+  it('does not allow a leader who first appears after Book 2', () => {
+    const data = mutated((d) => {
+      character(d, 'ajax').firstBook = 7;
+    });
+    expectIssue(validateDataset(data, 'full'), 'book-range', 'people-1', 'leaders[0].characterId');
+  });
+
+  it('applies the name rule at book 2', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      contingent(d, 0).leaders[0]!.name.en = 'Hector';
+    });
+    expectIssue(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak', 'people-1', 'leaders[0].name.en');
+  });
+
+  it.runIf(CATALOGUE_COMPLETE)('requires 29 contingents and 1186 ships once the catalogue is complete', () => {
+    const data = mutated((d) => {
+      d.catalogue.contingents.pop();
+    });
+    const issues = validateDataset(data, 'partial');
+    expectMessage(issues, 'count', '29 contingents');
+    expectMessage(issues, 'count', '1186 ships');
+  });
+
+  it.skipIf(CATALOGUE_COMPLETE)('does not check the 29 contingents and 1186 ships while the catalogue is a stub', () => {
+    expectNoCode(validateDataset(makeValidDataset(), 'partial'), 'count');
   });
 });
 

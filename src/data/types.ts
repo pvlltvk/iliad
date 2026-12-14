@@ -118,6 +118,37 @@ export interface BookEntry {
   places: string[];
 }
 
+export interface CatalogueLeader {
+  characterId?: string;
+  name: LocalizedName;
+}
+
+export interface CatalogueHome {
+  name: LocalizedName;
+  lat: number;
+  lon: number;
+  placeId?: string;
+  pleiades?: string;
+}
+
+export interface Contingent {
+  id: string;
+  /** 1–29, Homer's order. */
+  order: number;
+  /** Greek `2.line-line`. */
+  ref: string;
+  ships: number;
+  people: LocalizedName;
+  leaders: CatalogueLeader[];
+  home: CatalogueHome;
+}
+
+export interface Catalogue {
+  book: 2;
+  ref: string;
+  contingents: Contingent[];
+}
+
 export interface Dataset {
   characters: Character[];
   relations: Relation[];

@@ -44,6 +44,9 @@ const counts = Object.fromEntries(
   ['books', 'characters', 'relations', 'places', 'sources'].map((k) => [k, Array.isArray(data[k]) ? (data[k] as unknown[]).length : 0]),
 );
 
+const contingents = (data.catalogue as { contingents?: unknown[] } | undefined)?.contingents;
+Object.assign(counts, { contingents: Array.isArray(contingents) ? contingents.length : 0 });
+
 if (issues.length === 0) {
   console.log(`validate (${mode}): ok · ${JSON.stringify(counts)}`);
 } else {
