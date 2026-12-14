@@ -1,0 +1,131 @@
+{
+  "id": "astyanax",
+  "side": "trojan",
+  "name": {
+    "en": "Astyanax",
+    "ru": "Астианакс",
+    "el": "Αστυάνακτας",
+    "grc": "Ἀστυάναξ"
+  },
+  "firstBook": 6,
+  "epithets": [
+    {
+      "book": 6,
+      "ref": "6.400",
+      "grc": "ἀταλάφρονα νήπιον",
+      "text": {
+        "en": "the tender-hearted infant",
+        "ru": "нежный младенец",
+        "el": "το τρυφερό βρέφος"
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.401",
+      "grc": "Ἑκτορίδην ἀγαπητὸν ἀλίγκιον ἀστέρι καλῷ",
+      "text": {
+        "en": "Hector’s beloved son, like a fair star",
+        "ru": "любимый сын Гектора, подобный прекрасной звезде",
+        "el": "ο αγαπητός γιος του Έκτορα, όμοιος με ωραίο άστρο"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Astyanax is the infant son of Hector and Andromache, born into the royal house of Troy. His grandfather is Priam, and the city’s safety rests on his father, its chief defender. The boy is still far too young to fight.",
+        "ru": "Астианакс — маленький сын Гектора и Андромахи, рождённый в царском доме Трои. Дед его — Приам, а безопасность города держится на его отце, главном защитнике. Мальчик ещё слишком мал, чтобы сражаться.",
+        "el": "Ο Αστυάνακτας είναι το μικρό παιδί του Έκτορα και της Ανδρομάχης, γεννημένο στη βασιλική οικογένεια της Τροίας. Παππούς του είναι ο Πρίαμος, και η ασφάλεια της πόλης στηρίζεται στον πατέρα του, τον πρώτο υπερασπιστή της. Το αγόρι είναι ακόμη πολύ μικρό για να πολεμήσει."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.402-403",
+      "text": {
+        "en": "In Book 6 Hector calls the boy Scamandrios, but the other Trojans call him Astyanax, a name that means “lord of the city”, because Hector alone held Troy.",
+        "ru": "В шестой песни Гектор называет сына Скамандрием, а остальные троянцы — Астианаксом, что значит «владыка города»: один Гектор защищал Трою.",
+        "el": "Στην έκτη ραψωδία ο Έκτορας αποκαλεί τον γιο του Σκαμάνδριο, ενώ οι υπόλοιποι Τρώες τον λένε Αστυάνακτα, που σημαίνει «άρχοντας της πόλης», γιατί μόνος ο Έκτορας κρατούσε την Τροία."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 6,
+      "ref": "6.399-401",
+      "text": {
+        "en": "Andromache comes out to meet Hector with a nurse at her side and the boy in her arms. Her son is a small, tender child, and the poet compares him to a fair star.",
+        "ru": "Андромаха выходит навстречу Гектору со служанкой, неся на руках маленького сына. Мальчик, нежный и единственный, сравнивается с прекрасной звездой.",
+        "el": "Η Ανδρομάχη βγαίνει να συναντήσει τον Έκτορα με μια θεραπαινίδα στο πλευρό της, κρατώντας στην αγκαλιά το παιδί τους. Το αγόρι, το τρυφερό μονάκριβο, παρομοιάζεται με ωραίο άστρο."
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.466-481",
+      "text": {
+        "en": "The baby shrinks back into his nurse’s breast, frightened by the bronze helmet and its horse-hair plume. Hector takes the helmet off, kisses and dandles his son, and prays that the boy will be greater than his father and bring home bloody spoils.",
+        "ru": "Младенец прячется на груди кормилицы, испугавшись медного шлема и конского гребня. Гектор снимает шлем, целует и подбрасывает сына и молит богов, чтобы тот стал сильнее отца, принёс домой окровавленную добычу и обрадовал мать.",
+        "el": "Το μωρό κρύβεται στο στήθος της παραμάνας, τρομαγμένο από τη χάλκινη περικεφαλαία και τον λόφο της από αλογοτρίχα. Ο Έκτορας βγάζει την περικεφαλαία, φιλά και κουνά το παιδί του, και προσεύχεται να γίνει εκείνος καλύτερος από τον πατέρα του και να φέρει πίσω αιματωμένα λάφυρα, ώστε να χαρεί η καρδιά της μητέρας."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.500-507",
+      "text": {
+        "en": "Andromache mourns the boy: the child who sat on his father’s knees and ate the richest food will now suffer, having lost his father. The Trojans call him Astyanax because Hector alone guarded their gates and walls.",
+        "ru": "Оплакивая сына, Андромаха вспоминает, как он сидел на коленях у отца и ел лучшее. Теперь, лишившись отца, он будет страдать. Троянцы зовут его Астианаксом, потому что один Гектор охранял их врата и стены.",
+        "el": "Η Ανδρομάχη θρηνεί για το παιδί: ο Αστυάνακτας που καθόταν στα γόνατα του πατέρα του και έτρωγε τα καλύτερα φαγητά θα υποφέρει τώρα που έχασε τον πατέρα του. Οι Τρώες τον λένε Αστυάνακτα, γιατί μόνος ο Έκτορας φύλαγε τις πύλες και τα τείχη."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.723-731",
+      "text": {
+        "en": "Andromache holds Hector’s head in her hands and mourns him. Their son is still an infant, and she does not think he will reach manhood, since the city will fall before he grows up.",
+        "ru": "Андромаха держит голову Гектора и оплакивает его. Их сын ещё младенец, и она не думает, что он доживёт до возмужания: город погибнет раньше.",
+        "el": "Η Ανδρομάχη κρατά το κεφάλι του Έκτορα και θρηνεί. Ο γιος τους είναι ακόμη βρέφος, και δεν πιστεύει ότι θα φτάσει στην ηλικία του άνδρα, γιατί η πόλη θα πέσει πριν μεγαλώσει."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.732-736",
+    "text": {
+      "en": "The Iliad does not show the boy’s death, but Andromache foresees it. Once the city falls, he will be taken with her to the ships, or one of the Achaeans will seize him and throw him from the tower, to avenge a brother, father or son killed by Hector.",
+      "ru": "Илиада не показывает гибели мальчика, но Андромаха её предвидит. Когда город падёт, его уведут с ней к кораблям, или же один из ахейцев схватит его и сбросит с башни, мстя за брата, отца или сына, убитых Гектором.",
+      "el": "Η Ιλιάδα δεν δείχνει τον θάνατο του παιδιού, αλλά η Ανδρομάχη τον προβλέπει. Όταν πέσει η πόλη, θα τον πάρουν μαζί της στα καράβια, ή κάποιος από τους Αχαιούς θα τον αρπάξει και θα τον ρίξει από τον πύργο, για να εκδικηθεί έναν αδελφό, πατέρα ή γιο που σκότωσε ο Έκτορας."
+    }
+  },
+  "quotes": [
+    {
+      "book": 6,
+      "ref": "6.467-470",
+      "grc": "ἂψ δʼ ὃ πάϊς πρὸς κόλπον ἐϋζώνοιο τιθήνης\nἐκλίνθη ἰάχων πατρὸς φίλου ὄψιν ἀτυχθεὶς\nταρβήσας χαλκόν τε ἰδὲ λόφον ἱππιοχαίτην,\nδεινὸν ἀπʼ ἀκροτάτης κόρυθος νεύοντα νοήσας.",
+      "en": "…but the boy cried and nestled in his nurse’s bosom, scared at the sight of his father’s armour, and at the horse-hair plume that nodded fiercely from his helmet.",
+      "ru": "Но младенец назад, пышноризой кормилицы к лону\nС криком припал, устрашася любезного отчего вида,\nЯркою медью испуган и гребнем косматовласатым,\nВидя ужасно его закачавшимся сверху шелома.",
+      "el": "ἔσκουξ’ ἐκεῖνο κι ἔγειρε στὸ στῆθος τῆς βυζάστρας·\nφοβήθη τὸν πατέρα του καθὼς εἶδε ν’ ἀστράφτουν\nτ’ ἄρματα καὶ ἀπ’ τὴν κόρυθα τῆς περικεφαλαίας\nτὴν χαίτην ποὺ τρομακτικῶς ἐπάνω του ἐσειόνταν·"
+    },
+    {
+      "book": 22,
+      "ref": "22.500-501",
+      "grc": "Ἀστυάναξ, ὃς πρὶν μὲν ἑοῦ ἐπὶ γούνασι πατρὸς\nμυελὸν οἶον ἔδεσκε καὶ οἰῶν πίονα δημόν·",
+      "en": "…he, Astyanax, who erewhile would sit upon his father’s knees, and have none but the daintiest and choicest morsels set before him.",
+      "ru": "Астианакс мой, который всегда у отца на коленах\nМозгом лишь агнцев питался и туком овец среброрунных;",
+      "el": "ὁ Ἀστυάναξ, ὁποὺ πρὶν στὸ γόνα τοῦ πατρός του\nμεδούλι μόνον ἔτρωγε καὶ ἀπὸ θρεφτάρια πάχος·"
+    }
+  ],
+  "image": {
+    "book": 6,
+    "ref": "6.466-470",
+    "file": "images/characters/astyanax.webp",
+    "title": {
+      "en": "Probably Hector’s farewell: Astyanax reaches for his father’s helmet, Apulian red-figure column-krater, c. 370–360 BC",
+      "ru": "Вероятно, прощание Гектора: Астианакс тянется к шлему отца, апулийский краснофигурный кратер, ок. 370–360 до н. э.",
+      "el": "Πιθανώς ο αποχαιρετισμός του Έκτορα: ο Αστυάνακτας φτάνει το κράνος του πατέρα του, απουλικός ερυθρόμορφος κρατήρας, περ. 370–360 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Photo: Jastrow (own work); vase in the Museo Nazionale Jatta, Ruvo di Puglia",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hector_Astyanax_MN_Jatta.jpg"
+  }
+}

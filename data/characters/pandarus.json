@@ -1,0 +1,148 @@
+{
+  "id": "pandarus",
+  "side": "trojan",
+  "name": {
+    "en": "Pandarus",
+    "ru": "Пандар",
+    "el": "Πάνδαρος",
+    "grc": "Πάνδαρος"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 4,
+      "ref": "4.88",
+      "grc": "ἀντίθεον",
+      "text": {
+        "en": "godlike",
+        "ru": "богу подобный",
+        "el": "ισόθεος"
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.826",
+      "grc": "Λυκάονος ἀγλαὸς υἱὸς",
+      "text": {
+        "en": "glorious son of Lycaon",
+        "ru": "Ликаонид",
+        "el": "ο λαμπρός γιος του Λυκάονα"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Pandarus is a Lycian archer and the son of Lycaon. He comes from Lycia to fight for Troy, and he leads the Trojan allies from Zeleia, a city at the foot of Mount Ida. Apollo himself gave him his bow, and he is the best bowman on the Trojan side, proud of his skill.",
+        "ru": "Пандар — ликийский лучник, сын Ликаона. Он пришёл из Ликии воевать за Трою и ведёт троянских союзников из Зелеи, города у подножия Иды. Лук ему сам Аполлон дал, и он лучший стрелок на стороне троянцев, гордый своим умением.",
+        "el": "Ο Πάνδαρος είναι Λύκιος τοξότης, γιος του Λυκάονα. Ήρθε από τη Λυκία να πολεμήσει για την Τροία και οδηγεί τους τρωικούς συμμάχους από τη Ζέλεια, πόλη στους πρόποδες της Ίδης. Το τόξο του το έδωσε ο ίδιος ο Απόλλωνας, και είναι ο καλύτερος τοξότης της τρωικής πλευράς, περήφανος για την τέχνη του."
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.86-140",
+      "text": {
+        "en": "In Book 4 the truce is broken. Athena, in the likeness of Laodocus, son of Antenor, comes to Pandarus and urges him to shoot Menelaus for Paris’ sake, promising a sacrifice to Apollo. He takes out a bow made from the horns of a wild goat he once shot himself, and the arrow strikes Menelaus at the belt. Athena stands in its way, and the wound is only a graze.",
+        "ru": "В четвёртой песне перемирие нарушено. Афина в облике Лаодока, сына Антенора, подходит к Пандару и уговаривает его выстрелить в Менелая ради Париса, обещая жертву Аполлону. Он достаёт лук, сделанный из рогов дикой козы, которую сам когда-то подстрелил, и стрела попадает Менелаю в пояс. Афина встаёт на её пути, и рана оказывается царапиной.",
+        "el": "Στην τέταρτη ραψωδία η ανακωχή σπάει. Η Αθηνά, με τη μορφή του Λαοδόκου, γιου του Αντήνορα, πλησιάζει τον Πάνδαρο και τον παροτρύνει να σκοτώσει τον Μενέλαο για χάρη του Πάρη, υποσχόμενη θυσία στον Απόλλωνα. Εκείνος βγάζει τόξο φτιαγμένο από τα κέρατα αγριοκάτσικου που είχε κυνηγήσει ο ίδιος, και το βέλος χτυπά τον Μενέλαο στη ζώνη. Η Αθηνά το σταματά μπροστά του, και η πληγή είναι μόνο γρατζουνιά."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.95-296",
+      "text": {
+        "en": "In Book 5 Pandarus wounds Diomedes, who is fighting that day with Athena’s help. He hits him in the shoulder and boasts that the best of the Achaeans is hurt. Then Aeneas joins him, and the two drive out together against Diomedes, who kills Pandarus.",
+        "ru": "В пятой песне Пандар ранит Диомеда, который сражается в тот день с помощью Афины. Он попадает ему в плечо и хвастается, что лучший из ахейцев ранен. Затем к нему присоединяется Эней, и они вдвоём выезжают против Диомеда, а тот убивает Пандара.",
+        "el": "Στην πέμπτη ραψωδία ο Πάνδαρος τραυματίζει τον Διομήδη, που μάχεται εκείνη τη μέρα με τη βοήθεια της Αθηνάς. Τον χτυπά στον ώμο και καυχιέται ότι ο καλύτερος των Αχαιών είναι τραυματισμένος. Έπειτα ο Αινείας ενώνεται μαζί του, και οι δυο τους ορμούν εναντίον του Διομήδη, που σκοτώνει τον Πάνδαρο."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 2,
+      "ref": "2.824-827",
+      "text": {
+        "en": "In the Trojan catalogue of Book 2 the men of Zeleia, who drink the dark water of the Aesepus, are led by Pandarus, and the poet singles him out because Apollo gave him the bow.",
+        "ru": "В перечне троянцев во второй песне зелейцы, пьющие тёмную воду Эсепа, идут под водительством Пандара, и поэт выделяет его, потому что лук ему дал Аполлон.",
+        "el": "Στον κατάλογο των Τρώων στη δεύτερη ραψωδία, οι άνθρωποι της Ζέλειας, που πίνουν το σκοτεινό νερό του Αισήπου, οδηγούνται από τον Πάνδαρο, και ο ποιητής τον ξεχωρίζει, γιατί το τόξο του το έδωσε ο Απόλλωνας."
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.86-104",
+      "text": {
+        "en": "Athena, disguised as a Trojan, finds Pandarus among the massed shields and tempts him. She promises him great gifts from Paris and the Trojans if he kills Menelaus, and she tells him to vow a splendid hecatomb to Apollo when he gets home.",
+        "ru": "Афина, принявшая облик троянца, находит Пандара среди густых рядов щитов и подбивает его. Она обещает ему великие дары от Париса и троянцев, если он убьёт Менелая, и велит дать обет Аполлону великой гекатомбы по возвращении домой.",
+        "el": "Η Αθηνά, μεταμορφωμένη σε Τρώα, βρίσκει τον Πάνδαρο ανάμεσα στις πυκνές ασπίδες και τον παρακινεί. Του υπόσχεται μεγάλα δώρα από τον Πάρη και τους Τρώες αν σκοτώσει τον Μενέλαο, και του λέει να τάξει στον Απόλλωνα μεγάλη εκατόμβη όταν γυρίσει στο σπίτι του."
+      }
+    },
+    {
+      "book": 4,
+      "ref": "4.105-126",
+      "text": {
+        "en": "Pandarus takes out the goat-horn bow, stretches it, and sends the arrow flying into the crowd of Achaeans, aiming at Menelaus, the brother of Agamemnon.",
+        "ru": "Пандар достаёт лук из рогов козы, натягивает его и посылает стрелу в толпу ахейцев, целясь в Менелая, брата Агамемнона.",
+        "el": "Ο Πάνδαρος βγάζει το τόξο από κέρατα αγριοκάτσικου, το τεντώνει και στέλνει το βέλος μέσα στο πλήθος των Αχαιών, με στόχο τον Μενέλαο."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.95-112",
+      "text": {
+        "en": "Pandarus draws his bow on Diomedes and the arrow goes through his cuirass into the shoulder. Pandarus shouts in triumph to the Trojans, and Diomedes steps back while Sthenelus pulls the arrow out.",
+        "ru": "Пандар натягивает лук на Диомеда, и стрела пробивает панцирь и входит в плечо. Пандар торжествующе кричит троянцам, а Диомед отступает, пока Стенел вытаскивает стрелу.",
+        "el": "Ο Πάνδαρος τεντώνει το τόξο εναντίον του Διομήδη, και το βέλος περνά τον θώρακα και μπαίνει στον ώμο. Ο Πάνδαρος φωνάζει θριαμβευτικά στους Τρώες, ενώ ο Διομήδης αποτραβιέται και ο Σθένελος βγάζει το βέλος."
+      }
+    },
+    {
+      "book": 5,
+      "ref": "5.166-172",
+      "text": {
+        "en": "Aeneas goes looking for Pandarus through the fighting and finds him. He asks where his bow and his winged arrows are, since no one in the army is his equal with them.",
+        "ru": "Эней ищет Пандара в гуще боя и находит его. Он спрашивает, где его лук и крылатые стрелы, ведь никто в войске не равен ему в стрельбе.",
+        "el": "Ο Αινείας ψάχνει τον Πάνδαρο μέσα στη μάχη και τον βρίσκει. Τον ρωτά πού είναι το τόξο και τα φτερωτά βέλη του, αφού κανείς στον στρατό δεν τον ξεπερνά σ’ αυτά."
+      }
+    }
+  ],
+  "fate": {
+    "book": 5,
+    "ref": "5.290-296",
+    "text": {
+      "en": "Diomedes, with Athena guiding his spear, drives it through Pandarus’ face, beneath the eye and the nose, and out through the tongue at the root. Pandarus falls from his chariot, his life leaves him, and the horses shy away from his body.",
+      "ru": "Диомед, а Афина направляет его копьё, вонзает его в лицо Пандара, рядом с глазом и носом, и оно проходит через корень языка. Пандар падает с колесницы, жизнь его покидает, и кони шарахаются от тела.",
+      "el": "Ο Διομήδης, με την Αθηνά να κατευθύνει το δόρυ του, το περνά από το πρόσωπο του Πάνδαρου, δίπλα στο μάτι και τη μύτη, και το βγάζει από τη ρίζα της γλώσσας. Ο Πάνδαρος πέφτει από το άρμα, η ζωή του φεύγει, και τα άλογα τρομάζουν μπροστά στο σώμα του."
+    }
+  },
+  "quotes": [
+    {
+      "book": 2,
+      "ref": "2.826-827",
+      "grc": "Τρῶες, τῶν αὖτʼ ἦρχε Λυκάονος ἀγλαὸς υἱὸς\nΠάνδαρος, ᾧ καὶ τόξον Ἀπόλλων αὐτὸς ἔδωκεν.",
+      "en": "these were led by Pandarus son of Lycaon, whom Apollo had taught to use the bow.",
+      "ru": "Племя троянское лучник отличнейший вел Ликаонид,\nПандар, которого Феб одарил сокрушительным луком.",
+      "el": "τ’ ἀγόρι τοῦ Λυκάονος τοὺς διοικοῦσ’ ὁ θεῖος\nὁ Πάνδαρος, ποὺ ἔλαβε τὸ τόξο ἀπὸ τὸν Φοῖβον."
+    },
+    {
+      "book": 5,
+      "ref": "5.103-105",
+      "grc": "βέβληται γὰρ ἄριστος Ἀχαιῶν, οὐδέ ἕ φημι\nδήθʼ ἀνσχήσεσθαι κρατερὸν βέλος, εἰ ἐτεόν με\nὦρσεν ἄναξ Διὸς υἱὸς ἀπορνύμενον Λυκίηθεν.",
+      "en": "the bravest of the Achaeans is wounded, and he will not hold out much longer if King Apollo was indeed with me when I sped from Lycia hither.",
+      "ru": "Ранен славнейший аргивец; и он, уповаю, не может\nДолго бороться с стрелою могучею, ежели точно\nФеб сребролукий меня устремил из пределов ликийских!",
+      "el": "λαβώθ’ ἰδοὺ τῶν Ἀχαιῶν ὁ πρῶτος καὶ θὰ πέση\nἀπ’ τὸ σφοδρό μου ἀκόντισμα· ἂν μ’ ἔσπρωξε τωόντι\nὁ Ἀπόλλων τοῦ Διὸς υἱὸς ὡς ἦλθ’ ἀπ’ τὴν Λυκίαν»."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/pandarus.webp",
+    "title": {
+      "en": "Scythian archer drawing an arrow, interior of an Attic red-figure plate by Epiktetos, c. 520–500 BC: an archer of the period, not Pandarus himself",
+      "ru": "Скифский лучник, достающий стрелу, внутреннее изображение аттической краснофигурной тарелки Эпиктета, ок. 520–500 до н. э.: лучник той эпохи, а не сам Пандар",
+      "el": "Σκύθης τοξότης που τραβά βέλος, εσωτερικό αττικού ερυθρόμορφου πιάτου του Επίκτητου, γύρω στο 520–500 π.Χ.: τοξότης της εποχής, όχι ο ίδιος ο Πάνδαρος"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "British Museum, inv. E135; photo: Jastrow (2006)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skythian_archer_plate_BM_E135_by_Epiktetos.jpg"
+  }
+}

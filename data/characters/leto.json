@@ -1,0 +1,140 @@
+{
+  "id": "leto",
+  "side": "god",
+  "name": {
+    "en": "Leto",
+    "ru": "Лета",
+    "el": "Λητώ",
+    "grc": "Λητώ"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.36",
+      "grc": "ἠΰκομος",
+      "text": {
+        "en": "fair-haired",
+        "ru": "светлокудрая",
+        "el": "η ξανθόμαλλη"
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.607",
+      "grc": "καλλιπαρῄῳ",
+      "text": {
+        "en": "fair-cheeked",
+        "ru": "румяноланитая",
+        "el": "η ωραιοπρόσωπη"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Leto is a goddess, the mother of Apollo and of a daughter by Zeus. Among the gods she is known above all as the mother of her two archer children, and her name is spoken together with theirs whenever they are invoked.",
+        "ru": "Лета — богиня, мать Аполлона и дочери, рождённой от Зевса. Среди богов её знают прежде всего как мать двух стрелков, и её имя произносят вместе с их именами, когда их призывают.",
+        "el": "Η Λητώ είναι θεά, μητέρα του Απόλλωνα και μιας κόρης από τον Δία. Ανάμεσα στους θεούς είναι γνωστή πάνω απ' όλα ως μητέρα των δύο τοξοτών παιδιών της, και το όνομά της λέγεται μαζί με τα δικά τους όταν τα επικαλούνται."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.36-37",
+      "text": {
+        "en": "In Book 1 the priest Chryses prays to Apollo, the son whom fair-haired Leto bore, and asks him to punish the Achaeans. Apollo answers with plague.",
+        "ru": "В первой песни жрец Хрис молится Аполлону, которого родила светлокудрая Лета, и просит покарать ахейцев. Аполлон отвечает мором.",
+        "el": "Στο πρώτο βιβλίο ο ιερέας Χρύσης προσεύχεται στον Απόλλωνα, τον γιο που γέννησε η ξανθόμαλλη Λητώ, και του ζητά να τιμωρήσει τους Αχαιούς. Ο Απόλλωνας απαντά με λοιμό."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.39-41",
+      "text": {
+        "en": "In the battle of the gods, Leto goes out on the Trojan side with her children. Hermes, the messenger of the gods, moves to stand against her.",
+        "ru": "В битве богов Лета выходит на сторону троянцев вместе с детьми. Гермес, вестник богов, выступает ей навстречу.",
+        "el": "Στη μάχη των θεών, η Λητώ βγαίνει με το μέρος των Τρώων μαζί με τα παιδιά της. Ο Ερμής, ο αγγελιοφόρος των θεών, κινείται να σταθεί απέναντί της."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.36-37",
+      "text": {
+        "en": "The priest Chryses prays to Apollo, whom fair-haired Leto bore, and asks him to punish the Achaeans for holding his daughter.",
+        "ru": "Жрец Хрис молится Аполлону, которого родила светлокудрая Лета, и просит покарать ахейцев за то, что они удерживают его дочь.",
+        "el": "Ο ιερέας Χρύσης προσεύχεται στον Απόλλωνα, που γέννησε η ξανθόμαλλη Λητώ, και του ζητά να τιμωρήσει τους Αχαιούς, που κρατούν την κόρη του."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.39-40",
+      "text": {
+        "en": "Leto goes into the battle of the gods on the Trojan side, with Apollo, Artemis, Xanthus and Aphrodite.",
+        "ru": "Лета выступает в битве богов на стороне троянцев вместе с Аполлоном, Артемидой, Ксанфом и Афродитой.",
+        "el": "Η Λητώ μπαίνει στη μάχη των θεών με το μέρος των Τρώων, μαζί με τον Απόλλωνα, την Άρτεμη, τον Ξάνθο και την Αφροδίτη."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.72",
+      "text": {
+        "en": "Hermes stands in front of Leto in the battle, ready to match her.",
+        "ru": "Гермес встаёт перед Летой в битве, готовый сразиться с ней.",
+        "el": "Ο Ερμής σταματά μπροστά στη Λητώ μέσα στη μάχη, έτοιμος να την αντιμετωπίσει."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.497-504",
+      "text": {
+        "en": "Hermes tells Leto he will not fight her, since it is hard to strive with the wife of Zeus. She gathers her daughter's bow and arrows from the dust and goes away.",
+        "ru": "Гермес говорит Лете, что не станет с ней сражаться, ибо трудно бороться с женой Зевса. Она собирает с пыли лук и стрелы своей дочери и уходит.",
+        "el": "Ο Ερμής λέει στη Λητώ ότι δεν θα τη πολεμήσει, γιατί είναι δύσκολο να παλεύει κανείς με γυναίκα του Δία. Εκείνη μαζεύει από τη σκόνη το τόξο και τα βέλη της κόρης της και φεύγει."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.602-609",
+      "text": {
+        "en": "In Achilles' story of Niobe, Leto is the goddess whose two children Niobe scorned in favour of her own many; Apollo and Artemis kill them for it.",
+        "ru": "В рассказе Ахиллеса о Ниобе Лета — богиня, чьих двоих детей Ниоба презрела ради своих многочисленных; Аполлон и Артемида убивают их за это.",
+        "el": "Στην ιστορία του Αχιλλέα για τη Νιόβη, η Λητώ είναι η θεά της οποίας τα δύο παιδιά η Νιόβη περιφρόνησε για τα δικά της πολλά· ο Απόλλωνας και η Άρτεμη τα σκοτώνουν γι' αυτό."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.605-609",
+    "text": {
+      "en": "The poem does not say what becomes of Leto. She is last named in the Niobe story, where Niobe claims more children than Leto's two, and Leto's children take the revenge.",
+      "ru": "Поэма не говорит о том, что станет с Летой. Её последнее упоминание — в рассказе о Ниобе, где Ниоба похвалялась, что у неё детей больше, чем двое у Леты, и дети Леты мстят за это.",
+      "el": "Το ποίημα δεν λέει τι θα γίνει με τη Λητώ. Τελευταία αναφέρεται στην ιστορία της Νιόβης, όπου η Νιόβη ισχυρίζεται ότι έχει περισσότερα παιδιά από τα δύο της Λητώς, και τα παιδιά της Λητώς εκδικούνται."
+    }
+  },
+  "quotes": [
+    {
+      "book": 21,
+      "ref": "21.498-499",
+      "grc": "Λητοῖ ἐγὼ δέ τοι οὔ τι μαχήσομαι· ἀργαλέον δὲ\nπληκτίζεσθʼ ἀλόχοισι Διὸς νεφεληγερέταο·",
+      "en": "“Leto, I shall not fight you; it is ill to come to blows with any of Jove’s wives.”",
+      "ru": "Лета! сражаться с тобой ни теперь я, ни впредь не намерен:\nТрудно сражаться с супругами тучегонителя Зевса.",
+      "el": "Λητώ, δὲν πολεμῶ μ’ ἐσέ· καὶ ποῖος μὲ γυναῖκες\nθέλει στὰ χέρια νὰ πιασθῆ τοῦ βροντοφόρου Δία."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/leto.webp",
+    "title": {
+      "en": "Leto with a torch and phiale beside Apollo, Attic red-figure hydria by the Niobid Painter, c. 460–450 BC",
+      "ru": "Лета с факелом и фиалой рядом с Аполлоном. Аттическая краснофигурная гидрия Ниобидного мастера, ок. 460–450 до н. э.",
+      "el": "Η Λητώ με δάδα και φιάλη δίπλα στον Απόλλωνα. Αττική ερυθρόμορφη ύδρια του Ζωγράφου των Νιοβίδων, περ. 460–450 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Archaeological Museum of Rhodes, AM 12060; photo: ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Niobid_Painter_-_ARV_606_81_-_Apollon_between_Artemis_and_Leto_-_Rhodos_AM_12060_-_01.jpg"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "meriones",
+  "side": "achaean",
+  "name": {
+    "en": "Meriones",
+    "ru": "Мерион",
+    "el": "Μηριόνης",
+    "grc": "Μηριόνης"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 2,
+      "ref": "2.651",
+      "grc": "ἀτάλαντος Ἐνυαλίῳ",
+      "text": {
+        "en": "equal to Enyalios, the war god",
+        "ru": "Эниалию равный",
+        "el": "ίσος με τον Ενυάλιο, τον θεό του πολέμου"
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.619",
+      "grc": "δουρικλυτός",
+      "text": {
+        "en": "famed for his spear",
+        "ru": "знаменитый копейщик",
+        "el": "ονομαστός για το δόρυ του"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Meriones is a captain from Crete who sails to Troy with Idomeneus, the lord of the island, and fights at his side.",
+        "ru": "Мерион — вождь с Крита, который плывёт под Трою вместе с Идоменеем, владыкой острова, и сражается рядом с ним.",
+        "el": "Ο Μηριόνης είναι αρχηγός από την Κρήτη, που ταξιδεύει προς την Τροία μαζί με τον Ιδομενέα, τον άρχοντα του νησιού, και πολεμά στο πλευρό του."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.650-652",
+      "text": {
+        "en": "In the Catalogue of Ships he leads the Cretan contingent with Idomeneus, and eighty black ships follow them.",
+        "ru": "В перечне кораблей он вместе с Идоменеем ведёт критское войско, за которым идут восемьдесят чёрных кораблей.",
+        "el": "Στον κατάλογο των πλοίων οδηγεί μαζί με τον Ιδομενέα τον κρητικό στρατό, και ακολουθούν ογδόντα μαύρα πλοία."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 5,
+      "ref": "5.59-68",
+      "text": {
+        "en": "He kills Phereclus, son of Harmon the shipwright, who had built Paris's ill-fated ships, with a spear thrust into the buttock as Phereclus flees.",
+        "ru": "Он убивает Ферекла, сына Гармона-корабельщика, который строил злополучные корабли Париса, ударом копья в ягодицу, когда тот бежит.",
+        "el": "Σκοτώνει τον Φέρεκλο, γιο του Άρμονα του ναυπηγού, που είχε κατασκευάσει τα μοιραία πλοία του Πάρη, με λόγχη στη γλουτό καθώς εκείνος φεύγει."
+      }
+    },
+    {
+      "book": 10,
+      "ref": "10.260-271",
+      "text": {
+        "en": "On the night raid he gives Odysseus his bow, quiver and sword, and sets the boar's-tusk helmet on his head.",
+        "ru": "В ночной вылазке он отдаёт Одиссею лук, колчан и меч и надевает ему на голову шлем из кабаньих клыков.",
+        "el": "Στη νυχτερινή επιχείρηση δίνει στον Οδυσσέα το τόξο του, τη φαρέτρα και το ξίφος του, και του βάζει στο κεφάλι την περικεφαλαία με τους αγριόδοντες."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.246-258",
+      "text": {
+        "en": "He meets Idomeneus outside the tent and goes back for a spare spear, because his own was broken on Deiphobus's shield.",
+        "ru": "Он встречает Идоменея у шатра и возвращается за запасным копьём, потому что своё сломал, метнув его в щит Деифоба.",
+        "el": "Συναντά τον Ιδομενέα έξω από τη σκηνή και γυρίζει για ένα δόρυ, επειδή το δικό του έσπασε όταν το εκσφενδόνισε στην ασπίδα του Δηΐφοβου."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.526-532",
+      "text": {
+        "en": "He strikes Deiphobus's arm with a spear, and the bright helmet that Deiphobus had snatched from Ascalaphus falls to the ground.",
+        "ru": "Он ударяет копьём в руку Деифоба, и сияющий шлем, который тот выхватил у Аскалафа, падает на землю.",
+        "el": "Χτυπά με το δόρυ το χέρι του Δηΐφοβου, και η λαμπρή περικεφαλαία που είχε αρπάξει από τον Ασκάλαφο πέφτει στο χώμα."
+      }
+    },
+    {
+      "book": 16,
+      "ref": "16.603-627",
+      "text": {
+        "en": "He kills Laogonus, a priest of Zeus of Ida, with a blow under the jaw and ear. Aeneas then hurls a spear at him, and Meriones answers his taunts.",
+        "ru": "Он убивает Лаогона, жреца Зевса Идейского, ударом под челюсть и ухо. Затем Эней метает в него копьё, и Мерион отвечает на его насмешки.",
+        "el": "Σκοτώνει τον Λαόγονο, ιερέα του Δία της Ίδης, με χτύπημα κάτω από το σαγόνι και το αυτί. Έπειτα ο Αινείας του ρίχνει ακόντιο, και ο Μηριόνης απαντά στους χλευασμούς του."
+      }
+    },
+    {
+      "book": 17,
+      "ref": "17.610-625",
+      "text": {
+        "en": "Hector kills Coeranus, his charioteer. Meriones takes up the reins and tells Idomeneus to drive the horses back to the ships.",
+        "ru": "Гектор убивает Коирана, его возницу. Мерион берёт вожжи и велит Идоменею гнать коней обратно к кораблям.",
+        "el": "Ο Έκτορας σκοτώνει τον Κοίρανο, τον ηνίοχό του. Ο Μηριόνης παίρνει τα ηνία και λέει στον Ιδομενέα να οδηγήσει τα άλογα πίσω στα πλοία."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.870-896",
+      "text": {
+        "en": "At the funeral games he shoots the dove as it wheels high above the ships. He takes the ten axes, and Agamemnon gives him the bronze spear that Achilles had set as a prize.",
+        "ru": "На погребальных играх он поражает голубя, который кружит высоко над кораблями. Он берёт десять топоров, и Агамемнон отдаёт ему медное копьё, назначенное Ахиллом в приз.",
+        "el": "Στα επιτάφια αγωνίσματα χτυπά το περιστέρι που κάνει κύκλους ψηλά πάνω από τα πλοία. Παίρνει τα δέκα πελέκια, και ο Αγαμέμνονας του δίνει το χάλκινο δόρυ που είχε θέσει ο Αχιλλέας ως έπαθλο."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.896",
+    "text": {
+      "en": "His last scene is the funeral games, where he takes the spear as a prize. The Iliad does not follow him after that.",
+      "ru": "Его последняя сцена — погребальные игры, где он получает копьё в награду. Дальше «Илиада» за ним не следит.",
+      "el": "Η τελευταία του σκηνή είναι τα επιτάφια αγωνίσματα, όπου παίρνει το δόρυ ως έπαθλο. Μετά από αυτό η Ιλιάδα δεν τον ακολουθεί."
+    }
+  },
+  "quotes": [
+    {
+      "book": 2,
+      "ref": "2.650-651",
+      "grc": "τῶν μὲν ἄρʼ Ἰδομενεὺς δουρὶ κλυτὸς ἡγεμόνευε\nΜηριόνης τʼ ἀτάλαντος Ἐνυαλίῳ ἀνδρειφόντῃ·",
+      "en": "All these were led by Idomeneus, and by Meriones, peer of murderous Mars.",
+      "ru": "Был воеводою Идоменей, знаменитый копейщик,\nИ Мерион, Эниалию равный, губителю смертных;",
+      "el": "ὅλων αὐτῶν ἦτο ἀρχηγὸς ὁ ᾽Ιδομενεὺς ὁ ἀνδρεῖος,\nκαὶ ὁ Μηριόνης ὅμοιος τοῦ ἀνθρωποφόνου ῎Αρη·"
+    },
+    {
+      "book": 13,
+      "ref": "13.256-258",
+      "grc": "ἔρχομαι εἴ τί τοι ἔγχος ἐνὶ κλισίῃσι λέλειπται\nοἰσόμενος· τό νυ γὰρ κατεάξαμεν ὃ πρὶν ἔχεσκον\nἀσπίδα Δηϊφόβοιο βαλὼν ὑπερηνορέοντος.",
+      "en": "I come for a spear, if I can find one in my tent; I have broken the one I had, in throwing it at the shield of Deiphobus.",
+      "ru": "В стан я пришел, у тебя копия не осталось ли в куще?\nВзявши его, возвращуся; а то, что имел, сокрушил я,\nВ щит поразив Деифоба, безмерно могучего мужа.",
+      "el": "ἦλθα νὰ πάρω, ἂν σοῦ ᾽μεινε εἰς τὲς σκηνὲς κανένα\nκοντάρι, ὅτι μοῦ ἐκόπηκεν ἐκεῖνο ποὺ ἐφοροῦσα,\nτοῦ ὑπερηφάνου ὡς κτύπησα Δηιφόβου τὴν ἀσπίδα."
+    }
+  ],
+  "image": {
+    "book": 10,
+    "ref": "10.260-265",
+    "file": "images/characters/idomeneus.webp",
+    "title": {
+      "en": "Restored boar's-tusk helmet from Crete, Late Bronze Age style, the kind Meriones lends to Odysseus (Iliad 10)",
+      "ru": "Реставрированный шлем из клыков кабана с Крита, позднебронзового типа, такой, какой Мерион даёт Одиссею (Илиада, песнь 10)",
+      "el": "Αναπαραστημένο κράνος από δόντια αγριόχοιρου από την Κρήτη, τύπου της Ύστερης Εποχής του Χαλκού, του είδους που δανείζει ο Μηριόνης στον Οδυσσέα (Ιλιάδα 10)"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Archaeological Museum of Heraklion; photo: Eunostos",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restored_Cretan_boar%27s_tusk_helmet,_Archaeological_Museum_of_Heraklion_-_view_from_the_left.jpg"
+  }
+}

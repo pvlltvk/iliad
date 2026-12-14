@@ -1,0 +1,139 @@
+{
+  "id": "deiphobus",
+  "side": "trojan",
+  "name": {
+    "en": "Deiphobus",
+    "ru": "Деифоб",
+    "el": "Δηίφοβος",
+    "grc": "Δηΐφοβος"
+  },
+  "firstBook": 12,
+  "epithets": [
+    {
+      "book": 12,
+      "ref": "12.94",
+      "grc": "Δηΐφοβος θεοειδὴς",
+      "text": {
+        "en": "godlike Deiphobus",
+        "ru": "богоподобный Деифоб",
+        "el": "ο θεοειδής Δηίφοβος"
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.258",
+      "grc": "ὑπερηνορέοντος",
+      "text": {
+        "en": "the overbearing",
+        "ru": "высокомерного",
+        "el": "του υπεροπτικού"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Deiphobus is a son of Priam, and so a brother of Hector and Paris and a prince of the royal house of Troy. Hector carries the city’s defence, but the sons of Priam stand beside him in the field, and Deiphobus is one of them.",
+        "ru": "Деифоб — сын Приама, а значит, брат Гектора и Париса и князь царского дома Трои. Оборону города несёт Гектор, но рядом с ним в поле стоят сыновья Приама, и Деифоб — один из них.",
+        "el": "Ο Δηίφοβος είναι γιος του Πριάμου, άρα αδελφός του Έκτορα και του Πάρη και πρίγκιπας του βασιλικού οίκου της Τροίας. Την άμυνα της πόλης σηκώνει ο Έκτορας, αλλά στο πεδίο της μάχης στέκονται δίπλα του οι γιοι του Πριάμου, και ο Δηίφοβος είναι ένας από αυτούς."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.94-95",
+      "text": {
+        "en": "In Book 12 the Trojans attack the Achaean wall in three divisions. Helenus the seer and Deiphobus lead the third, and this is the first time the poem names him, among the captains of the assault.",
+        "ru": "В двенадцатой песни троянцы идут на ахейскую стену тремя отрядами. Третьим ведут прорицатель Гелен и Деифоб: это первое место, где поэма называет его среди вождей штурма.",
+        "el": "Στη δωδέκατη ραψωδία οι Τρώες επιτίθενται στο αχαϊκό τείχος σε τρία σώματα. Το τρίτο το οδηγούν ο μάντης Έλενος και ο Δηίφοβος· εδώ το ποίημα τον αναφέρει για πρώτη φορά, ανάμεσα στους αρχηγούς της επίθεσης."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.226-233",
+      "text": {
+        "en": "In Book 22 Athena takes his form and voice to draw Hector out against Achilles. Deiphobus himself is not at the wall, and the brother Hector trusts is only a goddess in disguise.",
+        "ru": "В двадцать второй песни Афина принимает его облик и голос, чтобы выманить Гектора против Ахиллеса. Сам Деифоб у стены не стоит, и брат, на которого надеется Гектор, — лишь богиня в его обличье.",
+        "el": "Στην εικοστή δεύτερη ραψωδία η Αθηνά παίρνει τη μορφή και τη φωνή του, για να παρασύρει τον Έκτορα απέναντι στον Αχιλλέα. Ο ίδιος ο Δηίφοβος δεν είναι στο τείχος, και ο αδελφός στον οποίο εμπιστεύεται ο Έκτορας είναι μόνο μια θεά μεταμφιεσμένη."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 13,
+      "ref": "13.156-165",
+      "text": {
+        "en": "He steps out of the Trojan ranks with his shield raised, and an Achaean spear strikes it. The ox-hide does not let the point through, the shaft breaks at the socket, and Deiphobus draws back among his comrades, angry.",
+        "ru": "Он выходит из троянских рядов с поднятым щитом, и ахейское копьё бьёт в щит. Бычья кожа не пропускает наконечник, древко ломается у втулки, и Деифоб, раздосадованный, отходит к своим.",
+        "el": "Βγαίνει μπροστά από τις τροϊκές γραμμές με την ασπίδα υψωμένη, και ένα αχαϊκό δόρυ χτυπά την ασπίδα. Το δέρμα του ταύρου δεν αφήνει τη μύτη να περάσει, το κοντάρι σπάει στο σημείο που ενώνεται με τη λόγχη, και ο Δηίφοβος υποχωρεί οργισμένος στους συντρόφους του."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.402-416",
+      "text": {
+        "en": "He charges Idomeneus to avenge Asius and throws his spear. Idomeneus ducks under his shield, and the spear flies past to strike Hypsenor in the liver. Deiphobus shouts in triumph over the dying man.",
+        "ru": "Он идёт на Идоменея, чтобы отомстить за Азия, и бросает копьё. Идоменей пригибается под щит, копьё пролетает мимо и поражает Гипсенора в печень. Деифоб торжествует над умирающим.",
+        "el": "Ορμά εναντίον του Ιδομενέα για να εκδικηθεί τον Άσιο και ρίχνει το δόρυ του. Ο Ιδομενέας σκύβει κάτω από την ασπίδα του, και το δόρυ περνά από πάνω του και χτυπά στο συκώτι τον Υψήνορα. Ο Δηίφοβος πανηγυρίζει πάνω από τον ετοιμοθάνατο."
+      }
+    },
+    {
+      "book": 22,
+      "ref": "22.294-298",
+      "text": {
+        "en": "Hector shouts for Deiphobus to bring him a long spear, but Deiphobus is not there. Hector sees the trick: the gods have called him to his death, and he had thought his brother was at his side.",
+        "ru": "Гектор громко зовёт Деифоба, чтобы тот принёс ему длинное копьё, но Деифоба рядом нет. Гектор понимает обман: боги призвали его на смерть, а он думал, что брат стоит рядом.",
+        "el": "Ο Έκτορας φωνάζει τον Δηίφοβο να του φέρει ένα μακρύ δόρυ, αλλά ο Δηίφοβος δεν είναι κοντά. Ο Έκτορας καταλαβαίνει την απάτη: οι θεοί τον έχουν καλέσει στον θάνατο, κι εκείνος νόμιζε πως ο αδελφός του στεκόταν δίπλα του."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.248-264",
+      "text": {
+        "en": "Priam, in grief, drives out the men who came to him and then rebukes his sons, nine of them with Deiphobus among them, for not hurrying to harness the mules. He wishes they had all died at the ships instead of Hector.",
+        "ru": "Старец, в горе, гонит прочь пришедших к нему и бранит сыновей, девятерых, и среди них Деифоба, за медлительность: им бы поспешить с упряжью для мулов. Он желает, чтобы все они погибли у кораблей вместо Гектора.",
+        "el": "Ο γέροντας, με τη θλίψη του, διώχνει όσους είχαν έρθει και μαλώνει τα παιδιά του, εννέα όλα κι ανάμεσά τους ο Δηίφοβος, επειδή δεν βιάζονται. Θα ήθελε να είχαν πεθάνει όλοι στα καράβια αντί για τον Έκτορα."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.249-252",
+    "text": {
+      "en": "The Iliad never tells how Deiphobus dies, and he is still alive at the end of the poem. In Book 24 Priam counts him among the nine sons still in his house, and the poem closes with Hector’s funeral.",
+      "ru": "Илиада не рассказывает, как погибает Деифоб, и в конце поэмы он ещё жив. В двадцать четвёртой песни Приам называет его среди девяти сыновей, оставшихся в доме, а поэма заканчивается погребением Гектора.",
+      "el": "Η Ιλιάδα δεν λέει πώς πεθαίνει ο Δηίφοβος, και στο τέλος του ποιήματος είναι ακόμη ζωντανός. Στην εικοστή τέταρτη ραψωδία ο Πρίαμος τον μετρά ανάμεσα στα εννέα παιδιά που έχουν μείνει στο σπίτι του, και το ποίημα κλείνει με την κηδεία του Έκτορα."
+    }
+  },
+  "quotes": [
+    {
+      "book": 13,
+      "ref": "13.414-416",
+      "grc": "οὐ μὰν αὖτʼ ἄτιτος κεῖτʼ Ἄσιος, ἀλλά ἕ φημι\nεἰς Ἄϊδός περ ἰόντα πυλάρταο κρατεροῖο\nγηθήσειν κατὰ θυμόν, ἐπεί ῥά οἱ ὤπασα πομπόν.",
+      "en": "“Of a truth Asius has not fallen unavenged; he will be glad even while passing into the house of Hades, strong warden of the gate, that I have sent some one to escort him.”",
+      "ru": "Нет, не без мщения Азий лежит, и теперь, уповаю,\nВшедший в широкие двери Аидова мрачного дома,\nСердцем он будет возрадован: спутника дал я герою!",
+      "el": "«Ὁ Ἄσιος ἀνεκδίκητος δὲν κεῖται, ἀλλὰ στὸν Ἅδη,\nτὸν πυλωρόν, τὸν ἄσπονδον ὡς κατεβαίνει τώρα,\nθὰ χαίρεται ποὺ προβοδὸν τοῦ ἔστειλε ἡ ψυχή μου»."
+    },
+    {
+      "book": 22,
+      "ref": "22.233-234",
+      "grc": "Δηΐφοβʼ ἦ μέν μοι τὸ πάρος πολὺ φίλτατος ἦσθα\nγνωτῶν οὓς Ἑκάβη ἠδὲ Πρίαμος τέκε παῖδας·",
+      "en": "“Deiphobus, you have always been dearest to me of all my brothers, children of Hecuba and Priam, …”",
+      "ru": "«О Дейфоб! и всегда ты, с младенчества, был мне любезен\nБолее всех моих братьев, Приама сынов и Гекубы;",
+      "el": "«Δηίφοβ’ ἐγὼ πάντοτε σέ πρῶτον ἀγαποῦσα\nἀπ’ ὅσους γέννησ’ ἀδελφοὺς ἡ Ἑκάβη τοῦ Πριάμου,"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/deiphobus.webp",
+    "title": {
+      "en": "Probably Deiphobus in battle: miniature from the Histoire ancienne jusqu’à César, c. 1330–1340 (British Library, Royal MS 20 D I, f. 126r)",
+      "ru": "Вероятно, Деифоб в бою: миниатюра из «Histoire ancienne jusqu’à César», ок. 1330–1340 (Британская библиотека, Royal MS 20 D I, л. 126r)",
+      "el": "Πιθανώς ο Δηίφοβος στη μάχη: μικρογραφία από την «Histoire ancienne jusqu’à César», περ. 1330–1340 (Βρετανική Βιβλιοθήκη, Royal MS 20 D I, φ. 126r)"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "British Library, Royal MS 20 D I, f. 126r; scan on Wikimedia Commons (uploaded by Andrew Dalby)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Histoire_ancienne_jusqu%27a_Cesar_BL_MS_Royal_20_D_1_f_126r_Prowess_of_Deiphobus.jpg"
+  }
+}

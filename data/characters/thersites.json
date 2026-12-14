@@ -1,0 +1,149 @@
+{
+  "id": "thersites",
+  "side": "achaean",
+  "name": {
+    "en": "Thersites",
+    "ru": "Терсит",
+    "el": "Θερσίτης",
+    "grc": "Θερσίτης"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 2,
+      "ref": "2.212",
+      "grc": "ἀμετροεπής",
+      "text": {
+        "en": "of unmeasured speech",
+        "ru": "празднословный",
+        "el": "φλύαρος"
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.246",
+      "grc": "ἀκριτόμυθε",
+      "text": {
+        "en": "of unmeasured words",
+        "ru": "безумноречивый",
+        "el": "μωρόλαλος"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Thersites is one of the common men of the Achaean host that sails to Troy, far from the kings who lead it and from the great heroes who fight at its front.",
+        "ru": "Терсит — один из простых людей ахейского войска, которое плывёт под Трою, далёкий от царей, что его ведут, и от великих героев, сражающихся в первых рядах.",
+        "el": "Ο Θερσίτης είναι ένας από τους απλούς άντρες του αχαϊκού στρατού που ταξιδεύει προς την Τροία, μακριά από τους βασιλιάδες που τον οδηγούν και από τους μεγάλους ήρωες που μάχονται στην πρώτη γραμμή."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.211-220",
+      "text": {
+        "en": "In Book 2, after Agamemnon has urged the army to sail home, Thersites is the only man still talking in the assembly. The poem calls him the most unruly speaker of the host, and the man Achilles and Odysseus hate most.",
+        "ru": "Во второй песни, после того как Агамемнон призвал войско вернуться домой, один Терсит продолжает говорить на собрании. Поэма называет его самым необузданным говоруном войска и тем, кого сильнее всех ненавидят Ахиллес и Одиссей.",
+        "el": "Στο δεύτερο βιβλίο, αφού ο Αγαμέμνονας έχει ζητήσει από τον στρατό να γυρίσει στην πατρίδα, ο Θερσίτης είναι ο μόνος που συνεχίζει να μιλά στη συνέλευση. Το ποίημα τον λέει τον πιο ανεξέλεγκτο ομιλητή του στρατού, και τον άνθρωπο που μισούν περισσότερο ο Αχιλλέας και ο Οδυσσέας."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 2,
+      "ref": "2.212-215",
+      "text": {
+        "en": "After the others have sat down he keeps talking, a man who knows many unseemly words and likes to set the Achaeans laughing.",
+        "ru": "Когда остальные уже сели, он продолжает болтать — человек, знающий много непристойных слов и любящий, чтобы войско смеялось.",
+        "el": "Ενώ οι άλλοι έχουν καθίσει, συνεχίζει να μιλά· είναι άνθρωπος που ξέρει πολλά ανάρμοστα λόγια και θέλει να γελούν οι Αχαιοί."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.216-219",
+      "text": {
+        "en": "He is the ugliest man to come to Troy: bandy-legged, lame in one foot, hunch-shouldered, with a pointed head and only a little hair.",
+        "ru": "Он самый безобразный из всех, кто пришёл под Трою: кривоногий, хромой на одну ногу, горбатый, с заострённой головой и редким пушком.",
+        "el": "Είναι ο πιο άσχημος άνθρωπος που ήρθε στην Τροία: στραβοπόδης, χωλός στο ένα πόδι, καμπούρης, με μυτερό κεφάλι και λίγα μαλλιά."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.225-242",
+      "text": {
+        "en": "He reviles Agamemnon, saying that his huts are already full of bronze and women and that he still wants more gold, and that Achilles, a far better man, has been dishonoured and robbed of his prize.",
+        "ru": "Он поносит Агамемнона: мол, у того и золота, и женщин довольно, а Ахилла, гораздо лучшего мужа, он унизил, отняв его награду.",
+        "el": "Κακολογεί τον Αγαμέμνονα: έχει αρκετό χρυσό και γυναίκες, ενώ τον Αχιλλέα, πολύ καλύτερο άντρα, τον ατίμασε, παίρνοντας και κρατώντας το γέρας του."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.243-264",
+      "text": {
+        "en": "Odysseus turns on him, tells him to hold his tongue, and threatens to strip him and drive him weeping from the assembly.",
+        "ru": "Одиссей обрушивается на него: велит замолчать и грозит содрать с него одежду и выгнать из собрания плачущим.",
+        "el": "Ο Οδυσσέας στρέφεται εναντίον του, του ζητά να σιωπήσει και απειλεί ότι θα του βγάλει τα ρούχα και θα τον διώξει κλαίοντα από τη συνέλευση."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.265-269",
+      "text": {
+        "en": "Odysseus strikes him across the back and shoulders with the golden sceptre. A bloody weal rises on his back, and he sits down in fear, wiping away his tears.",
+        "ru": "Одиссей бьёт его скипетром по спине и плечам, и на спине вздувается кровавый рубец; тот садится, испуганный, и утирает слёзы.",
+        "el": "Ο Οδυσσέας τον χτυπά με το χρυσό σκήπτρο στην πλάτη και στους ώμους· ένα αιματηρό σημάδι ανεβαίνει στη ράχη του· εκείνος κάθεται τρομαγμένος και σκουπίζει τα δάκρυά του."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.270-277",
+      "text": {
+        "en": "The army, though sorry for him, laughs and says that Odysseus has done the Achaeans a great service by silencing him.",
+        "ru": "Войско, хоть и жалеет его, смеётся и говорит, что Одиссей сослужил ахейцам великую службу, заставив замолчать этого крикуна.",
+        "el": "Ο στρατός, αν και τον λυπάται, γελά και λέει ότι ο Οδυσσέας έκανε μεγάλη χάρη στους Αχαιούς, κάνοντάς τον να σωπάσει."
+      }
+    }
+  ],
+  "fate": {
+    "book": 2,
+    "ref": "2.270-277",
+    "text": {
+      "en": "The poem never returns to him after the assembly, and the Iliad does not say what becomes of him.",
+      "ru": "После собрания поэма больше не возвращается к нему, и «Илиада» не говорит, что с ним становится.",
+      "el": "Μετά τη συνέλευση το ποίημα δεν επιστρέφει ξανά σε εκείνον, και η Ιλιάδα δεν λέει τι γίνεται μαζί του."
+    }
+  },
+  "quotes": [
+    {
+      "book": 2,
+      "ref": "2.212-215",
+      "grc": "Θερσίτης δʼ ἔτι μοῦνος ἀμετροεπὴς ἐκολῴα,\nὃς ἔπεα φρεσὶν ᾗσιν ἄκοσμά τε πολλά τε ᾔδη\nμάψ, ἀτὰρ οὐ κατὰ κόσμον, ἐριζέμεναι βασιλεῦσιν,\nἀλλʼ ὅ τι οἱ εἴσαιτο γελοίϊον Ἀργείοισιν",
+      "en": "Thersites still went on wagging his unbridled tongue—a man of many words, and those unseemly; a monger of sedition, a railer against all who were in authority, who cared not what he said, so that he might set the Achaeans in a laugh.",
+      "ru": "Только Терсит меж безмолвными каркал один, празднословный;\nВ мыслях вращая всегда непристойные, дерзкие речи,\nВечно искал он царей оскорблять, презирая пристойность,\nВсе позволяя себе, что казалось смешно для народа.",
+      "el": "μόνο; ἀκόμη ὁ φλύαρος Θερσίτης θορυβοῦσε,\nποὺ λόγια γνώριζ’ ἄπρεπα πολλὰ νὰ ἐφεύρη ὁ νοῦς του,\nνὰ λοιδορῆ τοὺς βασιλεῖς, ὡς τύχαινε, καὶ μόνον\nνὰ δώση κάποιαν ἀφορμὴν στὰ πλήθη νὰ γελάσουν"
+    },
+    {
+      "book": 2,
+      "ref": "2.246-247",
+      "grc": "Θερσῖτʼ ἀκριτόμυθε, λιγύς περ ἐὼν ἀγορητής,\nἴσχεο, μηδʼ ἔθελʼ οἶος ἐριζέμεναι βασιλεῦσιν·",
+      "en": "“Check your glib tongue, Thersites,” said he, “and babble not a word further. Chide not with princes when you have none to back you.”",
+      "ru": "Смолкни, безумноречивый, хотя громогласный, вития!\nСмолкни, Терсит, и не смей ты один скиптроносцев порочить.",
+      "el": "Ἄν καὶ λαμπρὸς ὁμιλητής, μωρόλαλε Θερσίτη,\nβουβάσου καὶ τοὺς βασιλεῖς μὴ ψέγε σὺ καὶ μόνος,"
+    }
+  ],
+  "image": {
+    "book": 2,
+    "ref": "2.265-269",
+    "file": "images/characters/thersites.webp",
+    "title": {
+      "en": "Odysseus and Thersites in the assembly. Drawing by Niccolò dell’Abbate, 1552–1571 (British Museum)",
+      "ru": "Одиссей и Терсит на собрании. Рисунок Никколо далл’Аббате, 1552–1571 (Британский музей)",
+      "el": "Ο Οδυσσέας και ο Θερσίτης στη συνέλευση. Σχέδιο του Νικολό ντάλ’ Αμπάτε, 1552–1571 (Βρετανικό Μουσείο)"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "British Museum, inv. 1860,0616.81 (P_1860-0616-81)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odysseus_and_Thersites_by_Niccol%C3%B2_dell%27Abbate_%28British_Museum%29.jpg"
+  }
+}

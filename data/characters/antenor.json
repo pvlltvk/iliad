@@ -1,0 +1,149 @@
+{
+  "id": "antenor",
+  "side": "trojan",
+  "name": {
+    "en": "Antenor",
+    "ru": "Антенор",
+    "el": "Αντήνορας",
+    "grc": "Ἀντήνωρ"
+  },
+  "firstBook": 2,
+  "epithets": [
+    {
+      "book": 3,
+      "ref": "3.203",
+      "grc": "πεπνυμένος",
+      "text": {
+        "en": "wise, prudent",
+        "ru": "благоумный",
+        "el": "φρόνιμος"
+      }
+    },
+    {
+      "book": 6,
+      "ref": "6.299",
+      "grc": "ἱπποδάμοιο",
+      "text": {
+        "en": "horse-breaker",
+        "ru": "смирителя коней",
+        "el": "δαμαστής αλόγων"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Antenor is one of the old counsellors of Troy, a man of good sense whom the people listen to in the assembly. He has several grown sons, who fight in the war.",
+        "ru": "Антенор — один из старейших советников Трои, человек разумный, которого народ слушает на собрании. У него несколько взрослых сыновей, и они сражаются на войне.",
+        "el": "Ο Αντήνορας είναι ένας από τους γέροντες σύμβουλους της Τροίας, άνθρωπος με φρόνηση, που ο λαός τον ακούει στη συνέλευση. Έχει αρκετούς ενήλικους γιους, που παίρνουν μέρος στον πόλεμο."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.146-160",
+      "text": {
+        "en": "In Book 3 Antenor sits with Priam’s other elders on the Scaean gates and watches Helen come up to the wall. The old men, who have given up fighting and are good speakers now, talk about her with admiration and unease, and say that no one should blame Trojans and Achaeans for suffering so long over such a woman.",
+        "ru": "В третьей песне он сидит с другими старейшинами Приама у Скейских ворот и смотрит, как Елена поднимается на стену. Старцы, уже не воюющие, но хорошие ораторы, говорят о ней с восхищением и тревогой и считают, что троянцев и ахейцев не винят за долгие страдания из-за такой женщины.",
+        "el": "Στην τρίτη ραψωδία κάθεται με τους άλλους γέροντες του Πριάμου στις Σκαιές πύλες και βλέπει την Ελένη να ανεβαίνει στο τείχος. Οι γέροντες, που έχουν πάψει να πολεμούν αλλά είναι καλοί ρήτορες, μιλούν γι’ αυτήν με θαυμασμό και ανησυχία και λένε ότι δεν είναι ντροπή για Τρώες και Αχαιούς να υποφέρουν τόσο καιρό για μια τέτοια γυναίκα."
+      }
+    },
+    {
+      "book": 7,
+      "ref": "7.345-364",
+      "text": {
+        "en": "In Book 7 Antenor is the first to speak in the Trojan assembly at Priam’s gate. He says Helen and her wealth should be given back to the sons of Atreus, since the Trojans have broken their oaths and are fighting for nothing. Paris refuses to give up Helen and offers only the treasure, and the advice of Antenor is not taken.",
+        "ru": "В седьмой песне на троянском собрании у ворот Приама Антенор первым берёт слово: Елену и её богатства надо вернуть Атридам, потому что троянцы нарушили клятвы и воюют напрасно. Парис отказывается отдать Елену и предлагает только сокровища. Совет Антенора не принят.",
+        "el": "Στην έβδομη ραψωδία, στη συνέλευση των Τρώων στην πύλη του Πριάμου, ο Αντήνορας είναι ο πρώτος που μιλά και λέει ότι η Ελένη με τα πλούτη της πρέπει να δοθούν πίσω στους γιους του Ατρέα, γιατί οι Τρώες παραβίασαν τους όρκους και πολεμούν χωρίς λόγο. Ο Πάρης αρνείται να δώσει την Ελένη και προσφέρει μόνο τους θησαυρούς. Η συμβουλή του Αντήνορα δεν ακούγεται."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 2,
+      "ref": "2.820-823",
+      "text": {
+        "en": "In the catalogue of Book 2 Aeneas leads the Dardanians from Ida, and with him are two sons of Antenor, Archelochus and Acamas, both skilled in every kind of war.",
+        "ru": "В перечне второй песни Эней ведёт дарданцев с Иды, и вместе с ним двое сыновей Антенора, Архелох и Акамас, оба искусные в любой войне.",
+        "el": "Στον κατάλογο της δεύτερης ραψωδίας ο Αινείας οδηγεί τους Δαρδανούς από την Ίδη, και μαζί του είναι δύο γιοι του Αντήνορα, ο Αρχέλοχος και ο Ακάμας, και οι δύο έμπειροι σε κάθε μορφή πολέμου."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.203-208",
+      "text": {
+        "en": "Antenor recalls that Odysseus and Menelaus once came to Troy as envoys. He gave them hospitality in his halls and came to know both of them, their bearing and their wise counsel.",
+        "ru": "Антенор вспоминает, что Одиссей и Менелай однажды приехали в Трою послами. Он принял их в своём доме и узнал обоих: их облик и их разумные советы.",
+        "el": "Ο Αντήνορας θυμάται ότι ο Οδυσσέας και ο Μενέλαος είχαν έρθει κάποτε στην Τροία ως πρέσβεις. Τους φιλοξένησε στο σπίτι του και γνώρισε και τους δυο, την ποιότητά τους και τις σοφές τους συμβουλές."
+      }
+    },
+    {
+      "book": 3,
+      "ref": "3.261-263",
+      "text": {
+        "en": "Antenor climbs into the chariot beside Priam when the old king drives out to the field for the oath-sacrifice between Trojans and Achaeans.",
+        "ru": "Антенор садится в колесницу рядом с Приамом, когда старый царь выезжает в поле для жертвоприношения клятв между троянцами и ахейцами.",
+        "el": "Ο Αντήνορας ανεβαίνει στο άρμα δίπλα στον Πρίαμο, όταν ο γέρος βασιλιάς οδηγεί στον κάμπο για τη θυσία των όρκων ανάμεσα σε Τρώες και Αχαιούς."
+      }
+    },
+    {
+      "book": 7,
+      "ref": "7.347-353",
+      "text": {
+        "en": "Antenor’s proposal is put to the Trojan assembly. He says that the Trojans are now breaking their oaths, and that nothing good will come to them until they do as he says.",
+        "ru": "Предложение Антенора выносится на троянское собрание. Он говорит, что троянцы нарушают клятвы, и что ничего хорошего не выйдет, пока они не поступят так, как он советует.",
+        "el": "Η πρόταση του Αντήνορα τίθεται στη συνέλευση των Τρώων. Λέει ότι οι Τρώες παραβιάζουν τους όρκους και ότι δεν θα έχουν καλό τέλος, αν δεν κάνουν όσα λέει."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.221-247",
+      "text": {
+        "en": "Iphidamas, one of Antenor’s sons, comes from Thrace with twelve ships. Agamemnon kills him in close combat with a sword-stroke to the neck and strips his armour.",
+        "ru": "Ифидамас, один из сыновей Антенора, приходит из Фракии с двенадцатью кораблями. Агамемнон убивает его в ближнем бою ударом меча по шее и снимает доспехи.",
+        "el": "Ο Ιφιδάμας, ένας από τους γιους του Αντήνορα, έρχεται από τη Θράκη με δώδεκα πλοία. Ο Αγαμέμνονας τον σκοτώνει σε σώμα με σώμα μάχη, με χτύπημα του ξίφους στον λαιμό, και του παίρνει τα όπλα."
+      }
+    },
+    {
+      "book": 11,
+      "ref": "11.248-262",
+      "text": {
+        "en": "Coön, the eldest son, sees his brother fall and wounds Agamemnon with a spear through the arm. While Coön drags Iphidamas away by the foot, Agamemnon spears him under his shield and cuts off his head over the body of Iphidamas.",
+        "ru": "Коон, старший сын, видит падение брата и ранит Агамемнона копьём в руку. Пока Коон тащит Ифидамаса за ногу, Агамемнон пронзает его копьём из-под щита и отсекает ему голову над телом Ифидамаса.",
+        "el": "Ο Κόων, ο μεγαλύτερος γιος, βλέπει τον αδελφό του να πέφτει και χτυπά τον Αγαμέμνονα με δόρυ στον βραχίονα. Καθώς ο Κόων σέρνει τον Ιφιδάμα από το πόδι, ο Αγαμέμνονας τον καρφώνει με το δόρυ κάτω από την ασπίδα και του κόβει το κεφάλι πάνω στο σώμα του Ιφιδάμα."
+      }
+    }
+  ],
+  "fate": {
+    "book": 11,
+    "ref": "11.262-263",
+    "text": {
+      "en": "The poem never reports Antenor’s own death. In Book 11 two of his sons, Iphidamas and Coön, fall to Agamemnon and go down into the house of Hades.",
+      "ru": "Поэма нигде не сообщает о смерти самого Антенора. В одиннадцатой песни двое его сыновей, Ифидамас и Коон, падают от руки Агамемнона и нисходят в дом Аида.",
+      "el": "Το ποίημα δεν αναφέρει ποτέ τον θάνατο του ίδιου του Αντήνορα. Στο ενδέκατο βιβλίο δύο από τους γιους του, ο Ιφιδάμας και ο Κόων, πέφτουν από το χέρι του Αγαμέμνονα και κατεβαίνουν στον οίκο του Άδη."
+    }
+  },
+  "quotes": [
+    {
+      "book": 7,
+      "ref": "7.350-353",
+      "grc": "δεῦτʼ ἄγετʼ Ἀργείην Ἑλένην καὶ κτήμαθʼ ἅμʼ αὐτῇ\nδώομεν Ἀτρεΐδῃσιν ἄγειν· νῦν δʼ ὅρκια πιστὰ\nψευσάμενοι μαχόμεσθα· τὼ οὔ νύ τι κέρδιον ἡμῖν\nἔλπομαι ἐκτελέεσθαι, ἵνα μὴ ῥέξομεν ὧδε.",
+      "en": "Let us give up Argive Helen and her wealth to the sons of Atreus, for we are now fighting in violation of our solemn covenants, and shall not prosper till we have done as I say.",
+      "ru": "Ныне решимся: Елену Аргивскую вместе с богатством\nВыдадим сильным Атридам; нарушивши клятвы святые,\nМы вероломно воюем; за то и добра никакого\nНам, я уверен, не выйдет, пока не исполним, как рек я.",
+      "el": "᾽Ελᾶτ’ εὐθύς, τῶν ᾽Ατρειδῶν τὴν Ἄργισσαν ῾Ελένην\nμ’ ὅλα τὰ πλούτη ἂς δώσωμε· πατήσαμε τοὺς ὅρκους\nκαὶ πολεμοῦμ’ ἐπίορκα· διὰ τοῦτο ἂν πράξωμ’ ἄλλο\nἀπ’ ὅ,τι λέγω, ὄχι καλὸ τὸ τέλος μας προβλέπω»."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/antenor.webp",
+    "title": {
+      "en": "Statue of Antenor, Prato della Valle, Padua (18th century): a later Paduan tradition, not the Iliad",
+      "ru": "Статуя Антенора на площади Прато-делла-Валле в Падуе (XVIII в.): поздняя падуанская традиция, а не «Илиада»",
+      "el": "Άγαλμα του Αντήνορα στο Prato della Valle της Πάδοβας (18ος αι.): μεταγενέστερη παράδοση της Πάδοβας, όχι η Ιλιάδα"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Own work, photo: Oursana",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antenor_Prato_della_Valle_Padua.jpg"
+  }
+}
