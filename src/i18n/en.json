@@ -48,6 +48,7 @@
   "graph.title": "Connections",
   "graph.intro": "Who is bound to whom: by blood, by love, by hatred and by the favour of the gods.",
   "graph.filters": "Show connections",
+  "graph.sides": "Sides",
   "graph.list": "All characters in the graph",
   "graph.hiddenNodes": "Characters you haven't met yet are not on the canvas; they are listed below.",
   "graph.focus": "Focus on…",
