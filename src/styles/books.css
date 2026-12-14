@@ -12,22 +12,21 @@
   gap: 0.5rem var(--gap);
   padding: 1rem var(--gap);
   color: var(--glaze);
-  background: var(--clay-1);
-  border: 3px solid var(--glaze);
+  background: var(--wg);
+  border: 2px solid var(--glaze);
   border-radius: var(--radius);
-  box-shadow: 4px 4px 0 var(--glaze);
+  box-shadow: 4px 4px 0 var(--ochre-light);
 }
 
 .book--current {
-  background: var(--clay-pale);
-  border-color: var(--wine);
-  box-shadow: 6px 6px 0 var(--wine);
+  border-left: 12px solid var(--clay);
+  box-shadow: 6px 6px 0 var(--ochre-light);
 }
 
 .book--locked {
   align-items: center;
-  background: transparent;
-  border-style: dashed;
+  background: var(--slip-deep);
+  border-width: 1px;
   border-color: var(--ink-muted);
   box-shadow: none;
   color: var(--ink-muted);
@@ -35,6 +34,7 @@
 
 .book__label {
   margin: 0;
+  color: var(--red);
   font-size: 1.25rem;
   font-variant: small-caps;
   letter-spacing: 0.05em;
@@ -45,7 +45,7 @@
   margin: 0.4rem 0 0;
   padding: 0.1rem 0.5rem;
   border-radius: var(--radius);
-  background: var(--wine);
+  background: var(--red);
   color: var(--white);
   font-size: 0.8rem;
   letter-spacing: 0.04em;
@@ -72,6 +72,10 @@
 .book__body > .book__summary {
   margin-top: 0.6rem;
   max-width: 68ch;
+}
+
+.book--locked .book__label {
+  color: var(--ink-muted);
 }
 
 .book__locked {
@@ -113,7 +117,7 @@
 
 .chip--places {
   border-style: dashed;
-  background: var(--clay-1);
+  background: var(--slip-deep);
 }
 
 .chip:hover {

@@ -8,22 +8,22 @@
 
 .char-group {
   --group-ink: var(--glaze);
-  --group-rule: var(--clay-4);
+  --group-rule: var(--clay-deep);
 }
 
 .char-group--achaean {
-  --group-ink: var(--side-achaean-deep);
-  --group-rule: var(--side-achaean);
+  --group-ink: var(--glaze);
+  --group-rule: var(--glaze);
 }
 
 .char-group--trojan {
-  --group-ink: var(--side-trojan-deep);
-  --group-rule: var(--side-trojan);
+  --group-ink: var(--clay-deep);
+  --group-rule: var(--clay);
 }
 
 .char-group--god {
-  --group-ink: var(--side-god-deep);
-  --group-rule: var(--side-god);
+  --group-ink: var(--glaze-soft);
+  --group-rule: var(--ochre);
 }
 
 .char-group > h2 {
@@ -44,7 +44,9 @@
 .char-card a {
   --card-ground: var(--clay);
   --card-ink: var(--glaze);
+  --card-name: var(--glaze);
   --card-frame: var(--glaze);
+  --card-rule: var(--white);
   position: relative;
   display: flex;
   flex-direction: column;
@@ -66,31 +68,54 @@
 }
 
 .char-card--achaean a {
-  --card-ground: var(--side-achaean);
-  --card-ink: var(--slip);
-  --card-frame: var(--side-achaean-deep);
+  --card-ground: var(--glaze);
+  --card-ink: var(--white);
+  --card-name: var(--clay-light);
+  --card-frame: var(--glaze);
+  --card-rule: var(--clay);
 }
 
 .char-card--trojan a {
-  --card-ground: var(--side-trojan);
-  --card-ink: var(--slip);
-  --card-frame: var(--side-trojan-deep);
+  --card-ground: var(--clay);
+  --card-ink: var(--glaze);
+  --card-frame: var(--glaze);
 }
 
 .char-card--god a {
-  --card-ground: var(--side-god);
-  --card-ink: var(--glaze);
-  --card-frame: var(--side-god-deep);
+  --card-ground: var(--wg);
+  --card-ink: var(--glaze-soft);
+  --card-name: var(--glaze);
+  --card-frame: var(--glaze);
+  --card-rule: var(--ochre-light);
+  border-width: 1px;
+  box-shadow: 4px 4px 0 var(--ochre-light);
+}
+
+.char-card--god a:hover {
+  box-shadow: 6px 6px 0 var(--ochre-light);
+}
+
+.char-card--god .char-card__body {
+  margin-top: 0.5rem;
+  border-top: 3px solid var(--ochre);
 }
 
 .char-card__portrait {
   aspect-ratio: 1;
   overflow: hidden;
   margin: 0 8px;
-  border: 3px solid var(--slip);
-  background: var(--clay-1);
+  border: 3px solid var(--card-rule);
+  background: var(--slip-deep);
   display: grid;
   place-items: center;
+}
+
+.char-card--achaean .char-card__portrait {
+  background: var(--glaze);
+}
+
+.char-card--achaean .silhouette {
+  background: var(--clay);
 }
 
 .char-card--trojan .char-card__portrait {
@@ -119,6 +144,7 @@
 
 .char-card__name {
   margin: 0;
+  color: var(--card-name);
   font-size: clamp(1.05rem, 0.8vw + 0.9rem, 1.3rem);
   font-variant: small-caps;
   letter-spacing: 0.04em;

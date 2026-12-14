@@ -6,8 +6,8 @@
 .home-hero {
   position: relative;
   padding: 1.2rem clamp(0.9rem, 3vw, 2rem) 0;
-  background: var(--lapis-deep);
-  color: var(--slip);
+  background: var(--glaze);
+  color: var(--white);
   border: 4px solid var(--glaze);
   box-shadow: 6px 6px 0 var(--glaze);
   overflow: hidden;
@@ -36,7 +36,7 @@
   height: auto;
   margin: 0 auto;
   padding: 1rem 1rem 0.6rem;
-  background: var(--saffron);
+  background: var(--clay);
   border-radius: 50% 50% 2px 2px / 22% 22% 2px 2px;
   box-sizing: content-box;
   box-shadow: 0 0 0 3px var(--glaze);
@@ -54,7 +54,7 @@
 }
 
 .home-vase__outline {
-  stroke: var(--clay-4);
+  stroke: var(--clay-deep);
   stroke-width: 1;
 }
 
@@ -63,7 +63,7 @@
 }
 
 .home-vase__panel {
-  fill: var(--clay-1);
+  fill: var(--clay);
 }
 
 .home-hero__title {
@@ -72,8 +72,7 @@
   font-weight: 500;
   letter-spacing: 0.32em;
   line-height: 1;
-  color: var(--gold-light);
-  text-shadow: 0 2px 0 var(--glaze);
+  color: var(--clay-light);
 }
 
 .home-hero__tagline {
@@ -82,7 +81,7 @@
   font-variant: small-caps;
   font-size: 1.25rem;
   letter-spacing: 0.08em;
-  color: var(--saffron);
+  color: var(--clay-light);
 }
 
 .home-hero__text p {
@@ -95,7 +94,7 @@
   gap: 0.4rem;
   margin: 0;
   font-size: 0.95rem;
-  color: var(--saffron-pale);
+  color: var(--white);
 }
 
 .home-proem {
@@ -105,15 +104,15 @@
   justify-items: center;
   text-align: center;
   padding: 1rem clamp(0.9rem, 3vw, 2rem) 1.1rem;
-  background: var(--tyrian-deep);
-  color: var(--slip);
+  background: var(--clay);
+  color: var(--glaze);
   border: 4px solid var(--glaze);
   box-shadow: 6px 6px 0 var(--glaze);
 }
 
 .home-proem h2 {
   margin: 0.4rem 0 0;
-  color: var(--rose-light);
+  color: var(--glaze);
 }
 
 .home-proem p {
@@ -123,7 +122,6 @@
 .home-proem__grc {
   font-size: clamp(1.4rem, 3.4vw, 2.1rem);
   font-style: italic;
-  color: var(--gold-light);
   overflow-wrap: anywhere;
 }
 
@@ -134,14 +132,13 @@
 
 .home-proem__ref {
   font-size: 0.85rem;
-  color: var(--tyrian-pale);
   margin-bottom: 0.4rem;
 }
 
 .home-explore > h2 {
-  color: var(--lapis-deep);
+  color: var(--glaze);
   padding-bottom: 0.2rem;
-  border-bottom: 2px solid var(--lapis);
+  border-bottom: 3px solid var(--clay);
 }
 
 .home-cards {
@@ -160,8 +157,9 @@
 }
 
 .home-card {
-  --card-ground: var(--rose-deep);
-  --card-ink: var(--slip);
+  --card-ground: var(--glaze);
+  --card-ink: var(--white);
+  --card-title: var(--clay-light);
   --card-frame: var(--glaze);
   display: flex;
   flex-direction: column;
@@ -184,6 +182,7 @@
 
 .home-card h3 {
   margin: 0;
+  color: var(--card-title);
   font-size: 1.5rem;
   font-variant: small-caps;
   letter-spacing: 0.05em;
@@ -193,23 +192,20 @@
   margin: 0;
 }
 
-.home-cards li:nth-child(1) .home-card {
-  --card-ground: var(--lapis);
-  --card-frame: var(--lapis-deep);
-}
-
-.home-cards li:nth-child(2) .home-card {
-  --card-ground: var(--tyrian);
-  --card-frame: var(--tyrian-deep);
+.home-cards li:nth-child(2) .home-card,
+.home-cards li:nth-child(5) .home-card {
+  --card-ground: var(--clay);
+  --card-ink: var(--glaze);
+  --card-title: var(--glaze);
 }
 
 .home-cards li:nth-child(3) .home-card {
-  --card-ground: var(--malachite-deep);
-  --card-frame: var(--glaze);
+  --card-ground: var(--wg);
+  --card-ink: var(--glaze);
+  --card-title: var(--glaze);
+  box-shadow: 4px 4px 0 var(--ochre);
 }
 
-.home-cards li:nth-child(4) .home-card {
-  --card-ground: var(--saffron);
-  --card-ink: var(--glaze);
-  --card-frame: var(--saffron-deep);
+.home-cards li:nth-child(3) .home-card:hover {
+  box-shadow: 6px 6px 0 var(--ochre);
 }
