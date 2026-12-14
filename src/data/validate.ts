@@ -17,6 +17,7 @@ export type IssueCode =
   | 'count'
   | 'dangling-relation'
   | 'dangling-place-link'
+  | 'dangling-book-link'
   | 'missing-source'
   | 'source-kind'
   | 'id-format'
@@ -54,6 +55,8 @@ const CYRILLIC = /\p{Script=Cyrillic}/u;
 const GREEK = /\p{Script=Greek}/u;
 const ID_PATTERN = /^[a-z0-9-]+$/;
 const PLACEHOLDER = /\{(\w+)\}/g;
+const BOOK_CHARACTER_COUNT = [0, 8] as const;
+const BOOK_PLACE_COUNT = [0, 4] as const;
 const PLACE_COUNT = [35, 45] as const;
 const EPITHET_COUNT = [1, 3] as const;
 const MOMENT_COUNT = [4, 8] as const;
@@ -260,6 +263,22 @@ function checkRelation(c: Checker, item: Obj, path: string): void {
   if (item.note !== undefined) c.localized(item.note, `${path}.note`);
 }
 
+function checkBook(c: Checker, item: Obj, path: string): void {
+  const { book } = item;
+  if (typeof book !== 'number') c.add('schema', `${path}.book`, 'book must be a number');
+  else if (!Number.isInteger(book) || book < 1 || book > MAX_BOOK) c.add('book-range', `${path}.book`, `book must be an integer 1–${MAX_BOOK}`);
+  c.localized(item.title, `${path}.title`);
+  if (isObj(item.title)) c.greek(item.title.grc, `${path}.title.grc`);
+  c.localized(item.summary, `${path}.summary`);
+  for (const [key, range] of [['characters', BOOK_CHARACTER_COUNT], ['places', BOOK_PLACE_COUNT]] as const) {
+    const ids = c.array(item, key, path);
+    checkCardinality(c, ids, `${path}.${key}`, range);
+    ids.forEach((id, i) => {
+      if (isBlank(id)) c.add('schema', `${path}.${key}[${i}]`, 'expected a non-empty id');
+    });
+  }
+}
+
 function checkPlace(c: Checker, item: Obj, path: string): void {
   c.id(item, path);
   c.name(item, path);
@@ -358,6 +377,8 @@ export function validateDataset(data: unknown, mode: ValidationMode, options: Va
     });
   }
 
+  const books = checkBooks(c, data.books, mode);
+
   let assets: Obj[] = [];
   if (data.meta === undefined) {
     if (mode === 'full') c.add('schema', 'meta', 'meta is required');
@@ -366,8 +387,57 @@ export function validateDataset(data: unknown, mode: ValidationMode, options: Va
     c.nfc(data.meta, 'meta');
   }
 
-  if (mode === 'full') checkCrossReferences(c, items, assets, options.requiredAssets ?? []);
+  if (mode === 'full') {
+    checkCrossReferences(c, items, assets, options.requiredAssets ?? []);
+    checkBookReferences(c, books, items.characters, items.places);
+  }
   return c.issues;
+}
+
+function checkBooks(c: Checker, value: unknown, mode: ValidationMode): Obj[] {
+  if (value === undefined) {
+    if (mode === 'full') c.add('schema', 'books', 'books is required');
+    return [];
+  }
+  if (!Array.isArray(value)) {
+    c.add('schema', 'books', 'expected an array');
+    return [];
+  }
+  const entries: Obj[] = [];
+  value.forEach((item, index) => {
+    const path = `books[${isObj(item) && typeof item.book === 'number' ? item.book : index}]`;
+    if (!isObj(item)) return c.add('schema', path, 'expected an object');
+    checkBook(c, item, path);
+    c.nfc(item, path);
+    entries.push(item);
+  });
+  if (mode === 'full') {
+    if (value.length !== MAX_BOOK) c.add('count', 'books', `expected ${MAX_BOOK} entries, found ${value.length}`);
+    for (let n = 1; n <= MAX_BOOK; n++) {
+      const found = entries.filter((entry) => entry.book === n).length;
+      if (found !== 1) c.add('count', `books[${n}]`, `expected exactly one entry for book ${n}, found ${found}`);
+    }
+  }
+  return entries;
+}
+
+function checkBookReferences(c: Checker, books: Obj[], characters: Obj[], places: Obj[]): void {
+  const firstBooks = new Map(characters.map((ch) => [ch.id, ch.firstBook]));
+  const placeIds = new Set(places.map((place) => place.id));
+  books.forEach((entry) => {
+    const path = `books[${String(entry.book)}]`;
+    const ids = (key: string): unknown[] => (Array.isArray(entry[key]) ? entry[key] : []);
+    ids('characters').forEach((id, i) => {
+      const first = firstBooks.get(id);
+      if (first === undefined) c.add('dangling-book-link', `${path}.characters[${i}]`, `unknown character "${String(id)}"`);
+      else if (typeof entry.book === 'number' && typeof first === 'number' && first > entry.book) {
+        c.add('book-range', `${path}.characters[${i}]`, `"${String(id)}" first appears in book ${first}, after book ${entry.book}`);
+      }
+    });
+    ids('places').forEach((id, i) => {
+      if (!placeIds.has(id)) c.add('dangling-book-link', `${path}.places[${i}]`, `unknown place "${String(id)}"`);
+    });
+  });
 }
 
 function checkCardinality(c: Checker, item: unknown, path: string, [min, max]: readonly [number, number]): void {

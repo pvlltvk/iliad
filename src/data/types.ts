@@ -110,6 +110,14 @@ export interface Meta {
   assets: AssetCredit[];
 }
 
+export interface BookEntry {
+  book: number;
+  title: LocalizedName;
+  summary: L10n;
+  characters: string[];
+  places: string[];
+}
+
 export interface Dataset {
   characters: Character[];
   relations: Relation[];

@@ -8,6 +8,7 @@ import { FINISHED, type Store } from '../state.ts';
 
 const NAV = [
   ['characters', 'nav.characters'],
+  ['books', 'nav.books'],
   ['graph', 'nav.graph'],
   ['map', 'nav.map'],
   ['about', 'nav.about'],
@@ -24,7 +25,7 @@ export function renderHeader(container: HTMLElement, route: Route, lang: Lang, s
     'nav',
     { class: 'site-nav', 'aria-label': t(lang, 'site.title') },
     NAV.map(([view, key]) =>
-      h('a', { href: `#/${lang}/${view}`, 'aria-current': isCurrent(route, view) ? 'page' : undefined }, t(lang, key)),
+      h('a', { href: `#/${lang}/${view}`, 'aria-current': isCurrent(route, view) ? 'page' : undefined, testid: `nav-${view}` }, t(lang, key)),
     ),
   );
 

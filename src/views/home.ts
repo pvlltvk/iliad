@@ -6,11 +6,12 @@ import { band, ornamentPattern, svgEl, type OrnamentName } from '../ornament.ts'
 import { PROEM_GRC, PROEM_TRANSLATION } from '../proem.ts';
 import { bookLetterMark } from './shared.ts';
 
-const CARDS: { view: 'characters' | 'graph' | 'map' | 'about'; title: MessageKey; text: MessageKey; ornament: OrnamentName }[] = [
+const CARDS: { view: 'characters' | 'books' | 'graph' | 'map' | 'about'; title: MessageKey; text: MessageKey; ornament: OrnamentName }[] = [
   { view: 'characters', title: 'nav.characters', text: 'home.card.characters', ornament: 'meander' },
   { view: 'graph', title: 'nav.graph', text: 'home.card.graph', ornament: 'palmette' },
   { view: 'map', title: 'nav.map', text: 'home.card.map', ornament: 'wave' },
   { view: 'about', title: 'nav.about', text: 'home.card.about', ornament: 'ivy' },
+  { view: 'books', title: 'nav.books', text: 'home.card.books', ornament: 'rosette' },
 ];
 
 const AMPHORA =

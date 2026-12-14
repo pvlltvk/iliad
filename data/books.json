@@ -1,0 +1,639 @@
+[
+  {
+    "book": 1,
+    "title": {
+      "grc": "Λοιμός· Μῆνις",
+      "en": "Plague. Wrath",
+      "ru": "Язва. Гнев",
+      "el": "Λοιμός. Μήνις"
+    },
+    "summary": {
+      "en": "A plague sent by Apollo strikes the Achaean army after Agamemnon refuses to return the daughter of the priest Chryses, and the seer Calchas reveals the cause. Agamemnon sends the girl home but takes Achilles' prize, Briseis, in her place. Furious, Achilles withdraws from the fighting and asks his mother Thetis to plead with Zeus for the Trojans. Athena stops him drawing his sword on the king, and he swears that the Achaeans will one day beg for his help. At the gods' feast, Hephaestus restores good humour between Zeus and Hera.",
+      "ru": "Мор, посланный Аполлоном, поражает ахейское войско после того, как Агамемнон отказывается вернуть дочь жреца Хриса, а прорицатель Калхас называет причину. Агамемнон отсылает девушку домой, но взамен забирает у Ахиллеса его добычу, Брисеиду. Разгневанный Ахиллес удаляется от битвы и просит мать Фетиду упросить Зевса помочь троянцам. Афина удерживает его от того, чтобы обнажить меч на царя, и он клянётся, что ахейцы ещё будут молить его о помощи. На пиру богов Гефест примиряет Зевса с Герой.",
+      "el": "Η πανούκλα που στέλνει ο Απόλλωνας πλήττει τον αχαϊκό στρατό, αφού ο Αγαμέμνονας αρνείται να επιστρέψει την κόρη του ιερέα Χρύση, και ο μάντης Κάλχας αποκαλύπτει την αιτία. Ο Αγαμέμνονας στέλνει το κορίτσι πίσω, αλλά παίρνει στη θέση του τη Βρισηίδα, το λάφυρο του Αχιλλέα. Εξαγριωμένος ο Αχιλλέας αποσύρεται από τη μάχη και ζητά από τη μητέρα του Θέτιδα να πείσει τον Δία να ευνοήσει τους Τρώες. Η Αθηνά τον εμποδίζει να σύρει το σπαθί εναντίον του βασιλιά, και εκείνος ορκίζεται ότι οι Αχαιοί θα τον παρακαλέσουν κάποτε. Στο συμπόσιο των θεών, ο Ήφαιστος συμφιλιώνει τον Δία με την Ήρα."
+    },
+    "characters": [
+      "achilles",
+      "agamemnon",
+      "apollo",
+      "thetis",
+      "athena",
+      "calchas",
+      "zeus"
+    ],
+    "places": [
+      "chryse",
+      "achaean-camp",
+      "olympus"
+    ]
+  },
+  {
+    "book": 2,
+    "title": {
+      "grc": "Ὄνειρος. Βοιωτία ἢ Κατάλογος τῶν νεῶν",
+      "en": "The Dream. Boeotia, or the Catalogue of Ships",
+      "ru": "Сон. Беотия, или Перечень кораблей",
+      "el": "Το όνειρο. Βοιωτία ή ο κατάλογος των πλοίων"
+    },
+    "summary": {
+      "en": "Zeus sends a deceptive dream to Agamemnon, promising that Troy will fall that very day. To test his army, Agamemnon proposes that they abandon the war and sail home, and the Achaeans rush for their ships. Odysseus, with Athena's help, restores order and drives the army back, while Thersites is beaten for insulting the kings. Nestor then urges the leaders to marshal the men, and the poem gives a long catalogue of the Greek contingents and their ships. The book closes with the Trojan allies and the armies gathering for battle.",
+      "ru": "Зевс посылает Агамемнону обманчивый сон, обещающий, что в этот самый день Троя падёт. Чтобы испытать войско, Агамемнон предлагает оставить войну и отплыть домой, и ахейцы бросаются к кораблям. Одиссей при помощи Афины восстанавливает порядок и возвращает воинов к битве, а Терсит получает побои за оскорбления царей. Нестор призывает вождей устроить людей по отрядам, и поэма подробно перечисляет греческие отряды и их корабли. Книга заканчивается списком троянских союзников и войск, собирающихся к битве.",
+      "el": "Ο Δίας στέλνει στον Αγαμέμνονα ένα ψεύτικο όνειρο, που υπόσχεται ότι η Τροία θα πέσει μέσα στη μέρα εκείνη. Για να δοκιμάσει το στράτευμα, ο Αγαμέμνονας προτείνει να εγκαταλείψουν τον πόλεμο και να γυρίσουν στην πατρίδα, και οι Αχαιοί τρέχουν προς τα καράβια. Ο Οδυσσέας, με τη βοήθεια της Αθηνάς, επαναφέρει την τάξη και γυρίζει πίσω τον στρατό, ενώ ο Θερσίτης δέρνεται επειδή προσέβαλε τους βασιλιάδες. Ο Νέστορας καλεί τους αρχηγούς να συντάξουν τους άνδρες, και το ποίημα απαριθμεί τα ελληνικά σώματα και τα πλοία τους. Η ενότητα κλείνει με τους Τρώες συμμάχους και τους στρατούς που συγκεντρώνονται για τη μάχη."
+    },
+    "characters": [
+      "agamemnon",
+      "odysseus",
+      "nestor",
+      "athena",
+      "zeus",
+      "menelaus",
+      "hector"
+    ],
+    "places": [
+      "achaean-camp",
+      "mycenae",
+      "troy"
+    ]
+  },
+  {
+    "book": 3,
+    "title": {
+      "grc": "Ὅρκοι. Τειχοσκοπία. Ἀλεξάνδρου καὶ Μενελάου μονομαχία",
+      "en": "Oaths. The View from the Walls. The Duel of Paris and Menelaus",
+      "ru": "Клятвы. Смотр со стены. Единоборство Александра и Менелая",
+      "el": "Όρκοι. Η θέα από τα τείχη. Η μονομαχία του Πάρη και του Μενέλαου"
+    },
+    "summary": {
+      "en": "The armies advance, but when Paris steps out in front of the Trojans and sees Menelaus, he shrinks back in fear. Hector shames him into offering single combat, and Menelaus accepts. Oaths are sworn, and Helen, summoned to the walls by Iris, names the Achaean chiefs for old Priam. Menelaus is winning the duel when Aphrodite snatches Paris away in a mist and sets him down in his bedroom, where Helen comes to reproach him. Agamemnon claims the victory for Menelaus.",
+      "ru": "Войска сходятся, но Парис, выйдя вперёд перед троянцами и увидев Менелая, в страхе отступает. Гектор пристыжает его, и Парис вызывает Менелая на единоборство; тот принимает вызов. Стороны приносят клятвы, а Елена, позванная на стену Иридой, называет Приаму ахейских вождей. Менелай уже одолевает, когда Афродита в тумане уносит Париса и опускает его в спальню, куда приходит Елена, чтобы упрекать его. Агамемнон объявляет победу за Менелаем.",
+      "el": "Τα στρατεύματα προχωρούν, αλλά ο Πάρης, βγαίνοντας μπροστά από τους Τρώες και βλέποντας τον Μενέλαο, οπισθοχωρεί από φόβο. Ο Έκτορας τον ντροπιάζει, και εκείνος προτείνει μονομαχία, που ο Μενέλαος δέχεται. Δίνονται όρκοι, και η Ελένη, που την καλεί στα τείχη η Ίριδα, ονομάζει στον γέροντα Πρίαμο τους Αχαιούς αρχηγούς. Ο Μενέλαος υπερέχει όταν η Αφροδίτη αρπάζει τον Πάρη μέσα σε ομίχλη και τον αφήνει στην κρεβατοκάμαρά του, όπου έρχεται η Ελένη να τον κατηγορήσει. Ο Αγαμέμνονας ανακηρύσσει νικητή τον Μενέλαο."
+    },
+    "characters": [
+      "paris",
+      "menelaus",
+      "helen",
+      "priam",
+      "aphrodite",
+      "agamemnon"
+    ],
+    "places": [
+      "troy",
+      "scaean-gate"
+    ]
+  },
+  {
+    "book": 4,
+    "title": {
+      "grc": "Ὁρκίων σύγχυσις. Ἀγαμέμνονος ἐπιπώλησις",
+      "en": "The Breaking of the Oaths. Agamemnon Reviews the Ranks",
+      "ru": "Нарушение клятв. Обход войск Агамемнона",
+      "el": "Η παραβίαση των όρκων. Ο Αγαμέμνονας επιθεωρεί τις τάξεις"
+    },
+    "summary": {
+      "en": "The gods gather on Olympus, where Zeus tests Hera by saying he might spare Troy, and when she angrily protests, he agrees that the city must fall. Athena persuades the archer Pandarus to shoot Menelaus, and the arrow wounds him, breaking the truce. Agamemnon mourns his brother, then goes through the ranks to rouse each commander and every contingent. Nestor and Antilochus take their places in the line, and the two armies clash across the plain.",
+      "ru": "Боги собираются на Олимпе, где Зевс, испытывая Геру, говорит, что, пожалуй, пощадит Трою, а когда она гневно возражает, соглашается, что городу суждено пасть. Афина склоняет лучника Пандара выстрелить в Менелая, и стрела ранит его, нарушая перемирие. Агамемнон скорбит о брате, а затем обходит ряды, чтобы воодушевить каждого вождя и каждый отряд. Нестор и Антилох занимают свои места в строю, и два войска сходятся на равнине.",
+      "el": "Οι θεοί συγκεντρώνονται στον Όλυμπο, όπου ο Δίας δοκιμάζει την Ήρα λέγοντας ότι ίσως γλιτώσει την Τροία, και όταν εκείνη διαμαρτύρεται οργισμένη, συμφωνεί ότι η πόλη πρέπει να πέσει. Η Αθηνά πείθει τον τοξότη Πάνδαρο να ρίξει στον Μενέλαο, και το βέλος τον τραυματίζει, σπάζοντας την ανακωχή. Ο Αγαμέμνονας θρηνεί τον αδελφό του και μετά περνά από τις γραμμές για να εμψυχώσει κάθε αρχηγό και κάθε σώμα. Ο Νέστορας και ο Αντίλοχος παίρνουν τις θέσεις τους στη γραμμή, και οι δύο στρατοί συγκρούονται στην πεδιάδα."
+    },
+    "characters": [
+      "zeus",
+      "hera",
+      "athena",
+      "menelaus",
+      "agamemnon",
+      "nestor",
+      "antilochus"
+    ],
+    "places": [
+      "olympus",
+      "troy",
+      "achaean-camp"
+    ]
+  },
+  {
+    "book": 5,
+    "title": {
+      "grc": "Διομήδους ἀριστεία",
+      "en": "The Deeds of Diomedes",
+      "ru": "Подвиги Диомеда",
+      "el": "Τα κατορθώματα του Διομήδη"
+    },
+    "summary": {
+      "en": "Athena gives Diomedes courage and strength, and he rampages across the battlefield, killing many Trojans. Pandarus, the archer who had shot Menelaus, wounds him in the shoulder, but Sthenelus draws out the arrow and Diomedes kills Pandarus. He then hurls a stone at Aeneas, but Aphrodite tries to carry her son away and is wounded in the hand by Diomedes, and Apollo snatches Aeneas up and takes him to Pergamos. Hector, with Ares beside him, presses the Achaeans back, until Hera and Athena join the fight and Diomedes wounds Ares, who flees to Olympus.",
+      "ru": "Афина дарует Диомеду мужество и силу, и он носится по полю, убивая многих троянцев. Пандар, тот самый лучник, что поразил Менелая, ранит его в плечо, но Сфенел вытаскивает стрелу, и Диомед убивает Пандара. Затем он бросает камень в Энея; Афродита пытается унести сына и сама получает рану в руку от Диомеда, а Аполлон уносит Энея в Пергам. Гектор вместе с Ареем теснит ахейцев, пока Гера и Афина не вступают в бой и Диомед не ранит Арея, который бежит на Олимп.",
+      "el": "Η Αθηνά δίνει στον Διομήδη θάρρος και δύναμη, και εκείνος σαρώνει το πεδίο σκοτώνοντας πλήθος Τρώων. Ο Πάνδαρος, ο τοξότης που χτύπησε τον Μενέλαο, τον τραυματίζει στον ώμο, αλλά ο Σθένελος βγάζει το βέλος και ο Διομήδης σκοτώνει τον Πάνδαρο. Έπειτα ρίχνει πέτρα εναντίον του Αινεία· η Αφροδίτη επιχειρεί να πάρει μακριά τον γιο της και τραυματίζεται στο χέρι από τον Διομήδη, ενώ ο Απόλλωνας αρπάζει τον Αινεία και τον πηγαίνει στην Πέργαμο. Ο Έκτορας, με τον Άρη στο πλευρό του, πιέζει τους Αχαιούς, ώσπου η Ήρα και η Αθηνά μπαίνουν στη μάχη και ο Διομήδης τραυματίζει τον Άρη, που φεύγει για τον Όλυμπο."
+    },
+    "characters": [
+      "diomedes",
+      "athena",
+      "aeneas",
+      "aphrodite",
+      "ares",
+      "apollo",
+      "hector"
+    ],
+    "places": [
+      "troy",
+      "pergamos",
+      "olympus"
+    ]
+  },
+  {
+    "book": 6,
+    "title": {
+      "grc": "Ἕκτορος καὶ Ἀνδρομάχης ὁμιλία",
+      "en": "The Meeting of Hector and Andromache",
+      "ru": "Свидание Гектора с Андромахой",
+      "el": "Ο Έκτορας και η Ανδρομάχη"
+    },
+    "summary": {
+      "en": "Glaucus and Diomedes meet on the battlefield, recall an old friendship between their families, and exchange armour instead of fighting. Hector goes into Troy and tells his mother Hecuba to pray to Athena, and the women bring an offering to her temple. He finds Paris and Helen at home and rebukes Paris for shirking the fight. Then Hector meets Andromache at the Scaean Gate with their little son and, after a tender farewell, returns to the battle.",
+      "ru": "Главк и Диомед встречаются на поле боя, вспоминают древнее гостеприимство своих родов и меняются доспехами вместо того, чтобы сражаться. Гектор входит в город и велит матери Гекубе молиться Афине, и жёны несут дар в её храм. Он застаёт Париса и Елену дома и упрекает Париса за то, что тот уклоняется от битвы. Затем Гектор встречает Андромаху у Скейских ворот с маленьким сыном и, простившись с ней нежно, возвращается к сражению.",
+      "el": "Ο Γλαύκος και ο Διομήδης συναντιούνται στη μάχη, θυμούνται την παλιά φιλία των οικογενειών τους και ανταλλάσσουν τα όπλα τους αντί να μαχηθούν. Ο Έκτορας μπαίνει στην πόλη και λέει στη μητέρα του Εκάβη να προσευχηθεί στην Αθηνά, και οι γυναίκες φέρνουν προσφορά στον ναό της. Βρίσκει τον Πάρη και την Ελένη στο σπίτι και τον επιπλήττει επειδή αποφεύγει τη μάχη. Μετά συναντά την Ανδρομάχη στις Σκαιές πύλες με τον μικρό τους γιο και, αφού την αποχαιρετήσει τρυφερά, γυρίζει στη μάχη."
+    },
+    "characters": [
+      "hector",
+      "andromache",
+      "hecuba",
+      "glaucus",
+      "diomedes",
+      "paris",
+      "helen"
+    ],
+    "places": [
+      "troy",
+      "scaean-gate",
+      "pergamos"
+    ]
+  },
+  {
+    "book": 7,
+    "title": {
+      "grc": "Ἕκτορος καὶ Αἴαντος μονομαχία",
+      "en": "The Duel of Hector and Ajax",
+      "ru": "Единоборство Гектора и Аякса",
+      "el": "Η μονομαχία του Έκτορα και του Αίαντα"
+    },
+    "summary": {
+      "en": "Hector steps forward and challenges the Achaeans to single combat. Nestor shames the frightened Greeks, and the lot picks Ajax to face him. The two fight with spears and huge stones until darkness falls, and heralds part them, each giving a gift to the other. The Trojans then debate returning Helen: Antenor urges it, but Paris offers only treasure, and the Achaean leaders refuse. Both armies agree to a truce to burn their dead, and the Greeks raise a wall and ditch to protect their ships.",
+      "ru": "Гектор выходит вперёд и вызывает ахейцев на единоборство. Нестор стыдит оробевших греков, и жребий выпадает Аяксу. Они сражаются копьями и огромными камнями, пока не сгустится тьма, и вестники разводят их, а каждый из бойцов дарит другому подарок. Затем троянцы спорят, отдать ли Елену: Антенор советует это сделать, но Парис предлагает лишь сокровища, и ахейские вожди отказываются. Обе стороны заключают перемирие, чтобы сжечь мертвых, а греки возводят стену и ров, защищая свои корабли.",
+      "el": "Ο Έκτορας βγαίνει μπροστά και προκαλεί τους Αχαιούς σε μονομαχία. Ο Νέστορας ντροπιάζει τους φοβισμένους Έλληνες, και ο κλήρος δείχνει τον Αίαντα. Οι δυο τους παλεύουν με δόρατα και τεράστιες πέτρες ώσπου να πέσει το σκοτάδι, και οι κήρυκες τους χωρίζουν, ενώ ο καθένας δίνει δώρο στον άλλο. Έπειτα οι Τρώες συζητούν αν θα επιστραφεί η Ελένη: ο Αντήνορας το προτείνει, αλλά ο Πάρης προσφέρει μόνο θησαυρούς, και οι αρχηγοί των Αχαιών αρνούνται. Και οι δύο στρατοί συμφωνούν σε ανακωχή για να κάψουν τους νεκρούς, και οι Αχαιοί υψώνουν τείχος και τάφρο για να προστατέψουν τα πλοία τους."
+    },
+    "characters": [
+      "hector",
+      "ajax",
+      "nestor",
+      "agamemnon",
+      "menelaus",
+      "priam",
+      "paris"
+    ],
+    "places": [
+      "achaean-camp",
+      "troy"
+    ]
+  },
+  {
+    "book": 8,
+    "title": {
+      "grc": "Κόλος μάχη",
+      "en": "The Interrupted Battle",
+      "ru": "Собрание богов. Прерванная битва",
+      "el": "Η μάχη που διακόπηκε"
+    },
+    "summary": {
+      "en": "Zeus calls the gods to Olympus and forbids them to take either side, threatening anyone who disobeys. Under his protection the Trojans drive the Achaeans back toward their wall. When Hera and Athena set out to help the Greeks, Zeus sends Iris to turn them back and hurls lightning across the plain. Teucer shoots from behind Ajax's shield and kills several Trojans before night falls. The Trojans camp in the open field, and their many watch-fires blaze across it.",
+      "ru": "Зевс созывает богов на Олимп и запрещает им становиться на чью-либо сторону, угрожая непокорным. Под его защитой троянцы отбрасывают ахейцев к их стене. Когда Гера и Афина собираются помочь грекам, Зевс посылает Ириду, чтобы повернуть их назад, и мечет молнии над полем. Тевкр стреляет из-за щита Аякса и убивает нескольких троянцев до наступления ночи. Троянцы располагаются на открытом поле, и множество их костров пылает над равниной.",
+      "el": "Ο Δίας καλεί τους θεούς στον Όλυμπο και τους απαγορεύει να πάρουν θέση υπέρ κάποιου από τους δύο στρατούς, απειλώντας όποιον παρακούσει. Υπό την προστασία του, οι Τρώες διώχνουν τους Αχαιούς πίσω προς το τείχος τους. Όταν η Ήρα και η Αθηνά ετοιμάζονται να βοηθήσουν τους Έλληνες, ο Δίας στέλνει την Ίριδα να τις γυρίσει πίσω και εξαπολύει κεραυνούς πάνω από το πεδίο. Ο Τεύκρος τοξεύει πίσω από την ασπίδα του Αίαντα και σκοτώνει αρκετούς Τρώες πριν πέσει η νύχτα. Οι Τρώες στρατοπεδεύουν στην ανοιχτή πεδιάδα, και οι πολλές φωτιές τους φέγγουν πάνω στον κάμπο."
+    },
+    "characters": [
+      "zeus",
+      "hera",
+      "athena",
+      "hector",
+      "diomedes"
+    ],
+    "places": [
+      "mount-ida",
+      "troy",
+      "achaean-camp"
+    ]
+  },
+  {
+    "book": 9,
+    "title": {
+      "grc": "Πρεσβεία",
+      "en": "The Embassy",
+      "ru": "Посольство",
+      "el": "Η πρεσβεία"
+    },
+    "summary": {
+      "en": "Agamemnon admits his fault to the assembly and offers Achilles rich gifts, including seven cities and one of his daughters in marriage. He sends Odysseus, Ajax and the old Phoenix to Achilles with the offer. Achilles refuses: Agamemnon insulted him by taking Briseis, and he will sail home at dawn. Phoenix pleads with him, recalling how he raised Achilles and telling the story of Meleager's anger. Achilles stays unmoved, and the envoys return to the camp without him.",
+      "ru": "Агамемнон признаёт свою вину перед собранием и предлагает Ахиллесу богатые дары, в том числе семь городов и одну из своих дочерей в жёны. Он шлёт к Ахиллесу Одиссея, Аякса и старца Феникса с этим предложением. Ахиллес отказывается: Агамемнон оскорбил его, отняв Брисеиду, и утром он поплывёт домой. Феникс умоляет его, напоминая, как воспитал Ахиллеса, и рассказывая историю о гневе Мелеагра. Ахиллес остаётся непреклонным, и послы возвращаются в стан без него.",
+      "el": "Ο Αγαμέμνονας παραδέχεται το σφάλμα του μπροστά στη συνέλευση και προσφέρει στον Αχιλλέα πλούσια δώρα, μεταξύ των οποίων επτά πόλεις και μία από τις κόρες του ως νύφη. Στέλνει τον Οδυσσέα, τον Αίαντα και τον γέροντα Φοίνικα στον Αχιλλέα με την πρόταση. Ο Αχιλλέας αρνείται: ο Αγαμέμνονας τον προσέβαλε παίρνοντας τη Βρισηίδα, και το πρωί θα φύγει με τα πλοία για την πατρίδα. Ο Φοίνικας τον παρακαλεί, θυμίζοντάς του πως τον ανέθρεψε και διηγούμενος την οργή του Μελέαγρου. Ο Αχιλλέας μένει αμετάπειστος, και οι απεσταλμένοι γυρίζουν στο στρατόπεδο χωρίς αυτόν."
+    },
+    "characters": [
+      "achilles",
+      "agamemnon",
+      "odysseus",
+      "ajax",
+      "phoenix",
+      "diomedes",
+      "nestor"
+    ],
+    "places": [
+      "achaean-camp",
+      "phthia"
+    ]
+  },
+  {
+    "book": 10,
+    "title": {
+      "grc": "Δολώνεια",
+      "en": "The Doloneia",
+      "ru": "Долония",
+      "el": "Η Δολώνεια"
+    },
+    "summary": {
+      "en": "Hector persuades the Trojan Dolon to spy on the Achaean ships, promising him the horses of Achilles. Agamemnon, unable to sleep, rouses Menelaus and the other leaders, and Nestor advises sending spies. Diomedes and Odysseus go out into the night with Athena's help and capture Dolon, who reveals where the Thracian Rhesus is camped. They kill Dolon, then Rhesus and his men, and drive off the famous white horses. Their success gives the Greeks hope before dawn.",
+      "ru": "Гектор убеждает троянца Долона разведать ахейские корабли, обещая ему коней Ахиллеса. Агамемнон, не в силах уснуть, будит Менелая и других вождей, и Нестор советует послать лазутчиков. Диомед и Одиссей с помощью Афины выходят в ночную разведку и захватывают Долона, который выдаёт стан фракийца Реза. Они убивают Долона, затем самого Реза и его людей и угоняют прекрасных белых коней. Удача вселяет в греков надежду ещё до рассвета.",
+      "el": "Ο Έκτορας πείθει τον Τρώα Δόλωνα να κατασκοπεύσει τα πλοία των Αχαιών, υποσχόμενος του τα άλογα του Αχιλλέα. Ο Αγαμέμνονας, που δεν μπορεί να κοιμηθεί, ξυπνά τον Μενέλαο και τους άλλους αρχηγούς, και ο Νέστορας συμβουλεύει να σταλούν κατάσκοποι. Ο Διομήδης και ο Οδυσσέας βγαίνουν στη νύχτα με τη βοήθεια της Αθηνάς και συλλαμβάνουν τον Δόλωνα, που τους δείχνει πού στρατοπεδεύει ο Θράκας Ρήσος. Σκοτώνουν τον Δόλωνα, έπειτα τον Ρήσο και τους άνδρες του, και παίρνουν μαζί τα περίφημα λευκά άλογά του. Η επιτυχία τους γεμίζει ελπίδα πριν ξημερώσει."
+    },
+    "characters": [
+      "odysseus",
+      "diomedes",
+      "athena",
+      "nestor",
+      "agamemnon",
+      "menelaus",
+      "hector"
+    ],
+    "places": [
+      "troy",
+      "achaean-camp"
+    ]
+  },
+  {
+    "book": 11,
+    "title": {
+      "grc": "Ἀγαμέμνονος ἀριστεία",
+      "en": "The Aristeia of Agamemnon",
+      "ru": "Подвиги Агамемнона",
+      "el": "Η αριστεία του Αγαμέμνονα"
+    },
+    "summary": {
+      "en": "Agamemnon, fighting fiercely, drives the Trojans back until a wound forces him from the field. Odysseus and Diomedes are wounded too, and Paris shoots the healer Machaon. Hector pushes the Achaeans back toward the ships, while Achilles watches from his ship and sends Patroclus to Nestor's tent to learn about the wounded Machaon. Nestor urges Patroclus to go to Achilles and persuade him to fight, or to lend him his armour.",
+      "ru": "Агамемнон, яростно сражаясь, гонит троянцев, пока рана не выводит его с поля. Ранены и Одиссей с Диомедом, а Парис поражает стрелой врачевателя Махаона. Гектор теснит ахейцев к кораблям, а Ахиллес, глядя с корабля, посылает Патрокла к Нестору узнать о раненом Махаоне. Нестор велит Патроклу пойти к Ахиллесу и уговорить его вступить в бой или дать ему свои доспехи.",
+      "el": "Ο Αγαμέμνονας, πολεμώντας με μανία, διώχνει τους Τρώες ώσπου μια πληγή τον βγάζει από τη μάχη. Τραυματίζονται και ο Οδυσσέας και ο Διομήδης, ενώ ο Πάρης τραυματίζει με βέλος τον γιατρό Μαχάονα. Ο Έκτορας πιέζει τους Αχαιούς προς τα πλοία, και ο Αχιλλέας, βλέποντας από το καράβι του, στέλνει τον Πάτροκλο στη σκηνή του Νέστορα να μάθει για τον τραυματία Μαχάονα. Ο Νέστορας προτρέπει τον Πάτροκλο να πάει στον Αχιλλέα και να τον πείσει να πολεμήσει ή να του δώσει τα όπλα του."
+    },
+    "characters": [
+      "agamemnon",
+      "odysseus",
+      "diomedes",
+      "paris",
+      "hector",
+      "patroclus",
+      "nestor",
+      "achilles"
+    ],
+    "places": [
+      "achaean-camp",
+      "troy"
+    ]
+  },
+  {
+    "book": 12,
+    "title": {
+      "grc": "Τειχομαχία",
+      "en": "The Battle at the Wall",
+      "ru": "Битва за стену",
+      "el": "Η μάχη του τείχους"
+    },
+    "summary": {
+      "en": "The Trojans and their allies reach the Greek ditch, and Polydamas advises leaving the chariots and fighting on foot. When an eagle carrying a blood-red snake appears on the left, Polydamas urges a retreat, but Hector dismisses the omen. Sarpedon and Glaucus lead the attack on the wall, and the Trojans hack at its gates. Ajax and his comrades hold the wall, until at last Hector lifts a great stone and breaks through the gate.",
+      "ru": "Троянцы и союзники подходят ко рву ахейцев, и Полидамас советует оставить колесницы и идти в бой пешими. Когда слева появляется орёл, несущий окровавленную змею, Полидамас призывает к отступлению, но Гектор пренебрегает знамением. Сарпедон и Главк ведут натиск на стену, и троянцы рубят её ворота. Аякс со своими отрядами защищает стену, пока наконец Гектор не поднимает огромный камень и не пробивает ворота.",
+      "el": "Οι Τρώες και οι σύμμαχοί τους φτάνουν στην τάφρο των Αχαιών, και ο Πολυδάμας συμβουλεύει να αφήσουν τα άρματα και να πολεμήσουν πεζοί. Όταν εμφανίζεται αετός από αριστερά που κρατά ένα αιματοβαμμένο φίδι, ο Πολυδάμας προτρέπει σε υποχώρηση, αλλά ο Έκτορας αγνοεί το σημάδι. Ο Σαρπηδών και ο Γλαύκος οδηγούν την επίθεση στο τείχος, και οι Τρώες χτυπούν τις πύλες του. Ο Αίαντας και οι σύμμαχοί του υπερασπίζονται το τείχος, ώσπου στο τέλος ο Έκτορας σηκώνει μια τεράστια πέτρα και σπάει την πύλη."
+    },
+    "characters": [
+      "hector",
+      "sarpedon",
+      "glaucus",
+      "polydamas",
+      "ajax",
+      "zeus"
+    ],
+    "places": [
+      "achaean-camp",
+      "troy"
+    ]
+  },
+  {
+    "book": 13,
+    "title": {
+      "grc": "Μάχη ἐπὶ ταῖς ναυσίν",
+      "en": "The Battle at the Ships",
+      "ru": "Битва при кораблях",
+      "el": "Η μάχη στα πλοία"
+    },
+    "summary": {
+      "en": "Zeus turns his gaze away toward the Thracians, the Mysians and other distant peoples, and Poseidon seizes his chance. Watching from Samothrace, he takes the shape of Calchas and rouses the Achaeans, Ajax and Idomeneus above all. The Achaeans rally at the ships, and Idomeneus fights in the front line, killing several Trojans. Hector drives the Trojans on against the ships, and the battle surges back and forth along the Achaean line.",
+      "ru": "Зевс отводит взгляд к фракийцам, мисийцам и другим дальним народам, и Посейдаон пользуется случаем. Наблюдая с Самофракии, он принимает облик Калхаса и поднимает ахейцев, прежде всего Аякса и Идоменея. Ахейцы собираются у кораблей, и Идоменей сражается в первом ряду, поражая многих троянцев. Гектор гонит троянцев на корабли, и бой колеблется то в одну, то в другую сторону вдоль всего ахейского строя, пока ахейцы держатся у своих судов.",
+      "el": "Ο Δίας στρέφει αλλού το βλέμμα του, προς τους Θράκες, τους Μυσούς και άλλους μακρινούς λαούς, και ο Ποσειδώνας εκμεταλλεύεται την ευκαιρία. Παρακολουθώντας από τη Σαμοθράκη, παίρνει τη μορφή του Κάλχαντα και ξεσηκώνει τους Αχαιούς, πάνω από όλους τον Αίαντα και τον Ιδομενέα. Οι Αχαιοί συσπειρώνονται γύρω από τα πλοία, και ο Ιδομενέας πολεμά στην πρώτη γραμμή σκοτώνοντας πολλούς Τρώες. Ο Έκτορας σπρώχνει τους Τρώες προς τα πλοία, και η μάχη κυμαίνεται πέρα δώθε κατά μήκος της αχαϊκής γραμμής."
+    },
+    "characters": [
+      "poseidon",
+      "zeus",
+      "ajax",
+      "idomeneus",
+      "hector"
+    ],
+    "places": [
+      "achaean-camp",
+      "samothrace"
+    ]
+  },
+  {
+    "book": 14,
+    "title": {
+      "grc": "Διὸς ἀπάτη",
+      "en": "The Deception of Zeus",
+      "ru": "Обольщение Зевса",
+      "el": "Η εξαπάτηση του Δία"
+    },
+    "summary": {
+      "en": "Agamemnon, dismayed by the rout, proposes that the Achaeans sail home, but Odysseus rebukes him sharply and the army is stung back into resistance. Hera, meanwhile, dresses in finery, borrows Aphrodite's girdle and sails to Lemnos to win the help of Sleep. Sleep lulls Zeus to sleep on Mount Ida, and Poseidon rallies the Achaeans. Ajax hurls a stone that knocks Hector down, and the Trojans are driven back across the ditch.",
+      "ru": "Агамемнон, устрашённый поражением, предлагает ахейцам плыть домой, но Одиссей резко укоряет его, и войско возвращает себе мужество. Гера тем временем наряжается, берёт пояс Афродиты, отправляется на Лемнос и склоняет на помощь Сон. Сон погружает Зевса в сон на Иде, а Посейдаон ободряет ахейцев, и те идут в бой. Аякс бросает камень, который сваливает Гектора наземь, и его уносят из битвы; троянцы отступают через ров.",
+      "el": "Ο Αγαμέμνονας, πανικοβλημένος από την ήττα, προτείνει στους Αχαιούς να γυρίσουν στην πατρίδα, αλλά ο Οδυσσέας τον επιπλήττει έντονα και ο στρατός ξαναβρίσκει το θάρρος του. Η Ήρα, στο μεταξύ, στολίζεται, παίρνει τη ζώνη της Αφροδίτης και πηγαίνει στη Λήμνο, όπου κερδίζει τη βοήθεια του Ύπνου. Ο Ύπνος αποκοιμίζει τον Δία στην Ίδη, ενώ ο Ποσειδώνας ξεσηκώνει τους Αχαιούς. Ο Αίαντας ρίχνει μια πέτρα που γκρεμίζει τον Έκτορα στο έδαφος, και οι Τρώες υποχωρούν πέρα από το χαντάκι."
+    },
+    "characters": [
+      "hera",
+      "zeus",
+      "ajax",
+      "hector",
+      "poseidon"
+    ],
+    "places": [
+      "mount-ida",
+      "lemnos",
+      "imbros",
+      "achaean-camp"
+    ]
+  },
+  {
+    "book": 15,
+    "title": {
+      "grc": "Παλίωξις παρὰ τῶν νεῶν",
+      "en": "The Rout Back from the Ships",
+      "ru": "Оттеснение от кораблей",
+      "el": "Η απώθηση από τα πλοία"
+    },
+    "summary": {
+      "en": "Zeus wakes on Ida, sees through Hera's deceit, and scolds her harshly. He sends Iris to order Poseidon out of the battle and Apollo to restore Hector's strength, and the Trojans surge back toward the ships. Hector seizes the stern of a ship, while Ajax holds the decks with a long pike and beats back every man who comes near. The Achaeans are forced to fight in desperation beside their ships, and the outcome hangs in the balance.",
+      "ru": "Зевс пробуждается на Иде, видит обман Геры и резко бранит её. Он посылает Ириду приказать Посейдаону выйти из битвы, а Аполлону вернуть Гектору силы, и троянцы устремляются к кораблям. Гектор хватает корму корабля, а Аякс с длинным копьём удерживает палубы и отбивает каждого, кто приблизится. Ахейцы вынуждены отчаянно биться у своих кораблей, и исход боя висит на волоске.",
+      "el": "Ο Δίας ξυπνά στην Ίδη, διαπιστώνει την απάτη της Ήρας και τη μαλώνει σκληρά. Στέλνει την Ίριδα να διατάξει τον Ποσειδώνα να αποχωρήσει από τη μάχη και τον Απόλλωνα να δώσει ξανά δύναμη στον Έκτορα, και οι Τρώες ορμούν πίσω προς τα πλοία. Ο Έκτορας πιάνει την πρύμνη ενός πλοίου, ενώ ο Αίαντας κρατά το κατάστρωμα με μια μακριά λόγχη και αποκρούει όποιον πλησιάζει. Οι Αχαιοί αναγκάζονται να πολεμήσουν απελπισμένα δίπλα στα πλοία τους, και η έκβαση της μάχης κρέμεται από μια κλωστή."
+    },
+    "characters": [
+      "zeus",
+      "hera",
+      "apollo",
+      "hector",
+      "ajax"
+    ],
+    "places": [
+      "mount-ida",
+      "achaean-camp"
+    ]
+  },
+  {
+    "book": 16,
+    "title": {
+      "grc": "Πατροκλεία",
+      "en": "The Patrokleia",
+      "ru": "Патроклия",
+      "el": "Η Πατροκλεία"
+    },
+    "summary": {
+      "en": "Patroclus begs Achilles to let him fight, and Achilles, still refusing to return to battle, lends him his own armour and the Myrmidons. Patroclus drives the Trojans away from the ships and across the plain, and Sarpedon, captain of the Lycians, falls to his spear while Glaucus prays to Apollo for help. Carried away by his success, Patroclus presses on toward the walls of Troy. Apollo then strikes him from behind, Euphorbus wounds him, and Hector gives the final blow.",
+      "ru": "Патрокл просит Ахиллеса позволить ему выйти в бой, и Ахиллес, по-прежнему не желая возвращаться к битве, одалживает ему свои доспехи и мирмидонцев, которые устремляются за ним. Патрокл отгоняет троянцев от кораблей и гонит их через равнину, Сарпедон, вождь ликийцев, падает от его копья, а Главк молит Аполлона о помощи. Вдохновлённый успехом, Патрокл рвётся к стенам Трои. Аполлон затем бьёт его сзади, Эвфорб ранит его, и Гектор наносит смертельный удар.",
+      "el": "Ο Πάτροκλος ζητά από τον Αχιλλέα να τον αφήσει να πολεμήσει, κι ο Αχιλλέας, που εξακολουθεί να μην θέλει να επιστρέψει στη μάχη, του δανείζει τα δικά του όπλα και τους Μυρμιδόνες του. Ο Πάτροκλος διώχνει τους Τρώες από τα πλοία και τους κυνηγά στην πεδιάδα, ο Σαρπηδόνας, αρχηγός των Λυκίων, πέφτει από το δόρυ του, ενώ ο Γλαύκος προσεύχεται στον Απόλλωνα για βοήθεια. Παρασυρμένος από την επιτυχία του, ο Πάτροκλος ορμά προς τα τείχη της Τροίας. Τότε ο Απόλλωνας τον χτυπά από πίσω, ο Εύφορβος τον τραυματίζει, και ο Έκτορας δίνει το τελειωτικό χτύπημα."
+    },
+    "characters": [
+      "patroclus",
+      "achilles",
+      "sarpedon",
+      "glaucus",
+      "apollo",
+      "hector",
+      "zeus"
+    ],
+    "places": [
+      "achaean-camp",
+      "lycia",
+      "troy"
+    ]
+  },
+  {
+    "book": 17,
+    "title": {
+      "grc": "Μενελάου ἀριστεία",
+      "en": "The Feats of Menelaus",
+      "ru": "Подвиги Менелая",
+      "el": "Τα κατορθώματα του Μενελάου"
+    },
+    "summary": {
+      "en": "Menelaus kills Euphorbus, and Hector strips Patroclus of the armour of Achilles and puts it on himself. Menelaus and Ajax stand guard over the body as the Trojans press in around it, and Glaucus rebukes Hector for his cowardice and boasting. Zeus shrouds the battle in dark mist while the Achaeans try to carry the body back toward their camp, and Achilles' horses stand by weeping. Menelaus sends Antilochus to tell Achilles that Patroclus is dead.",
+      "ru": "Менелай убивает Эвфорба, а Гектор снимает с Патрокла доспехи Ахиллеса и надевает их на себя. Менелай и Аякс стоят над телом, когда троянцы теснят их со всех сторон, и Главк укоряет Гектора за трусость и похвальбу. Зевс окутывает битву мраком, пока ахейцы пытаются унести тело к своему стану, а кони Ахиллеса стоят в стороне и плачут. Менелай посылает Антилоха сообщить Ахиллесу, что Патрокл мёртв.",
+      "el": "Ο Μενέλαος σκοτώνει τον Εύφορβο, κι ο Έκτορας γδύνει τον Πάτροκλο και φοράει στον εαυτό του τα όπλα του Αχιλλέα. Ο Μενέλαος και ο Αίαντας στέκονται φρουροί πάνω στο σώμα, καθώς οι Τρώες πιέζουν γύρω του από παντού, και ο Γλαύκος επιπλήττει τον Έκτορα για τη δειλία και την αλαζονεία του. Ο Δίας σκεπάζει τη μάχη με σκοτεινή ομίχλη, ενώ οι Αχαιοί προσπαθούν να μεταφέρουν το σώμα πίσω στο στρατόπεδο, και τα άλογα του Αχιλλέα στέκουν παράμερα και κλαίνε. Ο Μενέλαος στέλνει τον Αντίλοχο να αναγγείλει στον Αχιλλέα ότι ο Πάτροκλος είναι νεκρός."
+    },
+    "characters": [
+      "menelaus",
+      "ajax",
+      "hector",
+      "glaucus",
+      "zeus",
+      "antilochus"
+    ],
+    "places": [
+      "troy",
+      "achaean-camp"
+    ]
+  },
+  {
+    "book": 18,
+    "title": {
+      "grc": "Ὁπλοποιΐα",
+      "en": "The Making of the Arms",
+      "ru": "Изготовление оружия",
+      "el": "Η κατασκευή των όπλων"
+    },
+    "summary": {
+      "en": "Antilochus brings Achilles word of Patroclus' death, and he cries out in grief. His mother Thetis comes up from the sea with her sisters to comfort him, and Iris, sent by Hera, calls him to the trench, where Athena raises her aegis over his head and his war-cry throws the Trojans into panic. Thetis then goes to Hephaestus on Olympus, who forges new armour, including a shield decorated with cities at peace and at war, fields, a vineyard and a dance.",
+      "ru": "Антилох приносит Ахиллесу весть о гибели Патрокла, и тот в горе издаёт крик. Мать его Фетида выходит из моря с сёстрами, чтобы утешить его, а Ирида, посланная Герой, зовёт его к рву, где Афина поднимает над его головой эгиду, а его боевой клич повергает троянцев в смятение. Фетида затем идёт к Гефесту на Олимп, и тот выковывает новые доспехи, в том числе щит, украшенный городами в мире и в войне, полями, виноградником и пляской.",
+      "el": "Ο Αντίλοχος φέρνει στον Αχιλλέα την είδηση για τον θάνατο του Πατρόκλου, κι εκείνος ξεσπά σε κραυγές θλίψης. Η μητέρα του Θέτιδα ανεβαίνει από τη θάλασσα με τις αδελφές της για να τον παρηγορήσει, και η Ίριδα, σταλμένη από την Ήρα, τον καλεί στην τάφρο, όπου η Αθηνά υψώνει την αιγίδα της πάνω από το κεφάλι του και η πολεμική του κραυγή σπέρνει πανικό στους Τρώες. Η Θέτιδα πηγαίνει έπειτα στον Ήφαιστο στον Όλυμπο, που σφυρηλατεί νέα όπλα, μεταξύ των οποίων μια ασπίδα διακοσμημένη με πόλεις σε ειρήνη και σε πόλεμο, χωράφια, αμπέλι και χορό."
+    },
+    "characters": [
+      "achilles",
+      "thetis",
+      "athena",
+      "hephaestus"
+    ],
+    "places": [
+      "achaean-camp",
+      "olympus"
+    ]
+  },
+  {
+    "book": 19,
+    "title": {
+      "grc": "Μήνιδος ἀπόρρησις",
+      "en": "The Renunciation of Wrath",
+      "ru": "Отречение от гнева",
+      "el": "Η αποκήρυξη της οργής"
+    },
+    "summary": {
+      "en": "The long quarrel is finally settled before the whole army. Achilles and Agamemnon meet at an assembly. Agamemnon blames a delusion sent by Zeus, offers the promised gifts, and swears he never touched Briseis. Achilles accepts the reconciliation but refuses food until he has avenged Patroclus, and Odysseus persuades the army to eat while he waits. Thetis brings armour made by Hephaestus, Athena strengthens him with nectar, and Achilles arms himself for battle.",
+      "ru": "Долгая ссора наконец улажена перед всем войском. Ахиллес и Агамемнон сходятся на собрании. Агамемнон винит в случившемся наваждение, посланное Зевсом, предлагает обещанные дары и клянётся, что не касался Брисеиды. Ахиллес принимает примирение, но не желает есть, пока не отомстит за Патрокла, а Одиссей уговаривает войско поесть, пока тот ждёт. Фетида приносит доспехи, выкованные Гефестом, Афина укрепляет его нектаром, и Ахиллес облачается для боя.",
+      "el": "Η μακρά διαμάχη κλείνει τελικά μπροστά σε ολόκληρο τον στρατό. Ο Αχιλλέας και ο Αγαμέμνονας συναντιούνται σε συνέλευση. Ο Αγαμέμνονας αποδίδει το σφάλμα του σε πλάνη που έστειλε ο Δίας, προσφέρει τα υποσχεθέντα δώρα και ορκίζεται ότι δεν άγγιξε ποτέ τη Βρισηίδα. Ο Αχιλλέας δέχεται τη συμφιλίωση, αλλά αρνείται να φάει πριν εκδικηθεί τον Πάτροκλο, και ο Οδυσσέας πείθει τον στρατό να φάει ενώ εκείνος περιμένει. Η Θέτιδα φέρνει την πανοπλία που σφυρηλάτησε ο Ήφαιστος, η Αθηνά τον δυναμώνει με νέκταρ και ο Αχιλλέας ετοιμάζεται για μάχη."
+    },
+    "characters": [
+      "achilles",
+      "agamemnon",
+      "odysseus",
+      "thetis",
+      "athena"
+    ],
+    "places": [
+      "achaean-camp"
+    ]
+  },
+  {
+    "book": 20,
+    "title": {
+      "grc": "Θεομαχία",
+      "en": "The Battle of the Gods",
+      "ru": "Битва богов",
+      "el": "Η θεομαχία"
+    },
+    "summary": {
+      "en": "The gods now take the field. Zeus allows the Olympians to join the fighting: Hera, Athena and Poseidon back the Greeks, while Apollo, Ares and Aphrodite support the Trojans. Aeneas meets Achilles, and Poseidon lifts him out of danger before Achilles can kill him. Achilles drives the Trojans back in fury, but Apollo shields Hector from him and the Trojans retreat towards their walls. The battle becomes a clash of gods as much as of men.",
+      "ru": "Боги вступают в битву. Зевс позволяет олимпийцам участвовать в сражении: Гера, Афина и Посейдаон помогают ахейцам, а Аполлон, Арей и Афродита поддерживают троянцев. Эней сходится с Ахиллесом, и Посейдаон поднимает его над схваткой, спасая его. Ахиллес в ярости гонит троянцев, но Аполлон укрывает Гектора от него, и троянцы отступают к своим стенам. Битва становится столкновением богов не меньше, чем людей.",
+      "el": "Οι θεοί μπαίνουν τώρα στη μάχη. Ο Δίας επιτρέπει στους Ολύμπιους να πάρουν μέρος: η Ήρα, η Αθηνά και ο Ποσειδώνας στηρίζουν τους Αχαιούς, ενώ ο Απόλλωνας, ο Άρης και η Αφροδίτη τους Τρώες. Ο Αινείας συναντά τον Αχιλλέα, και ο Ποσειδώνας τον σηκώνει από τον κίνδυνο και τον σώζει. Ο Αχιλλέας, μαινόμενος, διώχνει τους Τρώες, αλλά ο Απόλλωνας σκεπάζει τον Έκτορα από αυτόν και οι Τρώες υποχωρούν προς τα τείχη. Η μάχη γίνεται σύγκρουση θεών όσο και ανθρώπων."
+    },
+    "characters": [
+      "achilles",
+      "aeneas",
+      "hector",
+      "zeus",
+      "poseidon",
+      "apollo",
+      "athena",
+      "hera"
+    ],
+    "places": [
+      "troy",
+      "scamander"
+    ]
+  },
+  {
+    "book": 21,
+    "title": {
+      "grc": "Μάχη παραποτάμιος",
+      "en": "The Battle at the River",
+      "ru": "Приречная битва",
+      "el": "Η μάχη στον ποταμό"
+    },
+    "summary": {
+      "en": "Achilles drives the Trojans into the river Scamander, kills Lycaon, who begs for his life, and then Asteropaeus in single combat, and many others are cut down or drowned in the current. The river rises up against him, and Hera calls on Hephaestus, who drives the flood back with fire. Panic spreads along the bank as the Trojans flee in every direction. By the time the flood subsides, the river is choked with corpses and armour.",
+      "ru": "Ахиллес гонит троянцев в Скамандр, убивает молящего о пощаде Ликаона, а затем Астеропея в поединке, и многие другие гибнут, сражённые или утонувшие в струях. Речной бог поднимается против Ахиллеса, и Гера призывает Гефеста: огонь отгоняет воду. По берегу паника, и троянцы бегут во все стороны. К тому времени, как вода спадает, река полна трупов и доспехов.",
+      "el": "Ο Αχιλλέας διώχνει τους Τρώες μέσα στον ποταμό Σκάμανδρο, σκοτώνει τον Λυκάονα, που τον ικετεύει, και έπειτα τον Αστεροπαίο σε μονομαχία, ενώ πολλοί άλλοι πέφτουν νεκροί ή πνίγονται στο ρεύμα. Ο ποταμός ξεσηκώνεται εναντίον του, και η Ήρα καλεί τον Ήφαιστο, που με τη φωτιά του αναγκάζει τα νερά να υποχωρήσουν. Οι Τρώες τρέπονται σε φυγή προς κάθε κατεύθυνση στην όχθη. Όταν το νερό υποχωρεί, το ποτάμι είναι γεμάτο από νεκρούς και όπλα."
+    },
+    "characters": [
+      "achilles",
+      "hephaestus",
+      "hera",
+      "poseidon",
+      "apollo"
+    ],
+    "places": [
+      "scamander"
+    ]
+  },
+  {
+    "book": 22,
+    "title": {
+      "grc": "Ἕκτορος ἀναίρεσις",
+      "en": "The Slaying of Hector",
+      "ru": "Умерщвление Гектора",
+      "el": "Ο θάνατος του Έκτορα"
+    },
+    "summary": {
+      "en": "Hector waits outside the Scaean Gate while the other Trojans rush back behind the walls. Priam and Hecuba beg him from the battlements to come in, but he stays to face Achilles. After running three times around the city, Hector stops, and Athena, in the shape of one of his brothers, persuades him to stand and fight. Achilles kills him and drags the body behind his chariot back to the Achaean camp, while Andromache weeps in the house.",
+      "ru": "Гектор остаётся у Скейских ворот, а остальные троянцы бегут за стены. Приам и Гекуба с башни умоляют его войти, но он ждёт Ахиллеса. Трижды обежав город, Гектор останавливается, и Афина, приняв облик одного из его братьев, убеждает его вступить в бой. Ахиллес сражает его и волочёт тело за колесницей к ахейскому стану, а в доме плачет Андромаха.",
+      "el": "Ο Έκτορας μένει έξω από τη Σκαιά Πύλη, ενώ οι υπόλοιποι Τρώες τρέχουν πίσω από τα τείχη. Ο Πρίαμος και η Εκάβη τον παρακαλούν από τον πύργο να μπει μέσα, αλλά εκείνος μένει να αντιμετωπίσει τον Αχιλλέα. Αφού τρέξει τρεις φορές γύρω από την πόλη, σταματά, και η Αθηνά, με τη μορφή ενός από τους αδελφούς του, τον πείθει να σταθεί και να πολεμήσει. Ο Αχιλλέας τον σκοτώνει και σέρνει το σώμα του πίσω από το άρμα του προς το στρατόπεδο των Αχαιών, ενώ η Ανδρομάχη κλαίει στο σπίτι."
+    },
+    "characters": [
+      "hector",
+      "achilles",
+      "priam",
+      "hecuba",
+      "athena",
+      "andromache",
+      "apollo"
+    ],
+    "places": [
+      "scaean-gate",
+      "troy"
+    ]
+  },
+  {
+    "book": 23,
+    "title": {
+      "grc": "Ἆθλα ἐπὶ Πατρόκλῳ",
+      "en": "The Funeral of Patroclus: The Games",
+      "ru": "Погребение Патрокла. Игры",
+      "el": "Η ταφή του Πατρόκλου. Οι αγώνες"
+    },
+    "summary": {
+      "en": "Achilles holds the funeral of Patroclus: the dead man's ghost appears to him in a dream, begging for a swift burial, and the body is burned on a huge pyre. The Achaeans then hold funeral games, with prizes for chariot racing, boxing, wrestling, running, the spear and archery. In the chariot race Antilochus drives recklessly past Menelaus at a narrow place in the track, and the wrestling match between Ajax and Odysseus is declared a draw. Achilles hands out the prizes, and Meriones and Teucer compete in archery before the spear contest closes the games.",
+      "ru": "Ахиллес справляет погребение Патрокла: во сне ему является тень друга с просьбой о скором погребении, и тело сжигают на огромном костре. Затем ахейцы устраивают погребальные игры: состязания колесниц, кулачный бой, борьбу, бег, метание копья и стрельбу из лука. В гонке колесниц Антилох дерзко обходит Менелая в тесном месте дороги, а борьба Аякса и Одиссея объявлена ничьей. Ахиллес раздаёт призы; Мерион и Тевкр состязаются в стрельбе из лука, а игры завершает метание копья.",
+      "el": "Ο Αχιλλέας τελεί την κηδεία του Πατρόκλου: η σκιά του νεκρού εμφανίζεται στον ύπνο του και ζητά γρήγορη ταφή, και το σώμα καίγεται σε μια τεράστια πυρά. Κατόπιν οι Αχαιοί διοργανώνουν αγώνες με βραβεία: αρματοδρομία, πυγμαχία, πάλη, δρόμο, ακοντισμό και τοξοβολία. Στην αρματοδρομία ο Αντίλοχος περνά απερίσκεπτα μπροστά από τον Μενέλαο σε ένα στενό σημείο της διαδρομής, και η πάλη του Αίαντα με τον Οδυσσέα κρίνεται ισόπαλη. Ο Αχιλλέας μοιράζει τα βραβεία· ο Μηριόνης και ο Τεύκρος αγωνίζονται στην τοξοβολία, και τους αγώνες κλείνει ο ακοντισμός."
+    },
+    "characters": [
+      "achilles",
+      "patroclus",
+      "antilochus",
+      "odysseus",
+      "ajax",
+      "nestor"
+    ],
+    "places": [
+      "achaean-camp"
+    ]
+  },
+  {
+    "book": 24,
+    "title": {
+      "grc": "Ἕκτορος λύτρα",
+      "en": "The Ransom of Hector",
+      "ru": "Выкуп Гектора",
+      "el": "Τα λύτρα του Έκτορα"
+    },
+    "summary": {
+      "en": "Each day Achilles drags Hector's body around the tomb of Patroclus, and the gods grow angry at the outrage. Zeus sends Thetis to Achilles and Iris to Priam, telling him to go to the Achaean camp with a ransom. At night Priam drives out with a cart of gifts, and Hermes leads him past the sleeping guards to Achilles' tent. The old king kneels before Achilles, and the two men weep together, one for Hector and one for his own father. Achilles returns the body, and the Trojans mourn Hector, with Hecuba and Andromache leading the lament.",
+      "ru": "Каждый день Ахиллес волочёт тело Гектора вокруг могилы Патрокла, и боги негодуют на это надругательство. Зевс посылает Фетиду к Ахиллесу, а Ириду к Приаму, велев ему идти в ахейский стан с выкупом. Ночью Приам выезжает с повозкой даров, и Гермес проводит его мимо спящей стражи к шатру Ахиллеса. Старец припадает к его коленям, и оба плачут: один о Гекторе, другой о собственном отце. Ахиллес отдаёт тело, и троянцы оплакивают Гектора; плач ведут Гекуба и Андромаха.",
+      "el": "Κάθε μέρα ο Αχιλλέας σέρνει το σώμα του Έκτορα γύρω από τον τάφο του Πατρόκλου, και οι θεοί αγανακτούν με αυτή την ύβρη. Ο Δίας στέλνει τη Θέτιδα στον Αχιλλέα και την Ίριδα στον Πρίαμο, λέγοντάς του να πάει στο στρατόπεδο των Αχαιών με λύτρα. Τη νύχτα ο Πρίαμος ξεκινά με άμαξα γεμάτη δώρα, και ο Ερμής τον οδηγεί ανάμεσα στους κοιμισμένους φρουρούς ως τη σκηνή του Αχιλλέα. Ο γέρος πέφτει στα γόνατα του Αχιλλέα, και οι δυο τους κλαίνε, ο ένας για τον Έκτορα κι ο άλλος για τον πατέρα του. Ο Αχιλλέας δίνει πίσω το σώμα, και οι Τρώες θρηνούν τον Έκτορα, με την Εκάβη και την Ανδρομάχη επικεφαλής του θρήνου."
+    },
+    "characters": [
+      "achilles",
+      "priam",
+      "hermes",
+      "zeus",
+      "thetis",
+      "hecuba",
+      "andromache"
+    ],
+    "places": [
+      "troy",
+      "achaean-camp"
+    ]
+  }
+]

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { SIDE_COUNTS } from './types.ts';
-import type { Character, Dataset, Place, Side } from './types.ts';
+import type { BookEntry, Character, Dataset, Place, Side } from './types.ts';
 import { validateDataset, validateDictionaries } from './validate.ts';
 import type { Issue, IssueCode } from './validate.ts';
 
@@ -75,11 +75,20 @@ function makePlace(id: string): Place {
   };
 }
 
-function makeValidDataset(): Dataset {
+type Fixture = Dataset & { books: BookEntry[] };
+
+function makeValidDataset(): Fixture {
   const characters = (Object.keys(SIDE_COUNTS) as Side[]).flatMap((side) =>
     CHARACTER_IDS[side].map((id) => makeCharacter(id, side)),
   );
   return {
+    books: Array.from({ length: 24 }, (_, i) => ({
+      book: i + 1,
+      title: { en: 'Plague', ru: 'Мор', el: 'Λοιμός', grc: 'Λοιμός' },
+      summary: { en: 'A plague strikes the camp', ru: 'Мор поражает лагерь', el: 'Λοιμός πλήττει το στρατόπεδο' },
+      characters: ['achilles'],
+      places: ['troy'],
+    })),
     characters,
     relations: [
       {
@@ -138,7 +147,7 @@ function makeValidDataset(): Dataset {
   };
 }
 
-function mutated(mutate: (data: Dataset) => void): Dataset {
+function mutated(mutate: (data: Fixture) => void): Fixture {
   const data = structuredClone(makeValidDataset());
   mutate(data);
   return data;
@@ -204,7 +213,7 @@ describe('validateDataset: valid input', () => {
   });
 
   it('reports schema for each missing top-level collection in full mode', () => {
-    for (const key of ['characters', 'relations', 'places', 'sources', 'meta'] as const) {
+    for (const key of ['books', 'characters', 'relations', 'places', 'sources', 'meta'] as const) {
       const data: Record<string, unknown> = structuredClone(makeValidDataset()) as unknown as Record<string, unknown>;
       delete data[key];
       expectIssue(validateDataset(data, 'full'), 'schema', key);
@@ -970,6 +979,85 @@ describe('validateDataset: url', () => {
       d.places[0]!.pleiades = 'https://pleiades.stoa.org/places/550595';
     });
     expectNoCode(validateDataset(data, 'partial'), 'url');
+  });
+});
+
+describe('validateDataset: books', () => {
+  const entry = (data: Fixture, book: number) => data.books[book - 1]!;
+
+  it('reports a wrong number of entries', () => {
+    const data = mutated((d) => {
+      d.books.pop();
+    });
+    expectIssue(validateDataset(data, 'full'), 'count', 'books');
+  });
+
+  it('reports a book that appears twice and the book it displaced', () => {
+    const data = mutated((d) => {
+      entry(d, 24).book = 23;
+    });
+    const issues = validateDataset(data, 'full');
+    expectIssue(issues, 'count', 'books[23]');
+    expectIssue(issues, 'count', 'books[24]');
+  });
+
+  it('reports a book number outside 1-24', () => {
+    const data = mutated((d) => {
+      entry(d, 1).book = 25;
+    });
+    expectIssue(validateDataset(data, 'partial'), 'book-range', 'books[25].book');
+  });
+
+  it.each(['en', 'ru', 'el'] as const)('reports a blank %s title and summary', (lang) => {
+    const data = mutated((d) => {
+      entry(d, 3).title[lang] = ' ';
+      entry(d, 3).summary[lang] = '';
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'l10n', 'books[3].title', lang);
+    expectIssue(issues, 'l10n', 'books[3].summary', lang);
+  });
+
+  it('reports a title without Ancient Greek', () => {
+    const data = mutated((d) => {
+      entry(d, 2).title.grc = 'Plague';
+    });
+    expectIssue(validateDataset(data, 'partial'), 'grc', 'books[2].title.grc');
+  });
+
+  it('reports text that is not NFC-normalized', () => {
+    const data = mutated((d) => {
+      entry(d, 2).summary.ru = 'Мор поражает лагерь и\u0306';
+    });
+    expectIssue(validateDataset(data, 'partial'), 'nfc', 'books[2].summary.ru');
+  });
+
+  it('reports an unknown character or place', () => {
+    const data = mutated((d) => {
+      entry(d, 4).characters = ['nobody'];
+      entry(d, 4).places = ['nowhere'];
+    });
+    const issues = validateDataset(data, 'full');
+    expectIssue(issues, 'dangling-book-link', 'books[4].characters[0]');
+    expectIssue(issues, 'dangling-book-link', 'books[4].places[0]');
+  });
+
+  it('reports a character who first appears after the book', () => {
+    const data = mutated((d) => {
+      achilles(d).firstBook = 5;
+      entry(d, 4).characters = ['achilles'];
+    });
+    expectIssue(validateDataset(data, 'full'), 'book-range', 'books[4].characters[0]');
+  });
+
+  it('reports too many characters or places', () => {
+    const data = mutated((d) => {
+      entry(d, 6).characters = Array.from({ length: 9 }, () => 'achilles');
+      entry(d, 6).places = Array.from({ length: 5 }, () => 'troy');
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'count', 'books[6].characters');
+    expectIssue(issues, 'count', 'books[6].places');
   });
 });
 

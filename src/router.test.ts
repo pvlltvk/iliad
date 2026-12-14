@@ -14,6 +14,8 @@ describe('resolveHash', () => {
 
   it('still resolves the other views', () => {
     expect(resolveHash('#/en/graph', 'en')).toEqual({ route: { view: 'graph', lang: 'en' } });
+    expect(resolveHash('#/ru/books', 'en')).toEqual({ route: { view: 'books', lang: 'ru' } });
+    expect(resolveHash('#/en/books/1', 'en')).toEqual({ route: { view: 'not-found', lang: 'en' } });
     expect(resolveHash('#/en/nowhere', 'en')).toEqual({ route: { view: 'not-found', lang: 'en' } });
   });
 });
@@ -21,5 +23,9 @@ describe('resolveHash', () => {
 describe('toHash', () => {
   it('writes home as the bare language hash', () => {
     expect(toHash({ view: 'home', lang: 'el' })).toBe('#/el');
+  });
+
+  it('writes books as a plain view hash', () => {
+    expect(toHash({ view: 'books', lang: 'ru' })).toBe('#/ru/books');
   });
 });

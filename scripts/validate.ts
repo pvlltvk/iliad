@@ -36,7 +36,7 @@ if (mode === 'full' && Array.isArray(data.characters)) {
 }
 
 const counts = Object.fromEntries(
-  ['characters', 'relations', 'places', 'sources'].map((k) => [k, Array.isArray(data[k]) ? (data[k] as unknown[]).length : 0]),
+  ['books', 'characters', 'relations', 'places', 'sources'].map((k) => [k, Array.isArray(data[k]) ? (data[k] as unknown[]).length : 0]),
 );
 
 if (issues.length === 0) {

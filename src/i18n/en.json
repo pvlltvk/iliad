@@ -2,6 +2,7 @@
   "site.title": "The Iliad",
   "site.subtitle": "A reader's companion",
   "nav.characters": "Characters",
+  "nav.books": "Books",
   "nav.graph": "Connections",
   "nav.map": "Map",
   "nav.about": "Credits",
@@ -80,8 +81,14 @@
   "home.filter": "Say how far you have read, and the site hides everything revealed after that book. You can move the marker whenever you like.",
   "home.explore": "Where to next",
   "home.card.characters": "Profiles of the heroes, kings and gods, with their epithets, key moments and words.",
+  "home.card.books": "A short summary of each of the poem's 24 books, with the people and places in them.",
   "home.card.graph": "A web of family, friendship, enmity and divine favour.",
   "home.card.map": "Places named in the poem, from the plain of Troy to the homelands of the Greeks.",
   "home.card.about": "Every text, image and map layer, with its source and licence.",
+  "books.intro": "The poem's 24 books in order. Only the books you have read are shown; the rest stay closed.",
+  "books.characters": "Characters",
+  "books.places": "Places",
+  "books.locked": "Not read yet",
+  "books.current": "Where you stopped",
   "home.proem": "The poem opens"
 }

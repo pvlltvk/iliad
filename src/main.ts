@@ -23,6 +23,7 @@ import './styles/profile.css';
 import './styles/graph.css';
 import './styles/map.css';
 import './styles/home.css';
+import './styles/books.css';
 
 installOrnaments();
 
@@ -67,6 +68,9 @@ function renderView(route: Route, ctx: ViewContext, token: number): void {
         break;
       }
       adopt(lazyRender(token, import('./views/map.ts'), (module) => module.renderMap(main, ctx, route.place)), token);
+      break;
+    case 'books':
+      adopt(lazyRender(token, import('./views/books.ts'), async (module) => (module.renderBooks(main, ctx), () => {})), token);
       break;
     case 'graph':
       adopt(lazyRender(token, import('./views/graph.ts'), (module) => module.renderGraph(main, ctx)), token);
@@ -113,11 +117,10 @@ function render(route: Route): void {
   } else if (route.view === 'home') {
     renderHome(main, lang, book ?? 0);
     if (book === null && !modal) modal = openBookModal(lang, store);
-  } else if (book === null) {
-    main.replaceChildren();
-    if (!modal) modal = openBookModal(lang, store);
-  } else if (dataset) {
-    renderView(route, { route, lang, book, dataset, store }, token);
+  } else {
+    if (book === null && !modal) modal = openBookModal(lang, store);
+    if (book === null && route.view !== 'books') main.replaceChildren();
+    else if (dataset) renderView(route, { route, lang, book: book ?? 0, dataset, store }, token);
   }
 
   window.scrollTo(0, keepScroll ? scrollY : 0);
