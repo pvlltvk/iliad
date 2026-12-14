@@ -1,11 +1,11 @@
-import type { Core, EdgeSingular, ElementDefinition, StylesheetJson } from 'cytoscape';
+import type { Core, EdgeCollection, EdgeSingular, ElementDefinition, StylesheetJson } from 'cytoscape';
 import type { ViewContext } from '../context.ts';
 import type { Relation, RelationType } from '../data/types.ts';
 import { h } from '../dom.ts';
 import { pickL10n, t, type MessageKey } from '../i18n.ts';
 import { characterAppears, filterRelations } from '../spoiler.ts';
 import { svgEl } from '../ornament.ts';
-import { COLORS, EDGE_STYLE, EGO_METRICS, PATTERN_STROKE, RELATION_TYPES, RING_METRICS, SIDE_FILL, SIDE_SHAPE, bowDistance, edgeData, egoLayout, layoutBounds, layoutPositions, type EndMark, type RingNode } from './graphStyle.ts';
+import { COLORS, EDGE_STYLE, EGO_METRICS, PATTERN_STROKE, RELATION_TYPES, RING_METRICS, SIDE_FILL, SIDE_SHAPE, bowDistance, edgeData, egoLayout, layoutBounds, leaderEnd, layoutPositions, type EndMark, type RingNode } from './graphStyle.ts';
 import { relationLabel } from './profile.ts';
 import { nameOf, nameText, spoilerPlaceholder, text } from './shared.ts';
 
@@ -95,6 +95,11 @@ function stylesheet(ego: boolean): StylesheetJson {
     },
     { selector: 'edge.ego', style: { width: 'data(fullWidth)', opacity: 1 } },
     { selector: 'edge.filtered', style: { display: 'none' } },
+    { selector: 'node.leader', style: { width: 1, height: 1, 'background-opacity': 0, 'border-width': 0, label: '', events: 'no' } },
+    {
+      selector: 'edge.leader',
+      style: { width: 1, 'line-color': COLORS.muted, 'line-style': 'solid', 'curve-style': 'straight', 'target-arrow-shape': 'none', opacity: 0.7, events: 'no' },
+    },
     { selector: '.faded', style: { opacity: 0.12 } },
     { selector: '.dim', style: { opacity: 0.08 } },
     {
@@ -188,6 +193,15 @@ function scene(ctx: ViewContext, active: Set<RelationType>, ego: string | null):
       locked: true,
     };
   });
+  const leaders: ElementDefinition[] = ego === null ? shown.flatMap((character) => {
+    const placed = layout.get(character.id);
+    const end = placed ? leaderEnd(placed) : null;
+    if (!end) return [];
+    return [
+      { group: 'nodes' as const, data: { id: `leader-${character.id}` }, position: end, classes: 'leader', locked: true },
+      { group: 'edges' as const, data: { id: `leader-edge-${character.id}`, source: character.id, target: `leader-${character.id}` }, classes: 'leader' },
+    ];
+  }) : [];
   const names = new Map(dataset.characters.map((character) => [character.id, nameOf(character, lang)]));
   const edges: ElementDefinition[] = relations.map((relation) => {
     const note = pickL10n(relation.note, lang).text;
@@ -208,12 +222,12 @@ function scene(ctx: ViewContext, active: Set<RelationType>, ego: string | null):
       classes: `${relation.type}${active.has(relation.type) ? '' : ' filtered'}`,
     };
   });
-  return { elements: [...nodes, ...edges], layout };
+  return { elements: [...nodes, ...edges, ...leaders], layout };
 }
 
 function publishCounts(canvas: HTMLElement, cy: Core): void {
-  const nodes = cy.nodes(':visible');
-  const edges = cy.edges(':visible');
+  const nodes = cy.nodes(':visible').filter((node) => !node.hasClass('leader'));
+  const edges = cy.edges(':visible').not('.leader') as EdgeCollection;
   canvas.dataset.nodes = String(nodes.length);
   canvas.dataset.edges = String(edges.length);
   canvas.dataset.edgeList = JSON.stringify(

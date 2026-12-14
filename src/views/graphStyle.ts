@@ -106,7 +106,7 @@ const EGO_ASPECT_X = 0.7;
 const EGO_ASPECT_Y = 1.3;
 const EGO_TYPE_GAP_SLOTS = 0.3;
 
-const RING = { rx: 580, ry: 400 };
+const RING = { rx: 740, ry: 480 };
 
 export interface Box {
   x0: number;
@@ -152,6 +152,14 @@ export function labelBox({ x, y, label, width }: RingNode, metrics: Metrics = RI
   return label.halign === 'right'
     ? { x0: x + half + label.marginX, x1: x + half + label.marginX + width, y0, y1: y0 + height }
     : { x1: x - half + label.marginX, x0: x - half + label.marginX - width, y0, y1: y0 + height };
+}
+
+/** Where a leader line should end for a label pushed beyond the first tier, or null when the label hugs its node. */
+export function leaderEnd(node: RingNode, metrics: Metrics = RING_METRICS): { x: number; y: number } | null {
+  const { label } = node;
+  if (label.halign !== 'center' || Math.abs(label.marginY) <= LABEL_GAP + metrics.labelHeight + 4) return null;
+  const box = labelBox(node, metrics);
+  return { x: node.x, y: label.valign === 'top' ? box.y1 : box.y0 };
 }
 
 export function layoutBounds(layout: Map<string, RingNode>, metrics: Metrics): Box {

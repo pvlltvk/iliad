@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { RelationType, Side } from '../data/types.ts';
-import { CANVAS_BACKGROUND, EDGE_STYLE, EGO_METRICS, RELATION_TYPES, bowDistance, egoLayout, labelBox, layoutBounds, layoutPositions, nodeBox, type Box } from './graphStyle.ts';
+import { CANVAS_BACKGROUND, EDGE_STYLE, EGO_METRICS, RELATION_TYPES, bowDistance, egoLayout, labelBox, layoutBounds, layoutPositions, leaderEnd, nodeBox, type Box } from './graphStyle.ts';
 
 type Lab = [number, number, number];
 
@@ -206,7 +206,7 @@ describe('egoLayout', () => {
     expect([...egoLayout({ id: 'c' }, neighbours(9)).entries()]).toEqual([...egoLayout({ id: 'c' }, neighbours(9)).entries()]);
   });
 
-  it.each([1, 4, 9, 16])('keeps %i neighbours, their labels and the centre from overlapping', (count) => {
+  it.each([1, 4, 9, 16, 19, 24])('keeps %i neighbours, their labels and the centre from overlapping', (count) => {
     const layout = egoLayout({ id: 'c' }, neighbours(count));
     expect(layout.size).toBe(count + 1);
     const boxes = [...layout.entries()].flatMap(([id, node]) => [
@@ -243,9 +243,25 @@ describe('egoLayout', () => {
     expect(indices).toEqual([...indices].sort((a, b) => a - b));
   });
 
-  it('is narrow enough for 12 px labels on a 390 px screen with 16 neighbours', () => {
-    const bounds = layoutBounds(egoLayout({ id: 'c' }, neighbours(16)), EGO_METRICS);
+  it.each([16, 19])('is narrow enough for 12 px labels on a 390 px screen with %i neighbours', (count) => {
+    const bounds = layoutBounds(egoLayout({ id: 'c' }, neighbours(count)), EGO_METRICS);
     const zoom = (390 - 2 * 16 - 8) / (bounds.x1 - bounds.x0);
     expect(EGO_METRICS.fontSize * zoom).toBeGreaterThanOrEqual(12);
+  });
+});
+
+describe('leaderEnd', () => {
+  const node = (marginY: number, valign: 'top' | 'bottom') => ({ x: 10, y: 100, width: 100, label: { halign: 'center' as const, valign, marginX: 0, marginY } });
+
+  it('is null for a label on the first tier', () => {
+    expect(leaderEnd(node(-6, 'top'))).toBeNull();
+    expect(leaderEnd(node(6 + 48, 'bottom'))).toBeNull();
+  });
+
+  it('ends at the near edge of a label pushed past the first tier', () => {
+    const above = node(-(6 + 2 * 48), 'top');
+    expect(leaderEnd(above)).toEqual({ x: 10, y: labelBox(above).y1 });
+    const below = node(6 + 2 * 48, 'bottom');
+    expect(leaderEnd(below)).toEqual({ x: 10, y: labelBox(below).y0 });
   });
 });
