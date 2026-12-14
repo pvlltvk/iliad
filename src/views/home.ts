@@ -6,8 +6,9 @@ import { band, ornamentPattern, svgEl, type OrnamentName } from '../ornament.ts'
 import { PROEM_GRC, PROEM_TRANSLATION } from '../proem.ts';
 import { bookLetterMark } from './shared.ts';
 
-const CARDS: { view: 'characters' | 'graph' | 'map' | 'about'; title: MessageKey; text: MessageKey }[] = [
+const CARDS: { view: 'characters' | 'books' | 'graph' | 'map' | 'about'; title: MessageKey; text: MessageKey }[] = [
   { view: 'characters', title: 'nav.characters', text: 'home.card.characters' },
+  { view: 'books', title: 'nav.books', text: 'home.card.books' },
   { view: 'graph', title: 'nav.graph', text: 'home.card.graph' },
   { view: 'map', title: 'nav.map', text: 'home.card.map' },
   { view: 'about', title: 'nav.about', text: 'home.card.about' },

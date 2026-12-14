@@ -1,0 +1,128 @@
+.books {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--gap);
+}
+
+.book {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 0.5rem var(--gap);
+  padding: 1rem var(--gap);
+  color: var(--glaze);
+  background: var(--clay-1);
+  border: 3px solid var(--glaze);
+  border-radius: var(--radius);
+  box-shadow: 4px 4px 0 var(--glaze);
+}
+
+.book--current {
+  background: var(--clay-pale);
+  border-color: var(--wine);
+  box-shadow: 6px 6px 0 var(--wine);
+}
+
+.book--locked {
+  align-items: center;
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--ink-muted);
+  box-shadow: none;
+  color: var(--ink-muted);
+}
+
+.book__label {
+  margin: 0;
+  font-size: 1.25rem;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+}
+
+.book__here {
+  display: inline-block;
+  margin: 0.4rem 0 0;
+  padding: 0.1rem 0.5rem;
+  border-radius: var(--radius);
+  background: var(--wine);
+  color: var(--white);
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.book__body > p {
+  margin: 0;
+}
+
+.book__title-grc {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--glaze-soft);
+}
+
+.book__title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.book__body > .book__summary {
+  margin-top: 0.6rem;
+  max-width: 68ch;
+}
+
+.book__locked {
+  margin: 0;
+  font-style: italic;
+}
+
+.book__links {
+  margin-top: 0.8rem;
+}
+
+.book__links h3 {
+  margin: 0 0 0.3rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--glaze-soft);
+}
+
+.chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border: 1.5px solid var(--glaze);
+  border-radius: 999px;
+  background: var(--slip);
+  color: var(--glaze);
+  text-decoration: none;
+}
+
+.chip--places {
+  border-style: dashed;
+  background: var(--clay-1);
+}
+
+.chip:hover {
+  background: var(--glaze);
+  color: var(--slip);
+}
+
+@media (max-width: 40rem) {
+  .book {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
