@@ -1,59 +1,34 @@
 :root {
-  --clay-1: #f1dcb8;
-  --clay-2: #e3a063;
-  --clay: #c8682f;
-  --clay-4: #a8481d;
-  --clay-light: #e09a5f;
-  --clay-pale: #f1d2ac;
   --slip: #f6ead5;
   --slip-deep: #ead6b5;
-  --glaze: #1a1410;
+  --glaze: #1f1812;
   --glaze-soft: #3a2c22;
-  --glaze-sheen: #52402f;
-  --rf-black: #14100d;
-  --red: #7a2318;
-  --wine: #7a2318;
-  --white: #f4ecd8;
-  --ochre: #c4912f;
-  --gold-light: #e2bb55;
+  --clay: #c4703a;
+  --clay-light: #e09a5f;
+  --clay-deep: #a8481d;
+  --red: #7a342c;
+  --wine: #7a342c;
+  --white: #f4ead6;
+  --ochre: #9c6a14;
+  --ochre-light: #d6b66a;
+  --wg: #efe4cc;
   --ink-muted: #6e5a48;
-  --focus: #1f6f8b;
+  --focus: var(--red);
 
-  --lapis: #2457b0;
-  --lapis-deep: #17386f;
-  --lapis-light: #8fb2e6;
-  --lapis-pale: #dce6f5;
-  --malachite: #1b7f45;
-  --malachite-deep: #145a32;
-  --malachite-light: #8fd1a6;
-  --malachite-pale: #dcebdc;
-  --saffron: #e8a91a;
-  --saffron-deep: #7d6a00;
-  --saffron-pale: #f7e3a8;
-  --rose: #c2185b;
-  --rose-deep: #9c1448;
-  --rose-light: #f0a3bf;
-  --rose-pale: #f6d9e3;
-  --tyrian: #6b2d8f;
-  --tyrian-deep: #4a1c63;
-  --tyrian-light: #cfa9e6;
-  --tyrian-pale: #e9dcf1;
-  --vermilion: #bf4a10;
+  --side-achaean: var(--glaze);
+  --side-achaean-deep: var(--glaze);
+  --side-achaean-pale: var(--slip-deep);
+  --side-trojan: var(--clay);
+  --side-trojan-deep: var(--clay-deep);
+  --side-trojan-pale: #f1d2ac;
+  --side-god: var(--ochre-light);
+  --side-god-deep: var(--ochre);
+  --side-god-pale: var(--wg);
 
-  --side-achaean: var(--lapis);
-  --side-achaean-deep: var(--lapis-deep);
-  --side-achaean-pale: var(--lapis-pale);
-  --side-trojan: var(--tyrian);
-  --side-trojan-deep: var(--tyrian-deep);
-  --side-trojan-pale: var(--tyrian-pale);
-  --side-god: var(--saffron);
-  --side-god-deep: var(--saffron-deep);
-  --side-god-pale: var(--saffron-pale);
-
-  --link: var(--lapis-deep);
-  --link-hover: var(--tyrian);
-  --action: var(--malachite-deep);
-  --action-hover: var(--lapis-deep);
+  --link: var(--red);
+  --link-hover: var(--clay-deep);
+  --action: var(--glaze);
+  --action-hover: var(--red);
   --graph-bg: #ead6b5;
 
   --font-display: 'EB Garamond', 'Gentium Book Plus', Georgia, serif;
@@ -132,6 +107,7 @@ a:hover {
 :focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--white);
 }
 
 button {

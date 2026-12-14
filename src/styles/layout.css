@@ -5,7 +5,7 @@
   background: var(--glaze) var(--grain-light);
   background-image: var(--grain-light), linear-gradient(180deg, var(--glaze-soft), var(--glaze) 40%, #0f0b08);
   color: var(--slip);
-  box-shadow: 0 2px 0 var(--saffron), 0 4px 10px rgb(26 20 16 / 0.35);
+  box-shadow: 0 2px 0 var(--clay), 0 4px 10px rgb(31 24 18 / 0.35);
 }
 
 .site-header__bar {
@@ -22,13 +22,13 @@
   display: flex;
   align-items: baseline;
   gap: 0.6rem;
-  color: var(--gold-light);
+  color: var(--clay-light);
   text-decoration: none;
   margin-right: auto;
 }
 
 .site-brand:hover {
-  color: var(--saffron-pale);
+  color: var(--white);
 }
 
 .site-brand__title {
@@ -41,7 +41,7 @@
 
 .site-brand__grc {
   font-size: 1.05rem;
-  color: var(--clay-pale);
+  color: var(--slip-deep);
   opacity: 0.85;
 }
 
@@ -64,8 +64,8 @@
 
 .site-nav a:hover,
 .site-nav a[aria-current='page'] {
-  color: var(--saffron);
-  border-bottom-color: var(--saffron);
+  color: var(--clay-light);
+  border-bottom-color: var(--clay);
 }
 
 .site-controls {
@@ -77,7 +77,7 @@
 
 .lang-switch {
   display: inline-flex;
-  border: 1px solid var(--lapis-light);
+  border: 1px solid var(--clay);
   border-radius: var(--radius);
   overflow: hidden;
 }
@@ -92,7 +92,7 @@
 }
 
 .lang-switch a[aria-current='true'] {
-  background: var(--saffron);
+  background: var(--clay);
   color: var(--glaze);
 }
 
@@ -101,14 +101,14 @@
   align-items: center;
   gap: 0.4rem;
   font-size: 0.9rem;
-  color: var(--clay-pale);
+  color: var(--slip-deep);
 }
 
 .book-select select {
   font: inherit;
   background: var(--glaze-soft);
   color: var(--slip);
-  border: 1px solid var(--lapis-light);
+  border: 1px solid var(--clay);
   border-radius: var(--radius);
   padding: 0.15rem 0.35rem;
 }
@@ -200,15 +200,15 @@ main {
   height: 16px;
   margin-top: 0.7rem;
   max-width: 44rem;
-  background-color: var(--lapis);
+  background-color: var(--clay);
   mask: var(--o-wave) repeat-x left center / auto 100%;
 }
 
 .site-footer {
   background: var(--glaze);
   background-image: var(--grain-light), linear-gradient(180deg, #0f0b08, var(--glaze));
-  border-top: 3px solid var(--saffron);
-  color: var(--clay-pale);
+  border-top: 3px solid var(--clay);
+  color: var(--slip-deep);
   font-size: 0.9rem;
   text-align: center;
   padding: 1.25rem var(--gap) 2rem;
@@ -219,7 +219,7 @@ main {
 }
 
 .site-footer a {
-  color: var(--lapis-light);
+  color: var(--clay-light);
 }
 
 .site-footer a:hover {

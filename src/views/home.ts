@@ -20,11 +20,11 @@ const AMPHORA =
 function amphora(): SVGElement {
   const rect = (y: number, height: number, fill: string) => svgEl('rect', { x: 0, y, width: 240, height, fill });
   const patterns: [OrnamentName, string, string][] = [
-    ['meander-saltire', 'p-key', 'var(--clay-2)'],
-    ['tongues', 'p-tongues', 'var(--clay-2)'],
-    ['wave', 'p-wave', 'var(--clay-2)'],
-    ['chequer', 'p-chequer', 'var(--clay-2)'],
-    ['egg-dart', 'p-egg', 'var(--clay-2)'],
+    ['meander-saltire', 'p-key', 'var(--clay-light)'],
+    ['tongues', 'p-tongues', 'var(--clay-light)'],
+    ['wave', 'p-wave', 'var(--clay-light)'],
+    ['chequer', 'p-chequer', 'var(--clay-light)'],
+    ['egg-dart', 'p-egg', 'var(--clay-light)'],
     ['rosette', 'p-rosette', 'var(--glaze)'],
   ];
   const shield = svgEl(
@@ -32,8 +32,8 @@ function amphora(): SVGElement {
     {},
     svgEl('path', { d: 'M96 128L90 196M144 128L150 196', stroke: 'var(--glaze)', 'stroke-width': 3, fill: 'none' }),
     svgEl('circle', { cx: 120, cy: 162, r: 27, fill: 'var(--glaze)' }),
-    svgEl('circle', { cx: 120, cy: 162, r: 21, fill: 'none', stroke: 'var(--clay-2)', 'stroke-width': 1.2 }),
-    svgEl('circle', { cx: 120, cy: 162, r: 12, fill: 'none', stroke: 'var(--clay-2)', 'stroke-width': 1.2 }),
+    svgEl('circle', { cx: 120, cy: 162, r: 21, fill: 'none', stroke: 'var(--clay-light)', 'stroke-width': 1.2 }),
+    svgEl('circle', { cx: 120, cy: 162, r: 12, fill: 'none', stroke: 'var(--clay-light)', 'stroke-width': 1.2 }),
     svgEl('rect', { x: 100, y: 156, width: 40, height: 12, fill: 'url(#p-rosette-clay)' }),
     svgEl('path', { d: 'M62 150Q58 162 66 176M178 150Q182 162 174 176', stroke: 'var(--glaze)', 'stroke-width': 3, fill: 'none' }),
   );
@@ -44,7 +44,7 @@ function amphora(): SVGElement {
       'defs',
       {},
       ...patterns.map(([name, id, color]) => ornamentPattern(name, id, color)),
-      ornamentPattern('rosette', 'p-rosette-clay', 'var(--clay-2)'),
+      ornamentPattern('rosette', 'p-rosette-clay', 'var(--clay-light)'),
       svgEl('clipPath', { id: 'vase-body' }, svgEl('path', { d: AMPHORA })),
     ),
     svgEl('path', { d: 'M48 70C20 60 14 110 52 122M192 70C220 60 226 110 188 122', class: 'home-vase__handle', fill: 'none', 'stroke-width': 9 }),
