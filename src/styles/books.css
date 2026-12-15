@@ -1,3 +1,17 @@
+.books-progress {
+  height: 8px;
+  margin: calc(-1 * var(--gap)) 0 calc(var(--gap) * 1.5);
+  border: 1px solid var(--glaze);
+  background: repeating-linear-gradient(90deg, var(--slip-deep) 0 calc(100% / 24 - 2px), var(--glaze) calc(100% / 24 - 2px) calc(100% / 24));
+  overflow: hidden;
+}
+
+.books-progress__fill {
+  height: 100%;
+  background: var(--clay);
+  transform-origin: left;
+}
+
 .books {
   list-style: none;
   margin: 0;

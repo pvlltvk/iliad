@@ -3,6 +3,7 @@ import { h } from '../dom.ts';
 import { band } from '../ornament.ts';
 import { t } from '../i18n.ts';
 import { LANGS, type Lang } from '../lang.ts';
+import { placeNavInk } from '../motion.ts';
 import { withLang, type Route } from '../router.ts';
 import { FINISHED, type Store } from '../state.ts';
 
@@ -28,6 +29,8 @@ export function renderHeader(container: HTMLElement, route: Route, lang: Lang, s
       h('a', { href: `#/${lang}/${view}`, 'aria-current': isCurrent(route, view) ? 'page' : undefined, testid: `nav-${view}` }, t(lang, key)),
     ),
   );
+  const ink = h('span', { class: 'site-nav__ink', 'aria-hidden': 'true' });
+  nav.append(ink);
 
   const langSwitch = h(
     'div',
@@ -88,4 +91,5 @@ export function renderHeader(container: HTMLElement, route: Route, lang: Lang, s
     h('div', { class: 'site-header__bar' }, brand, nav, controls),
     band('meander-saltire', 'band--header-key'),
   );
+  placeNavInk(nav, ink);
 }

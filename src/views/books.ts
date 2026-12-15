@@ -3,6 +3,8 @@ import type { BookEntry } from '../data/types.ts';
 import booksData from '../../data/books.json';
 import { bookLabel } from '../books.ts';
 import { h } from '../dom.ts';
+import { RISE, prefersReducedMotion, revealOnScroll } from '../motion.ts';
+import { FINISHED } from '../state.ts';
 import { nameText, bookLetterMark, text, ui, unreviewedBadge } from './shared.ts';
 
 const books = booksData as BookEntry[];
@@ -76,6 +78,22 @@ function locked(ctx: ViewContext, n: number): HTMLElement {
   );
 }
 
+let shownBook = 0;
+
+function progressLine(book: number): HTMLElement {
+  const fill = h('div', { class: 'books-progress__fill' });
+  const share = Math.min(book, FINISHED) / FINISHED;
+  fill.style.transform = `scaleX(${share})`;
+  if (!prefersReducedMotion()) {
+    fill.animate(
+      [{ transform: `scaleX(${Math.min(shownBook, FINISHED) / FINISHED})` }, { transform: `scaleX(${share})` }],
+      { duration: 900, delay: shownBook === 0 ? 250 : 0, easing: 'cubic-bezier(0.5, 0, 0.15, 1)', fill: 'backwards' },
+    );
+  }
+  shownBook = book;
+  return h('div', { class: 'books-progress', 'aria-hidden': 'true', testid: 'books-progress' }, fill);
+}
+
 export function renderBooks(container: HTMLElement, ctx: ViewContext): void {
   const { lang, book, dataset } = ctx;
   const entries = [...books].sort((a, b) => a.book - b.book);
@@ -87,10 +105,13 @@ export function renderBooks(container: HTMLElement, ctx: ViewContext): void {
       h('h1', {}, ui(lang, 'nav.books'), ' ', unreviewedBadge(lang, dataset.meta.reviewed)),
       h('p', { class: 'page-intro' }, ui(lang, 'books.intro')),
     ),
+    progressLine(book),
     h(
       'ol',
       { class: 'books', testid: 'books' },
       entries.map((entry) => (entry.book <= book ? unlocked(ctx, entry) : locked(ctx, entry.book))),
     ),
   );
+
+  revealOnScroll([...container.querySelectorAll('.book')], { reveal: RISE, step: 55, delay: 150 });
 }

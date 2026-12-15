@@ -2,6 +2,7 @@ import type { ViewContext } from '../context.ts';
 import type { Character, Side } from '../data/types.ts';
 import type { MessageKey } from '../i18n.ts';
 import { h } from '../dom.ts';
+import { KILN, WIPE, revealOnScroll, tiltOnHover } from '../motion.ts';
 import { characterAppears, filterCharacter } from '../spoiler.ts';
 import { greekName, nameText, portraitImage, silhouette, spoilerPlaceholder, text, ui, unreviewedBadge } from './shared.ts';
 
@@ -84,4 +85,10 @@ export function renderCharacters(container: HTMLElement, ctx: ViewContext): void
     ),
     ...groups.filter((group) => group !== null),
   );
+
+  container.querySelectorAll('.char-group').forEach((section, index) => {
+    revealOnScroll([...section.querySelectorAll('h2')], { reveal: WIPE });
+    revealOnScroll([...section.querySelectorAll('.char-card')], { reveal: KILN, step: 55, delay: 120 + index * 140 });
+  });
+  tiltOnHover(container, '.char-card a');
 }
