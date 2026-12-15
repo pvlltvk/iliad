@@ -230,3 +230,37 @@ test.describe('narrow viewport', () => {
     await expect(page.getByTestId('graph-focus-panel')).toContainText('Hector');
   });
 });
+
+test.describe('focus ring spacing', () => {
+  const viewports = [
+    { name: 'desktop', width: 1280, height: 800, share: 0.3 },
+    { name: 'mobile', width: 390, height: 844, share: 0.25 },
+  ];
+
+  for (const viewport of viewports) {
+    for (const id of ['hector', 'zeus']) {
+      test(`${id} neighbours sit well away from the focused node on ${viewport.name}`, async ({ page }) => {
+        await page.setViewportSize({ width: viewport.width, height: viewport.height });
+        await page.goto('/#/en/graph');
+        await waitForGraph(page);
+        await page.getByTestId('graph-focus-select').selectOption(id);
+        const canvas = page.getByTestId('graph-canvas');
+        await expect(canvas).toHaveAttribute('data-focus', id);
+        const box = await canvas.boundingBox();
+        if (!box) throw new Error('graph canvas has no box');
+        const panelWidth = viewport.width > 640 ? Math.min(256, 0.34 * box.width) + 20 : 0;
+        const required = viewport.share * Math.min(box.width - panelWidth, box.height);
+        const neighbours = new Set(visibleRelations(24).flatMap((edge) => (edge.from === id ? [edge.to] : edge.to === id ? [edge.from] : [])));
+        expect(neighbours.size).toBeGreaterThan(5);
+
+        await expect
+          .poll(async () => {
+            const positions = JSON.parse((await canvas.getAttribute('data-node-positions')) ?? '{}') as Record<string, Point>;
+            const centre = positionOf(positions, id);
+            return Math.min(...[...neighbours].map((other) => Math.hypot(positionOf(positions, other).x - centre.x, positionOf(positions, other).y - centre.y)));
+          })
+          .toBeGreaterThanOrEqual(required);
+      });
+    }
+  }
+});

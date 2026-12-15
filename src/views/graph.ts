@@ -72,8 +72,10 @@ const DASH_REVEAL_LENGTH = 6000;
 const CANVAS_PADDING = 24;
 const NAME_EM = 0.62;
 const GREEK_EM = 0.55;
-const KIND_FONT_PX = 12;
+const KIND_FONT_PX = 13;
 const GLOW_PX = 8;
+const FOCUS_RADIUS_SHARE = 0.4;
+const NARROW_RADIUS_SHARE = 0.5;
 const PANEL_REM = 16;
 const PANEL_SHARE = 0.34;
 const PANEL_INSET_PX = 12;
@@ -121,7 +123,7 @@ function sideSample(side: Side): SVGElement {
   return svgEl('svg', { class: 'graph-side__swatch', width: 28, height: 28, viewBox: '0 0 28 28', 'aria-hidden': 'true', focusable: 'false' }, swatchBackground(28, 28), disc, ...rings);
 }
 
-function stylesheet(motion: boolean): StylesheetJson {
+export function stylesheet(motion: boolean): StylesheetJson {
   const fade = motion ? '300ms' : '0ms';
   const font = 'Gentium Book Plus, EB Garamond, serif';
   const textBox = {
@@ -232,10 +234,13 @@ function stylesheet(motion: boolean): StylesheetJson {
         'font-size': 'data(kindSize)' as never,
         'text-rotation': 'autorotate',
         color: COLORS.cream,
-        'text-background-color': CANVAS_BACKGROUND,
+        'text-background-color': COLORS.glaze,
         'text-background-opacity': 1,
-        'text-background-padding': '2px',
+        'text-background-padding': '3px',
         'text-background-shape': 'roundrectangle',
+        'text-border-width': 1,
+        'text-border-opacity': 1,
+        'text-border-color': COLORS.clay,
         'text-opacity': 0,
         'transition-property': 'text-opacity',
         'transition-duration': fade,
@@ -252,7 +257,7 @@ function stylesheet(motion: boolean): StylesheetJson {
       style: { width: 1, 'line-color': COLORS.muted, 'line-style': 'solid', 'curve-style': 'straight', 'target-arrow-shape': 'none', opacity: 0.7, events: 'no' },
     },
     { selector: '.faded', style: { opacity: 0.12 } },
-    { selector: 'node.dim', style: { opacity: 0.08 } },
+    { selector: 'node.dim', style: { opacity: 0.08, 'text-opacity': 0 } },
     { selector: 'edge.dim', style: { opacity: 0 } },
     {
       selector: 'edge.tip',
@@ -597,6 +602,8 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
     const types = neighboursOf(id);
     const widthPx = (character: Character, glossed: boolean) => estimateLabelWidth(shortName(nameOf(character, lang)), character.name.grc, metrics.fontSize, metrics.labelWidth, glossed);
     const aspect = egoMode ? FOCUS_ASPECT_NARROW : focusAspect(width(), height());
+    const freeWidth = egoMode ? width() : width() - Math.min(PANEL_REM * rootFontPx(), PANEL_SHARE * width()) - PANEL_INSET_PX - PANEL_GAP_PX;
+    const radius = (egoMode ? NARROW_RADIUS_SHARE : FOCUS_RADIUS_SHARE) * Math.min(freeWidth, height());
     const placed = focusLayout(
       { id, labelWidth: widthPx(centre, true) },
       [...types].flatMap(([other, type]) => {
@@ -605,9 +612,9 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
       }),
       aspect,
       metrics,
+      radius,
     );
     const extent = symmetricExtent(layoutBounds(placed, metrics));
-    const freeWidth = egoMode ? width() : width() - Math.min(PANEL_REM * rootFontPx(), PANEL_SHARE * width()) - PANEL_INSET_PX - PANEL_GAP_PX;
     const fit = Math.min(1, (freeWidth / 2 - CANVAS_PADDING) / extent.x, (height() / 2 - CANVAS_PADDING) / extent.y);
     const viewport: Viewport = egoMode ? { zoom: 1, pan: { x: width() / 2, y: height() / 2 } } : { zoom: ringZoom, pan: { x: width() / 2, y: height() / 2 } };
     const k = fit / viewport.zoom;

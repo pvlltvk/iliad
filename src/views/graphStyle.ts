@@ -347,13 +347,15 @@ export function focusAspect(width: number, height: number): number {
 /**
  * Focus layout: the centre node at the origin and its neighbours on an ellipse of the given aspect around it, grouped by
  * relation type in legend order and then by side, so each type fills one contiguous arc. Sizes follow `metrics` (the
- * centre is larger than its neighbours) and labels sit outside the ring.
+ * centre is larger than its neighbours) and labels sit outside the ring. `minRadius` keeps the ring's shorter semi-axis at
+ * least that long, in layout units, so neighbours stay well away from the centre.
  */
 export function focusLayout(
   centre: { id: string; labelWidth?: number },
   neighbours: { id: string; type: RelationType; side: Side; labelWidth?: number }[],
   aspect: number,
   metrics: FocusMetrics = FOCUS_METRICS,
+  minRadius = 0,
 ): Map<string, RingNode> {
   const ordered = neighbours
     .map((neighbour, index) => ({ neighbour, index }))
@@ -368,7 +370,7 @@ export function focusLayout(
   const slots = Math.max(ordered.length + typeBreaks * TYPE_GAP_SLOTS, 1);
   const clearX = (metrics.centre + metrics.node) / 2 + FOCUS_RING_GAP;
   const clearY = clearX + metrics.centreLabelHeight + FOCUS_RING_GAP;
-  const scale = Math.max((slots * metrics.slot) / ellipsePerimeter(aspect, 1), clearX / aspect, clearY);
+  const scale = Math.max((slots * metrics.slot) / ellipsePerimeter(aspect, 1), clearX / aspect, clearY, minRadius / Math.min(aspect, 1));
   const widthOf = (labelWidth?: number) => Math.min(labelWidth ?? metrics.labelWidth, metrics.labelWidth);
 
   const seats: Seat[] = [];
