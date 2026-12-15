@@ -1,6 +1,7 @@
 import type { ViewContext } from '../context.ts';
 import type { Character, Relation, RelationType } from '../data/types.ts';
 import { h } from '../dom.ts';
+import { IRIS, RISE, STAMP, WIPE, revealOnScroll, scrollProgress } from '../motion.ts';
 import { pickL10n, t, type MessageKey } from '../i18n.ts';
 import { filterCharacter, filterPlaces, filterRelations, type Hidden, type HiddenKind } from '../spoiler.ts';
 import { renderNotFound } from './notFound.ts';
@@ -80,6 +81,24 @@ function unmetProfile(character: Character, ctx: ViewContext): HTMLElement {
   );
 }
 
+function animateProfile(root: HTMLElement): void {
+  revealOnScroll([...root.querySelectorAll('.profile__figure')], { reveal: IRIS });
+  revealOnScroll([...root.querySelectorAll('.epithets .grc')], { reveal: STAMP, step: 170, delay: 450 });
+  revealOnScroll([...root.querySelectorAll('.profile-section > h2')], { reveal: WIPE });
+  revealOnScroll([...root.querySelectorAll('.quote, .relations li, .profile-places li')], { reveal: RISE, step: 60 });
+  revealOnScroll([...root.querySelectorAll('.moments li')], { reveal: RISE, step: 60 });
+
+  const timeline = root.querySelector<HTMLElement>('.moments');
+  if (!timeline) return;
+  const steps = [...timeline.children] as HTMLElement[];
+  const live = scrollProgress(timeline, (progress) => {
+    timeline.style.setProperty('--line', progress.toFixed(3));
+    const reached = progress * timeline.offsetHeight;
+    for (const step of steps) step.classList.toggle('is-lit', step.offsetTop + 14 <= reached);
+  });
+  if (live) timeline.classList.add('moments--live');
+}
+
 export function renderProfile(container: HTMLElement, ctx: ViewContext, id: string): void {
   const { lang, book, dataset } = ctx;
   const character = dataset.characters.find((candidate) => candidate.id === id);
@@ -140,7 +159,7 @@ export function renderProfile(container: HTMLElement, ctx: ViewContext, id: stri
       ? h(
           'ol',
           { class: 'moments' },
-          visible.moments.map((moment) => h('li', {}, refLabel(lang, moment.book, moment.ref), ' ', text(moment.text, lang))),
+          visible.moments.map((moment) => h('li', {}, h('span', { class: 'moment__dot', 'aria-hidden': 'true' }), refLabel(lang, moment.book, moment.ref), ' ', text(moment.text, lang))),
         )
       : null,
     ...placeholders(hidden, 'moment', ctx),
@@ -186,4 +205,5 @@ export function renderProfile(container: HTMLElement, ctx: ViewContext, id: stri
       h('div', { class: 'profile__layout' }, h('aside', { class: 'profile__aside' }, portrait, epithets, familySection), h('div', { class: 'profile__main' }, role, moments, fate, quotes, connections, placeList)),
     ),
   );
+  animateProfile(container);
 }

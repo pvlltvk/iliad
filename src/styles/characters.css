@@ -58,11 +58,26 @@
   border: 3px solid var(--card-frame);
   border-radius: var(--radius);
   box-shadow: 4px 4px 0 var(--glaze);
+  transform: perspective(700px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
+.char-card a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle at var(--sheen-x, 50%) var(--sheen-y, 50%), rgb(255 244 220 / 0.3), rgb(255 244 220 / 0) 60%);
+  transition: opacity 0.2s ease;
+}
+
+.char-card a:hover::after {
+  opacity: 1;
+}
+
 .char-card a:hover {
-  transform: translate(-2px, -2px);
+  transform: perspective(700px) translate(-2px, -2px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
   box-shadow: 6px 6px 0 var(--glaze);
   color: var(--card-ink);
 }

@@ -79,7 +79,7 @@ export function markerHtml(placeId: string, certainty: Certainty, dimmed: boolea
   if (dimmed) classes.push('place-marker--dimmed');
   const escape = (value: string) => value.replace(/[&<>"']/g, (char) => `&#${char.charCodeAt(0)};`);
   const safeLabel = escape(label);
-  return `<span class="${classes.join(' ')}" data-testid="map-marker-${escape(placeId)}"><span class="place-marker__dot"></span><span class="place-marker__label">${safeLabel}</span></span>`;
+  return `<span class="${classes.join(' ')}" data-testid="map-marker-${escape(placeId)}">${placeId === 'troy' ? '<span class="place-marker__pulse"></span>' : ''}<span class="place-marker__dot"></span><span class="place-marker__label">${safeLabel}</span></span>`;
 }
 
 export const COMPASS_SVG =

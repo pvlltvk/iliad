@@ -1,6 +1,7 @@
 import type { ViewContext } from '../context.ts';
 import type { Source, SourceKind } from '../data/types.ts';
 import { h } from '../dom.ts';
+import { RISE, WIPE, revealOnScroll } from '../motion.ts';
 import { t } from '../i18n.ts';
 import { characterAppears, filterCharacter } from '../spoiler.ts';
 import { nameText, spoilerPlaceholder, text } from './shared.ts';
@@ -61,4 +62,8 @@ export function renderAbout(container: HTMLElement, ctx: ViewContext): void {
       h('ul', { class: 'credits' }, images),
     ),
   );
+
+  revealOnScroll([...container.querySelectorAll('.about-view > h1, .about-view > p')], { step: 90 });
+  revealOnScroll([...container.querySelectorAll('.about-view > h2')], { reveal: WIPE });
+  for (const list of container.querySelectorAll('.credits')) revealOnScroll([...list.children], { reveal: RISE, step: 28, delay: 150 });
 }

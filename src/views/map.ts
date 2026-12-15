@@ -4,11 +4,15 @@ import type { ViewContext } from '../context.ts';
 import type { Catalogue, Place } from '../data/types.ts';
 import { h } from '../dom.ts';
 import { pickL10n, t } from '../i18n.ts';
+import { prefersReducedMotion } from '../motion.ts';
 import { filterPlaces, type FilteredPlace } from '../spoiler.ts';
 import { COMPASS_SVG, DEFAULT_VIEW, LAND_STYLE, MAP_BOUNDS, SHRINK_BELOW_ZOOM, TERRAIN_PANE, TILES, TROAD_IDS, labelPriority, markerHtml, stackOffset } from './mapStyle.ts';
 import { nameText, refLabel, spoilerPlaceholder, text, ui } from './shared.ts';
 
 const CATALOGUE_BOOK = 2;
+const INTRO_ZOOM_OUT = 1.75;
+
+let introPlayed = false;
 
 interface Rect {
   x: number;
@@ -186,6 +190,10 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
   map.attributionControl.setPrefix(false);
   map.attributionControl.addAttribution(`Natural Earth · <a href="#/${lang}/about">${t(lang, 'nav.about')}</a>`);
   map.fitBounds(DEFAULT_VIEW);
+  const intro = !introPlayed && !focusId && !prefersReducedMotion();
+  introPlayed = true;
+  const home = { center: map.getCenter(), zoom: map.getZoom() };
+  if (intro) map.setView(home.center, Math.max(map.getMinZoom(), home.zoom - INTRO_ZOOM_OUT), { animate: false });
 
   fetch('geo/aegean-land.geojson')
     .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
@@ -228,6 +236,39 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
     marker.addTo(map);
     marker.getElement()?.setAttribute('aria-label', label);
     markers.set(place.id, marker);
+  }
+
+  if (intro) {
+    const troy = dataset.places.find((place) => place.id === 'troy');
+    const distance = (place: Place) => (troy ? Math.hypot(place.lat - troy.lat, place.lon - troy.lon) : 0);
+    [...entries]
+      .sort((a, b) => distance(a.place) - distance(b.place))
+      .forEach(({ place }, index) => {
+        const pin = markers.get(place.id)?.getElement()?.querySelector<HTMLElement>('.place-marker');
+        if (!pin) return;
+        const delay = 350 + index * 12;
+        pin.animate(
+          [
+            { opacity: 0, transform: 'translateY(-22px) scale(0.4)' },
+            { opacity: 1, transform: 'none' },
+          ],
+          { duration: 420, delay, easing: 'cubic-bezier(0.3, 1.5, 0.5, 1)', fill: 'backwards' },
+        );
+        const ripple = h('span', { class: 'place-marker__ripple', 'aria-hidden': 'true' });
+        pin.append(ripple);
+        ripple
+          .animate(
+            [
+              { opacity: 0.8, transform: 'scale(0.6)' },
+              { opacity: 0, transform: 'scale(2.8)' },
+            ],
+            { duration: 700, delay: delay + 280, easing: 'ease-out', fill: 'both' },
+          )
+          .finished.then(() => ripple.remove(), () => ripple.remove());
+      });
+    requestAnimationFrame(() => {
+      if (mapElement.isConnected) map.flyTo(home.center, home.zoom, { duration: 1.3 });
+    });
   }
 
   const troadPoints = dataset.places.filter((place) => TROAD_IDS.includes(place.id)).map((place) => [place.lat, place.lon] as [number, number]);

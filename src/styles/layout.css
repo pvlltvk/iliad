@@ -46,6 +46,7 @@
 }
 
 .site-nav {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
@@ -65,7 +66,64 @@
 .site-nav a:hover,
 .site-nav a[aria-current='page'] {
   color: var(--clay-light);
+}
+
+.site-nav a:hover {
   border-bottom-color: var(--clay);
+}
+
+.site-nav__ink {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 2px;
+  background: var(--clay);
+  transform-origin: 0 0;
+  pointer-events: none;
+}
+
+.is-transitioning .site-header {
+  view-transition-name: site-header;
+}
+
+.is-transitioning main {
+  view-transition-name: view;
+}
+
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-group(site-header) {
+  animation: none;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(view) {
+  animation: view-out 140ms ease-in both;
+}
+
+::view-transition-new(view) {
+  animation: view-in 340ms cubic-bezier(0.22, 0.8, 0.3, 1) both;
+}
+
+@keyframes view-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes view-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
 }
 
 .site-controls {

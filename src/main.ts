@@ -5,6 +5,7 @@ import type { Dataset } from './data/types.ts';
 import { h } from './dom.ts';
 import { t } from './i18n.ts';
 import { isLang, type Lang } from './lang.ts';
+import { prefersReducedMotion, resetMotion } from './motion.ts';
 import { resolveHash, type Route } from './router.ts';
 import { createStore, readLang, resolveLang } from './state.ts';
 import { band, installOrnaments } from './ornament.ts';
@@ -108,6 +109,7 @@ function render(route: Route): void {
   const token = ++renderToken;
   cleanup?.();
   cleanup = null;
+  resetMotion();
 
   const { lang } = route;
   document.documentElement.lang = lang;
@@ -143,7 +145,17 @@ function onHashChange(): void {
   const route = currentResolution();
   if (!route) return;
   if (isLang(route.lang) && route.view !== 'not-found') store.setLang(route.lang);
-  render(route);
+  const previous = currentRoute;
+  if (previous && !sameScreen(previous, route) && previous.view !== route.view && 'startViewTransition' in document && !prefersReducedMotion()) {
+    const root = document.documentElement;
+    root.classList.add('is-transitioning');
+    const transition = document.startViewTransition(() => render(route));
+    const done = () => root.classList.remove('is-transitioning');
+    transition.finished.then(done, done);
+    transition.updateCallbackDone.catch(() => {});
+  } else {
+    render(route);
+  }
 }
 
 store.subscribe((state, previous) => {
