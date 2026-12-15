@@ -126,5 +126,13 @@
     "author": "The Cytoscape Consortium",
     "license": "MIT",
     "url": "https://js.cytoscape.org/"
+  },
+  {
+    "id": "commons-daderot-exekias",
+    "kind": "image",
+    "title": "Photo of the Exekias amphora, Vatican (detail, crop)",
+    "author": "Daderot (Wikimedia Commons); Vatican Museums, Museo Gregoriano Etrusco, inv. 16757",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Achilles_and_Ajax_playing_dice,_detail,_Attic_black-figured_amphora,_signed_by_Exekias_as_both_painter_and_potter,_540-530_BC,_inv._16757_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01051_(cropped).jpg"
   }
 ]

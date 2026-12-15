@@ -9,6 +9,7 @@
 }
 
 .band--meander-saltire { --o: var(--o-meander-saltire); }
+.band--egg-dart { --o: var(--o-egg-dart); }
 .band--tongues { --o: var(--o-tongues); --band-h: 20px; mask-position: left bottom; }
 
 .meander {
@@ -40,7 +41,7 @@
 
 .band--hero-base {
   --band-color: var(--clay);
-  --band-h: 22px;
+  --band-h: 24px;
   margin: 0.6rem 0 0;
 }
 
