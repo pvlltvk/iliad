@@ -2,7 +2,7 @@ import { bookLetter } from '../books.ts';
 import { h } from '../dom.ts';
 import { t, type MessageKey } from '../i18n.ts';
 import type { Lang } from '../lang.ts';
-import { band, ornamentPattern, svgEl, type OrnamentName } from '../ornament.ts';
+import { band } from '../ornament.ts';
 import { PROEM_GRC, PROEM_TRANSLATION } from '../proem.ts';
 import { bookLetterMark } from './shared.ts';
 
@@ -14,56 +14,52 @@ const CARDS: { view: 'characters' | 'books' | 'graph' | 'map' | 'about'; title: 
   { view: 'about', title: 'nav.about', text: 'home.card.about' },
 ];
 
-const AMPHORA =
-  'M84 6H156V20H146C146 20 140 38 140 56C140 72 168 84 192 104C216 126 214 170 196 210C180 246 160 276 156 306H170V322H70V306H84C80 276 60 246 44 210C26 170 24 126 48 104C72 84 100 72 100 56C100 38 94 20 94 20H84Z';
+const REDUCED_MOTION = '(prefers-reduced-motion: reduce)';
 
-function amphora(): SVGElement {
-  const rect = (y: number, height: number, fill: string) => svgEl('rect', { x: 0, y, width: 240, height, fill });
-  const patterns: [OrnamentName, string, string][] = [
-    ['meander-saltire', 'p-key', 'var(--clay-light)'],
-    ['tongues', 'p-tongues', 'var(--clay-light)'],
-    ['wave', 'p-wave', 'var(--clay-light)'],
-    ['chequer', 'p-chequer', 'var(--clay-light)'],
-    ['egg-dart', 'p-egg', 'var(--clay-light)'],
-    ['rosette', 'p-rosette', 'var(--glaze)'],
-  ];
-  const shield = svgEl(
-    'g',
-    {},
-    svgEl('path', { d: 'M96 128L90 196M144 128L150 196', stroke: 'var(--glaze)', 'stroke-width': 3, fill: 'none' }),
-    svgEl('circle', { cx: 120, cy: 162, r: 27, fill: 'var(--glaze)' }),
-    svgEl('circle', { cx: 120, cy: 162, r: 21, fill: 'none', stroke: 'var(--clay-light)', 'stroke-width': 1.2 }),
-    svgEl('circle', { cx: 120, cy: 162, r: 12, fill: 'none', stroke: 'var(--clay-light)', 'stroke-width': 1.2 }),
-    svgEl('rect', { x: 100, y: 156, width: 40, height: 12, fill: 'url(#p-rosette-clay)' }),
-    svgEl('path', { d: 'M62 150Q58 162 66 176M178 150Q182 162 174 176', stroke: 'var(--glaze)', 'stroke-width': 3, fill: 'none' }),
+function letters(text: string): (HTMLElement | string)[] {
+  let index = 0;
+  return text.split(/(\s+)/).map((part) =>
+    /^\s+$/.test(part)
+      ? part
+      : h('span', { class: 'incised__word' }, [...part].map((char) => h('span', { class: 'incised__letter', style: `--i:${index++}` }, char))),
   );
-  return svgEl(
-    'svg',
-    { class: 'home-vase', viewBox: '0 0 240 332', 'aria-hidden': 'true', focusable: 'false' },
-    svgEl(
-      'defs',
-      {},
-      ...patterns.map(([name, id, color]) => ornamentPattern(name, id, color)),
-      ornamentPattern('rosette', 'p-rosette-clay', 'var(--clay-light)'),
-      svgEl('clipPath', { id: 'vase-body' }, svgEl('path', { d: AMPHORA })),
-    ),
-    svgEl('path', { d: 'M48 70C20 60 14 110 52 122M192 70C220 60 226 110 188 122', class: 'home-vase__handle', fill: 'none', 'stroke-width': 9 }),
-    svgEl('path', { d: AMPHORA, class: 'home-vase__body' }),
-    svgEl(
-      'g',
-      { 'clip-path': 'url(#vase-body)' },
-      rect(24, 12, 'url(#p-chequer)'),
-      rect(86, 14, 'url(#p-tongues)'),
-      rect(104, 16, 'url(#p-key)'),
-      svgEl('rect', { x: 30, y: 122, width: 180, height: 84, class: 'home-vase__panel' }),
-      shield,
-      rect(210, 16, 'url(#p-key)'),
-      rect(230, 16, 'url(#p-wave)'),
-      rect(250, 16, 'url(#p-egg)'),
-      svgEl('rect', { x: 0, y: 284, width: 240, height: 22, fill: 'url(#p-tongues)' }),
-    ),
-    svgEl('path', { d: AMPHORA, class: 'home-vase__outline', fill: 'none' }),
-  );
+}
+
+function vase(lang: Lang): HTMLElement {
+  const image = h('img', {
+    class: 'home-vase__img',
+    src: 'images/hero-exekias.webp',
+    width: 920,
+    height: 701,
+    alt: t(lang, 'home.vase.alt'),
+    decoding: 'async',
+    fetchpriority: 'high',
+  });
+  const frame = h('div', { class: 'home-vase__frame' }, image);
+  const figure = h('figure', { class: 'home-vase', testid: 'home-vase' }, frame, h('figcaption', { class: 'home-vase__caption' }, t(lang, 'home.vase.caption')));
+  if (window.matchMedia('(pointer: fine)').matches && !window.matchMedia(REDUCED_MOTION).matches) {
+    frame.addEventListener('pointermove', (event) => {
+      const box = frame.getBoundingClientRect();
+      frame.style.setProperty('--px', ((event.clientX - box.left) / box.width - 0.5).toFixed(3));
+      frame.style.setProperty('--py', ((event.clientY - box.top) / box.height - 0.5).toFixed(3));
+    });
+    frame.addEventListener('pointerleave', () => {
+      frame.style.removeProperty('--px');
+      frame.style.removeProperty('--py');
+    });
+  }
+  return figure;
+}
+
+function writeProemWhenSeen(line: HTMLElement | null): void {
+  if (!line || !('IntersectionObserver' in window) || window.matchMedia(REDUCED_MOTION).matches) return;
+  line.classList.add('is-pending');
+  const observer = new IntersectionObserver((entries) => {
+    if (!entries.some((entry) => entry.isIntersecting)) return;
+    observer.disconnect();
+    line.classList.replace('is-pending', 'is-writing');
+  });
+  observer.observe(line);
 }
 
 function proem(lang: Lang): HTMLElement {
@@ -72,7 +68,7 @@ function proem(lang: Lang): HTMLElement {
     'section',
     { class: 'home-proem', testid: 'home-proem', 'aria-labelledby': 'home-proem-title' },
     h('h2', { id: 'home-proem-title' }, t(lang, 'home.proem')),
-    h('p', { class: 'home-proem__grc', lang: 'grc' }, PROEM_GRC),
+    h('p', { class: 'home-proem__grc incised', lang: 'grc' }, letters(PROEM_GRC)),
     h('p', { class: 'home-proem__translation', lang }, translation.text),
     h('p', { class: 'home-proem__ref' }, bookLetterMark(1), `Il. 1.1 · ${translation.credit}`),
   );
@@ -102,18 +98,18 @@ export function renderHome(container: HTMLElement, lang: Lang, book: number): vo
         h(
           'div',
           { class: 'home-hero__body' },
-          amphora(),
+          vase(lang),
           h(
             'div',
             { class: 'home-hero__text' },
-            h('h1', { class: 'home-hero__title', lang: 'grc' }, 'ΙΛΙΑΣ'),
+            h('h1', { class: 'home-hero__title incised', lang: 'grc' }, letters('ΙΛΙΑΣ')),
             h('p', { class: 'home-hero__tagline' }, `${t(lang, 'site.title')} · ${t(lang, 'home.tagline')}`),
             h('p', {}, t(lang, 'home.intro')),
             h('p', {}, t(lang, 'home.filter')),
             book > 0 ? h('p', { class: 'home-hero__progress' }, h('span', { class: 'book-chip', lang: 'grc', 'aria-hidden': 'true' }, bookLetter(book)), ` ${t(lang, 'book.progress')} ${t(lang, 'book.label', { n: book })}`) : null,
           ),
         ),
-        band('tongues', 'band--hero-base'),
+        band('egg-dart', 'band--hero-base'),
       ),
       book > 0 ? proem(lang) : null,
       h(
@@ -124,4 +120,5 @@ export function renderHome(container: HTMLElement, lang: Lang, book: number): vo
       ),
     ),
   );
+  writeProemWhenSeen(container.querySelector<HTMLElement>('.home-proem__grc'));
 }
