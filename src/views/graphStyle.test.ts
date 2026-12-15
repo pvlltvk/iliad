@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { RelationType, Side } from '../data/types.ts';
-import { CANVAS_BACKGROUND, CANVAS_LIFT, EDGE_STYLE, FOCUS_ASPECT_NARROW, FOCUS_METRICS, FOCUS_NARROW_METRICS, RELATION_TYPES, RING_METRICS, bowDistance, fallbackMedallion, focusAspect, focusLayout, labelBox, layoutBounds, layoutPositions, leaderEnd, nodeBox, splitLabel, type Box, type FocusMetrics, type RingNode } from './graphStyle.ts';
+import { stylesheet } from './graph.ts';
+import { CANVAS_BACKGROUND, COLORS, CANVAS_LIFT, EDGE_STYLE, FOCUS_ASPECT_NARROW, FOCUS_METRICS, FOCUS_NARROW_METRICS, RELATION_TYPES, RING_METRICS, bowDistance, fallbackMedallion, focusAspect, focusLayout, labelBox, layoutBounds, layoutPositions, leaderEnd, nodeBox, splitLabel, type Box, type FocusMetrics, type RingNode } from './graphStyle.ts';
 
 type Lab = [number, number, number];
 
@@ -279,6 +280,48 @@ describe('focusLayout', () => {
     const width = 2 * Math.max(Math.abs(bounds.x0), Math.abs(bounds.x1));
     const zoom = Math.min(1, (390 - 2 * 16 - 8) / width);
     expect(FOCUS_NARROW_METRICS.fontSize * zoom).toBeGreaterThanOrEqual(11);
+  });
+});
+
+describe('focusLayout minRadius', () => {
+  const neighbours = Array.from({ length: 4 }, (_, i) => ({ id: `n-${i}`, type: 'friend' as RelationType, side: 'achaean' as Side }));
+
+  it('keeps every neighbour at least the requested distance from the centre', () => {
+    for (const [aspect, metrics] of [[1.1, FOCUS_METRICS], [0.8, FOCUS_METRICS], [FOCUS_ASPECT_NARROW, FOCUS_NARROW_METRICS]] as const) {
+      const layout = focusLayout({ id: 'c' }, neighbours, aspect, metrics, 240);
+      for (const [id, node] of layout) if (id !== 'c') expect(Math.hypot(node.x, node.y)).toBeGreaterThanOrEqual(240 - 1e-6);
+    }
+  });
+
+  it('does not shrink a ring that is already larger', () => {
+    const wide = focusLayout({ id: 'c' }, neighbours, 1.1, FOCUS_METRICS, 1000);
+    expect(layoutBounds(wide, FOCUS_METRICS).y1).toBeGreaterThan(layoutBounds(focusLayout({ id: 'c' }, neighbours, 1.1, FOCUS_METRICS), FOCUS_METRICS).y1);
+  });
+});
+
+describe('focus edge labels', () => {
+  const rule = (selector: string) => {
+    const found = (stylesheet(true) as { selector: string; style: Record<string, unknown> }[]).find((entry) => entry.selector === selector);
+    expect(found, selector).toBeDefined();
+    return found?.style ?? {};
+  };
+
+  it('are never wrapped, clipped or hidden by zoom', () => {
+    const style = rule('edge.ego');
+    for (const key of ['text-max-width', 'text-overflow-wrap', 'min-zoomed-font-size']) expect(style, key).not.toHaveProperty(key);
+    expect(style['text-wrap']).toBeUndefined();
+    expect(style.label).toBe('data(kind)');
+  });
+
+  it('sit on an opaque pill with readable contrast', () => {
+    const style = rule('edge.ego');
+    expect(style['text-background-opacity']).toBe(1);
+    expect(style['text-background-color']).toBe(COLORS.glaze);
+    expect(style.color).toBe(COLORS.cream);
+  });
+
+  it('hide the labels of dimmed nodes', () => {
+    expect(rule('node.dim')['text-opacity']).toBe(0);
   });
 });
 
