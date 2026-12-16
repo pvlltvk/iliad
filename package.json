@@ -1,6 +1,7 @@
 {
   "name": "iliad",
   "private": true,
+  "license": "0BSD",
   "version": "0.1.0",
   "type": "module",
   "engines": {

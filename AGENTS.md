@@ -1,6 +1,6 @@
 # Iliad companion
 
-Static Vite + TypeScript site: hash routing, EN/RU/EL UI, 20 characters, Cytoscape graph, Leaflet map, "read up to Book N" spoiler filter. See README.md.
+Static Vite + TypeScript site: hash routing, EN/RU/EL UI, 44 characters, Cytoscape graph, Leaflet map, "read up to Book N" spoiler filter. See README.md.
 
 ## Commands
 
