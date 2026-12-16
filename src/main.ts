@@ -5,6 +5,7 @@ import type { Dataset } from './data/types.ts';
 import { h } from './dom.ts';
 import { t } from './i18n.ts';
 import { isLang, type Lang } from './lang.ts';
+import { prefersReducedMotion, resetMotion } from './motion.ts';
 import { resolveHash, type Route } from './router.ts';
 import { createStore, readLang, resolveLang } from './state.ts';
 import { band, installOrnaments } from './ornament.ts';
@@ -23,6 +24,7 @@ import './styles/profile.css';
 import './styles/graph.css';
 import './styles/map.css';
 import './styles/home.css';
+import './styles/books.css';
 
 installOrnaments();
 
@@ -48,10 +50,14 @@ function sameScreen(a: Route | null, b: Route): boolean {
 }
 
 function adopt(result: Promise<() => void>, token: number): void {
-  result.then((dispose) => {
-    if (token === renderToken) cleanup = dispose;
-    else dispose();
-  });
+  result
+    .then((dispose) => {
+      if (token === renderToken) cleanup = dispose;
+      else dispose();
+    })
+    .catch(() => {
+      if (token === renderToken) renderNotFound(main, store.get().lang);
+    });
 }
 
 async function lazyRender<M>(token: number, loading: Promise<M>, run: (module: M) => Promise<() => void>): Promise<() => void> {
@@ -67,6 +73,9 @@ function renderView(route: Route, ctx: ViewContext, token: number): void {
         break;
       }
       adopt(lazyRender(token, import('./views/map.ts'), (module) => module.renderMap(main, ctx, route.place)), token);
+      break;
+    case 'books':
+      adopt(lazyRender(token, import('./views/books.ts'), async (module) => (module.renderBooks(main, ctx), () => {})), token);
       break;
     case 'graph':
       adopt(lazyRender(token, import('./views/graph.ts'), (module) => module.renderGraph(main, ctx)), token);
@@ -100,6 +109,7 @@ function render(route: Route): void {
   const token = ++renderToken;
   cleanup?.();
   cleanup = null;
+  resetMotion();
 
   const { lang } = route;
   document.documentElement.lang = lang;
@@ -113,11 +123,10 @@ function render(route: Route): void {
   } else if (route.view === 'home') {
     renderHome(main, lang, book ?? 0);
     if (book === null && !modal) modal = openBookModal(lang, store);
-  } else if (book === null) {
-    main.replaceChildren();
-    if (!modal) modal = openBookModal(lang, store);
-  } else if (dataset) {
-    renderView(route, { route, lang, book, dataset, store }, token);
+  } else {
+    if (book === null && !modal) modal = openBookModal(lang, store);
+    if (book === null && route.view !== 'books') main.replaceChildren();
+    else if (dataset) renderView(route, { route, lang, book: book ?? 0, dataset, store }, token);
   }
 
   window.scrollTo(0, keepScroll ? scrollY : 0);
@@ -136,7 +145,17 @@ function onHashChange(): void {
   const route = currentResolution();
   if (!route) return;
   if (isLang(route.lang) && route.view !== 'not-found') store.setLang(route.lang);
-  render(route);
+  const previous = currentRoute;
+  if (previous && !sameScreen(previous, route) && previous.view !== route.view && 'startViewTransition' in document && !prefersReducedMotion()) {
+    const root = document.documentElement;
+    root.classList.add('is-transitioning');
+    const transition = document.startViewTransition(() => render(route));
+    const done = () => root.classList.remove('is-transitioning');
+    transition.finished.then(done, done);
+    transition.updateCallbackDone.catch(() => {});
+  } else {
+    render(route);
+  }
 }
 
 store.subscribe((state, previous) => {

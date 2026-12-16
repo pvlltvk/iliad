@@ -1128,5 +1128,302 @@
       "ru": "Диомед, направляемый Афиной, ранит Арея в живот.",
       "el": "Ο Διομήδης, με την καθοδήγηση της Αθηνάς, πληγώνει τον Άρη στην κοιλιά."
     }
+  },
+  {
+    "id": "teucer-sibling-ajax",
+    "from": "teucer",
+    "to": "ajax",
+    "type": "sibling",
+    "book": 8,
+    "ref": "8.330"
+  },
+  {
+    "id": "teucer-enemy-hector",
+    "from": "teucer",
+    "to": "hector",
+    "type": "enemy",
+    "book": 8,
+    "ref": "8.324-327"
+  },
+  {
+    "id": "teucer-enemy-glaucus",
+    "from": "teucer",
+    "to": "glaucus",
+    "type": "enemy",
+    "book": 12,
+    "ref": "12.387-389"
+  },
+  {
+    "id": "meriones-friend-idomeneus",
+    "from": "meriones",
+    "to": "idomeneus",
+    "type": "friend",
+    "book": 13,
+    "ref": "13.249"
+  },
+  {
+    "id": "meriones-enemy-deiphobus",
+    "from": "meriones",
+    "to": "deiphobus",
+    "type": "enemy",
+    "book": 13,
+    "ref": "13.526-530"
+  },
+  {
+    "id": "meriones-enemy-aeneas",
+    "from": "meriones",
+    "to": "aeneas",
+    "type": "enemy",
+    "book": 16,
+    "ref": "16.608-611"
+  },
+  {
+    "id": "thersites-enemy-achilles",
+    "from": "thersites",
+    "to": "achilles",
+    "type": "enemy",
+    "book": 2,
+    "ref": "2.220"
+  },
+  {
+    "id": "thersites-enemy-odysseus",
+    "from": "thersites",
+    "to": "odysseus",
+    "type": "enemy",
+    "book": 2,
+    "ref": "2.220"
+  },
+  {
+    "id": "thersites-enemy-agamemnon",
+    "from": "thersites",
+    "to": "agamemnon",
+    "type": "enemy",
+    "book": 2,
+    "ref": "2.221-224"
+  },
+  {
+    "id": "patroclus-friend-briseis",
+    "from": "patroclus",
+    "to": "briseis",
+    "type": "friend",
+    "book": 19,
+    "ref": "19.287-299",
+    "note": {
+      "en": "Briseis calls Patroclus her dearest friend and recalls his promise that she would be married to Achilles.",
+      "ru": "Брисеида называет Патрокла самым дорогим другом и вспоминает его обещание, что она станет женой Ахиллеса.",
+      "el": "Η Βρισηίδα τον αποκαλεί πιο αγαπημένο της φίλο και θυμάται την υπόσχεσή του ότι θα παντρευτεί τον Αχιλλέα."
+    }
+  },
+  {
+    "id": "achilles-spouse-briseis",
+    "from": "achilles",
+    "to": "briseis",
+    "type": "spouse",
+    "book": 9,
+    "ref": "9.336-343",
+    "note": {
+      "en": "Briseis is his war prize, but Achilles himself calls her his wife, the woman he loved from the heart.",
+      "ru": "Брисеида — его военная добыча, но сам Ахиллес называет её своей женой, которую любил всем сердцем.",
+      "el": "Η Βρισηίδα είναι το λάφυρό του, αλλά ο ίδιος ο Αχιλλέας την αποκαλεί σύζυγό του, τη γυναίκα που αγαπούσε με όλη του την καρδιά."
+    }
+  },
+  {
+    "id": "apollo-patron-pandarus",
+    "from": "apollo",
+    "to": "pandarus",
+    "type": "patron",
+    "book": 2,
+    "ref": "2.827",
+    "note": {
+      "en": "Apollo gave Pandarus his bow.",
+      "ru": "Аполлон дал Пандару его лук.",
+      "el": "Ο Απόλλωνας του έδωσε το τόξο του."
+    }
+  },
+  {
+    "id": "pandarus-enemy-menelaus",
+    "from": "pandarus",
+    "to": "menelaus",
+    "type": "enemy",
+    "book": 4,
+    "ref": "4.105-126",
+    "note": {
+      "en": "Pandarus shoots Menelaus at Paris’ urging, breaking the truce.",
+      "ru": "Пандар стреляет в Менелая по наущению Париса и нарушает перемирие.",
+      "el": "Ο Πάνδαρος τοξεύει τον Μενέλαο με την προτροπή του Πάρη και σπάει την ανακωχή."
+    }
+  },
+  {
+    "id": "diomedes-killed-pandarus",
+    "from": "diomedes",
+    "to": "pandarus",
+    "type": "killed",
+    "book": 5,
+    "ref": "5.290-296",
+    "note": {
+      "en": "Diomedes kills Pandarus, with Athena guiding his spear.",
+      "ru": "Диомед убивает Пандара, а Афина направляет его копьё.",
+      "el": "Ο Διομήδης σκοτώνει τον Πάνδαρο, με την Αθηνά να κατευθύνει το δόρυ του."
+    }
+  },
+  {
+    "id": "antenor-friend-odysseus",
+    "from": "antenor",
+    "to": "odysseus",
+    "type": "friend",
+    "book": 3,
+    "ref": "3.205-208",
+    "note": {
+      "en": "Antenor hosted Odysseus when he came to Troy as an envoy.",
+      "ru": "Антенор принимал Одиссея, когда тот приехал в Трою послом.",
+      "el": "Ο Αντήνορας φιλοξένησε τον Οδυσσέα όταν ήρθε στην Τροία ως πρέσβης."
+    }
+  },
+  {
+    "id": "antenor-friend-menelaus",
+    "from": "antenor",
+    "to": "menelaus",
+    "type": "friend",
+    "book": 3,
+    "ref": "3.205-208",
+    "note": {
+      "en": "Antenor hosted Menelaus when he came to Troy as an envoy.",
+      "ru": "Антенор принимал Менелая, когда тот приехал в Трою послом.",
+      "el": "Ο Αντήνορας φιλοξένησε τον Μενέλαο όταν ήρθε στην Τροία ως πρέσβης."
+    }
+  },
+  {
+    "id": "priam-parent-deiphobus",
+    "from": "priam",
+    "to": "deiphobus",
+    "type": "parent",
+    "book": 0
+  },
+  {
+    "id": "hecuba-parent-deiphobus",
+    "from": "hecuba",
+    "to": "deiphobus",
+    "type": "parent",
+    "book": 0
+  },
+  {
+    "id": "hector-sibling-deiphobus",
+    "from": "hector",
+    "to": "deiphobus",
+    "type": "sibling",
+    "book": 0
+  },
+  {
+    "id": "deiphobus-enemy-idomeneus",
+    "from": "deiphobus",
+    "to": "idomeneus",
+    "type": "enemy",
+    "book": 13,
+    "ref": "13.402-416"
+  },
+  {
+    "id": "hector-parent-astyanax",
+    "from": "hector",
+    "to": "astyanax",
+    "type": "parent",
+    "book": 6,
+    "ref": "6.399-403"
+  },
+  {
+    "id": "andromache-parent-astyanax",
+    "from": "andromache",
+    "to": "astyanax",
+    "type": "parent",
+    "book": 6,
+    "ref": "6.399-403"
+  },
+  {
+    "id": "iris-patron-hector",
+    "from": "iris",
+    "to": "hector",
+    "type": "patron",
+    "book": 11,
+    "ref": "11.185-194",
+    "note": {
+      "en": "Iris carries Zeus’s message to Hector: hold back until Agamemnon is wounded.",
+      "ru": "Ирида несёт Гектору слово Зевса: пока не ранен Агамемнон, держаться в стороне.",
+      "el": "Η Ίριδα μεταφέρει στον Έκτορα το μήνυμα του Δία: να μείνει πίσω ώσπου να τραυματιστεί ο Αγαμέμνονας."
+    }
+  },
+  {
+    "id": "iris-patron-achilles",
+    "from": "iris",
+    "to": "achilles",
+    "type": "patron",
+    "book": 18,
+    "ref": "18.166-202",
+    "note": {
+      "en": "Iris, sent secretly by Hera, tells Achilles to show himself at the trench.",
+      "ru": "Ирида, тайно посланная Герой, велит Ахиллесу показаться у рва.",
+      "el": "Η Ίριδα, σταλμένη κρυφά από την Ήρα, λέει στον Αχιλλέα να εμφανιστεί στην τάφρο."
+    }
+  },
+  {
+    "id": "iris-patron-priam",
+    "from": "iris",
+    "to": "priam",
+    "type": "patron",
+    "book": 24,
+    "ref": "24.143-158",
+    "note": {
+      "en": "Iris carries Zeus’s command to Priam: go to Achilles and ransom his son.",
+      "ru": "Ирида несёт Приаму веление Зевса: идти к Ахиллесу и выкупить сына.",
+      "el": "Η Ίριδα μεταφέρει στον Πρίαμο την εντολή του Δία: να πάει στον Αχιλλέα και να λυτρώσει τον γιο του."
+    }
+  },
+  {
+    "id": "zeus-parent-artemis",
+    "from": "zeus",
+    "to": "artemis",
+    "type": "parent",
+    "book": 0
+  },
+  {
+    "id": "leto-parent-artemis",
+    "from": "leto",
+    "to": "artemis",
+    "type": "parent",
+    "book": 0
+  },
+  {
+    "id": "leto-parent-apollo",
+    "from": "leto",
+    "to": "apollo",
+    "type": "parent",
+    "book": 1,
+    "ref": "1.36"
+  },
+  {
+    "id": "artemis-sibling-apollo",
+    "from": "artemis",
+    "to": "apollo",
+    "type": "sibling",
+    "book": 0
+  },
+  {
+    "id": "hera-enemy-artemis",
+    "from": "hera",
+    "to": "artemis",
+    "type": "enemy",
+    "book": 21,
+    "ref": "21.489-496"
+  },
+  {
+    "id": "zeus-enemy-hypnos",
+    "from": "zeus",
+    "to": "hypnos",
+    "type": "enemy",
+    "book": 14,
+    "ref": "14.256-261",
+    "note": {
+      "en": "Sleep lulled Zeus once before; Zeus’s rage would have thrown him into the sea had Night not protected him.",
+      "ru": "Сон однажды уже усыплял Зевса; гнев Зевса низверг бы его в море, не защити его Ночь.",
+      "el": "Ο Ύπνος είχε νανουρίσει τον Δία και παλιότερα· η οργή του θα τον έριχνε στη θάλασσα, αν δεν τον προστάτευε η Νύχτα."
+    }
   }
 ]

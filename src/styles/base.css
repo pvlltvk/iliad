@@ -1,23 +1,35 @@
 :root {
-  --clay-1: #f1dcb8;
-  --clay-2: #e3a063;
-  --clay: #c8682f;
-  --clay-4: #a8481d;
-  --clay-light: #e09a5f;
-  --clay-pale: #f1d2ac;
   --slip: #f6ead5;
   --slip-deep: #ead6b5;
-  --glaze: #1a1410;
+  --glaze: #1f1812;
   --glaze-soft: #3a2c22;
-  --glaze-sheen: #52402f;
-  --rf-black: #14100d;
-  --red: #7a2318;
-  --wine: #7a2318;
-  --white: #f4ecd8;
-  --ochre: #c4912f;
-  --gold-light: #e2bb55;
+  --clay: #c4703a;
+  --clay-light: #e09a5f;
+  --clay-deep: #a8481d;
+  --red: #7a342c;
+  --wine: #7a342c;
+  --white: #f4ead6;
+  --ochre: #9c6a14;
+  --ochre-light: #d6b66a;
+  --wg: #efe4cc;
   --ink-muted: #6e5a48;
-  --focus: #1f6f8b;
+  --focus: var(--red);
+
+  --side-achaean: var(--glaze);
+  --side-achaean-deep: var(--glaze);
+  --side-achaean-pale: var(--slip-deep);
+  --side-trojan: var(--clay);
+  --side-trojan-deep: var(--clay-deep);
+  --side-trojan-pale: #f1d2ac;
+  --side-god: var(--ochre-light);
+  --side-god-deep: var(--ochre);
+  --side-god-pale: var(--wg);
+
+  --link: var(--red);
+  --link-hover: var(--clay-deep);
+  --action: var(--glaze);
+  --action-hover: var(--red);
+  --graph-bg: #ead6b5;
 
   --font-display: 'EB Garamond', 'Gentium Book Plus', Georgia, serif;
   --font-body: 'Gentium Book Plus', 'EB Garamond', Georgia, serif;
@@ -83,18 +95,19 @@ p {
 }
 
 a {
-  color: var(--wine);
+  color: var(--link);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
 }
 
 a:hover {
-  color: var(--clay);
+  color: var(--link-hover);
 }
 
 :focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--white);
 }
 
 button {

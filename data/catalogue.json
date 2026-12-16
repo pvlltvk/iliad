@@ -1,0 +1,1119 @@
+{
+  "book": 2,
+  "ref": "2.494-759",
+  "contingents": [
+    {
+      "id": "boeotians",
+      "order": 1,
+      "ref": "2.494-510",
+      "ships": 50,
+      "people": {
+        "grc": "Βοιωτοί",
+        "en": "Boeotians",
+        "ru": "Беотяне",
+        "el": "Βοιωτοί"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Πηνέλεως",
+            "en": "Peneleos",
+            "ru": "Пенелей",
+            "el": "Πηνέλαος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Λήϊτος",
+            "en": "Leitus",
+            "ru": "Леит",
+            "el": "Λήτος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Ἀρκεσίλαος",
+            "en": "Arcesilaus",
+            "ru": "Аркесилай",
+            "el": "Αρκεσίλαος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Προθοήνωρ",
+            "en": "Prothoenor",
+            "ru": "Профоенор",
+            "el": "Προθήνωρ"
+          }
+        },
+        {
+          "name": {
+            "grc": "Κλονίος",
+            "en": "Clonius",
+            "ru": "Клоний",
+            "el": "Κλονίος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Ὑρίη",
+          "en": "Hyria",
+          "ru": "Гирия",
+          "el": "Ύρια"
+        },
+        "lat": 38.456822,
+        "lon": 23.564791,
+        "pleiades": "https://pleiades.stoa.org/places/540830"
+      }
+    },
+    {
+      "id": "orchomenus-aspledon",
+      "order": 2,
+      "ref": "2.511-516",
+      "ships": 30,
+      "people": {
+        "grc": "Ἀσπληδών καὶ Ὀρχομενός",
+        "en": "Men of Aspledon and Orchomenus",
+        "ru": "Мужи из Аспледона и Орхомена",
+        "el": "Άνδρες της Ασπληδόνας και του Ορχομενού"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Ἀσκάλαφος",
+            "en": "Ascalaphus",
+            "ru": "Аскалаф",
+            "el": "Ασκάλαφος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Ἰάλμενος",
+            "en": "Ialmenus",
+            "ru": "Иялмен",
+            "el": "Ιάλμενος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Ὀρχομενός",
+          "en": "Orchomenus",
+          "ru": "Орхомен",
+          "el": "Ορχομενός"
+        },
+        "lat": 38.493319,
+        "lon": 22.974702,
+        "pleiades": "https://pleiades.stoa.org/places/540987"
+      }
+    },
+    {
+      "id": "phocians",
+      "order": 3,
+      "ref": "2.517-526",
+      "ships": 40,
+      "people": {
+        "grc": "Φωκῆες",
+        "en": "Phocians",
+        "ru": "Фокеяне",
+        "el": "Φωκείς"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Σχεδίος",
+            "en": "Schedius",
+            "ru": "Схедий",
+            "el": "Σχεδίος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Ἐπίστροφος",
+            "en": "Epistrophus",
+            "ru": "Эпистроф",
+            "el": "Επίστροφος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Πυθών",
+          "en": "Pytho (Delphi)",
+          "ru": "Пифос",
+          "el": "Πυθώ (Δελφοί)"
+        },
+        "lat": 38.482289,
+        "lon": 22.501169,
+        "pleiades": "https://pleiades.stoa.org/places/540726"
+      }
+    },
+    {
+      "id": "locrians",
+      "order": 4,
+      "ref": "2.527-535",
+      "ships": 40,
+      "people": {
+        "grc": "Λοκροί",
+        "en": "Locrians",
+        "ru": "Локры",
+        "el": "Λοκροί"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Αἴας ὁ Ὀϊλῆος",
+            "en": "Ajax, son of Oileus",
+            "ru": "Аякс Оилеев",
+            "el": "Αίας ο Οιλείδης"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Κῦνος",
+          "en": "Cynus",
+          "ru": "Кинос",
+          "el": "Κύνος"
+        },
+        "lat": 38.718371,
+        "lon": 23.070173,
+        "pleiades": "https://pleiades.stoa.org/places/540896"
+      }
+    },
+    {
+      "id": "abantes",
+      "order": 5,
+      "ref": "2.536-545",
+      "ships": 40,
+      "people": {
+        "grc": "Ἄβαντες",
+        "en": "Abantes",
+        "ru": "Абанты",
+        "el": "Άβαντες"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Ἐλεφήνωρ",
+            "en": "Elephenor",
+            "ru": "Элефенор",
+            "el": "Ελεφήνωρ"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Χαλκίς",
+          "en": "Chalcis",
+          "ru": "Халкида",
+          "el": "Χαλκίδα"
+        },
+        "lat": 38.457139,
+        "lon": 23.621937,
+        "pleiades": "https://pleiades.stoa.org/places/540703"
+      }
+    },
+    {
+      "id": "athens",
+      "order": 6,
+      "ref": "2.546-556",
+      "ships": 50,
+      "people": {
+        "grc": "Ἀθηναῖοι",
+        "en": "Athenians",
+        "ru": "Афиняне",
+        "el": "Αθηναίοι"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Μενεσθεύς",
+            "en": "Menestheus",
+            "ru": "Менесфей",
+            "el": "Μενεσθεύς"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Ἀθῆναι",
+          "en": "Athens",
+          "ru": "Афины",
+          "el": "Αθήνα"
+        },
+        "lat": 37.971647,
+        "lon": 23.723955,
+        "placeId": "athens",
+        "pleiades": "https://pleiades.stoa.org/places/579885"
+      }
+    },
+    {
+      "id": "salamis",
+      "order": 7,
+      "ref": "2.557-558",
+      "ships": 12,
+      "people": {
+        "grc": "Σαλαμίς",
+        "en": "Men of Salamis",
+        "ru": "Мужи из Саламина",
+        "el": "Άνδρες της Σαλαμίνας"
+      },
+      "leaders": [
+        {
+          "characterId": "ajax",
+          "name": {
+            "grc": "Αἴας Τελαμώνιος",
+            "en": "Ajax the Great",
+            "ru": "Аякс Теламонид",
+            "el": "Αίαντας ο Τελαμώνιος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Σαλαμίς",
+          "en": "Salamis",
+          "ru": "Саламин",
+          "el": "Σαλαμίνα"
+        },
+        "lat": 37.942665,
+        "lon": 23.484339,
+        "placeId": "salamis",
+        "pleiades": "https://pleiades.stoa.org/places/580101"
+      }
+    },
+    {
+      "id": "argos-tiryns",
+      "order": 8,
+      "ref": "2.559-568",
+      "ships": 80,
+      "people": {
+        "grc": "Ἄργος καὶ Τίρυνς",
+        "en": "Men of Argos and Tiryns",
+        "ru": "Мужи из Аргоса и Тиринфа",
+        "el": "Άνδρες του Άργους και της Τίρυνθας"
+      },
+      "leaders": [
+        {
+          "characterId": "diomedes",
+          "name": {
+            "grc": "Διομήδης",
+            "en": "Diomedes",
+            "ru": "Диомед",
+            "el": "Διομήδης"
+          }
+        },
+        {
+          "name": {
+            "grc": "Σθένελος",
+            "en": "Sthenelus",
+            "ru": "Сфенел",
+            "el": "Σθένελος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Εὐρύαλος",
+            "en": "Euryalus",
+            "ru": "Эвриал",
+            "el": "Ευρύαλος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Ἄργος",
+          "en": "Argos",
+          "ru": "Аргос",
+          "el": "Άργος"
+        },
+        "lat": 37.630878,
+        "lon": 22.720438,
+        "placeId": "argos",
+        "pleiades": "https://pleiades.stoa.org/places/570106"
+      }
+    },
+    {
+      "id": "mycenae",
+      "order": 9,
+      "ref": "2.569-580",
+      "ships": 100,
+      "people": {
+        "grc": "Μυκῆναι",
+        "en": "Men of Mycenae",
+        "ru": "Мужи из Микен",
+        "el": "Άνδρες των Μυκηνών"
+      },
+      "leaders": [
+        {
+          "characterId": "agamemnon",
+          "name": {
+            "grc": "Ἀγαμέμνων",
+            "en": "Agamemnon",
+            "ru": "Агамемнон",
+            "el": "Αγαμέμνονας"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Μυκῆναι",
+          "en": "Mycenae",
+          "ru": "Микены",
+          "el": "Μυκήνες"
+        },
+        "lat": 37.727537,
+        "lon": 22.753834,
+        "placeId": "mycenae",
+        "pleiades": "https://pleiades.stoa.org/places/570491"
+      }
+    },
+    {
+      "id": "lacedaemon",
+      "order": 10,
+      "ref": "2.581-590",
+      "ships": 60,
+      "people": {
+        "grc": "Λακεδαίμων",
+        "en": "Men of Lacedaemon",
+        "ru": "Мужи из Лакедемона",
+        "el": "Άνδρες της Λακεδαίμονος"
+      },
+      "leaders": [
+        {
+          "characterId": "menelaus",
+          "name": {
+            "grc": "Μενέλαος",
+            "en": "Menelaus",
+            "ru": "Менелай",
+            "el": "Μενέλαος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Λακεδαίμων",
+          "en": "Lacedaemon",
+          "ru": "Лакедемон",
+          "el": "Λακεδαίμων"
+        },
+        "lat": 37.081782,
+        "lon": 22.424672,
+        "placeId": "sparta",
+        "pleiades": "https://pleiades.stoa.org/places/570685"
+      }
+    },
+    {
+      "id": "pylos",
+      "order": 11,
+      "ref": "2.591-602",
+      "ships": 90,
+      "people": {
+        "grc": "Πύλος",
+        "en": "Men of Pylos",
+        "ru": "Мужи из Пилоса",
+        "el": "Άνδρες της Πύλου"
+      },
+      "leaders": [
+        {
+          "characterId": "nestor",
+          "name": {
+            "grc": "Νέστωρ",
+            "en": "Nestor",
+            "ru": "Нестор",
+            "el": "Νέστορας"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Πύλος",
+          "en": "Pylos",
+          "ru": "Пилос",
+          "el": "Πύλος"
+        },
+        "lat": 37.027138,
+        "lon": 21.694962,
+        "placeId": "pylos",
+        "pleiades": "https://pleiades.stoa.org/places/156116232"
+      }
+    },
+    {
+      "id": "arcadians",
+      "order": 12,
+      "ref": "2.603-614",
+      "ships": 60,
+      "people": {
+        "grc": "Ἀρκάδες",
+        "en": "Arcadians",
+        "ru": "Аркадяне",
+        "el": "Αρκάδες"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Ἀγαπήνωρ",
+            "en": "Agapenor",
+            "ru": "Агапенор",
+            "el": "Αγαπήνωρ"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Φενεός",
+          "en": "Pheneus",
+          "ru": "Фенос",
+          "el": "Φενεός"
+        },
+        "lat": 37.910481,
+        "lon": 22.307099,
+        "pleiades": "https://pleiades.stoa.org/places/570595"
+      }
+    },
+    {
+      "id": "epeians",
+      "order": 13,
+      "ref": "2.615-624",
+      "ships": 40,
+      "people": {
+        "grc": "Ἐπειοί",
+        "en": "Epeians",
+        "ru": "Эпеяне",
+        "el": "Επειοί"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Ἀμφίμαχος",
+            "en": "Amphimachus",
+            "ru": "Амфимах",
+            "el": "Αμφίμαχος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Θάλπιος",
+            "en": "Thalpius",
+            "ru": "Фалпий",
+            "el": "Θάλπιος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Διώρης",
+            "en": "Diores",
+            "ru": "Диор",
+            "el": "Διώρης"
+          }
+        },
+        {
+          "name": {
+            "grc": "Πολύξεινος",
+            "en": "Polyxenus",
+            "ru": "Поликсен",
+            "el": "Πολύξενος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Ἦλις",
+          "en": "Elis",
+          "ru": "Элида",
+          "el": "Ήλιδα"
+        },
+        "lat": 37.747674,
+        "lon": 21.688396,
+        "placeId": "elis",
+        "pleiades": "https://pleiades.stoa.org/places/570221"
+      }
+    },
+    {
+      "id": "dulichium",
+      "order": 14,
+      "ref": "2.625-630",
+      "ships": 40,
+      "people": {
+        "grc": "Δουλίχιον καὶ Ἐχινάδες",
+        "en": "Men of Dulichium and the Echinades",
+        "ru": "Мужи из Дулихии и с Эхинадских островов",
+        "el": "Άνδρες του Δουλιχίου και των Εχινάδων"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Μέγης",
+            "en": "Meges",
+            "ru": "Мегес",
+            "el": "Μέγης"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Δουλίχιον",
+          "en": "Dulichium",
+          "ru": "Дулихия",
+          "el": "Δουλίχιο"
+        },
+        "lat": 38.32248,
+        "lon": 21.14824,
+        "pleiades": "https://pleiades.stoa.org/places/530845"
+      }
+    },
+    {
+      "id": "cephallenians",
+      "order": 15,
+      "ref": "2.631-637",
+      "ships": 12,
+      "people": {
+        "grc": "Κεφαλλῆνες",
+        "en": "Cephallenians",
+        "ru": "Кефалленяне",
+        "el": "Κεφαλλήνες"
+      },
+      "leaders": [
+        {
+          "characterId": "odysseus",
+          "name": {
+            "grc": "Ὀδυσσεύς",
+            "en": "Odysseus",
+            "ru": "Одиссей",
+            "el": "Οδυσσέας"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Ἰθάκη",
+          "en": "Ithaca",
+          "ru": "Итака",
+          "el": "Ιθάκη"
+        },
+        "lat": 38.400317,
+        "lon": 20.692809,
+        "placeId": "ithaca",
+        "pleiades": "https://pleiades.stoa.org/places/530906"
+      }
+    },
+    {
+      "id": "aetolians",
+      "order": 16,
+      "ref": "2.638-644",
+      "ships": 40,
+      "people": {
+        "grc": "Αἰτωλοί",
+        "en": "Aetolians",
+        "ru": "Этолийцы",
+        "el": "Αιτωλοί"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Θόας",
+            "en": "Thoas",
+            "ru": "Фоас",
+            "el": "Θόας"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Καλυδών",
+          "en": "Calydon",
+          "ru": "Калидон",
+          "el": "Καλυδώνα"
+        },
+        "lat": 38.372926,
+        "lon": 21.533182,
+        "placeId": "calydon",
+        "pleiades": "https://pleiades.stoa.org/places/540699"
+      }
+    },
+    {
+      "id": "cretans",
+      "order": 17,
+      "ref": "2.645-652",
+      "ships": 80,
+      "people": {
+        "grc": "Κρῆτες",
+        "en": "Cretans",
+        "ru": "Критяне",
+        "el": "Κρήτες"
+      },
+      "leaders": [
+        {
+          "characterId": "idomeneus",
+          "name": {
+            "grc": "Ἰδομενεύς",
+            "en": "Idomeneus",
+            "ru": "Идоменей",
+            "el": "Ιδομενέας"
+          }
+        },
+        {
+          "characterId": "meriones",
+          "name": {
+            "grc": "Μηριόνης",
+            "en": "Meriones",
+            "ru": "Мерион",
+            "el": "Μηριόνης"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Κρήτη",
+          "en": "Crete",
+          "ru": "Крит",
+          "el": "Κρήτη"
+        },
+        "lat": 35.206117,
+        "lon": 25.125065,
+        "placeId": "crete",
+        "pleiades": "https://pleiades.stoa.org/places/589748"
+      }
+    },
+    {
+      "id": "rhodians",
+      "order": 18,
+      "ref": "2.653-670",
+      "ships": 9,
+      "people": {
+        "grc": "Ῥόδιοι",
+        "en": "Rhodians",
+        "ru": "Родосцы",
+        "el": "Ρόδιοι"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Τληπόλεμος",
+            "en": "Tlepolemus",
+            "ru": "Тлиполем",
+            "el": "Τληπόλεμος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Ῥόδος",
+          "en": "Rhodes",
+          "ru": "Родос",
+          "el": "Ρόδος"
+        },
+        "lat": 36.17911,
+        "lon": 27.972076,
+        "pleiades": "https://pleiades.stoa.org/places/590031"
+      }
+    },
+    {
+      "id": "syme",
+      "order": 19,
+      "ref": "2.671-675",
+      "ships": 3,
+      "people": {
+        "grc": "Σύμη",
+        "en": "Men of Syme",
+        "ru": "Мужи из Сима",
+        "el": "Άνδρες της Σύμης"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Νιρεύς",
+            "en": "Nireus",
+            "ru": "Нирей",
+            "el": "Νιρεύς"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Σύμη",
+          "en": "Syme",
+          "ru": "Сим",
+          "el": "Σύμη"
+        },
+        "lat": 36.591261,
+        "lon": 27.831225,
+        "pleiades": "https://pleiades.stoa.org/places/599951"
+      }
+    },
+    {
+      "id": "cos",
+      "order": 20,
+      "ref": "2.676-680",
+      "ships": 30,
+      "people": {
+        "grc": "Κῶς καὶ Κάλυδναι",
+        "en": "Men of Cos and the Calydnian isles",
+        "ru": "Мужи Коос и Калиднийских островов",
+        "el": "Άνδρες της Κω και των νήσων Καλύδνων"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Φείδιππος",
+            "en": "Pheidippus",
+            "ru": "Фидипп",
+            "el": "Φείδιππος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Ἄντιφος",
+            "en": "Antiphus",
+            "ru": "Антиф",
+            "el": "Άντιφος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Κῶς",
+          "en": "Cos",
+          "ru": "Коос",
+          "el": "Κως"
+        },
+        "lat": 36.822895,
+        "lon": 27.137383,
+        "pleiades": "https://pleiades.stoa.org/places/599581"
+      }
+    },
+    {
+      "id": "myrmidons",
+      "order": 21,
+      "ref": "2.681-694",
+      "ships": 50,
+      "people": {
+        "grc": "Μυρμιδόνες",
+        "en": "Myrmidons",
+        "ru": "Мирмидоны",
+        "el": "Μυρμιδόνες"
+      },
+      "leaders": [
+        {
+          "characterId": "achilles",
+          "name": {
+            "grc": "Ἀχιλλεύς",
+            "en": "Achilles",
+            "ru": "Ахиллес",
+            "el": "Αχιλλέας"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Φθίη",
+          "en": "Phthia",
+          "ru": "Фтия",
+          "el": "Φθία"
+        },
+        "lat": 39.321705,
+        "lon": 22.378253,
+        "placeId": "phthia",
+        "pleiades": "https://pleiades.stoa.org/places/541052"
+      }
+    },
+    {
+      "id": "phylace",
+      "order": 22,
+      "ref": "2.695-710",
+      "ships": 40,
+      "people": {
+        "grc": "Φυλάκη",
+        "en": "Men of Phylace",
+        "ru": "Мужи из Филаки",
+        "el": "Άνδρες της Φυλάκης"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Πρωτεσίλαος",
+            "en": "Protesilaus",
+            "ru": "Протесилай",
+            "el": "Πρωτεσίλαος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Ποδάρκης",
+            "en": "Podarces",
+            "ru": "Подаркес",
+            "el": "Ποδάρκης"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Φυλάκη",
+          "en": "Phylace",
+          "ru": "Филака",
+          "el": "Φυλάκη"
+        },
+        "lat": 39.289349,
+        "lon": 22.762367,
+        "pleiades": "https://pleiades.stoa.org/places/541053"
+      }
+    },
+    {
+      "id": "pherae",
+      "order": 23,
+      "ref": "2.711-715",
+      "ships": 11,
+      "people": {
+        "grc": "Φεραί",
+        "en": "Men of Pherae",
+        "ru": "Мужи из Фер",
+        "el": "Άνδρες των Φερών"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Εὔμηλος",
+            "en": "Eumelus",
+            "ru": "Эвмел",
+            "el": "Εύμηλος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Φεραί",
+          "en": "Pherae",
+          "ru": "Феры",
+          "el": "Φερές"
+        },
+        "lat": 39.379043,
+        "lon": 22.753851,
+        "pleiades": "https://pleiades.stoa.org/places/541044"
+      }
+    },
+    {
+      "id": "methone",
+      "order": 24,
+      "ref": "2.716-728",
+      "ships": 7,
+      "people": {
+        "grc": "Μηθώνη",
+        "en": "Men of Methone",
+        "ru": "Мужи из Мефоны",
+        "el": "Άνδρες της Μηθώνης"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Φιλοκτήτης",
+            "en": "Philoctetes",
+            "ru": "Филоктет",
+            "el": "Φιλοκτήτης"
+          }
+        },
+        {
+          "name": {
+            "grc": "Μέδων",
+            "en": "Medon",
+            "ru": "Медон",
+            "el": "Μέδων"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Μηθώνη",
+          "en": "Methone",
+          "ru": "Мефона",
+          "el": "Μηθώνη"
+        },
+        "lat": 39.3316,
+        "lon": 23.0527,
+        "pleiades": "https://pleiades.stoa.org/places/540946"
+      }
+    },
+    {
+      "id": "tricca",
+      "order": 25,
+      "ref": "2.729-733",
+      "ships": 30,
+      "people": {
+        "grc": "Τρίκκη",
+        "en": "Men of Tricca",
+        "ru": "Мужи из Трикки",
+        "el": "Άνδρες της Τρίκκης"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Ποδαλείριος",
+            "en": "Podaleirius",
+            "ru": "Подалир",
+            "el": "Ποδαλείριος"
+          }
+        },
+        {
+          "name": {
+            "grc": "Μαχάων",
+            "en": "Machaon",
+            "ru": "Махаон",
+            "el": "Μαχάων"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Τρίκκη",
+          "en": "Tricca",
+          "ru": "Трикка",
+          "el": "Τρίκκη"
+        },
+        "lat": 39.568904,
+        "lon": 21.782998,
+        "pleiades": "https://pleiades.stoa.org/places/541163"
+      }
+    },
+    {
+      "id": "ormenion",
+      "order": 26,
+      "ref": "2.734-737",
+      "ships": 40,
+      "people": {
+        "grc": "Ὀρμένιον",
+        "en": "Men of Ormenion",
+        "ru": "Мужи из Ормении",
+        "el": "Άνδρες του Ορμενίου"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Εὐρύπυλος",
+            "en": "Eurypylus",
+            "ru": "Эврипил",
+            "el": "Ευρύπυλος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Ὀρμένιον",
+          "en": "Ormenion",
+          "ru": "Ормения",
+          "el": "Ορμένιο"
+        },
+        "lat": 39.3843,
+        "lon": 22.7425,
+        "pleiades": "https://pleiades.stoa.org/places/543819"
+      }
+    },
+    {
+      "id": "argissa",
+      "order": 27,
+      "ref": "2.738-747",
+      "ships": 40,
+      "people": {
+        "grc": "Ἄργισσα",
+        "en": "Men of Argissa",
+        "ru": "Мужи из Аргиссы",
+        "el": "Άνδρες της Άργισσας"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Πολυποίτης",
+            "en": "Polypoetes",
+            "ru": "Полипет",
+            "el": "Πολυποίτης"
+          }
+        },
+        {
+          "name": {
+            "grc": "Λεοντεύς",
+            "en": "Leonteus",
+            "ru": "Леонтей",
+            "el": "Λεοντεύς"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Ἄργισσα",
+          "en": "Argissa",
+          "ru": "Аргисса",
+          "el": "Άργισσα"
+        },
+        "lat": 39.654629,
+        "lon": 22.350561,
+        "pleiades": "https://pleiades.stoa.org/places/540659"
+      }
+    },
+    {
+      "id": "enienes-peraebi",
+      "order": 28,
+      "ref": "2.748-755",
+      "ships": 22,
+      "people": {
+        "grc": "Ἐνιῆνες καὶ Περαιβοί",
+        "en": "Enienes and Peraebi",
+        "ru": "Эниане и перребы",
+        "el": "Ενιήνες και Περραιβοί"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Γουνεύς",
+            "en": "Guneus",
+            "ru": "Гуней",
+            "el": "Γουνεύς"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Κύφος",
+          "en": "Cyphus",
+          "ru": "Киф",
+          "el": "Κύφος"
+        },
+        "lat": 39.85,
+        "lon": 22.25,
+        "pleiades": "https://pleiades.stoa.org/places/543761"
+      }
+    },
+    {
+      "id": "magnetes",
+      "order": 29,
+      "ref": "2.756-759",
+      "ships": 40,
+      "people": {
+        "grc": "Μάγνητες",
+        "en": "Magnetes",
+        "ru": "Магнеты",
+        "el": "Μάγνητες"
+      },
+      "leaders": [
+        {
+          "name": {
+            "grc": "Πρόθοος",
+            "en": "Prothous",
+            "ru": "Профоой",
+            "el": "Πρόθοος"
+          }
+        }
+      ],
+      "home": {
+        "name": {
+          "grc": "Μαγνησία",
+          "en": "Magnesia",
+          "ru": "Магнесия",
+          "el": "Μαγνησία"
+        },
+        "lat": 39.506679,
+        "lon": 22.920519,
+        "pleiades": "https://pleiades.stoa.org/places/540923"
+      }
+    }
+  ]
+}

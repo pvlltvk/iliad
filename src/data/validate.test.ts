@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { SIDE_COUNTS } from './types.ts';
-import type { Character, Dataset, Place, Side } from './types.ts';
-import { validateDataset, validateDictionaries } from './validate.ts';
+import type { BookEntry, Catalogue, Character, Contingent, Dataset, Place, Side } from './types.ts';
+import { CATALOGUE_COMPLETE, validateDataset, validateDictionaries } from './validate.ts';
 import type { Issue, IssueCode } from './validate.ts';
 
 type Segment = string | string[];
@@ -9,15 +9,15 @@ type Segment = string | string[];
 const CHARACTER_IDS: Record<Side, string[]> = {
   achaean: [
     'achilles', 'agamemnon', 'odysseus', 'ajax', 'diomedes', 'nestor', 'patroclus', 'menelaus',
-    'calchas', 'idomeneus', 'phoenix', 'antilochus',
+    'calchas', 'idomeneus', 'phoenix', 'antilochus', 'teucer', 'meriones', 'thersites', 'briseis',
   ],
   trojan: [
     'hector', 'paris', 'priam', 'aeneas', 'andromache', 'hecuba',
-    'sarpedon', 'glaucus', 'polydamas', 'helen',
+    'sarpedon', 'glaucus', 'polydamas', 'helen', 'pandarus', 'antenor', 'deiphobus', 'astyanax',
   ],
   god: [
     'zeus', 'hera', 'athena', 'apollo', 'thetis', 'poseidon',
-    'ares', 'hephaestus', 'hermes', 'aphrodite',
+    'ares', 'hephaestus', 'hermes', 'aphrodite', 'iris', 'artemis', 'leto', 'hypnos',
   ],
 };
 
@@ -75,11 +75,42 @@ function makePlace(id: string): Place {
   };
 }
 
-function makeValidDataset(): Dataset {
+type Fixture = Dataset & { books: BookEntry[]; catalogue: Catalogue };
+
+const CATALOGUE_SHIPS = [50, 30, 40, 40, 40, 50, 12, 80, 100, 60, 90, 60, 40, 40, 12, 40, 80, 9, 3, 30, 50, 40, 11, 7, 30, 40, 40, 22, 40];
+
+function makeContingent(order: number, ref: string, overrides: Partial<Contingent> = {}): Contingent {
+  return {
+    id: `people-${order}`,
+    order,
+    ref,
+    ships: 40,
+    people: { grc: 'Βοιωτοί', en: 'Boeotians', ru: 'Беотяне', el: 'Βοιωτοί' },
+    leaders: [{ characterId: 'ajax', name: { grc: 'Αἴας', en: 'Ajax', ru: 'Аякс', el: 'Αίας' } }],
+    home: { name: { grc: 'Ἰθάκη', en: 'Ithaca', ru: 'Итака', el: 'Ιθάκη' }, lat: 38.36, lon: 20.72, placeId: 'ithaca' },
+    ...overrides,
+  };
+}
+
+function makeValidDataset(): Fixture {
   const characters = (Object.keys(SIDE_COUNTS) as Side[]).flatMap((side) =>
     CHARACTER_IDS[side].map((id) => makeCharacter(id, side)),
   );
   return {
+    catalogue: {
+      book: 2,
+      ref: '2.494-759',
+      contingents: CATALOGUE_SHIPS.map((ships, i) =>
+        makeContingent(i + 1, `2.${494 + i * 9}-${502 + i * 9}`, { ships }),
+      ),
+    },
+    books: Array.from({ length: 24 }, (_, i) => ({
+      book: i + 1,
+      title: { en: 'Plague', ru: 'Мор', el: 'Λοιμός', grc: 'Λοιμός' },
+      summary: { en: 'A plague strikes the camp', ru: 'Мор поражает лагерь', el: 'Λοιμός πλήττει το στρατόπεδο' },
+      characters: ['achilles'],
+      places: ['troy'],
+    })),
     characters,
     relations: [
       {
@@ -138,7 +169,7 @@ function makeValidDataset(): Dataset {
   };
 }
 
-function mutated(mutate: (data: Dataset) => void): Dataset {
+function mutated(mutate: (data: Fixture) => void): Fixture {
   const data = structuredClone(makeValidDataset());
   mutate(data);
   return data;
@@ -184,9 +215,9 @@ describe('validateDataset: valid input', () => {
     expect(validateDataset(makeValidDataset(), 'partial')).toEqual([]);
   });
 
-  it('fixture has 32 characters split 12/10/10', () => {
+  it('fixture has 44 characters split 16/14/14', () => {
     const data = makeValidDataset();
-    expect(data.characters).toHaveLength(32);
+    expect(data.characters).toHaveLength(44);
     for (const side of Object.keys(SIDE_COUNTS) as Side[]) {
       expect(data.characters.filter((c) => c.side === side)).toHaveLength(SIDE_COUNTS[side]);
     }
@@ -204,7 +235,7 @@ describe('validateDataset: valid input', () => {
   });
 
   it('reports schema for each missing top-level collection in full mode', () => {
-    for (const key of ['characters', 'relations', 'places', 'sources', 'meta'] as const) {
+    for (const key of ['books', 'catalogue', 'characters', 'relations', 'places', 'sources', 'meta'] as const) {
       const data: Record<string, unknown> = structuredClone(makeValidDataset()) as unknown as Record<string, unknown>;
       delete data[key];
       expectIssue(validateDataset(data, 'full'), 'schema', key);
@@ -693,21 +724,21 @@ describe('validateDataset: coordinates', () => {
 });
 
 describe('validateDataset: count (full only)', () => {
-  it('reports fewer than 32 characters in full mode', () => {
+  it('reports fewer than 44 characters in full mode', () => {
     const data = mutated((d) => {
       d.characters.pop();
     });
     expectIssue(validateDataset(data, 'full'), 'count', 'characters');
   });
 
-  it('reports more than 32 characters in full mode', () => {
+  it('reports more than 44 characters in full mode', () => {
     const data = mutated((d) => {
       d.characters.push(makeCharacter('extra', 'god'));
     });
     expectIssue(validateDataset(data, 'full'), 'count', 'characters');
   });
 
-  it('reports a wrong side split with 32 characters in full mode', () => {
+  it('reports a wrong side split with 44 characters in full mode', () => {
     const data = mutated((d) => {
       d.characters[0]!.side = 'trojan';
     });
@@ -722,6 +753,111 @@ describe('validateDataset: count (full only)', () => {
       d.places = [];
     });
     expectNoCode(validateDataset(data, 'partial'), 'count');
+  });
+});
+
+function nameForms(overrides: Record<string, Partial<Record<'en' | 'ru' | 'el', string>>> = {}): Record<string, Record<string, string>> {
+  const never = '(?!)';
+  const ids = Object.values(CHARACTER_IDS).flat();
+  return Object.fromEntries(ids.map((id) => [id, { en: never, ru: never, el: never, ...overrides[id] }]));
+}
+
+const HECTOR_FORMS = { hector: { en: '(?<!\\p{L})Hector' } };
+
+function character(data: Dataset, id: string): Character {
+  return data.characters.find((c) => c.id === id)!;
+}
+
+describe('validateDataset: name-leak', () => {
+  it('accepts a dataset whose texts respect the name rule', () => {
+    expect(validateDataset(makeValidDataset(), 'full', { nameForms: nameForms(HECTOR_FORMS) })).toEqual([]);
+  });
+
+  it('catches a name used before the character first appears', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      achilles(d).moments[0]!.text.en = 'Quarrels with Hector';
+    });
+    const issues = validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) });
+    expectIssue(issues, 'name-leak', 'characters[achilles].moments[0].text.en');
+    expectMessage(issues, 'name-leak', 'Hector');
+  });
+
+  it('allows the name once the item book reaches the first book', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      const moment = achilles(d).moments[0]!;
+      moment.text.en = 'Quarrels with Hector';
+      moment.book = 6;
+      moment.ref = '6.121-129';
+    });
+    expectNoCode(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak');
+  });
+
+  it('allows a character to name themself in background text', () => {
+    const data = mutated((d) => {
+      const hector = character(d, 'hector');
+      hector.firstBook = 6;
+      hector.role[0]!.text.en = 'Hector, son of Priam';
+    });
+    expectNoCode(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak');
+  });
+
+  it('limits a relation note by the later of its book and both endpoints', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      d.relations[1]!.note = { en: 'Hector watches', ru: 'Смотрит', el: 'Κοιτάζει' };
+    });
+    expectIssue(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak', relation('rel-2', 1));
+    const reached = mutated((d) => {
+      character(d, 'hector').firstBook = 1;
+      d.relations[1]!.note = { en: 'Hector watches', ru: 'Смотрит', el: 'Κοιτάζει' };
+    });
+    expectNoCode(validateDataset(reached, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak');
+  });
+
+  it('checks place mentions against the mention book', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      d.places[0]!.mentions[0]!.text.en = 'Home of Hector';
+    });
+    expectIssue(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak', place('troy', 0));
+  });
+
+  it('limits book titles and summaries to the book number', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      d.books[2]!.summary.en = 'Hector is mentioned';
+      d.books[3]!.title.en = 'Hector';
+    });
+    const issues = validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) });
+    expectIssue(issues, 'name-leak', 'books[3].summary.en');
+    expectIssue(issues, 'name-leak', 'books[4].title.en');
+    const reached = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      d.books[5]!.summary.en = 'Hector is mentioned';
+    });
+    expectNoCode(validateDataset(reached, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak');
+  });
+
+  it('reports a character without a name-forms entry', () => {
+    const forms = nameForms();
+    delete forms.hector;
+    expectIssue(validateDataset(makeValidDataset(), 'full', { nameForms: forms }), 'name-leak', 'name-forms[hector]');
+  });
+
+  it('reports a pattern that does not compile', () => {
+    const forms = nameForms({ hector: { ru: '(' } });
+    expectIssue(validateDataset(makeValidDataset(), 'full', { nameForms: forms }), 'name-leak', 'name-forms[hector].ru');
+  });
+
+  it('reports an entry for an unknown character', () => {
+    const forms = { ...nameForms(), nobody: { en: 'x', ru: 'x', el: 'x' } };
+    expectIssue(validateDataset(makeValidDataset(), 'full', { nameForms: forms }), 'name-leak', 'name-forms[nobody]');
+  });
+
+  it('is skipped when no name forms are given', () => {
+    expectNoCode(validateDataset(makeValidDataset(), 'full'), 'name-leak');
   });
 });
 
@@ -970,6 +1106,229 @@ describe('validateDataset: url', () => {
       d.places[0]!.pleiades = 'https://pleiades.stoa.org/places/550595';
     });
     expectNoCode(validateDataset(data, 'partial'), 'url');
+  });
+});
+
+describe('validateDataset: books', () => {
+  const entry = (data: Fixture, book: number) => data.books[book - 1]!;
+
+  it('reports a wrong number of entries', () => {
+    const data = mutated((d) => {
+      d.books.pop();
+    });
+    expectIssue(validateDataset(data, 'full'), 'count', 'books');
+  });
+
+  it('reports a book that appears twice and the book it displaced', () => {
+    const data = mutated((d) => {
+      entry(d, 24).book = 23;
+    });
+    const issues = validateDataset(data, 'full');
+    expectIssue(issues, 'count', 'books[23]');
+    expectIssue(issues, 'count', 'books[24]');
+  });
+
+  it('reports a book number outside 1-24', () => {
+    const data = mutated((d) => {
+      entry(d, 1).book = 25;
+    });
+    expectIssue(validateDataset(data, 'partial'), 'book-range', 'books[25].book');
+  });
+
+  it.each(['en', 'ru', 'el'] as const)('reports a blank %s title and summary', (lang) => {
+    const data = mutated((d) => {
+      entry(d, 3).title[lang] = ' ';
+      entry(d, 3).summary[lang] = '';
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'l10n', 'books[3].title', lang);
+    expectIssue(issues, 'l10n', 'books[3].summary', lang);
+  });
+
+  it('reports a title without Ancient Greek', () => {
+    const data = mutated((d) => {
+      entry(d, 2).title.grc = 'Plague';
+    });
+    expectIssue(validateDataset(data, 'partial'), 'grc', 'books[2].title.grc');
+  });
+
+  it('reports text that is not NFC-normalized', () => {
+    const data = mutated((d) => {
+      entry(d, 2).summary.ru = 'Мор поражает лагерь и\u0306';
+    });
+    expectIssue(validateDataset(data, 'partial'), 'nfc', 'books[2].summary.ru');
+  });
+
+  it('reports an unknown character or place', () => {
+    const data = mutated((d) => {
+      entry(d, 4).characters = ['nobody'];
+      entry(d, 4).places = ['nowhere'];
+    });
+    const issues = validateDataset(data, 'full');
+    expectIssue(issues, 'dangling-book-link', 'books[4].characters[0]');
+    expectIssue(issues, 'dangling-book-link', 'books[4].places[0]');
+  });
+
+  it('reports a character who first appears after the book', () => {
+    const data = mutated((d) => {
+      achilles(d).firstBook = 5;
+      entry(d, 4).characters = ['achilles'];
+    });
+    expectIssue(validateDataset(data, 'full'), 'book-range', 'books[4].characters[0]');
+  });
+
+  it('reports too many characters or places', () => {
+    const data = mutated((d) => {
+      entry(d, 6).characters = Array.from({ length: 9 }, (_, i) => `character-${i}`);
+      entry(d, 6).places = Array.from({ length: 5 }, (_, i) => `place-${i}`);
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'count', 'books[6].characters');
+    expectIssue(issues, 'count', 'books[6].places');
+  });
+
+  it('reports a repeated character or place within one entry', () => {
+    const data = mutated((d) => {
+      entry(d, 6).characters = ['achilles', 'hector', 'achilles'];
+      entry(d, 6).places = ['troy', 'troy'];
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'duplicate-id', 'books[6].characters[2]');
+    expectIssue(issues, 'duplicate-id', 'books[6].places[1]');
+  });
+});
+
+describe('validateDataset: catalogue', () => {
+  const contingent = (data: Fixture, index: number) => data.catalogue.contingents[index]!;
+
+  it('accepts a catalogue stub in both modes', () => {
+    expect(validateDataset(makeValidDataset(), 'full')).toEqual([]);
+    expect(validateDataset({ catalogue: makeValidDataset().catalogue }, 'partial')).toEqual([]);
+  });
+
+  it('requires the book and the whole-catalogue ref', () => {
+    const data = mutated((d) => {
+      (d.catalogue as { book: number }).book = 3;
+      d.catalogue.ref = '2.494-700';
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'schema', 'catalogue.book');
+    expectIssue(issues, 'schema', 'catalogue.ref');
+  });
+
+  it('reports duplicate ids', () => {
+    const data = mutated((d) => {
+      contingent(d, 1).id = contingent(d, 0).id;
+    });
+    expectIssue(validateDataset(data, 'partial'), 'duplicate-id', 'catalogue.contingents');
+  });
+
+  it('requires order 1..n without gaps', () => {
+    const data = mutated((d) => {
+      contingent(d, 2).order = 4;
+    });
+    expectIssue(validateDataset(data, 'partial'), 'catalogue-order', 'people-3', 'order');
+  });
+
+  it('keeps refs inside 2.494-759, in the Catalogue book', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).ref = '2.480-502';
+      contingent(d, 1).ref = '2.503-800';
+      contingent(d, 2).ref = '3.512-520';
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'book-ref', 'people-1', 'ref');
+    expectIssue(issues, 'book-ref', 'people-2', 'ref');
+    expectIssue(issues, 'book-ref', 'people-3', 'ref');
+  });
+
+  it('rejects overlapping or out-of-order ranges', () => {
+    const data = mutated((d) => {
+      contingent(d, 1).ref = '2.500-511';
+    });
+    expectIssue(validateDataset(data, 'partial'), 'catalogue-order', 'people-2', 'ref');
+  });
+
+  it('rejects non-positive ship counts', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).ships = 0;
+    });
+    expectIssue(validateDataset(data, 'partial'), 'schema', 'people-1', 'ships');
+  });
+
+  it('keeps homes in the Aegean world', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).home.lat = 33;
+      contingent(d, 1).home.lon = 30;
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'coordinates', 'people-1', 'home.lat');
+    expectIssue(issues, 'coordinates', 'people-2', 'home.lon');
+  });
+
+  it('requires localized names with Greek', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).people.ru = '';
+      contingent(d, 1).leaders[0]!.name.grc = 'Ajax';
+      contingent(d, 2).home.name.el = '';
+    });
+    const issues = validateDataset(data, 'partial');
+    expectIssue(issues, 'l10n', 'people-1', 'people.ru');
+    expectIssue(issues, 'grc', 'people-2', 'leaders[0].name.grc');
+    expectIssue(issues, 'l10n', 'people-3', 'home.name.el');
+  });
+
+  it('requires NFC strings', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).people.en = 'Boeotians'.replace('o', 'o\u0301');
+    });
+    expectIssue(validateDataset(data, 'partial'), 'nfc', 'people-1');
+  });
+
+  it('requires https pleiades urls', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).home.pleiades = 'http://pleiades.stoa.org/places/1';
+    });
+    expectIssue(validateDataset(data, 'partial'), 'url', 'people-1', 'home.pleiades');
+  });
+
+  it('checks characterId and placeId in full mode', () => {
+    const data = mutated((d) => {
+      contingent(d, 0).leaders[0]!.characterId = 'nobody';
+      contingent(d, 1).home.placeId = 'nowhere';
+    });
+    expect(validateDataset(data, 'partial')).toEqual([]);
+    const issues = validateDataset(data, 'full');
+    expectIssue(issues, 'dangling-catalogue-link', 'people-1', 'leaders[0].characterId');
+    expectIssue(issues, 'dangling-catalogue-link', 'people-2', 'home.placeId');
+  });
+
+  it('does not allow a leader who first appears after Book 2', () => {
+    const data = mutated((d) => {
+      character(d, 'ajax').firstBook = 7;
+    });
+    expectIssue(validateDataset(data, 'full'), 'book-range', 'people-1', 'leaders[0].characterId');
+  });
+
+  it('applies the name rule at book 2', () => {
+    const data = mutated((d) => {
+      character(d, 'hector').firstBook = 6;
+      contingent(d, 0).leaders[0]!.name.en = 'Hector';
+    });
+    expectIssue(validateDataset(data, 'full', { nameForms: nameForms(HECTOR_FORMS) }), 'name-leak', 'people-1', 'leaders[0].name.en');
+  });
+
+  it.runIf(CATALOGUE_COMPLETE)('requires 29 contingents and 1186 ships once the catalogue is complete', () => {
+    const data = mutated((d) => {
+      d.catalogue.contingents.pop();
+    });
+    const issues = validateDataset(data, 'partial');
+    expectMessage(issues, 'count', '29 contingents');
+    expectMessage(issues, 'count', '1186 ships');
+  });
+
+  it.skipIf(CATALOGUE_COMPLETE)('does not check the 29 contingents and 1186 ships while the catalogue is a stub', () => {
+    expectNoCode(validateDataset(makeValidDataset(), 'partial'), 'count');
   });
 });
 

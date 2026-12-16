@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import type { Character, Lang, Meta, Place, Relation, RelationType, Source } from '../src/data/types.ts';
+import type { BookEntry, Character, Lang, Meta, Place, Relation, RelationType, Source } from '../src/data/types.ts';
 
 const dataDir = join(process.cwd(), 'data');
 
@@ -8,6 +8,7 @@ function readJson<T>(...segments: string[]): T {
   return JSON.parse(readFileSync(join(dataDir, ...segments), 'utf8')) as T;
 }
 
+export const books: BookEntry[] = readJson('books.json');
 export const characters: Character[] = readdirSync(join(dataDir, 'characters'))
   .filter((file) => file.endsWith('.json'))
   .sort()
@@ -17,7 +18,7 @@ export const places: Place[] = readJson('places.json');
 export const sources: Source[] = readJson('sources.json');
 export const meta: Meta = readJson('meta.json');
 
-export const EXPECTED_CHARACTER_COUNT = 32;
+export const EXPECTED_CHARACTER_COUNT = 44;
 export const MIN_PLACES = 35;
 export const MAX_PLACES = 45;
 export const FINISHED = 24;

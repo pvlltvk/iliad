@@ -1,0 +1,175 @@
+{
+  "id": "teucer",
+  "side": "achaean",
+  "name": {
+    "en": "Teucer",
+    "ru": "Тевкр",
+    "el": "Τεύκρος",
+    "grc": "Τεῦκρος"
+  },
+  "firstBook": 6,
+  "epithets": [
+    {
+      "book": 8,
+      "ref": "8.273",
+      "grc": "ἀμύμων",
+      "text": {
+        "en": "blameless",
+        "ru": "непорочный",
+        "el": "άμεμπτος"
+      }
+    },
+    {
+      "book": 8,
+      "ref": "8.281",
+      "grc": "Τελαμώνιε",
+      "text": {
+        "en": "son of Telamon",
+        "ru": "Теламонид",
+        "el": "γιος του Τελαμώνα"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Teucer is a son of Telamon, lord of Salamis, and a warrior of the Achaean host that sails against Troy. He fights in the same army as the great Ajax, and the Greeks know him as a man they can rely on in battle.",
+        "ru": "Тевкр — сын Теламона, владыки Саламина, и один из ахейских воинов, которые плывут под Трою. Он сражается в одном войске с великим Аяксом, и ахейцы знают его как воина, на которого можно положиться в бою.",
+        "el": "Ο Τεύκρος είναι γιος του Τελαμώνα, άρχοντα της Σαλαμίνας, και ένας από τους Αχαιούς πολεμιστές που ταξιδεύουν προς την Τροία. Πολεμά στον ίδιο στρατό με τον μεγάλο Αίαντα, και οι Αχαιοί τον γνωρίζουν ως άνδρα στον οποίο μπορούν να βασιστούν στη μάχη."
+      }
+    },
+    {
+      "book": 8,
+      "ref": "8.266-334",
+      "text": {
+        "en": "In Book 8 the poem first shows him at work. He shoots from behind the great shield of Ajax, bringing down Trojans one after another while Agamemnon urges him on. Then Hector's stone strikes him at the shoulder and breaks his bowstring, and Ajax covers him until his companions carry him back to the ships.",
+        "ru": "В восьмой песни поэма впервые показывает его в деле. Он стреляет из-за большого щита Аякса и валит троянцев одного за другим, а Агамемнон его подбадривает. Затем камень Гектора ударяет его в плечо и рвёт тетиву, и Аякс прикрывает его, пока спутники не выносят его к кораблям.",
+        "el": "Στο όγδοο βιβλίο το ποίημα τον δείχνει για πρώτη φορά στη δράση. Τοξεύει πίσω από τη μεγάλη ασπίδα του Αίαντα και ρίχνει κάτω Τρώες ο ένας μετά τον άλλο, ενώ ο Αγαμέμνονας τον ενθαρρύνει. Έπειτα μια πέτρα του Έκτορα τον χτυπά στον ώμο και σπάει τη χορδή του, και ο Αίας τον σκεπάζει, ώσπου οι σύντροφοί του τον μεταφέρουν πίσω στα πλοία."
+      }
+    },
+    {
+      "book": 15,
+      "ref": "15.458-476",
+      "text": {
+        "en": "In Book 15 Zeus turns the fight against him. He stays at Ajax's side, and when he returns to battle he fights with spear and shield as well as with his bow.",
+        "ru": "В пятнадцатой песни Зевс обращает бой против него. Он остаётся рядом с Аяксом, и когда возвращается в сражение, бьётся копьём и щитом так же, как луком.",
+        "el": "Στο δέκατο πέμπτο βιβλίο ο Δίας γυρίζει τη μάχη εναντίον του. Μένει δίπλα στον Αίαντα, και όταν επιστρέφει στη μάχη πολεμά με δόρυ και ασπίδα, όχι μόνο με τόξο."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 6,
+      "ref": "6.31",
+      "text": {
+        "en": "In the Achaean push through the Trojan ranks he kills the divine Aretaon.",
+        "ru": "В натиске ахейцев сквозь троянские ряды он убивает божественного Аретаона.",
+        "el": "Στην ορμή των Αχαιών μέσα από τις τρωικές γραμμές σκοτώνει τον θεόμοιο Αρετάονα."
+      }
+    },
+    {
+      "book": 8,
+      "ref": "8.266-279",
+      "text": {
+        "en": "Standing behind Ajax's shield, he shoots Trojan after Trojan, beginning with Orsilochus, and Agamemnon is glad to see him.",
+        "ru": "Стоя за щитом Аякса, он стреляет в троянцев одного за другим, начиная с Орсилоха, и Агамемнон радуется, глядя на него.",
+        "el": "Στέκεται πίσω από την ασπίδα του Αίαντα και τοξεύει Τρώες ο ένας μετά τον άλλο, αρχίζοντας από τον Ορσίλοχο, και ο Αγαμέμνονας χαίρεται βλέποντάς τον."
+      }
+    },
+    {
+      "book": 8,
+      "ref": "8.318-334",
+      "text": {
+        "en": "Hector's jagged stone strikes him at the shoulder as he draws, and his bowstring breaks. Ajax covers him with his shield, and two companions carry him back to the ships.",
+        "ru": "Зазубренный камень Гектора ударяет его в плечо, когда он натягивает лук, и тетива рвётся. Аякс прикрывает его щитом, и двое спутников несут его к кораблям.",
+        "el": "Μια τραχιά πέτρα του Έκτορα τον χτυπά στον ώμο τη στιγμή που τεντώνει, και η χορδή σπάει. Ο Αίας τον σκεπάζει με την ασπίδα του, και δύο σύντροφοι τον μεταφέρουν πίσω στα πλοία."
+      }
+    },
+    {
+      "book": 12,
+      "ref": "12.387-391",
+      "text": {
+        "en": "He hits Glaucus with an arrow as Glaucus rushes at the high wall and his arm is bare, and Glaucus slips back from the fighting.",
+        "ru": "Он поражает Главка стрелой, когда тот бросается на высокую стену и открывает руку, и Главк уходит из боя.",
+        "el": "Τραυματίζει τον Γλαύκο με βέλος, καθώς εκείνος ορμά στο ψηλό τείχος με γυμνό τον βραχίονα, και ο Γλαύκος αποσύρεται από τη μάχη."
+      }
+    },
+    {
+      "book": 13,
+      "ref": "13.170-177",
+      "text": {
+        "en": "He kills Imbrius, son of Mentor, with a spear thrust under the ear.",
+        "ru": "Он убивает Имбрия, сына Ментора, ударом копья под ухо.",
+        "el": "Σκοτώνει τον Ίμβριο, γιο του Μέντορα, με λόγχη κάτω από το αυτί."
+      }
+    },
+    {
+      "book": 14,
+      "ref": "14.515",
+      "text": {
+        "en": "He kills Prothoon and Periphetes.",
+        "ru": "Он низлагает Профоона и Перифета.",
+        "el": "Σκοτώνει τον Προθόωνα και τον Περιφήτη."
+      }
+    },
+    {
+      "book": 15,
+      "ref": "15.458-476",
+      "text": {
+        "en": "Zeus breaks his bowstring as he draws. Ajax tells him to put the bow aside and take up spear and shield.",
+        "ru": "Зевс рвёт его тетиву, когда он натягивает лук. Аякс велит ему отложить лук и взять копьё и щит.",
+        "el": "Ο Δίας σπάει τη χορδή του τόξου του τη στιγμή που τεντώνει. Ο Αίας του λέει να αφήσει το τόξο και να πάρει δόρυ και ασπίδα."
+      }
+    },
+    {
+      "book": 23,
+      "ref": "23.859-883",
+      "text": {
+        "en": "At Patroclus' funeral games he shoots first at the dove tied to the mast of a ship. He cuts the cord but misses the bird, and takes the half-axe as the lesser prize.",
+        "ru": "На погребальных играх в честь Патрокла он стреляет первым в голубя, привязанного к мачте корабля. Он перерезает бечёвку, но птицу не поражает, и берёт полусекиру как меньший приз.",
+        "el": "Στα επιτάφια αγωνίσματα του Πάτροκλου πρώτος τοξεύει το περιστέρι δεμένο στο κατάρτι ενός πλοίου. Κόβει το σχοινί, αλλά χάνει το πουλί, και παίρνει το ημιπέλεκκο ως μικρότερο έπαθλο."
+      }
+    }
+  ],
+  "fate": {
+    "book": 23,
+    "ref": "23.883",
+    "text": {
+      "en": "The Iliad does not follow him after the funeral games. He carries the half-axe back to the ships, and the poem says nothing more of his life or death.",
+      "ru": "После погребальных игр «Илиада» за ним не следит. Он несёт полусекиру к кораблям, и поэма больше ничего не говорит ни о его жизни, ни о смерти.",
+      "el": "Μετά τα επιτάφια αγωνίσματα η Ιλιάδα δεν τον ακολουθεί. Κουβαλά το ημιπέλεκκο πίσω στα πλοία, και το ποίημα δεν λέει τίποτε άλλο για τη ζωή ή τον θάνατό του."
+    }
+  },
+  "quotes": [
+    {
+      "book": 8,
+      "ref": "8.281-282",
+      "grc": "Τεῦκρε φίλη κεφαλή, Τελαμώνιε κοίρανε λαῶν\nβάλλʼ οὕτως, αἴ κέν τι φόως Δαναοῖσι γένηαι",
+      "en": "Teucer, man after my own heart, son of Telamon, captain among the host, shoot on, and be at once the saving of the Danaans…",
+      "ru": "Тевкр, удалая глава! предводитель мужей, Теламонид!\nТак поражай и успеешь, и светом ахейцам ты будешь,",
+      "el": "῟Ω Τεῦκρε Τελαμώνιε, γλυκέ μου πολεμάρχε,\nκαθὼς τὸ κάμνεις, τόξευε, τῶν Δαναῶν νὰ φέρνης"
+    },
+    {
+      "book": 15,
+      "ref": "15.467-470",
+      "grc": "ὢ πόποι ἦ δὴ πάγχυ μάχης ἐπὶ μήδεα κείρει\nδαίμων ἡμετέρης, ὅ τέ μοι βιὸν ἔκβαλε χειρός,\nνευρὴν δʼ ἐξέρρηξε νεόστροφον, ἣν ἐνέδησα\nπρώϊον, ὄφρʼ ἀνέχοιτο θαμὰ θρῴσκοντας ὀϊστούς.",
+      "en": "Alas, see how heaven thwarts us in all we do; it has broken my bowstring and snatched the bow from my hand, though I strung it this self-same morning that it might serve me for many an arrow.",
+      "ru": "Горе! какой-то демон ратные замыслы наши\nВсе разрушает; и лук у меня он исторгнул из длани,\nИ расторг тетиву мне, которую свежую ныне\nЯ на лук навязал, чтобы вынесла частые стрелы.",
+      "el": "Ἄ! τέλεια κάθε σόφισμα τῆς μάχης μοῦ θερίζει\nθεός, ὁποὺ μοῦ πέταξε τὸ βέλος ἀπ’ τὸ χέρι\nκαὶ μοῦ ’σπασε νεόστριφτην χορδὴν πού ’χα προσδέσει\nτώρα πρωὶ νὰ εἶναι ἀρκετὴ στ’ ἀκούραστά μου βέλη."
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/teucer.webp",
+    "title": {
+      "en": "Probably Teucer: archer from the west pediment of the Temple of Aphaia on Aegina, c. 505–500 BC (Glyptothek, Munich)",
+      "ru": "Вероятно Тевкр: лучник из западного фронтона храма Афайи на Эгине, ок. 505–500 до н. э. (Глиптотека, Мюнхен)",
+      "el": "Πιθανώς ο Τεύκρος: τοξότης από το δυτικό αέτωμα του ναού της Αφαίας στην Αίγινα, περ. 505–500 π.Χ. (Γλυπτοθήκη του Μονάχου)"
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Glyptothek Munich, Inv. 77; Source/Photographer: User:Bibi Saint-Pol, own work, 2007-02-08",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aphaia_pediment_Teukros_W-IV_Glyptothek_Munich_77.jpg"
+  }
+}

@@ -8,15 +8,9 @@
   flex: none;
 }
 
-.band--meander { --o: var(--o-meander); }
 .band--meander-saltire { --o: var(--o-meander-saltire); }
-.band--wave { --o: var(--o-wave); }
 .band--egg-dart { --o: var(--o-egg-dart); }
 .band--tongues { --o: var(--o-tongues); --band-h: 20px; mask-position: left bottom; }
-.band--palmette { --o: var(--o-palmette); --band-h: 24px; }
-.band--ivy { --o: var(--o-ivy); }
-.band--rosette { --o: var(--o-rosette); }
-.band--chequer { --o: var(--o-chequer); --band-h: 8px; }
 
 .meander {
   --o: var(--o-meander);
@@ -33,11 +27,6 @@
   --band-color: var(--glaze);
 }
 
-.band--header-chequer {
-  --band-color: var(--clay-4);
-  --band-h: 8px;
-}
-
 .band--header-key {
   --band-color: var(--clay);
   --band-h: 14px;
@@ -50,21 +39,10 @@
   margin-bottom: 1.25rem;
 }
 
-.band--hero {
-  --band-color: var(--clay-2);
-  --band-h: 18px;
-  margin: 0.6rem 0;
-}
-
 .band--hero-base {
-  --band-color: var(--clay-2);
-  --band-h: 22px;
+  --band-color: var(--clay);
+  --band-h: 24px;
   margin: 0.6rem 0 0;
-}
-
-.band--proem {
-  --band-color: var(--clay-2);
-  --band-h: 14px;
 }
 
 .book-letter {
@@ -95,6 +73,6 @@
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 1rem;
-  box-shadow: 0 0 0 2px var(--glaze), 0 0 0 3px var(--clay-2);
+  box-shadow: 0 0 0 2px var(--glaze), 0 0 0 3px var(--clay-light);
   margin-inline: 0.2rem;
 }

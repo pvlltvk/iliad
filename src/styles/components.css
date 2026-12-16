@@ -6,7 +6,7 @@
   border: 1px solid currentColor;
   border-radius: var(--radius);
   padding: 0.05rem 0.4rem;
-  color: var(--wine);
+  color: var(--red);
   vertical-align: middle;
 }
 
@@ -22,8 +22,8 @@
   color: var(--ink-muted);
   font-size: 0.9rem;
   font-style: italic;
-  border: 1px dashed var(--clay-light);
-  background: repeating-linear-gradient(135deg, transparent 0 8px, rgb(200 104 47 / 0.06) 8px 16px);
+  border: 1px dashed var(--clay-deep);
+  background: var(--slip-deep);
   padding: 0.4rem 0.75rem;
   border-radius: var(--radius);
 }
@@ -33,7 +33,7 @@
   width: 0.9rem;
   height: 0.9rem;
   flex: none;
-  background: var(--clay);
+  background: var(--clay-deep);
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 7V5a4 4 0 1 1 8 0v2h1v8H3V7zm2 0h4V5a2 2 0 1 0-4 0z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
@@ -56,7 +56,7 @@
   max-height: calc(100vh - 2rem);
   overflow-y: auto;
   border: 4px solid var(--glaze);
-  outline: 1px solid var(--clay-4);
+  outline: 1px solid var(--clay-deep);
   outline-offset: -9px;
   padding: 1.75rem 1.5rem 1.5rem;
   box-shadow: 0 12px 40px rgb(0 0 0 / 0.35);
@@ -77,11 +77,9 @@
 .book-grid button,
 .button {
   cursor: pointer;
-  background: var(--clay);
-  background-image: var(--sheen);
-  color: var(--glaze);
+  background: var(--action);
+  color: var(--slip);
   border: 1px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--clay-2);
   border-radius: var(--radius);
   padding: 0.4rem 0.3rem;
   font-family: var(--font-display);
@@ -96,21 +94,20 @@
 
 .book-grid button:hover,
 .button:hover {
-  background: var(--glaze);
-  color: var(--clay-light);
-  box-shadow: inset 0 0 0 1px var(--clay);
+  background: var(--action-hover);
+  color: var(--slip);
 }
 
 .button--wide {
   width: 100%;
   padding: 0.6rem;
-  background: var(--glaze);
-  color: var(--clay-light);
+  background: var(--red);
+  color: var(--slip);
 }
 
 .button--wide:hover {
-  background: var(--clay);
-  color: var(--glaze);
+  background: var(--glaze);
+  color: var(--slip);
 }
 
 .credits {
@@ -125,7 +122,7 @@
 }
 
 .about-review {
-  border-left: 4px double var(--glaze);
+  border-left: 4px solid var(--clay);
   padding-left: 0.75rem;
 }
 
@@ -137,18 +134,9 @@
 .about-view > h2,
 .graph-view > h2,
 .map-view > h2 {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-
-.about-view > h2::after {
-  content: '';
-  flex: 1;
-  height: 16px;
-  background-color: var(--glaze);
-  mask: var(--o-ivy) repeat-x left center / auto 100%;
-  opacity: 0.5;
+  color: var(--glaze);
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid var(--clay);
 }
 
 .badge {

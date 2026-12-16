@@ -1,0 +1,167 @@
+{
+  "id": "artemis",
+  "side": "god",
+  "name": {
+    "en": "Artemis",
+    "ru": "Артемида",
+    "el": "Άρτεμη",
+    "grc": "Ἄρτεμις"
+  },
+  "firstBook": 5,
+  "epithets": [
+    {
+      "book": 5,
+      "ref": "5.53",
+      "grc": "ἰοχέαιρα",
+      "text": {
+        "en": "the arrow-shooter",
+        "ru": "стрелолюбивая",
+        "el": "η τοξεύτρια"
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.471",
+      "grc": "ἀγροτέρη",
+      "text": {
+        "en": "huntress of the open country",
+        "ru": "полевая охотница",
+        "el": "η κυνηγός των αγρών"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Artemis is the daughter of Zeus and Leto and the sister of Apollo. She is the goddess of the hunt and of the wild country, who roams the mountains with her bow and arrows.",
+        "ru": "Артемида — дочь Зевса и Леты и сестра Аполлона. Она богиня охоты и диких мест, которая бродит по горам с луком и стрелами.",
+        "el": "Η Άρτεμη είναι κόρη του Δία και της Λητώς και αδελφή του Απόλλωνα. Είναι η θεά του κυνηγιού και των άγριων τόπων, που περιπλανιέται στα βουνά με το τόξο και τα βέλη της."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.38-41",
+      "text": {
+        "en": "In Book 20 the gods come down into the fighting. Artemis takes the Trojans' side beside her brother Apollo, and the Achaeans find the goddess of the hunt standing among their enemies.",
+        "ru": "В двадцатой песни боги вступают в битву. Артемида встаёт на сторону троянцев рядом с братом Аполлоном, и ахейцы видят богиню охоты среди своих врагов.",
+        "el": "Στο εικοστό βιβλίο οι θεοί κατεβαίνουν στη μάχη. Η Άρτεμη παίρνει το μέρος των Τρώων δίπλα στον αδελφό της Απόλλωνα, και οι Αχαιοί βλέπουν τη θεά του κυνηγιού ανάμεσα στους εχθρούς τους."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.470-512",
+      "text": {
+        "en": "Her most humiliating scene comes in Book 21. Apollo has backed away from Poseidon, and Artemis mocks him for it. Hera, angry with her, boxes her ears and takes her bow away. Artemis runs weeping to her father Zeus, who laughs and asks what happened, and she blames his wife.",
+        "ru": "Самая унизительная её сцена — в двадцать первой песни. Аполлон отступил перед Посейдоном, и Артемида высмеивает его. Гера, разгневанная на неё, бьёт её по ушам и отнимает лук. Артемида в слезах бежит к отцу Зевсу, который смеётся и спрашивает, что случилось, а она винит его жену.",
+        "el": "Η πιο ταπεινωτική της σκηνή έρχεται στο εικοστό πρώτο βιβλίο. Ο Απόλλωνας έχει υποχωρήσει μπροστά στον Ποσειδώνα, και η Άρτεμη τον κοροϊδεύει γι' αυτό. Η Ήρα, θυμωμένη μαζί της, της χτυπά τα αυτιά και της παίρνει το τόξο. Η Άρτεμη τρέχει κλαίγοντας στον πατέρα της Δία, που γελά και ρωτά τι έγινε, κι εκείνη κατηγορεί τη γυναίκα του."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 5,
+      "ref": "5.49-53",
+      "text": {
+        "en": "Menelaus kills Skamandrios, a hunter whom Artemis had taught to shoot wild game. The poem notes that the goddess who taught him could not save him that day.",
+        "ru": "Менелай убивает Скамандрия, охотника, которого Артемида научила стрелять по диким зверям. Поэма замечает, что богиня, научившая его, в тот день не смогла его спасти.",
+        "el": "Ο Μενέλαος σκοτώνει τον Σκαμάνδριο, κυνηγό που τον είχε διδάξει η Άρτεμη να ρίχνει στα άγρια ζώα. Το ποίημα σημειώνει ότι η θεά που τον δίδαξε δεν μπόρεσε να τον σώσει εκείνη τη μέρα."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.533-534",
+      "text": {
+        "en": "In Phoenix's tale of Calydon, Artemis stirs up trouble against the Aetolians because Oeneus has forgotten to give her the first-fruits from his threshing floor.",
+        "ru": "В рассказе Феникса о Калидоне Артемида насылает беду на этолийцев, потому что Ойней забыл принести ей первые плоды с гумна.",
+        "el": "Στην ιστορία του Φοίνικα για την Καλυδώνα, η Άρτεμη σπέρνει συμφορά στους Αιτωλούς, επειδή ο Οινέας ξέχασε να της προσφέρει τους πρώτους καρπούς από το αλώνι του."
+      }
+    },
+    {
+      "book": 19,
+      "ref": "19.57-60",
+      "text": {
+        "en": "Achilles, looking back on the quarrel over the captive woman, wishes that Artemis had killed her with an arrow in the ships on the day he took Lyrnessus.",
+        "ru": "Ахиллес, вспоминая ссору из-за пленницы, желает, чтобы Артемида убила её стрелой у кораблей в тот день, когда он взял Лирнесс.",
+        "el": "Ο Αχιλλέας, κοιτάζοντας πίσω στον καβγά για την αιχμάλωτη, εύχεται να την είχε σκοτώσει η Άρτεμη με βέλος στα πλοία την ημέρα που πήρε τη Λυρνησσό."
+      }
+    },
+    {
+      "book": 20,
+      "ref": "20.70-71",
+      "text": {
+        "en": "In the battle of the gods, Artemis takes her stand against Hera, and the poem calls her the sister of the Far-Shooter.",
+        "ru": "В битве богов Артемида выступает против Геры, и поэма называет её сестрой Далеко Разящего.",
+        "el": "Στη μάχη των θεών, η Άρτεμη παίρνει θέση απέναντι στην Ήρα, και το ποίημα την ονομάζει αδελφή του Μακρόβολου."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.470-476",
+      "text": {
+        "en": "Artemis scolds Apollo for running from Poseidon and asks why he carries a bow to no purpose.",
+        "ru": "Артемида укоряет Аполлона за бегство от Посейдона и спрашивает, зачем он носит лук без толку.",
+        "el": "Η Άρτεμη επιπλήττει τον Απόλλωνα που έφυγε μπροστά στον Ποσειδώνα και τον ρωτά γιατί κρατά τόξο χωρίς λόγο."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.479-496",
+      "text": {
+        "en": "Hera seizes Artemis by both wrists, takes the bow from her shoulders and boxes her ears with it. Artemis flees weeping, and her arrows scatter across the ground.",
+        "ru": "Гера хватает Артемиду за обе руки, снимает с её плеч лук и бьёт её им по ушам. Артемида убегает в слезах, и её стрелы рассыпаются по земле.",
+        "el": "Η Ήρα πιάνει την Άρτεμη και από τους δύο καρπούς, της παίρνει το τόξο από τους ώμους και της χτυπά τα αυτιά με αυτό. Η Άρτεμη φεύγει κλαίγοντας, και τα βέλη της σκορπίζουν στο έδαφος."
+      }
+    },
+    {
+      "book": 21,
+      "ref": "21.505-511",
+      "text": {
+        "en": "Artemis sits weeping on her father's knees. Zeus draws her close, laughs, and asks who has treated her so, and she answers that Hera did it.",
+        "ru": "Артемида в слезах садится на колени отцу. Зевс привлекает её к себе, смеётся и спрашивает, кто так с ней обошёлся, и она отвечает, что это сделала Гера.",
+        "el": "Η Άρτεμη κάθεται κλαίγοντας στα γόνατα του πατέρα της. Ο Δίας την τραβά κοντά του, γελά και ρωτά ποιος της το έκανε αυτό, κι εκείνη απαντά ότι το έκανε η Ήρα."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.602-609",
+      "text": {
+        "en": "In Achilles' story of Niobe, Artemis kills Niobe's daughters with her arrows, while Apollo kills her sons, because Niobe boasted of her many children against the two of Leto.",
+        "ru": "В рассказе Ахиллеса о Ниобе Артемида стрелами убивает её дочерей, а Аполлон — сыновей, потому что Ниоба хвалилась своими многочисленными детьми перед двумя детьми Леты.",
+        "el": "Στην ιστορία του Αχιλλέα για τη Νιόβη, η Άρτεμη σκοτώνει με τα βέλη της τις κόρες της, ενώ ο Απόλλωνας σκοτώνει τους γιους της, επειδή η Νιόβη καυχιόταν για τα πολλά της παιδιά απέναντι στα δύο της Λητώς."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.605-609",
+    "text": {
+      "en": "The Iliad's last word on Artemis comes in the Niobe story, where her arrows kill Niobe's daughters. The poem does not show her again after that, and what becomes of her beyond it is not said.",
+      "ru": "Последнее слово Илиады об Артемиде звучит в рассказе о Ниобе, где её стрелы убивают дочерей Ниобы. Поэма больше её не показывает, и то, что с ней станется за её пределами, не сказано.",
+      "el": "Η τελευταία αναφορά της Ιλιάδας στην Άρτεμη γίνεται στην ιστορία της Νιόβης, όπου τα βέλη της σκοτώνουν τις κόρες της Νιόβης. Το ποίημα δεν την ξαναδείχνει μετά από αυτό, και δεν λέγεται τι θα γίνει με εκείνη πέρα από αυτό."
+    }
+  },
+  "quotes": [
+    {
+      "book": 21,
+      "ref": "21.505-506",
+      "grc": "ἣ δʼ ἄρʼ Ὄλυμπον ἵκανε Διὸς ποτὶ χαλκοβατὲς δῶ,\nδακρυόεσσα δὲ πατρὸς ἐφέζετο γούνασι κούρη,",
+      "en": "Diana had now reached Jove’s bronze-floored mansion on Olympus, and sat herself down with many tears on the knees of her father",
+      "ru": "Та же взошла на Олимп, в меднозданный чертог громовержца;\nСела, слезы лия, на колени родителя дева;",
+      "el": "καὶ τούτ’ ἦλθε στὸν Ὄλυμπον στὸ δῶμα τοῦ Κρονίδη,\nκαὶ στοῦ πατρὸς τὰ γόνατα ἐκάθισε νὰ κλαίη,"
+    }
+  ],
+  "image": {
+    "book": 0,
+    "file": "images/characters/artemis.webp",
+    "title": {
+      "en": "Apollo and Artemis, tondo of an Attic red-figure cup potted by Brygos and attributed to the Briseis Painter, c. 470 BC",
+      "ru": "Аполлон и Артемида, тондо аттической краснофигурной килики, изготовленной гончаром Бриго и приписываемой Художнику Брисеиды, ок. 470 до н. э.",
+      "el": "Ο Απόλλωνας και η Άρτεμη, τονδό αττικής ερυθρόμορφης κύλικας του κεραμέα Βρύγου, που αποδίδεται στον Ζωγράφο της Βρισηίδας, περ. 470 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "Louvre, Paris, G 151; photo: Marie-Lan Nguyen (Jastrow)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apollo_Artemis_Brygos_Louvre_G151.jpg"
+  }
+}

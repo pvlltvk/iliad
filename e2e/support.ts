@@ -63,6 +63,7 @@ export function mainRoutes(firstCharacterId: string, characterCount: number, pla
       hash: `#/en/characters/${firstCharacterId}`,
       ready: (page) => expect(page.getByTestId(`profile-${firstCharacterId}`)).toBeVisible(),
     },
+    { name: 'books', hash: '#/en/books', ready: (page) => expect(page.getByTestId('books')).toBeVisible() },
     { name: 'graph', hash: '#/en/graph', ready: waitForGraph },
     { name: 'map', hash: '#/en/map', ready: (page) => waitForMap(page, placeCount) },
     {

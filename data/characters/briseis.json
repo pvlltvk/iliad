@@ -1,0 +1,150 @@
+{
+  "id": "briseis",
+  "side": "achaean",
+  "name": {
+    "en": "Briseis",
+    "ru": "Брисеида",
+    "el": "Βρισηίδα",
+    "grc": "Βρισηΐς"
+  },
+  "firstBook": 1,
+  "epithets": [
+    {
+      "book": 1,
+      "ref": "1.184",
+      "grc": "καλλιπάρῃον",
+      "text": {
+        "en": "fair-cheeked",
+        "ru": "прекрасноланитая",
+        "el": "ωραιοπάρηος"
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.689",
+      "grc": "ἠϋκόμοιο",
+      "text": {
+        "en": "fair-haired",
+        "ru": "пышноволосая",
+        "el": "ξανθόμαλλη"
+      }
+    }
+  ],
+  "role": [
+    {
+      "book": 0,
+      "text": {
+        "en": "Briseis is a captive woman from Lyrnessus, a town on the Trojan plain near Thebe. Before the poem begins, Achilles has sacked her home and taken her as his share of the war prize. From then on she belongs to the Achaean camp, not to the city she was born in.",
+        "ru": "Брисеида — пленница из Лирнесса, города на Троадской равнине близ Фив. До начала поэмы Ахиллес разорил её родину и взял её себе как свою долю военной добычи. С тех пор она принадлежит ахейскому стану, а не городу, где родилась.",
+        "el": "Η Βρισηίδα είναι αιχμάλωτη από τη Λυρνησσό, πόλη της τρωικής πεδιάδας κοντά στη Θήβη. Πριν αρχίσει το ποίημα, ο Αχιλλέας έχει πάρει την πόλη της και την κράτησε ως μερίδιο της πολεμικής λείας. Από τότε ανήκει στο αχαϊκό στρατόπεδο, όχι στην πόλη όπου γεννήθηκε."
+      }
+    },
+    {
+      "book": 1,
+      "ref": "1.182-187",
+      "text": {
+        "en": "In Book 1 Agamemnon has to give back Chryseis to her father, and he demands a replacement. He tells Achilles that he will take Briseis himself, so that everyone can see how much greater a king he is. Achilles is stung by the insult, and this quarrel is where the poem’s anger begins.",
+        "ru": "В первой песне Агамемнон должен вернуть Хрисеиду отцу и требует взамен другую. Он говорит Ахиллесу, что сам заберёт Брисеиду, чтобы все видели, насколько он выше. Ахиллес задет оскорблением, и с этой ссоры начинается гнев, которым открывается поэма.",
+        "el": "Στην πρώτη ραψωδία ο Αγαμέμνονας πρέπει να επιστρέψει τη Χρυσηίδα στον πατέρα της και ζητά αντάλλαγμα. Λέει στον Αχιλλέα ότι θα πάρει ο ίδιος τη Βρισηίδα, για να φανεί πόσο ανώτερος βασιλιάς είναι. Ο Αχιλλέας προσβάλλεται, και από αυτόν τον καβγά ξεκινά η μήνη με την οποία αρχίζει το ποίημα."
+      }
+    },
+    {
+      "book": 19,
+      "ref": "19.244-300",
+      "text": {
+        "en": "When Achilles finally gives up his anger, the Achaeans bring him gifts, and Briseis is among them, the eighth woman in the lot. Agamemnon swears that he never touched her. Then she throws herself on the body of Patroclus, whom she had seen alive when she left the tent, and mourns him as the friend who had promised she would become Achilles’ lawful wife.",
+        "ru": "Когда Ахиллес наконец отрекается от гнева, ахейцы приносят ему дары, и среди них Брисеида, восьмая из женщин. Агамемнон клянётся, что никогда до неё не дотрагивался. Затем она падает на тело Патрокла, которого оставила живым, уходя из шатра, и оплакивает друга, обещавшего, что она станет законной женой Ахиллеса.",
+        "el": "Όταν ο Αχιλλέας τελικά αφήνει τη μήνη του, οι Αχαιοί του φέρνουν δώρα, και ανάμεσά τους είναι και η Βρισηίδα, η όγδοη γυναίκα της δέσμης. Ο Αγαμέμνονας ορκίζεται ότι ποτέ δεν την άγγιξε. Ύστερα εκείνη πέφτει πάνω στο σώμα του Πάτροκλου, που το άφησε ζωντανό όταν έφευγε από τη σκηνή, και θρηνεί τον φίλο που της είχε υποσχεθεί ότι θα γίνει νόμιμη σύζυγος του Αχιλλέα."
+      }
+    }
+  ],
+  "moments": [
+    {
+      "book": 1,
+      "ref": "1.345-350",
+      "text": {
+        "en": "Ordered by Achilles to hand Briseis over, Patroclus leads her out of the hut and gives her to the heralds, who take her back to the ships. Achilles goes off alone to the shore and weeps.",
+        "ru": "По приказу Ахиллеса Патрокл выводит Брисеиду из шатра и отдаёт её глашатаям, которые уводят её к кораблям. Ахиллес уходит один на берег и плачет.",
+        "el": "Με εντολή του Αχιλλέα, ο Πάτροκλος την βγάζει από την καλύβα και την παραδίδει στους κήρυκες, που την πηγαίνουν στα πλοία. Ο Αχιλλέας φεύγει μόνος στην ακτή και κλαίει."
+      }
+    },
+    {
+      "book": 2,
+      "ref": "2.688-694",
+      "text": {
+        "en": "Achilles sulks by his ships over her. The poet recalls how he took her from Lyrnessus after storming the town and Thebe, and how he struck down the sons of Euenus there.",
+        "ru": "Ахиллес в гневе сидит у кораблей из-за неё. Поэт напоминает, как он взял её из Лирнесса, разграбив город и Фивы, и как там он сразил сыновей Евена.",
+        "el": "Ο Αχιλλέας μένει θυμωμένος στα πλοία εξαιτίας της. Ο ποιητής θυμίζει πώς την πήρε από τη Λυρνησσό, αφού κυρίευσε την πόλη και τη Θήβη, και πώς εκεί σκότωσε τους γιους του Ευήνου."
+      }
+    },
+    {
+      "book": 9,
+      "ref": "9.128-134",
+      "text": {
+        "en": "Agamemnon offers Achilles seven women of Lesbos, and Briseis too, whom he will return untouched. He swears a great oath that he never went to her bed.",
+        "ru": "Агамемнон предлагает Ахиллесу семь лесбосских женщин, а также Брисеиду, которую вернёт нетронутой. Он клянётся великой клятвой, что никогда не входил к ней на ложе.",
+        "el": "Ο Αγαμέμνονας προσφέρει στον Αχιλλέα επτά γυναίκες της Λέσβου, και τη Βρισηίδα, που θα την επιστρέψει ανέγγιχτη. Ορκίζεται με μεγάλο όρκο ότι ποτέ δεν πήγε στο κρεβάτι της."
+      }
+    },
+    {
+      "book": 19,
+      "ref": "19.244-264",
+      "text": {
+        "en": "The gifts are counted out in the assembly, and Odysseus weighs the gold. Agamemnon swears before the Achaeans that he never laid a hand on Briseis or went to her bed.",
+        "ru": "Дары пересчитывают на собрании, и Одиссей взвешивает золото. Агамемнон клянётся перед ахейцами, что никогда не прикасался к Брисеиде и не ходил к ней на ложе.",
+        "el": "Τα δώρα μετρούνται στη συνέλευση, και ο Οδυσσέας ζυγίζει τον χρυσό. Ο Αγαμέμνονας ορκίζεται μπροστά στους Αχαιούς ότι ποτέ δεν άγγιξε τη Βρισηίδα και ότι ποτέ δεν πήγε στο κρεβάτι της."
+      }
+    },
+    {
+      "book": 19,
+      "ref": "19.282-300",
+      "text": {
+        "en": "When Briseis sees the body of Patroclus, she throws herself on it and tears at her breast and face. She tells him that she had left him alive, and she mourns that she has come back to find him dead.",
+        "ru": "Когда Брисеида видит тело Патрокла, она бросается на него, рвёт грудь и лицо. Она говорит, что оставила его живым, и оплакивает то, что вернулась и нашла его мёртвым.",
+        "el": "Όταν η Βρισηίδα βλέπει το σώμα του Πάτροκλου, πέφτει πάνω του και σκίζει το στήθος και το πρόσωπό της. Του λέει ότι τον άφησε ζωντανό και θρηνεί που γύρισε και τον βρίσκει νεκρό."
+      }
+    },
+    {
+      "book": 24,
+      "ref": "24.674-676",
+      "text": {
+        "en": "On the night Priam comes to the hut to ransom Hector’s body, Briseis lies beside Achilles in the inner room while the other men sleep.",
+        "ru": "В ночь, когда Приам приходит в шатёр, чтобы выкупить тело Гектора, Брисеида лежит рядом с Ахиллесом во внутренней части шатра, пока остальные спят.",
+        "el": "Τη νύχτα που ο Πρίαμος έρχεται στην καλύβα για να λυτρώσει το σώμα του Έκτορα, η Βρισηίδα κοιμάται δίπλα στον Αχιλλέα στο εσωτερικό δωμάτιο, ενώ οι άλλοι κοιμούνται."
+      }
+    }
+  ],
+  "fate": {
+    "book": 24,
+    "ref": "24.676",
+    "text": {
+      "en": "At the end of the Iliad Briseis is still in Achilles’ hut, beside him. The poem says nothing about what becomes of her after Hector’s funeral.",
+      "ru": "В конце «Илиады» Брисеида всё ещё в шатре Ахиллеса, рядом с ним. Поэма ничего не говорит о её дальнейшей судьбе после погребения Гектора.",
+      "el": "Στο τέλος της Ιλιάδας η Βρισηίδα βρίσκεται ακόμη στην καλύβα του Αχιλλέα, δίπλα του. Το ποίημα δεν λέει τίποτε για το τι θα γίνει με εκείνη μετά την κηδεία του Έκτορα."
+    }
+  },
+  "quotes": [
+    {
+      "book": 1,
+      "ref": "1.346-347",
+      "grc": "ἐκ δʼ ἄγαγε κλισίης Βρισηΐδα καλλιπάρῃον,\nδῶκε δʼ ἄγειν· τὼ δʼ αὖτις ἴτην παρὰ νῆας Ἀχαιῶν·",
+      "en": "He brought Briseis from the tent and gave her over to the heralds, who took her with them to the ships of the Achaeans…",
+      "ru": "За руку вывел из сени прекрасноланитую деву,\nОтдал послам; и они удаляются к сеням ахейским;",
+      "el": "Καὶ ἀπ’ τὴν σκηνὴν ὁ Πάτροκλος τὴν κόρην Βρισηίδα\nἔβγαλε καὶ τὴν ἔδωκε στὰ χέρια τῶν κηρύκων,"
+    }
+  ],
+  "image": {
+    "book": 1,
+    "ref": "1.346-347",
+    "file": "images/characters/briseis.webp",
+    "title": {
+      "en": "Herald leads Briseis away from Achilles’ tent, Attic red-figure kylix (Briseis Painter), c. 485–480 BC",
+      "ru": "Глашатай уводит Брисеиду от шатра Ахиллеса, аттическая краснофигурная килика (Художник Брисеиды), ок. 485–480 до н. э.",
+      "el": "Ο κήρυκας απομακρύνει τη Βρισηίδα από την καλύβα του Αχιλλέα, αττική ερυθρόμορφη κύλικα (Ζωγράφος της Βρισηίδας), γύρω στο 485–480 π.Χ."
+    },
+    "sourceId": "wikimedia-commons",
+    "credit": "British Museum, London, 1843,1103.92 (E 76); photo: ArchaiOptix (own work)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Briseis_Painter_ARV_406_1_seated_old_man_an_man_-_Briseis_led_away_from_and_back_to_Achilles_(01).jpg"
+  }
+}

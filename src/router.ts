@@ -6,12 +6,13 @@ export type Route =
   | { view: 'profile'; lang: Lang; id: string }
   | { view: 'graph'; lang: Lang }
   | { view: 'map'; lang: Lang; place?: string }
+  | { view: 'books'; lang: Lang }
   | { view: 'about'; lang: Lang }
   | { view: 'not-found'; lang: Lang };
 
 export type Resolution = { route: Route } | { redirect: string };
 
-const SIMPLE_VIEWS = ['characters', 'graph', 'map', 'about'] as const;
+const SIMPLE_VIEWS = ['characters', 'graph', 'map', 'books', 'about'] as const;
 type SimpleView = (typeof SIMPLE_VIEWS)[number];
 
 function isSimpleView(value: string): value is SimpleView {

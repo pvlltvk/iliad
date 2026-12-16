@@ -1,39 +1,24 @@
 .profile {
   --p-bg: var(--slip);
   --p-fg: var(--glaze);
-  --p-link: var(--red);
-  --p-link-hover: var(--clay-4);
+  --p-side: var(--clay-deep);
+  --p-side-ink: var(--white);
+  --p-rule: var(--p-side);
+  --p-title: inherit;
+  --p-head: var(--glaze);
+  --p-link: var(--link);
+  --p-link-hover: var(--link-hover);
   --p-muted: var(--ink-muted);
   --p-line: var(--glaze);
-  --p-orn: var(--glaze);
   --p-chip: var(--slip-deep);
   --p-chip-fg: var(--ink-muted);
-  --p-frame: var(--glaze);
   position: relative;
-  padding: 1.8rem clamp(0.9rem, 3vw, 2rem) 2rem;
+  padding: 0 clamp(0.9rem, 3vw, 2rem) 2rem;
   background: var(--p-bg);
-  background-image: var(--sheen), var(--grain);
+  background-image: var(--grain);
   color: var(--p-fg);
-  border: 4px solid var(--p-frame);
-  box-shadow: inset 0 0 0 1px var(--clay-4), inset 0 0 0 7px var(--p-bg), inset 0 0 0 8px var(--p-line), 6px 6px 0 var(--glaze);
-}
-
-.profile::before,
-.profile::after {
-  content: '';
-  position: absolute;
-  inset-inline: 14px;
-  height: 18px;
-  background-color: var(--p-orn);
-  mask: var(--o-meander-saltire) repeat-x center / auto 100%;
-}
-
-.profile::before {
-  top: 14px;
-}
-
-.profile::after {
-  bottom: 14px;
+  border: 4px solid var(--p-rule);
+  box-shadow: 6px 6px 0 var(--glaze);
 }
 
 .profile a {
@@ -44,56 +29,34 @@
   color: var(--p-link-hover);
 }
 
-.profile--trojan {
-  --p-bg: var(--rf-black);
-  --p-fg: var(--clay-pale);
-  --p-link: var(--clay-2);
-  --p-link-hover: var(--white);
-  --p-muted: #cfb596;
-  --p-line: var(--clay);
-  --p-orn: var(--clay);
-  --p-chip: var(--glaze-soft);
-  --p-chip-fg: var(--clay-pale);
-  --p-frame: var(--rf-black);
-  background-image: var(--sheen-dark), var(--grain-light);
-  box-shadow: inset 0 0 0 1px var(--clay-4), inset 0 0 0 7px var(--p-bg), inset 0 0 0 8px var(--p-line), 6px 6px 0 var(--clay-4);
+.profile--achaean {
+  --p-side: var(--glaze);
+  --p-side-ink: var(--white);
+  --p-title: var(--clay-light);
+  --p-head: var(--glaze);
+  --p-chip: var(--slip-deep);
+  --p-chip-fg: var(--glaze);
 }
 
-.profile--trojan::before,
-.profile--trojan::after {
-  mask-image: var(--o-wave);
-  mask-size: auto 100%;
+.profile--trojan {
+  --p-side: var(--clay);
+  --p-side-ink: var(--glaze);
+  --p-head: var(--clay-deep);
+  --p-chip: var(--side-trojan-pale);
+  --p-chip-fg: var(--glaze);
 }
 
 .profile--god {
-  --p-bg: #f8f0dc;
-  --p-line: var(--ochre);
-  --p-orn: var(--ochre);
-  --p-frame: var(--ochre);
-  box-shadow: inset 0 0 0 1px var(--glaze), inset 0 0 0 7px var(--p-bg), inset 0 0 0 8px var(--p-line), 6px 6px 0 var(--glaze);
-}
-
-.profile--god::before,
-.profile--god::after {
-  mask-image: var(--o-palmette);
-  height: 24px;
-  background-color: var(--ochre);
-}
-
-.profile--god::before {
-  top: 12px;
-}
-
-.profile--god::after {
-  bottom: 12px;
+  --p-side: var(--wg);
+  --p-side-ink: var(--glaze);
+  --p-rule: var(--ochre);
+  --p-head: var(--glaze-soft);
+  --p-chip: var(--ochre-light);
+  --p-chip-fg: var(--glaze);
 }
 
 .profile > * {
   position: relative;
-}
-
-.profile > .profile__header {
-  margin-top: 1.5rem;
 }
 
 .profile > .profile__layout {
@@ -101,10 +64,15 @@
 }
 
 .profile__header {
-  margin-bottom: var(--gap);
-  border-bottom: 1px solid var(--p-line);
-  box-shadow: 0 3px 0 -1px var(--p-bg), 0 4px 0 -1px var(--p-line);
-  padding-bottom: 0.75rem;
+  margin: 0 calc(-1 * clamp(0.9rem, 3vw, 2rem)) var(--gap);
+  padding: 1rem clamp(0.9rem, 3vw, 2rem) 0.9rem;
+  background: var(--p-side);
+  color: var(--p-side-ink);
+}
+
+.profile__header a,
+.profile__header a:hover {
+  color: inherit;
 }
 
 .profile__back {
@@ -116,20 +84,22 @@
   margin: 0;
   font-variant: small-caps;
   letter-spacing: 0.08em;
-  color: var(--p-link);
-}
-
-.profile--god .profile__side {
-  color: var(--red);
 }
 
 .profile__header h1 {
   margin-bottom: 0.1rem;
 }
 
+.profile__header h1 {
+  color: var(--p-title);
+}
+
+.profile--god .profile__header {
+  border-bottom: 3px solid var(--ochre);
+}
+
 .profile__header .name-grc {
   font-size: 1.5rem;
-  color: var(--p-muted);
 }
 
 .profile__layout {
@@ -152,18 +122,15 @@
 .profile__figure {
   margin: 0 0 var(--gap);
   background: var(--glaze);
-  background-image: var(--sheen-dark), var(--grain-light);
-  border: 3px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--clay), inset 0 0 0 5px var(--glaze), inset 0 0 0 6px var(--clay-4);
+  border: 3px solid var(--clay);
   padding: 0.9rem;
-  color: var(--clay-pale);
+  color: var(--slip-deep);
   display: grid;
   justify-items: center;
   gap: 0.5rem;
 }
 
 .profile__figure .spoiler-placeholder {
-  color: var(--clay-pale);
   border-color: var(--clay);
 }
 
@@ -201,22 +168,9 @@
 }
 
 .profile-section > h2 {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-}
-
-.profile-section > h2::after {
-  content: '';
-  flex: 1;
-  height: 16px;
-  background-color: var(--p-orn);
-  mask: var(--o-ivy) repeat-x left center / auto 100%;
-  opacity: 0.65;
-}
-
-.profile-section--role > h2::after {
-  mask-image: var(--o-egg-dart);
+  color: var(--p-head);
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid var(--p-rule);
 }
 
 .profile-section--role > h2 + p:not(.spoiler-placeholder)::first-letter {
@@ -226,27 +180,11 @@
   font-size: 3.6em;
   line-height: 0.82;
   padding: 0.05em 0.1em 0 0;
-  color: var(--red);
-  text-shadow: 1px 1px 0 var(--clay-2);
-}
-
-.profile--trojan .profile-section--role > h2 + p:not(.spoiler-placeholder)::first-letter {
-  color: var(--clay-2);
-  text-shadow: 1px 1px 0 var(--glaze);
-}
-
-.profile--god .profile-section--role > h2 + p:not(.spoiler-placeholder)::first-letter {
-  color: var(--glaze);
-  text-shadow: 2px 2px 0 var(--ochre);
+  color: var(--p-head);
 }
 
 .profile .spoiler-placeholder {
   color: var(--p-muted);
-}
-
-.profile--trojan .spoiler-placeholder {
-  border-color: var(--clay);
-  background: transparent;
 }
 
 .ref {
@@ -277,48 +215,82 @@
 }
 
 .epithets .grc {
+  display: inline-block;
+  transform-origin: left center;
   font-size: 1.1rem;
   font-style: italic;
 }
 
 .moments {
+  position: relative;
+  list-style: none;
+  counter-reset: moment;
   margin: 0;
-  padding-left: 1.4rem;
+  padding: 0;
   display: grid;
-  gap: 0.6rem;
+  gap: 1rem;
 }
 
-.moments li::marker {
+.moments::before {
+  content: '';
+  position: absolute;
+  left: 0.8rem;
+  top: 0.9rem;
+  bottom: 0.9rem;
+  width: 2px;
+  background: var(--p-link);
+  transform-origin: top;
+  transform: scaleY(var(--line, 1));
+}
+
+.moments li {
+  position: relative;
+  padding-left: 2.8rem;
+  counter-increment: moment;
+}
+
+.moment__dot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.7rem;
+  height: 1.7rem;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--p-link);
+  border-radius: 50%;
+  background: var(--p-bg);
   color: var(--p-link);
   font-family: var(--font-display);
   font-weight: 600;
+  font-size: 0.85rem;
+  line-height: 1;
+  transition: transform 0.45s cubic-bezier(0.3, 1.7, 0.5, 1), opacity 0.2s ease;
+}
+
+.moment__dot::after {
+  content: counter(moment);
+}
+
+.moments--live li:not(.is-lit) .moment__dot {
+  opacity: 0;
+  transform: scale(0.2);
 }
 
 .quote {
   position: relative;
   margin: 0 0 1rem;
-  padding: 1.7rem 1.3rem 1.1rem;
+  padding: 1.1rem 1.3rem 1.1rem;
   background: var(--glaze);
-  background-image: var(--sheen-dark), var(--grain-light);
   color: var(--slip);
   border: 3px solid var(--glaze);
-  box-shadow: inset 0 0 0 1px var(--clay), inset 0 0 0 5px var(--glaze), inset 0 0 0 6px var(--clay-4);
-}
-
-.quote::before {
-  content: '';
-  position: absolute;
-  inset: 10px 14px auto;
-  height: 12px;
-  background-color: var(--clay-2);
-  mask: var(--o-rosette) repeat-x center / auto 100%;
-  opacity: 0.8;
+  border-left: 8px solid var(--clay);
 }
 
 .quote__grc {
   font-size: 1.2rem;
   font-style: italic;
-  color: var(--gold-light);
+  color: var(--clay-light);
   margin-bottom: 0.5rem;
   white-space: pre-line;
   overflow-wrap: anywhere;
@@ -333,7 +305,7 @@
 .quote footer .ref,
 .profile .quote footer .ref {
   background: var(--glaze-soft);
-  color: var(--clay-pale);
+  color: var(--slip-deep);
 }
 
 .relation__type {
@@ -351,6 +323,11 @@
   text-align: center;
   display: grid;
   justify-items: center;
+}
+
+.profile--unmet .profile__header {
+  justify-self: stretch;
+  text-align: left;
 }
 
 .profile--unmet .silhouette {

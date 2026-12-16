@@ -110,6 +110,45 @@ export interface Meta {
   assets: AssetCredit[];
 }
 
+export interface BookEntry {
+  book: number;
+  title: LocalizedName;
+  summary: L10n;
+  characters: string[];
+  places: string[];
+}
+
+export interface CatalogueLeader {
+  characterId?: string;
+  name: LocalizedName;
+}
+
+export interface CatalogueHome {
+  name: LocalizedName;
+  lat: number;
+  lon: number;
+  placeId?: string;
+  pleiades?: string;
+}
+
+export interface Contingent {
+  id: string;
+  /** 1–29, Homer's order. */
+  order: number;
+  /** Greek `2.line-line`. */
+  ref: string;
+  ships: number;
+  people: LocalizedName;
+  leaders: CatalogueLeader[];
+  home: CatalogueHome;
+}
+
+export interface Catalogue {
+  book: 2;
+  ref: string;
+  contingents: Contingent[];
+}
+
 export interface Dataset {
   characters: Character[];
   relations: Relation[];
@@ -118,5 +157,5 @@ export interface Dataset {
   meta: Meta;
 }
 
-export const SIDE_COUNTS: Record<Side, number> = { achaean: 12, trojan: 10, god: 10 };
+export const SIDE_COUNTS: Record<Side, number> = { achaean: 16, trojan: 14, god: 14 };
 export const MAX_BOOK = 24;

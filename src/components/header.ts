@@ -3,11 +3,13 @@ import { h } from '../dom.ts';
 import { band } from '../ornament.ts';
 import { t } from '../i18n.ts';
 import { LANGS, type Lang } from '../lang.ts';
+import { placeNavInk } from '../motion.ts';
 import { withLang, type Route } from '../router.ts';
 import { FINISHED, type Store } from '../state.ts';
 
 const NAV = [
   ['characters', 'nav.characters'],
+  ['books', 'nav.books'],
   ['graph', 'nav.graph'],
   ['map', 'nav.map'],
   ['about', 'nav.about'],
@@ -24,9 +26,11 @@ export function renderHeader(container: HTMLElement, route: Route, lang: Lang, s
     'nav',
     { class: 'site-nav', 'aria-label': t(lang, 'site.title') },
     NAV.map(([view, key]) =>
-      h('a', { href: `#/${lang}/${view}`, 'aria-current': isCurrent(route, view) ? 'page' : undefined }, t(lang, key)),
+      h('a', { href: `#/${lang}/${view}`, 'aria-current': isCurrent(route, view) ? 'page' : undefined, testid: `nav-${view}` }, t(lang, key)),
     ),
   );
+  const ink = h('span', { class: 'site-nav__ink', 'aria-hidden': 'true' });
+  nav.append(ink);
 
   const langSwitch = h(
     'div',
@@ -85,7 +89,7 @@ export function renderHeader(container: HTMLElement, route: Route, lang: Lang, s
 
   container.replaceChildren(
     h('div', { class: 'site-header__bar' }, brand, nav, controls),
-    band('chequer', 'band--header-chequer'),
     band('meander-saltire', 'band--header-key'),
   );
+  placeNavInk(nav, ink);
 }
