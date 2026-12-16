@@ -66,13 +66,13 @@ The schema is `src/data/types.ts`; the rules are enforced by `src/data/validate.
 - `en`: Samuel Butler 1898, Project Gutenberg #2199 (public domain)
 - `el`: Polylas, el.wikisource (public domain)
 
-**Images.** Each character has an `image` with `file` (relative to `public/`, and the file must exist), `title` (`{ en, ru, el }`), `sourceId`, `credit`, `license` and `sourceUrl`. Use public-domain or CC0 artwork where possible; CC BY is allowed with attribution (the Nestor photo is CC BY 2.5). `sourceId` must exist in `data/sources.json`.
+**Images.** Each character has an `image` with `file` (relative to `public/`, and the file must exist), `title` (`{ en, ru, el }`), `sourceId`, `credit`, `license` and `sourceUrl`. Use public-domain or CC0 artwork where possible; CC BY and CC BY-SA are allowed with attribution (Ares and Nestor are CC BY 2.5; nine others are CC BY-SA 4.0, listed in `LICENSE-content.md`). `sourceId` must exist in `data/sources.json`.
 
 **Adding a source.** Append to `data/sources.json`: `{ id, kind, title, author, license, url }`, with `kind` one of `text`, `data`, `image`, `tiles`, `font`, `geo`, `library` and a kebab-case `id`. Assets such as fonts and libraries are also listed in `data/meta.json` under `assets`; every asset kind (`font`, `tiles`, `geo`, `library`) must be credited at least once.
 
 **Greek review flag.** `data/meta.json` has `reviewed: { en, ru, el }`. While `el` is `false`, the Modern Greek text is shown with a badge saying it still awaits review by a native speaker, and the About page says so too. Set it to `true` once a native speaker has reviewed it.
 
-`npm run validate` also enforces: exactly 20 characters (8 Achaean, 6 Trojan, 6 god), unique ids, relation endpoints and place-character links pointing to real characters, place coordinates inside the Aegean area, and valid source references.
+`npm run validate` also enforces: unique ids, relation endpoints and place-character links pointing to real characters, place coordinates inside the Aegean area, and valid source references.
 
 ## Interface strings
 
@@ -107,4 +107,8 @@ Invalid input exits with code 2 and a message, as does a missing `dist/index.htm
 
 ## Credits and licences
 
-The Credits page (`#/<lang>/about`) lists every source and every image credit; the data is in `data/sources.json` and `data/meta.json`. In short: the Greek text is from Perseus (CC BY-SA 4.0); the Russian, English and Modern Greek translations are public domain; Pleiades (CC BY 3.0), the CAWM/AWMC ancient-world tiles (CC BY 4.0) and the Nestor photo (CC BY 2.5) require attribution; Natural Earth is public domain; the fonts are SIL OFL 1.1; Leaflet is BSD-2-Clause and Cytoscape.js is MIT. Character portraits are credited individually.
+The Credits page (`#/<lang>/about`) lists every source and every image credit; the data is in `data/sources.json` and `data/meta.json`.
+
+- Code (`src/`, `scripts/`, `e2e/`, configs): 0BSD, see `LICENSE`.
+- Authored content (`data/` prose and `src/i18n/` strings): CC0 1.0, see `LICENSE-content.md`.
+- Third-party material (Perseus Greek text, some images, map tiles, Pleiades, fonts, libraries) keeps its own licence; the exceptions are listed in `LICENSE-content.md` and `data/sources.json`.
