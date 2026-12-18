@@ -152,3 +152,90 @@ test('whole-fleet ship-count badges never overlap at 1280', async ({ page }) => 
     })
     .toBe(0);
 });
+
+const phones = [
+  { name: '360x740', width: 360, height: 740 },
+  { name: '844x390', width: 844, height: 390 },
+];
+
+for (const { name, width, height } of phones) {
+  test.describe(`mobile map at ${name}`, () => {
+    test.use({ viewport: { width, height } });
+
+    test('the Troy popup fits inside the map and clears the controls', async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' });
+      await page.goto('/#/en/map');
+      await waitForMap(page, places.length);
+      await page.getByTestId('map').scrollIntoViewIfNeeded();
+      const popup = await openPlacePopup(page, 'troy');
+      await expect(popup).toBeVisible();
+      await expect
+        .poll(async () =>
+          page.evaluate(() => {
+            const map = document.querySelector('[data-testid="map"]')!.getBoundingClientRect();
+            const box = document.querySelector('.leaflet-popup-content-wrapper')!.getBoundingClientRect();
+            const title = document.querySelector('.leaflet-popup-content h3')!.getBoundingClientRect();
+            const blockers = [...document.querySelectorAll('.leaflet-control-zoom, .map-compass')].map((node) => node.getBoundingClientRect());
+            const hit = blockers.some((b) => title.left < b.right && b.left < title.right && title.top < b.bottom && b.top < title.bottom);
+            const inside = box.left >= map.left && box.right <= map.right && box.top >= map.top && box.bottom <= map.bottom;
+            return { inside, hit, narrow: box.width <= map.width - 24 };
+          }),
+        )
+        .toEqual({ inside: true, hit: false, narrow: true });
+      const font = await popup.evaluate((node) => getComputedStyle(node).fontFamily);
+      expect(font).not.toMatch(/Helvetica|Arial/);
+    });
+
+    test('while the catalogue plays, the controls and the readout are both in the viewport', async ({ page }) => {
+      await page.goto('/#/en/map');
+      await waitForMap(page, places.length);
+      await page.getByTestId('catalogue-play').click();
+      const panel = page.getByTestId('catalogue-panel');
+      await expect(panel).toContainText(`1 / ${catalogue.contingents.length}`);
+      await expect
+        .poll(() =>
+          page.evaluate(() => {
+            const clearOfHeader = Math.max(0, document.querySelector('.site-header')!.getBoundingClientRect().bottom);
+            const inView = (id: string) => {
+              const r = document.querySelector(`[data-testid="${id}"]`)!.getBoundingClientRect();
+              return r.top >= (id === 'map' ? 0 : clearOfHeader) && r.bottom <= innerHeight && r.left >= 0 && r.right <= innerWidth;
+            };
+            return ['catalogue-play', 'catalogue-pause', 'catalogue-prev', 'catalogue-next', 'catalogue-all', 'catalogue-panel', 'catalogue-total', 'map'].filter((id) => !inView(id));
+          }),
+        )
+        .toEqual([]);
+    });
+
+    test('whole-fleet badges do not cover visible place labels', async ({ page }) => {
+      await page.goto('/#/en/map');
+      await waitForMap(page, places.length);
+      await page.getByTestId('catalogue-all').click();
+      await expect(page.locator('[data-testid^="catalogue-badge-"]')).toHaveCount(catalogue.contingents.length);
+      await expect
+        .poll(() =>
+          page.evaluate(() => {
+            const visible = (node: Element) => getComputedStyle(node).visibility !== 'hidden';
+            const labels = [...document.querySelectorAll('.place-marker__label')].filter(visible).map((node) => node.getBoundingClientRect());
+            const badges = [...document.querySelectorAll('[data-testid^="catalogue-badge-"]')].map((node) => node.getBoundingClientRect());
+            return badges.filter((a) => labels.some((b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom)).length;
+          }),
+        )
+        .toBe(0);
+    });
+
+    test('the tiles toggle and the markers have a hit area of at least 24 px', async ({ page }) => {
+      await page.goto('/#/en/map');
+      await waitForMap(page, places.length);
+      const toggle = await page.getByTestId('tiles-toggle').boundingBox();
+      expect(toggle!.width).toBeGreaterThanOrEqual(24);
+      expect(toggle!.height).toBeGreaterThanOrEqual(24);
+      const small = await page.locator('.leaflet-marker-icon.place-marker-icon').evaluateAll((nodes) =>
+        nodes.filter((node) => {
+          const r = node.getBoundingClientRect();
+          return r.width < 24 || r.height < 24;
+        }).length,
+      );
+      expect(small).toBe(0);
+    });
+  });
+}
