@@ -9,7 +9,6 @@ import {
   CANVAS_BACKGROUND,
   COLORS,
   EDGE_STYLE,
-  FOCUS_ASPECT_NARROW,
   FOCUS_METRICS,
   FOCUS_NARROW_METRICS,
   LINE_HEIGHT,
@@ -26,9 +25,12 @@ import {
   layoutPositions,
   leaderEnd,
   medallionUrl,
+  narrowFocusAspect,
+  wideFocusAspect,
   splitLabel,
   type Box,
   type EndMark,
+  type FocusMetrics,
   type LabelPlacement,
   type RingNode,
 } from './graphStyle.ts';
@@ -54,7 +56,8 @@ const MARK_PATH: Record<Exclude<EndMark, 'none'>, string> = {
   tee: 'M0 -7V7',
 };
 
-const NARROW_VIEWPORT = '(max-width: 640px)';
+const NARROW_VIEWPORT = '(max-width: 640px), (max-height: 500px)';
+const SHORT_VIEWPORT = '(max-height: 500px)';
 const REDUCED_MOTION = '(prefers-reduced-motion: reduce)';
 const HOVER_CAPABLE = '(hover: hover)';
 
@@ -75,7 +78,23 @@ const GREEK_EM = 0.55;
 const KIND_FONT_PX = 13;
 const GLOW_PX = 8;
 const FOCUS_RADIUS_SHARE = 0.4;
-const NARROW_RADIUS_SHARE = 0.5;
+const PHONE_RING_SHARE = 0.26;
+const PHONE_MIN_ROOM_PX = 63;
+const PHONE_SMALL_ROOM_PX = 68;
+const LANDSCAPE_ROOM_PX = 140;
+const LANDSCAPE_POLE_SLOT_PX = 64;
+const LANDSCAPE_NODE_PX = 36;
+const LANDSCAPE_SLOT_PX = 44;
+const LANDSCAPE_VERTICAL_PAD_PX = 8;
+const LANDSCAPE_RING_STEP_PX = 6;
+const PHONE_SMALL_WIDTH_PX = 350;
+const PHONE_EDGE_PAD_PX = 1;
+const PHONE_VERTICAL_PAD_PX = 16;
+const PHONE_MIN_CANVAS_PX = 320;
+const PHONE_CUE_BAND_PX = 52;
+const PHONE_LABEL_GAP_PX = 4;
+const PHONE_TEXT_PAD_PX = 2;
+const FONT_FAMILY = 'Gentium Book Plus, EB Garamond, serif';
 const PANEL_REM = 16;
 const PANEL_SHARE = 0.34;
 const PANEL_INSET_PX = 12;
@@ -125,7 +144,7 @@ function sideSample(side: Side): SVGElement {
 
 export function stylesheet(motion: boolean): StylesheetJson {
   const fade = motion ? '300ms' : '0ms';
-  const font = 'Gentium Book Plus, EB Garamond, serif';
+  const font = FONT_FAMILY;
   const textBox = {
     'text-background-color': CANVAS_BACKGROUND,
     'text-background-opacity': 0.6,
@@ -161,6 +180,10 @@ export function stylesheet(motion: boolean): StylesheetJson {
         color: COLORS.cream,
         ...textBox,
       },
+    },
+    {
+      selector: 'node.medal.phone[textWidth]',
+      style: { 'text-wrap': 'wrap', 'text-max-width': 'data(textWidth)' as never, 'text-transform': 'none' },
     },
     { selector: 'node.medal.achaean', style: { 'border-color': SIDE_RIM.achaean.color, 'border-style': SIDE_RIM.achaean.style } },
     {
@@ -330,7 +353,7 @@ function nodePatches(label: LabelPlacement, size: number, fontPx: number, glosse
   };
 }
 
-function scene(ctx: ViewContext, met: Character[], unit: number): Scene {
+function scene(ctx: ViewContext, met: Character[], unit: number, phone: boolean): Scene {
   const { dataset, lang, book } = ctx;
   const all = filterRelations(dataset.relations, dataset.characters, book);
   const metrics = RING_METRICS;
@@ -348,7 +371,7 @@ function scene(ctx: ViewContext, met: Character[], unit: number): Scene {
       group: 'nodes',
       data: { id: character.id, label: shortName(nameOf(character, lang)), image: medallionUrl(character.id), ...patch },
       position: { x: placed.x, y: placed.y },
-      classes: `medal ${character.side}`,
+      classes: `medal ${character.side}${phone ? ' phone' : ''}`,
     });
     glosses.push({
       group: 'nodes',
@@ -412,6 +435,11 @@ function publishCounts(canvas: HTMLElement, cy: Core, focused: string | null): v
     positions[node.id()] = { x: Math.round(x), y: Math.round(y) };
   });
   canvas.dataset.nodePositions = JSON.stringify(positions);
+  const zoom = cy.zoom();
+  const medals = nodes.filter('.medal');
+  const smallest = (style: string) => (medals.empty() ? '' : String(Math.round(Math.min(...medals.map((node) => node.numericStyle(style) * zoom)) * 10) / 10));
+  canvas.dataset.nameSize = smallest('font-size');
+  canvas.dataset.medallionSize = smallest('width');
 }
 
 async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boolean): Promise<() => void> {
@@ -477,7 +505,19 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
     }),
   );
 
-  const stage = h('div', { class: 'graph-stage' }, canvas, panel);
+  const cue = egoMode
+    ? h(
+        'button',
+        {
+          class: 'graph-panel-cue',
+          type: 'button',
+          testid: 'graph-panel-cue',
+          hidden: true,
+          onclick: () => panel.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' }),
+        },
+      )
+    : null;
+  const stage = h('div', { class: 'graph-stage' }, canvas, cue, panel);
   container.replaceChildren(
     h(
       'section',
@@ -493,7 +533,7 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
     ),
   );
 
-  const { default: cytoscape } = await import('cytoscape');
+  const [{ default: cytoscape }] = await Promise.all([import('cytoscape'), egoMode ? document.fonts.load(`${FOCUS_NARROW_METRICS.fontSize}px ${FONT_FAMILY}`).catch(() => []) : null]);
   if (!canvas.isConnected) return () => {};
 
   const reducedQuery = window.matchMedia(REDUCED_MOTION);
@@ -523,7 +563,7 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
   const unitFor = (zoom: number) => 1 / zoom;
 
   cy.resize();
-  const first = scene(ctx, met, 1);
+  const first = scene(ctx, met, 1, egoMode);
   let ring = first.ring;
   let frame: Viewport = egoMode ? { zoom: 1, pan: { x: width() / 2, y: height() / 2 } } : ringFrame(ring);
   ringZoom = frame.zoom;
@@ -595,30 +635,78 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
     return types;
   };
 
+  const phoneRadius = () => Math.min(PHONE_RING_SHARE * width(), width() / 2 - PHONE_EDGE_PAD_PX - FOCUS_NARROW_METRICS.node / 2 - PHONE_LABEL_GAP_PX - (width() < PHONE_SMALL_WIDTH_PX ? PHONE_SMALL_ROOM_PX : PHONE_MIN_ROOM_PX));
+  const landscape = egoMode && window.matchMedia(SHORT_VIEWPORT).matches;
+  const phoneRoom = () => landscape ? LANDSCAPE_ROOM_PX : Math.floor(width() / 2 - PHONE_EDGE_PAD_PX - phoneRadius() - FOCUS_NARROW_METRICS.node / 2 - PHONE_LABEL_GAP_PX);
+  const phoneMetrics = (reach: boolean): FocusMetrics => ({ ...FOCUS_NARROW_METRICS, labelWidth: width(), ...(landscape ? { poleSlot: LANDSCAPE_POLE_SLOT_PX, node: LANDSCAPE_NODE_PX, slot: LANDSCAPE_SLOT_PX } : { besideFirst: true }), ...(reach ? { reach: width() / 2 - PHONE_EDGE_PAD_PX } : {}) });
+  const measurer = document.createElement('canvas').getContext('2d');
+  const measure = (value: string, fontPx: number): number => {
+    if (!measurer) return value.length * fontPx * NAME_EM;
+    measurer.font = `${fontPx}px ${FONT_FAMILY}`;
+    return measurer.measureText(value).width;
+  };
+  const phoneLabel = (name: string, fontPx: number, room: number): { width: number; height: number } => {
+    const widest = Math.max(...name.split(' ').map((word) => measure(word, fontPx)));
+    const whole = measure(name, fontPx);
+    const lines = whole <= room ? 1 : Math.min(name.split(' ').length, Math.ceil(whole / room));
+    return { width: Math.ceil(widest > room ? widest : Math.min(whole, room)) + PHONE_TEXT_PAD_PX, height: lines * Math.round(fontPx * LINE_HEIGHT) + PHONE_TEXT_PAD_PX };
+  };
+
   const planFocus = (id: string): { targets: Map<string, Target>; order: string[]; viewport: Viewport; k: number } | null => {
     const centre = byId.get(id);
     if (!centre) return null;
-    const metrics = egoMode ? FOCUS_NARROW_METRICS : FOCUS_METRICS;
+    let metrics = egoMode ? phoneMetrics(false) : FOCUS_METRICS;
     const types = neighboursOf(id);
-    const widthPx = (character: Character, glossed: boolean) => estimateLabelWidth(shortName(nameOf(character, lang)), character.name.grc, metrics.fontSize, metrics.labelWidth, glossed);
-    const aspect = egoMode ? FOCUS_ASPECT_NARROW : focusAspect(width(), height());
+    const phoneLabelOf = (character: Character) => phoneLabel(shortName(nameOf(character, lang)), metrics.fontSize, phoneRoom());
+    const widthPx = (character: Character, glossed: boolean) =>
+      egoMode && !glossed
+        ? phoneLabelOf(character).width
+        : estimateLabelWidth(shortName(nameOf(character, lang)), character.name.grc, metrics.fontSize, metrics.labelWidth, glossed);
     const freeWidth = egoMode ? width() : width() - Math.min(PANEL_REM * rootFontPx(), PANEL_SHARE * width()) - PANEL_INSET_PX - PANEL_GAP_PX;
-    const radius = (egoMode ? NARROW_RADIUS_SHARE : FOCUS_RADIUS_SHARE) * Math.min(freeWidth, height());
-    const placed = focusLayout(
-      { id, labelWidth: widthPx(centre, true) },
-      [...types].flatMap(([other, type]) => {
-        const character = byId.get(other);
-        return character ? [{ id: other, type, side: character.side, labelWidth: widthPx(character, false) }] : [];
-      }),
-      aspect,
-      metrics,
-      radius,
-    );
-    const extent = symmetricExtent(layoutBounds(placed, metrics));
-    const fit = Math.min(1, (freeWidth / 2 - CANVAS_PADDING) / extent.x, (height() / 2 - CANVAS_PADDING) / extent.y);
-    const viewport: Viewport = egoMode ? { zoom: 1, pan: { x: width() / 2, y: height() / 2 } } : { zoom: ringZoom, pan: { x: width() / 2, y: height() / 2 } };
+    const radius = egoMode ? 0 : FOCUS_RADIUS_SHARE * Math.min(freeWidth, height());
+    const halfHeight = landscape ? height() / 2 - LANDSCAPE_VERTICAL_PAD_PX : (height() - PHONE_CUE_BAND_PX) / 2 - PHONE_VERTICAL_PAD_PX;
+    const aspectFor = (semiHeight: number) =>
+      !egoMode ? focusAspect(width(), height()) : landscape ? wideFocusAspect([...types.values()], semiHeight, metrics) : narrowFocusAspect([...types.values()], phoneRadius(), metrics);
+    let aspect = aspectFor(halfHeight);
+    const arrange = () =>
+      focusLayout(
+        { id, labelWidth: widthPx(centre, true) },
+        [...types].flatMap(([other, type]) => {
+          const character = byId.get(other);
+          return character ? [{ id: other, type, side: character.side, labelWidth: widthPx(character, false), ...(egoMode ? { labelHeight: phoneLabelOf(character).height } : {}) }] : [];
+        }),
+        aspect,
+        metrics,
+        radius,
+      );
+    let placed = arrange();
+    let bounds = layoutBounds(placed, metrics);
+    // A wide ring is only as tall as its pole labels allow, so shrink its semi-height until the whole ring, labels included, fits.
+    for (let semiHeight = halfHeight - metrics.node / 2; landscape && semiHeight > metrics.centre; semiHeight -= LANDSCAPE_RING_STEP_PX) {
+      aspect = aspectFor(semiHeight);
+      placed = arrange();
+      bounds = layoutBounds(placed, metrics);
+      if (symmetricExtent(bounds).y <= halfHeight && bounds.x1 - bounds.x0 <= width() - 2 * PHONE_EDGE_PAD_PX) break;
+    }
+    // A long name only needs room on its own side, so the ring slides sideways to give it that room before any label is moved off its medallion.
+    if (egoMode && bounds.x1 - bounds.x0 > width() - 2 * PHONE_EDGE_PAD_PX) {
+      metrics = phoneMetrics(true);
+      placed = arrange();
+      bounds = layoutBounds(placed, metrics);
+    }
+    const extent = symmetricExtent(bounds);
+    const fit = egoMode
+      ? Math.min(1, (width() - 2 * PHONE_EDGE_PAD_PX) / (bounds.x1 - bounds.x0), landscape ? halfHeight / extent.y : Infinity)
+      : Math.min(1, (freeWidth / 2 - CANVAS_PADDING) / extent.x, (height() / 2 - CANVAS_PADDING) / extent.y);
+    if (egoMode && !landscape) {
+      const needed = Math.ceil(2 * (extent.y * fit + PHONE_VERTICAL_PAD_PX) + PHONE_CUE_BAND_PX);
+      canvas.style.height = `${Math.max(needed, PHONE_MIN_CANVAS_PX)}px`;
+      cy.resize();
+    }
+    const panY = egoMode && !landscape ? (height() - PHONE_CUE_BAND_PX) / 2 : height() / 2;
+    const viewport: Viewport = egoMode ? { zoom: 1, pan: { x: width() / 2, y: panY } } : { zoom: ringZoom, pan: { x: width() / 2, y: panY } };
     const k = fit / viewport.zoom;
-    const shiftX = (freeWidth / 2 - width() / 2) / viewport.zoom;
+    const shiftX = egoMode ? (-(bounds.x0 + bounds.x1) / 2) * fit : (freeWidth / 2 - width() / 2) / viewport.zoom;
     const targets = new Map<string, Target>();
     for (const [nodeId, node] of placed) {
       const character = byId.get(nodeId);
@@ -626,7 +714,9 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
       const isCentre = nodeId === id;
       const size = (isCentre ? metrics.centre : metrics.node) * k;
       const label: LabelPlacement = { ...node.label, marginX: node.label.marginX * k, marginY: node.label.marginY * k };
-      targets.set(nodeId, { x: node.x * k + shiftX, y: node.y * k, size, glossed: isCentre, ...nodePatches(label, size, metrics.fontSize * k, isCentre, character.side, k) });
+      const patches = nodePatches(label, size, metrics.fontSize * k, isCentre, character.side, k);
+      patches.patch.textWidth = (isCentre ? width() - 2 * PHONE_EDGE_PAD_PX : egoMode ? phoneRoom() : metrics.labelWidth) * k;
+      targets.set(nodeId, { x: node.x * k + shiftX, y: node.y * k, size, glossed: isCentre, ...patches });
     }
     return { targets, order: [...placed.keys()], viewport, k };
   };
@@ -717,7 +807,8 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
         const relation = relationById.get(edge.id());
         const stroke = PATTERN_STROKE[EDGE_STYLE[edge.data('type') as RelationType].pattern];
         edge.data({
-          kind: relation ? t(lang, relationLabel(relation, focused as string)) : '',
+          // 20+ labels cannot sit on edges 80-190 px long at a readable size; the type stays in line style, the tap tooltip and the panel groups.
+          kind: relation && !egoMode ? t(lang, relationLabel(relation, focused as string)) : '',
           kindSize: Math.round(KIND_FONT_PX * k),
           egoWidth: stroke.width * k,
           egoDash: stroke.dash.length ? stroke.dash.map((part) => part * k) : [1],
@@ -745,7 +836,12 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
     if (!character) {
       panel.hidden = true;
       panel.replaceChildren();
+      if (cue) cue.hidden = true;
       return;
+    }
+    if (cue) {
+      cue.hidden = false;
+      cue.replaceChildren(t(lang, 'graph.focusTitle', { name: nameOf(character, lang) }), h('span', { 'aria-hidden': 'true' }, ' ↓'));
     }
     const related = filterRelations(dataset.relations, dataset.characters, book).filter(
       (relation) => active.has(relation.type) && (relation.from === character.id || relation.to === character.id),

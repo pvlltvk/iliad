@@ -264,3 +264,95 @@ test.describe('focus ring spacing', () => {
     }
   }
 });
+
+test.describe('phone readability', () => {
+  test.use({ viewport: { width: 360, height: 740 } });
+
+  test('rendered names are at least 12 px and medallions at least 36 px for a crowded focus', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    const canvas = page.getByTestId('graph-canvas');
+    for (const id of ['achilles', 'hector']) {
+      await page.getByTestId('graph-focus-select').selectOption(id);
+      await expect(canvas).toHaveAttribute('data-focus', id);
+      await expect.poll(async () => Number(await canvas.getAttribute('data-name-size'))).toBeGreaterThanOrEqual(12);
+      await expect.poll(async () => Number(await canvas.getAttribute('data-medallion-size'))).toBeGreaterThanOrEqual(36);
+    }
+  });
+
+  test('every neighbour label stays inside the canvas', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    await page.getByTestId('graph-focus-select').selectOption('hector');
+    const canvas = page.getByTestId('graph-canvas');
+    await expect(canvas).toHaveAttribute('data-focus', 'hector');
+    const box = await canvas.boundingBox();
+    const positions = JSON.parse((await canvas.getAttribute('data-node-positions')) ?? '{}') as Record<string, Point>;
+    for (const { x, y } of Object.values(positions)) {
+      expect(x).toBeGreaterThan(19);
+      expect(x).toBeLessThan((box?.width ?? 0) - 19);
+      expect(y).toBeGreaterThan(19);
+      expect(y).toBeLessThan((box?.height ?? 0) - 19);
+    }
+  });
+
+  test('the panel cue names the focused character and scrolls to the panel', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    const cue = page.getByTestId('graph-panel-cue');
+    await expect(cue).toBeVisible();
+    await expect(cue).toContainText('Connections of Achilles');
+    await page.getByTestId('graph-focus-select').selectOption('hector');
+    await expect(cue).toContainText('Connections of Hector');
+    const panel = page.getByTestId('graph-focus-panel');
+    expect((await panel.boundingBox())?.y ?? 0).toBeGreaterThan(740);
+    await cue.click();
+    await expect.poll(async () => (await panel.boundingBox())?.y ?? Infinity).toBeLessThan(400);
+  });
+
+  test('edge-filter checkboxes are at least 24 px square', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    for (const type of relationTypes()) {
+      const box = await page.getByTestId(`edge-filter-${type}`).boundingBox();
+      expect(box?.width).toBeGreaterThanOrEqual(24);
+      expect(box?.height).toBeGreaterThanOrEqual(24);
+    }
+  });
+});
+
+test.describe('phone landscape', () => {
+  test.use({ viewport: { width: 844, height: 390 } });
+
+  test('the canvas fits the viewport height and the whole focus ring is inside it', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    const canvas = page.getByTestId('graph-canvas');
+    for (const id of ['achilles', 'hector']) {
+      await page.getByTestId('graph-focus-select').selectOption(id);
+      await expect(canvas).toHaveAttribute('data-focus', id);
+      const box = await canvas.boundingBox();
+      expect(box?.height ?? Infinity).toBeLessThanOrEqual(390);
+      const incident = new Set(visibleRelations(24).flatMap((rel) => (rel.from === id ? [rel.to] : rel.to === id ? [rel.from] : [])));
+      await expect(canvas).toHaveAttribute('data-nodes', String(incident.size + 1));
+      await expect.poll(async () => Number(await canvas.getAttribute('data-name-size'))).toBeGreaterThanOrEqual(12);
+      await expect.poll(async () => Number(await canvas.getAttribute('data-medallion-size'))).toBeGreaterThanOrEqual(36);
+      const positions = JSON.parse((await canvas.getAttribute('data-node-positions')) ?? '{}') as Record<string, Point>;
+      for (const { x, y } of Object.values(positions)) {
+        expect(x).toBeGreaterThan(19);
+        expect(x).toBeLessThan((box?.width ?? 0) - 19);
+        expect(y).toBeGreaterThan(19);
+        expect(y).toBeLessThan((box?.height ?? 0) - 19);
+      }
+    }
+  });
+
+  test('the panel sits below the canvas with the cue', async ({ page }) => {
+    await page.goto('/#/en/graph');
+    await waitForGraph(page);
+    const canvasBox = await page.getByTestId('graph-canvas').boundingBox();
+    const panelBox = await page.getByTestId('graph-focus-panel').boundingBox();
+    expect(panelBox?.y ?? 0).toBeGreaterThanOrEqual((canvasBox?.y ?? 0) + (canvasBox?.height ?? 0));
+    await expect(page.getByTestId('graph-panel-cue')).toBeVisible();
+  });
+});
