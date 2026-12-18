@@ -26,5 +26,5 @@ Third-party material keeps its own licence. Per-item credits are in `data/source
 - Place data from Pleiades: [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 - Natural Earth land data: public domain.
 - Fonts EB Garamond and Gentium Book Plus (via `@fontsource`, bundled from `node_modules`): [SIL OFL 1.1](https://openfontlicense.org/open-font-license-official-text/).
-- Libraries bundled into `dist`: Leaflet ([BSD-2-Clause](https://github.com/Leaflet/Leaflet/blob/main/LICENSE)) and Cytoscape.js ([MIT](https://github.com/cytoscape/cytoscape.js/blob/unstable/LICENSE)).
+- Libraries bundled into `dist`: Leaflet ([BSD-2-Clause](https://github.com/Leaflet/Leaflet/blob/main/LICENSE)) and Cytoscape.js ([MIT](https://github.com/cytoscape/cytoscape.js/blob/unstable/LICENSE)). The licence texts of these libraries and fonts ship with the site in `public/licenses/`.
 - Quoted translations, all public domain: Samuel Butler (1898), Gnedich, Polylas.
