@@ -17,6 +17,7 @@ export interface CatalogueControls {
   next: HTMLButtonElement;
   all: HTMLButtonElement;
   panelHost: HTMLElement;
+  frame: HTMLElement;
 }
 
 type Mode = 'idle' | 'step' | 'all';
@@ -44,6 +45,8 @@ interface Box {
 }
 
 const touches = (a: Box, b: Box): boolean => a.x < b.x + b.w + 3 && b.x < a.x + a.w + 3 && a.y < b.y + b.h + 3 && b.y < a.y + a.h + 3;
+
+const COMPACT_QUERY = '(max-width: 600px), (max-height: 500px)';
 
 const prefersReducedMotion = (): boolean => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -133,6 +136,15 @@ export function mountCatalogue(L: Leaflet, map: LeafletMap, ctx: ViewContext, ca
     timer = 0;
   };
 
+  const setFleetView = (on: boolean): void => {
+    map.getContainer().classList.toggle('map--fleet', on);
+  };
+
+  const revealMap = (): void => {
+    if (!window.matchMedia(COMPACT_QUERY).matches) return;
+    controls.frame.scrollIntoView({ block: 'end', behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+  };
+
   const clearLayers = (): void => {
     layer.clearLayers();
     wake = undefined;
@@ -171,9 +183,10 @@ export function mountCatalogue(L: Leaflet, map: LeafletMap, ctx: ViewContext, ca
   const fitTo = (bounds: LatLngBounds): void => {
     const host = controls.panelHost;
     const overlay = getComputedStyle(host).position === 'absolute';
+    const banner = overlay && host.offsetWidth > map.getSize().x * 0.7;
     const options = {
-      paddingTopLeft: [overlay ? host.offsetWidth + 40 : 30, 50] as [number, number],
-      paddingBottomRight: [overlay ? 90 : 60, 30] as [number, number],
+      paddingTopLeft: [overlay && !banner ? host.offsetWidth + 40 : 30, 50] as [number, number],
+      paddingBottomRight: [overlay && !banner ? 90 : 60, banner ? host.offsetHeight + 50 : 30] as [number, number],
       maxZoom: 9,
     };
     if (prefersReducedMotion()) map.fitBounds(bounds, { ...options, animate: false });
@@ -246,6 +259,7 @@ export function mountCatalogue(L: Leaflet, map: LeafletMap, ctx: ViewContext, ca
   function goTo(i: number): void {
     stopLoop();
     mode = 'step';
+    setFleetView(false);
     index = i;
     elapsed = prefersReducedMotion() ? 0 : -FLY_LEAD_MS;
     showPanel();
@@ -284,6 +298,12 @@ export function mountCatalogue(L: Leaflet, map: LeafletMap, ctx: ViewContext, ca
     const size = map.getSize();
     const homes = plans.map((plan) => map.latLngToContainerPoint(plan.sea[0]!));
     const taken: Box[] = homes.map((p) => ({ x: p.x - SHIP_BOX.w / 2, y: p.y - SHIP_BOX.h / 2, w: SHIP_BOX.w, h: SHIP_BOX.h }));
+    const mapBox = map.getContainer().getBoundingClientRect();
+    const labels = [...map.getContainer().querySelectorAll<HTMLElement>('.place-marker__label')].filter((label) => getComputedStyle(label).visibility !== 'hidden');
+    const labelBoxes = labels.map((label) => {
+      const r = label.getBoundingClientRect();
+      return { x: r.left - mapBox.left, y: r.top - mapBox.top, w: r.width, h: r.height };
+    });
     const order = contingents.map((_, i) => i).sort((a, b) => contingents[b]!.ships - contingents[a]!.ships);
     for (const i of order) {
       const home = homes[i]!;
@@ -294,7 +314,7 @@ export function mountCatalogue(L: Leaflet, map: LeafletMap, ctx: ViewContext, ca
           const angle = -Math.PI / 2 + (2 * Math.PI * k) / steps;
           const box = { x: home.x + Math.cos(angle) * radius - BADGE.w / 2, y: home.y + Math.sin(angle) * radius - BADGE.h / 2, w: BADGE.w, h: BADGE.h };
           const inside = box.x >= 2 && box.y >= 2 && box.x + box.w <= size.x - 2 && box.y + box.h <= size.y - 2;
-          if (inside && !taken.some((other) => touches(box, other))) chosen = box;
+          if (inside && !taken.some((other) => touches(box, other)) && !labelBoxes.some((other) => touches(box, other))) chosen = box;
         }
       }
       const box = chosen ?? { x: home.x - BADGE.w / 2, y: home.y - BADGE.h - 12, w: BADGE.w, h: BADGE.h };
@@ -320,6 +340,7 @@ export function mountCatalogue(L: Leaflet, map: LeafletMap, ctx: ViewContext, ca
     stopLoop();
     clearLayers();
     mode = 'all';
+    setFleetView(true);
     showPanel();
     showFleetPanel();
     setTotal(fleetTotal);
@@ -351,13 +372,22 @@ export function mountCatalogue(L: Leaflet, map: LeafletMap, ctx: ViewContext, ca
   const hideAll = (): void => {
     clearLayers();
     mode = 'idle';
+    setFleetView(false);
     controls.panelHost.replaceChildren();
     updateControls();
   };
 
-  const on = (button: HTMLButtonElement, handler: () => void): void => button.addEventListener('click', handler, { signal: abort.signal });
+  const on = (button: HTMLButtonElement, handler: () => void, reveal = true): void =>
+    button.addEventListener(
+      'click',
+      () => {
+        handler();
+        if (reveal) revealMap();
+      },
+      { signal: abort.signal },
+    );
   on(controls.play, play);
-  on(controls.pause, pause);
+  on(controls.pause, pause, false);
   on(controls.prev, () => goTo(Math.max(0, index - 1)));
   on(controls.next, () => goTo(mode === 'step' ? Math.min(last, index + 1) : 0));
   on(controls.all, () => (mode === 'all' ? hideAll() : showAll()));
@@ -376,6 +406,7 @@ export function mountCatalogue(L: Leaflet, map: LeafletMap, ctx: ViewContext, ca
     abort.abort();
     map.off('moveend', layoutBadges);
     stopLoop();
+    setFleetView(false);
     layer.remove();
     controls.panelHost.replaceChildren();
   };

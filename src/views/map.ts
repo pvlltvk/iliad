@@ -1,4 +1,4 @@
-import type { Map as LeafletMap, Marker } from 'leaflet';
+import type { Map as LeafletMap, Marker, Popup } from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import type { ViewContext } from '../context.ts';
 import type { Catalogue, Place } from '../data/types.ts';
@@ -10,6 +10,8 @@ import { COMPASS_SVG, DEFAULT_VIEW, LAND_STYLE, MAP_BOUNDS, SHRINK_BELOW_ZOOM, T
 import { nameText, refLabel, spoilerPlaceholder, text, ui } from './shared.ts';
 
 const CATALOGUE_BOOK = 2;
+const COMPACT_QUERY = '(max-width: 600px), (max-height: 500px)';
+const POPUP_CHROME = { width: 74, height: 154 };
 const INTRO_ZOOM_OUT = 1.75;
 
 let introPlayed = false;
@@ -115,6 +117,7 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
     next: catalogueButton('next'),
     all: catalogueButton('all', { 'aria-pressed': 'false' }),
     panelHost: h('div', { class: 'map-catalogue__panel' }),
+    frame: h('div', { class: 'map-frame' }),
   };
   const catalogueBlock = h(
     'section',
@@ -154,6 +157,17 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
   const compass = h('div', { class: 'map-compass', 'aria-hidden': 'true' });
   compass.innerHTML = COMPASS_SVG;
 
+  catalogueControls.frame.append(mapElement, compass, catalogueControls.panelHost);
+  const stage = h('div', { class: 'map-stage' }, catalogueBlock, notice, catalogueControls.frame);
+
+  const syncStage = (): void => {
+    const header = document.querySelector<HTMLElement>('.site-header');
+    const style = header ? getComputedStyle(header) : undefined;
+    const stuck = header && style?.position === 'sticky' ? Math.max(0, header.offsetHeight + parseFloat(style.top)) : 0;
+    stage.style.setProperty('--map-stuck', `${stuck}px`);
+    stage.style.setProperty('--map-catalogue-h', `${catalogueBlock.offsetHeight}px`);
+  };
+
   let focus: (place: Place) => void = () => {};
   container.replaceChildren(
     h(
@@ -162,18 +176,17 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
       h('h1', {}, t(lang, 'map.title')),
       h('p', { class: 'page-intro' }, t(lang, 'map.intro')),
       legend,
-      catalogueBlock,
-      notice,
-      h('div', { class: 'map-frame' }, mapElement, compass, catalogueControls.panelHost),
+      stage,
       placeList(entries, ctx, (place) => focus(place)),
     ),
   );
 
   const L = await import('leaflet');
   if (!mapElement.isConnected) return () => {};
+  syncStage();
 
   const map: LeafletMap = L.map(mapElement, {
-    maxBounds: L.latLngBounds(MAP_BOUNDS).pad(0.2),
+    maxBounds: L.latLngBounds(MAP_BOUNDS).pad(window.matchMedia(COMPACT_QUERY).matches ? 0.5 : 0.2),
     minZoom: 4,
     maxZoom: 11,
     zoomSnap: 0.25,
@@ -220,6 +233,14 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
     else tiles.remove();
   });
 
+  const fitPopup = (popup: Popup | undefined): void => {
+    if (!popup) return;
+    const size = map.getSize();
+    popup.options.maxWidth = Math.min(300, size.x - POPUP_CHROME.width);
+    const room = size.y - POPUP_CHROME.height;
+    popup.options.maxHeight = Math.max(60, window.matchMedia(COMPACT_QUERY).matches ? Math.min(Math.round(size.y * 0.6), room) : room);
+  };
+
   const markers = new Map<string, Marker>();
   for (const entry of entries) {
     const { place, dimmed } = entry;
@@ -232,7 +253,13 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
       riseOnHover: true,
       zIndexOffset: stackOffset(place.kind),
     });
-    marker.bindPopup(() => popupContent(entry, ctx), { maxWidth: 300, className: 'place-popup-wrapper' });
+    marker.bindPopup(
+      () => {
+        fitPopup(marker.getPopup());
+        return popupContent(entry, ctx);
+      },
+      { maxWidth: 300, className: 'place-popup-wrapper', autoPanPaddingTopLeft: [12, 80], autoPanPaddingBottomRight: [12, 12] },
+    );
     marker.addTo(map);
     marker.getElement()?.setAttribute('aria-label', label);
     markers.set(place.id, marker);
@@ -324,8 +351,13 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
     markers.get(target.id)?.openPopup();
   }
 
-  const onResize = () => map.invalidateSize();
+  const onResize = () => {
+    syncStage();
+    map.invalidateSize();
+  };
   window.addEventListener('resize', onResize);
+  const stageObserver = new ResizeObserver(onResize);
+  stageObserver.observe(catalogueBlock);
 
   let disposed = false;
   let stopCatalogue = () => {};
@@ -339,6 +371,7 @@ export async function renderMap(container: HTMLElement, ctx: ViewContext, focusI
     disposed = true;
     stopCatalogue();
     window.removeEventListener('resize', onResize);
+    stageObserver.disconnect();
     map.remove();
   };
 }
