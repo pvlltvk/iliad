@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { RelationType, Side } from '../data/types.ts';
 import { stylesheet } from './graph.ts';
-import { CANVAS_BACKGROUND, COLORS, CANVAS_LIFT, EDGE_STYLE, FOCUS_ASPECT_NARROW, FOCUS_METRICS, FOCUS_NARROW_METRICS, RELATION_TYPES, RING_METRICS, bowDistance, fallbackMedallion, focusAspect, focusLayout, labelBox, layoutBounds, layoutPositions, leaderEnd, nodeBox, splitLabel, type Box, type FocusMetrics, type RingNode } from './graphStyle.ts';
+import { CANVAS_BACKGROUND, COLORS, CANVAS_LIFT, EDGE_STYLE, FOCUS_ASPECT_NARROW, FOCUS_METRICS, FOCUS_NARROW_METRICS, RELATION_TYPES, RING_METRICS, bowDistance, fallbackMedallion, focusAspect, focusLayout, labelBox, layoutBounds, layoutPositions, leaderEnd, narrowFocusAspect, nodeBox, splitLabel, wideFocusAspect, type Box, type FocusMetrics, type RingNode } from './graphStyle.ts';
 
 type Lab = [number, number, number];
 
@@ -381,5 +381,56 @@ describe('leaderEnd', () => {
     expect(leaderEnd(above)).toEqual({ x: 10, y: labelBox(above).y1 });
     const below = node(6 + 2 * 48, 'bottom');
     expect(leaderEnd(below)).toEqual({ x: 10, y: labelBox(below).y0 });
+  });
+});
+
+describe('phone focus ring', () => {
+  const types = Array.from({ length: 22 }, (_, i) => RELATION_TYPES[Math.floor(i / 4) % RELATION_TYPES.length] as RelationType);
+  const neighbours = types.map((type, i) => ({ id: `n-${i}`, type, side: 'trojan' as Side, labelWidth: 56 }));
+  const phone: FocusMetrics = { ...FOCUS_NARROW_METRICS, labelWidth: 360, besideFirst: true, reach: 179 };
+
+  it('gives the ring the requested semi-width', () => {
+    for (const rx of [74, 92]) {
+      const layout = focusLayout({ id: 'c' }, neighbours, narrowFocusAspect(types, rx, phone), phone);
+      const widest = Math.max(...[...layout.entries()].filter(([id]) => id !== 'c').map(([, node]) => Math.abs(node.x)));
+      expect(widest).toBeGreaterThanOrEqual(rx * 0.97);
+      expect(widest).toBeLessThanOrEqual(rx * 1.03);
+    }
+  });
+
+  it('keeps every neighbour at least the ring semi-width from the centre, with labels inside the reach', () => {
+    const layout = focusLayout({ id: 'c', labelWidth: 60 }, neighbours, narrowFocusAspect(types, 92, phone), phone);
+    for (const [id, node] of layout) {
+      if (id !== 'c') expect(Math.hypot(node.x, node.y)).toBeGreaterThanOrEqual(92 - 1e-6);
+      const box = labelBox(node, phone);
+      expect(Math.min(box.x0, box.x1)).toBeGreaterThanOrEqual(-179);
+      expect(Math.max(box.x0, box.x1)).toBeLessThanOrEqual(179);
+    }
+  });
+
+  it('keeps phone medallions at least 36 px and names at least 12 px', () => {
+    expect(FOCUS_NARROW_METRICS.node).toBeGreaterThanOrEqual(36);
+    expect(FOCUS_NARROW_METRICS.fontSize).toBeGreaterThanOrEqual(12);
+  });
+});
+
+describe('landscape phone focus ring', () => {
+  const types = Array.from({ length: 22 }, (_, i) => RELATION_TYPES[Math.floor(i / 4) % RELATION_TYPES.length] as RelationType);
+  const neighbours = types.map((type, i) => ({ id: `n-${i}`, type, side: 'trojan' as Side, labelWidth: 56, labelHeight: 20 }));
+  const metrics: FocusMetrics = { ...FOCUS_NARROW_METRICS, node: 36, slot: 44, labelWidth: 800, poleSlot: 64 };
+
+  it('widens as the semi-height shrinks, and is wider than tall for a short canvas', () => {
+    const tall = wideFocusAspect(types, 130, metrics);
+    const short = wideFocusAspect(types, 100, metrics);
+    expect(short).toBeGreaterThan(tall);
+    expect(tall).toBeGreaterThan(1);
+  });
+
+  it('spaces the flat top and bottom of the ring further apart than its sides', () => {
+    const layout = focusLayout({ id: 'c', labelWidth: 60 }, neighbours, wideFocusAspect(types, 110, metrics), metrics);
+    const nodes = [...layout.entries()].filter(([id]) => id !== 'c').map(([, node]) => node);
+    const top = nodes.filter((node) => node.y < -80).sort((a, b) => a.x - b.x);
+    expect(top.length).toBeGreaterThan(2);
+    for (let i = 1; i < top.length; i += 1) expect((top[i]?.x ?? 0) - (top[i - 1]?.x ?? 0)).toBeGreaterThanOrEqual(metrics.slot);
   });
 });

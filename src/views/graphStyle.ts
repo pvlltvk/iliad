@@ -104,6 +104,12 @@ export interface Metrics {
   labelWidth: number;
   labelHeight: number;
   fontSize: number;
+  /** Half-width the canvas offers; a label that would cross it is moved above or below its node. */
+  reach?: number;
+  /** Try the side of the node before stacking a label above or below it, as the tight phone ring has no room for tiers. */
+  besideFirst?: boolean;
+  /** Neighbour spacing along the flat top and bottom of a wide ring, where labels sit above and below and need more room than `slot`. */
+  poleSlot?: number;
 }
 
 export const RING_METRICS: Metrics = { node: 96, labelWidth: 190, labelHeight: 58, fontSize: 23 };
@@ -116,7 +122,7 @@ export interface FocusMetrics extends Metrics {
 
 /** Focus layout sizes, in rendered pixels; the view scales them to the current zoom. */
 export const FOCUS_METRICS: FocusMetrics = { node: 58, centre: 88, labelWidth: 112, labelHeight: 18, fontSize: 13, slot: 76, centreLabelHeight: 38 };
-export const FOCUS_NARROW_METRICS: FocusMetrics = { node: 44, centre: 70, labelWidth: 84, labelHeight: 18, fontSize: 13, slot: 52, centreLabelHeight: 38 };
+export const FOCUS_NARROW_METRICS: FocusMetrics = { node: 38, centre: 62, labelWidth: 64, labelHeight: 34, fontSize: 12.5, slot: 46, centreLabelHeight: 38 };
 
 export const LINE_HEIGHT = 1.25;
 const FOCUS_RING_GAP = 14;
@@ -262,10 +268,11 @@ function placeLabels(seats: Seat[], metrics: Metrics, placed: Box[]): Map<string
       marginY: (top ? -1 : 1) * (LABEL_GAP + tier * tierStep),
     }));
     const beside: LabelPlacement[] = [{ halign: x < 0 ? 'left' : 'right', valign: 'center', marginX: (x < 0 ? -1 : 1) * LABEL_GAP, marginY: 0 }];
-    const candidates = vertical ? [...above, ...beside] : [...beside, ...above];
+    const candidates = vertical && !metrics.besideFirst ? [...above, ...beside] : [...beside, ...above];
     const own = nodeBox({ x, y, size }, metrics);
     const fits = (label: LabelPlacement) => {
       const box = labelBox({ x, y, label, width, size, height }, metrics);
+      if (metrics.reach !== undefined && (box.x0 < -metrics.reach || box.x1 > metrics.reach)) return false;
       return !placed.some((other) => !(other.x0 === own.x0 && other.y0 === own.y0) && intersects(box, other));
     };
     const label = candidates.find(fits) ?? candidates[0];
@@ -320,15 +327,32 @@ function ellipseLengths(rx: number, ry: number): number[] {
   return lengths;
 }
 
+/** Cumulative neighbour capacity along the ellipse: arc length over the local spacing, which grows from `side` to `pole` as the tangent turns horizontal. */
+function ellipseCounts(rx: number, ry: number, side: number, pole: number): number[] {
+  const steps = 720;
+  const counts = [0];
+  for (let i = 1; i <= steps; i += 1) {
+    const t = -Math.PI / 2 + ((i - 0.5) / steps) * 2 * Math.PI;
+    const length = Math.hypot(rx * Math.sin(t), ry * Math.cos(t));
+    const horizontal = length === 0 ? 0 : Math.abs(rx * Math.sin(t)) / length;
+    counts.push((counts[i - 1] ?? 0) + length / (side + (pole - side) * horizontal));
+  }
+  return counts;
+}
+
+function ellipseCapacity(rx: number, ry: number, side: number, pole: number): number {
+  const counts = ellipseCounts(rx, ry, side, pole);
+  return ((counts[counts.length - 1] ?? 0) * 2 * Math.PI) / (counts.length - 1);
+}
+
 function ellipsePerimeter(rx: number, ry: number): number {
   const lengths = ellipseLengths(rx, ry);
   return ((lengths[lengths.length - 1] ?? 0) * 2 * Math.PI) / (lengths.length - 1);
 }
 
 /** Ellipse parameter, measured clockwise from the top, at `fraction` of the perimeter, so equal steps are equally spaced. */
-function ellipseParameter(rx: number, ry: number, fraction: number): number {
+function ellipseParameter(rx: number, ry: number, fraction: number, lengths: number[] = ellipseLengths(rx, ry)): number {
   const steps = 720;
-  const lengths = ellipseLengths(rx, ry);
   const target = fraction * (lengths[steps] ?? 1);
   const index = lengths.findIndex((length) => length >= target);
   const before = lengths[index - 1] ?? 0;
@@ -338,6 +362,41 @@ function ellipseParameter(rx: number, ry: number, fraction: number): number {
 }
 
 export const FOCUS_ASPECT_NARROW = 0.4;
+
+function focusSlotCount(types: RelationType[]): number {
+  const breaks = Math.max(new Set(types).size - 1, 0);
+  return Math.max(types.length + breaks * TYPE_GAP_SLOTS, 1);
+}
+
+/**
+ * Aspect that gives a phone-sized ring the semi-width `rx` (in layout units) with the semi-height its neighbours need at one
+ * slot each, so the ring grows downwards instead of being shrunk to fit a fixed canvas.
+ */
+export function narrowFocusAspect(types: RelationType[], rx: number, metrics: FocusMetrics): number {
+  const slots = focusSlotCount(types);
+  const clearX = (metrics.centre + metrics.node) / 2 + FOCUS_RING_GAP;
+  const clearY = clearX + metrics.centreLabelHeight + FOCUS_RING_GAP;
+  const semiWidth = Math.max(rx, clearX);
+  let semiHeight = Math.max(semiWidth, clearY);
+  for (let i = 0; i < 12; i += 1) {
+    semiHeight = Math.max(semiWidth, clearY, (slots * metrics.slot) / ellipsePerimeter(semiWidth / semiHeight, 1));
+  }
+  return semiWidth / semiHeight;
+}
+
+/** The opposite case for a short, wide canvas: the semi-height `ry` is fixed and the ring widens until every neighbour has its slot. */
+export function wideFocusAspect(types: RelationType[], ry: number, metrics: FocusMetrics): number {
+  const slots = focusSlotCount(types);
+  const pole = metrics.poleSlot ?? metrics.slot;
+  let low = Math.max((metrics.centre + metrics.node) / 2 + FOCUS_RING_GAP, 1) / ry;
+  let high = Math.max(low, 12);
+  for (let i = 0; i < 40; i += 1) {
+    const mid = (low + high) / 2;
+    if (ry * ellipseCapacity(mid, 1, metrics.slot, pole) < slots) low = mid;
+    else high = mid;
+  }
+  return high;
+}
 
 /** Ellipse aspect (width over height) for a wide canvas: slightly squarer than the canvas, so labels stay clear of the side panel. */
 export function focusAspect(width: number, height: number): number {
@@ -352,7 +411,7 @@ export function focusAspect(width: number, height: number): number {
  */
 export function focusLayout(
   centre: { id: string; labelWidth?: number },
-  neighbours: { id: string; type: RelationType; side: Side; labelWidth?: number }[],
+  neighbours: { id: string; type: RelationType; side: Side; labelWidth?: number; labelHeight?: number }[],
   aspect: number,
   metrics: FocusMetrics = FOCUS_METRICS,
   minRadius = 0,
@@ -370,14 +429,16 @@ export function focusLayout(
   const slots = Math.max(ordered.length + typeBreaks * TYPE_GAP_SLOTS, 1);
   const clearX = (metrics.centre + metrics.node) / 2 + FOCUS_RING_GAP;
   const clearY = clearX + metrics.centreLabelHeight + FOCUS_RING_GAP;
-  const scale = Math.max((slots * metrics.slot) / ellipsePerimeter(aspect, 1), clearX / aspect, clearY, minRadius / Math.min(aspect, 1));
+  const counts = metrics.poleSlot === undefined ? undefined : ellipseCounts(aspect, 1, metrics.slot, metrics.poleSlot);
+  const fill = counts ? slots / ellipseCapacity(aspect, 1, metrics.slot, metrics.poleSlot ?? metrics.slot) : (slots * metrics.slot) / ellipsePerimeter(aspect, 1);
+  const scale = Math.max(fill, clearX / aspect, clearY, minRadius / Math.min(aspect, 1));
   const widthOf = (labelWidth?: number) => Math.min(labelWidth ?? metrics.labelWidth, metrics.labelWidth);
 
   const seats: Seat[] = [];
   let slot = 0;
   ordered.forEach((neighbour, i) => {
     if (i > 0 && neighbour.type !== ordered[i - 1]?.type) slot += TYPE_GAP_SLOTS;
-    const t = ellipseParameter(aspect, 1, (slot + 0.5) / slots);
+    const t = ellipseParameter(aspect, 1, (slot + 0.5) / slots, counts);
     slot += 1;
     const nx = Math.cos(t) / aspect;
     const ny = Math.sin(t);
@@ -389,6 +450,7 @@ export function focusLayout(
       width: widthOf(neighbour.labelWidth),
       vertical: Math.abs(nx / length) <= VERTICAL_LABEL_COS,
       top: ny < 0,
+      ...(neighbour.labelHeight === undefined ? {} : { height: neighbour.labelHeight }),
     });
   });
 
