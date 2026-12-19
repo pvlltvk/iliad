@@ -176,6 +176,7 @@
 
 .map-frame {
   position: relative;
+  scroll-margin-bottom: 0.5rem;
 }
 
 .map {
@@ -514,6 +515,29 @@
   background: var(--glaze);
 }
 
+.place-popup-wrapper .leaflet-popup-content {
+  font-family: var(--font-body);
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  overscroll-behavior: contain;
+}
+
+.place-popup-wrapper .place-popup a {
+  color: var(--red);
+}
+
+.place-popup-wrapper .place-popup a:hover {
+  color: var(--glaze);
+}
+
+.place-popup-wrapper .leaflet-popup-close-button {
+  color: var(--glaze);
+}
+
+.place-popup-wrapper .leaflet-popup-close-button:hover {
+  color: var(--red);
+}
+
 .place-popup h3::after {
   content: '';
   display: block;
@@ -590,7 +614,104 @@
   font-style: italic;
 }
 
+@media (max-width: 600px), (max-height: 500px) {
+  .map-stage {
+    --map-stuck: 0px;
+    --map-catalogue-h: 6rem;
+  }
+
+  .map-catalogue {
+    position: sticky;
+    top: var(--map-stuck);
+    z-index: 1050;
+    margin-bottom: 0.5rem;
+    padding: 0.3rem 0.5rem;
+    gap: 0.3rem 0.6rem;
+  }
+
+  .map-catalogue__title {
+    font-size: 1rem;
+  }
+
+  .map-catalogue__controls {
+    gap: 0.3rem;
+  }
+
+  .map {
+    height: max(14rem, calc(100svh - var(--map-stuck) - var(--map-catalogue-h) - 1.3rem - 14px));
+  }
+
+  .map-toggle input {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .place-marker-icon {
+    display: grid;
+    place-items: center;
+    width: 24px !important;
+    height: 24px !important;
+    margin: -12px 0 0 -12px !important;
+  }
+
+  .map--fleet .place-marker__label {
+    visibility: hidden;
+  }
+
+  .map--fleet .place-marker-icon:hover .place-marker__label,
+  .map--fleet .place-marker-icon:focus-visible .place-marker__label {
+    visibility: visible;
+  }
+
+  .catalogue-panel {
+    padding: 0.3rem 0.6rem 0.4rem;
+  }
+
+  .catalogue-panel__people {
+    font-size: 1rem;
+    margin-bottom: 0.15rem;
+  }
+
+  .catalogue-panel__facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.35rem;
+    font-size: 0.85rem;
+    line-height: 1.3;
+  }
+
+  .catalogue-panel__facts dd {
+    margin-right: 0.6rem;
+  }
+
+  .catalogue-panel__total {
+    margin-top: 0.2rem;
+    padding-top: 0.15rem;
+    font-size: 0.85rem;
+  }
+
+  .certainty-chip {
+    font-size: 0.75rem;
+  }
+}
+
 @media (max-width: 600px) {
+  .map-catalogue__title {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .map-catalogue__panel {
+    left: 0.5rem;
+    right: 0.5rem;
+    bottom: 1.9rem;
+    width: auto;
+  }
+
   .catalogue-ship__body svg {
     transform: scale(1.45);
   }
@@ -604,12 +725,6 @@
     height: 44px;
     top: 0.5rem;
     right: 0.5rem;
-  }
-
-  .map-catalogue__panel {
-    position: static;
-    width: auto;
-    margin-top: 0.7rem;
   }
 
   .map-view .button {

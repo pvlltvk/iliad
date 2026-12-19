@@ -100,6 +100,7 @@
 
 .button--wide {
   width: 100%;
+  min-height: 2.75rem;
   padding: 0.6rem;
   background: var(--red);
   color: var(--slip);
@@ -108,6 +109,39 @@
 .button--wide:hover {
   background: var(--glaze);
   color: var(--slip);
+}
+
+@media (max-height: 500px) {
+  .modal-backdrop {
+    padding: 0.5rem;
+  }
+
+  .modal {
+    max-height: calc(100vh - 1rem);
+    padding: 0.9rem 1.25rem 0.9rem;
+  }
+
+  .modal .meander {
+    display: none;
+  }
+
+  .modal h2 {
+    margin-bottom: 0.2em;
+  }
+
+  .modal p {
+    margin-bottom: 0.4em;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(12, 1fr);
+    gap: 0.3rem;
+    margin: 0.5rem 0;
+  }
+
+  .book-grid button {
+    padding-block: 0.15rem;
+  }
 }
 
 .credits {
