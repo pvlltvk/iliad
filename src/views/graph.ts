@@ -92,8 +92,9 @@ const PHONE_EDGE_PAD_PX = 1;
 const PHONE_VERTICAL_PAD_PX = 16;
 const PHONE_MIN_CANVAS_PX = 320;
 const PHONE_CUE_BAND_PX = 52;
+const PHONE_MIN_FIT = 0.96;
 const PHONE_LABEL_GAP_PX = 4;
-const PHONE_TEXT_PAD_PX = 2;
+const PHONE_TEXT_PAD_PX = 4;
 const FONT_FAMILY = 'Gentium Book Plus, EB Garamond, serif';
 const PANEL_REM = 16;
 const PANEL_SHARE = 0.34;
@@ -435,6 +436,12 @@ function publishCounts(canvas: HTMLElement, cy: Core, focused: string | null): v
     positions[node.id()] = { x: Math.round(x), y: Math.round(y) };
   });
   canvas.dataset.nodePositions = JSON.stringify(positions);
+  const labels: Record<string, { x0: number; y0: number; x1: number; y1: number; size: number }> = {};
+  nodes.filter('.medal').forEach((node) => {
+    const box = node.renderedBoundingBox({ includeNodes: false, includeEdges: false, includeLabels: true, includeMainLabels: true, includeOverlays: false, includeUnderlays: false });
+    labels[node.id()] = { x0: Math.round(box.x1), y0: Math.round(box.y1), x1: Math.round(box.x2), y1: Math.round(box.y2), size: Math.round(node.renderedWidth()) };
+  });
+  canvas.dataset.labelBoxes = JSON.stringify(labels);
   const zoom = cy.zoom();
   const medals = nodes.filter('.medal');
   const smallest = (style: string) => (medals.empty() ? '' : String(Math.round(Math.min(...medals.map((node) => node.numericStyle(style) * zoom)) * 10) / 10));
@@ -658,9 +665,13 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
     let metrics = egoMode ? phoneMetrics(false) : FOCUS_METRICS;
     const types = neighboursOf(id);
     const phoneLabelOf = (character: Character) => phoneLabel(shortName(nameOf(character, lang)), metrics.fontSize, phoneRoom());
+    const centreLabelWidth = (character: Character) =>
+      Math.ceil(Math.max(measure(shortName(nameOf(character, lang)), metrics.fontSize), measure(character.name.grc, metrics.fontSize))) + PHONE_TEXT_PAD_PX;
     const widthPx = (character: Character, glossed: boolean) =>
-      egoMode && !glossed
-        ? phoneLabelOf(character).width
+      egoMode
+        ? glossed
+          ? centreLabelWidth(character)
+          : phoneLabelOf(character).width
         : estimateLabelWidth(shortName(nameOf(character, lang)), character.name.grc, metrics.fontSize, metrics.labelWidth, glossed);
     const freeWidth = egoMode ? width() : width() - Math.min(PANEL_REM * rootFontPx(), PANEL_SHARE * width()) - PANEL_INSET_PX - PANEL_GAP_PX;
     const radius = egoMode ? 0 : FOCUS_RADIUS_SHARE * Math.min(freeWidth, height());
@@ -689,7 +700,8 @@ async function mountGraph(container: HTMLElement, ctx: ViewContext, egoMode: boo
       if (symmetricExtent(bounds).y <= halfHeight && bounds.x1 - bounds.x0 <= width() - 2 * PHONE_EDGE_PAD_PX) break;
     }
     // A long name only needs room on its own side, so the ring slides sideways to give it that room before any label is moved off its medallion.
-    if (egoMode && bounds.x1 - bounds.x0 > width() - 2 * PHONE_EDGE_PAD_PX) {
+    // Overflow within PHONE_MIN_FIT is absorbed by the fit scale, since the reach pass pushes labels off their medallions when a label misses it by a pixel.
+    if (egoMode && bounds.x1 - bounds.x0 > (width() - 2 * PHONE_EDGE_PAD_PX) / PHONE_MIN_FIT) {
       metrics = phoneMetrics(true);
       placed = arrange();
       bounds = layoutBounds(placed, metrics);
