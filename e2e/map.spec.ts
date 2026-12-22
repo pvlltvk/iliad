@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import AxeBuilder from '@axe-core/playwright';
 import { test, expect } from '@playwright/test';
 import { MAX_PLACES, MIN_PLACES, character, places, visibleLinks } from './data.ts';
 import { openPlacePopup, popupCharacterLinks, presetState, waitForMap } from './support.ts';
@@ -237,5 +238,18 @@ for (const { name, width, height } of phones) {
       );
       expect(small).toBe(0);
     });
+  });
+}
+
+for (const open of [false, true]) {
+  test(`the map page has no duplicate landmarks${open ? ' with the catalogue open' : ''}`, async ({ page }) => {
+    await page.goto('/#/en/map');
+    await waitForMap(page, places.length);
+    if (open) {
+      await page.getByTestId('catalogue-next').click();
+      await expect(page.getByTestId('catalogue-panel')).toBeVisible();
+    }
+    const { violations } = await new AxeBuilder({ page }).withRules(['landmark-unique']).analyze();
+    expect(violations.map((v) => v.id)).toEqual([]);
   });
 }
