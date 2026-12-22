@@ -95,3 +95,47 @@ test.describe('phone landscape at 844x390', () => {
     expect(overflow).toBeLessThanOrEqual(0);
   });
 });
+
+test.describe('phone book selector at 360x740', () => {
+  test.use({ viewport: { width: 360, height: 740 }, hasTouch: true, isMobile: true });
+
+  const labels = {
+    en: (n: number) => `Book ${n}`,
+    ru: (n: number) => `Песнь ${n}`,
+    el: (n: number) => `Ραψωδία ${n}`,
+  };
+
+  for (const lang of ['en', 'ru', 'el'] as const) {
+    test(`the book control shows its Book N label and follows the selection in ${lang}`, async ({ page }) => {
+      await presetState(page, { book: 24, lang });
+      await page.goto(`/#/${lang}/characters`);
+      await expect(page.getByTestId('book-current')).toBeVisible();
+      await expect(page.getByTestId('book-current')).toHaveText(labels[lang](24));
+      await expect(page.getByTestId('book-chip')).toBeVisible();
+      await page.getByTestId('book-select').selectOption('5');
+      await expect(page.getByTestId('book-current')).toHaveText(labels[lang](5));
+      const header = await page.locator('.site-header').boundingBox();
+      expect(header?.height).toBeLessThanOrEqual(100);
+      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      expect(overflow).toBeLessThanOrEqual(1);
+    });
+  }
+});
+
+test.describe('phone nav at 320x640', () => {
+  test.use({ viewport: { width: 320, height: 640 }, hasTouch: true, isMobile: true });
+
+  for (const lang of ['en', 'ru', 'el'] as const) {
+    test(`every nav link fits inside the header in ${lang}`, async ({ page }) => {
+      await presetState(page, { book: 24, lang });
+      await page.goto(`/#/${lang}/characters`);
+      await expect(page.getByTestId('nav-about')).toBeVisible();
+      const header = await page.locator('.site-header').boundingBox();
+      for (const id of ['nav-characters', 'nav-books', 'nav-graph', 'nav-map', 'nav-about']) {
+        const box = await page.getByTestId(id).boundingBox();
+        expect(box?.x, id).toBeGreaterThanOrEqual(0);
+        expect((box?.x ?? 0) + (box?.width ?? 0), id).toBeLessThanOrEqual((header?.x ?? 0) + (header?.width ?? 0));
+      }
+    });
+  }
+});

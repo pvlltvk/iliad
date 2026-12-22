@@ -408,6 +408,20 @@ describe('phone focus ring', () => {
     }
   });
 
+  it('stretches the ring until a wide centre label sits right under its medallion', () => {
+    const few: RelationType[] = ['enemy', 'enemy', 'friend', 'friend', 'friend', 'friend'];
+    const six = few.map((type, i) => ({ id: `n-${i}`, type, side: 'achaean' as Side, labelWidth: 50, labelHeight: 18 }));
+    const layout = focusLayout({ id: 'c', labelWidth: 110 }, six, narrowFocusAspect(few, 74, phone), phone);
+    const centre = layout.get('c');
+    expect(centre?.label).toMatchObject({ halign: 'center', valign: 'bottom', marginY: 6 });
+    const box = centre ? labelBox(centre, phone) : undefined;
+    for (const [id, node] of layout) {
+      const other = nodeBox(node, phone);
+      if (id === 'c' || !box) continue;
+      expect(box.x0 < other.x1 && other.x0 < box.x1 && box.y0 < other.y1 && other.y0 < box.y1).toBe(false);
+    }
+  });
+
   it('keeps phone medallions at least 36 px and names at least 12 px', () => {
     expect(FOCUS_NARROW_METRICS.node).toBeGreaterThanOrEqual(36);
     expect(FOCUS_NARROW_METRICS.fontSize).toBeGreaterThanOrEqual(12);
