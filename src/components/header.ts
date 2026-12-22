@@ -76,6 +76,7 @@ export function renderHeader(container: HTMLElement, route: Route, lang: Lang, s
           h('span', {}, t(lang, 'book.progress')),
           select,
           h('span', { class: 'book-chip', lang: 'grc', 'aria-hidden': 'true', testid: 'book-chip' }, bookLetter(book)),
+          h('span', { class: 'book-select__current', 'aria-hidden': 'true', testid: 'book-current' }, bookLabel(lang, book)),
         ),
     langSwitch,
   );

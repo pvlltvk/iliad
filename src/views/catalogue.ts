@@ -75,8 +75,8 @@ export function mountCatalogue(L: Leaflet, map: LeafletMap, ctx: ViewContext, ca
   const body = h('div', { class: 'catalogue-panel__body' });
   const totalValue = h('strong', { testid: 'catalogue-total' }, '0');
   const panel = h(
-    'section',
-    { class: 'catalogue-panel', testid: 'catalogue-panel', 'aria-label': t(lang, 'catalogue.title') },
+    'div',
+    { class: 'catalogue-panel', testid: 'catalogue-panel' },
     heading,
     body,
     h('p', { class: 'catalogue-panel__total' }, `${t(lang, 'catalogue.total')}: `, totalValue, ` / ${fleetTotal}`),
