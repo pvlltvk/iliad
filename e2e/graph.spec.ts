@@ -356,3 +356,31 @@ test.describe('phone landscape', () => {
     await expect(page.getByTestId('graph-panel-cue')).toBeVisible();
   });
 });
+
+test.describe('phone label placement', () => {
+  test.use({ viewport: { width: 360, height: 740 } });
+
+  test('Russian neighbour labels sit beside their own medallion and inside the canvas', async ({ page }) => {
+    await page.goto('/#/ru/graph');
+    await waitForGraph(page);
+    const canvas = page.getByTestId('graph-canvas');
+    await expect(canvas).toHaveAttribute('data-focus', 'achilles');
+    await expect.poll(async () => Object.keys(JSON.parse((await canvas.getAttribute('data-label-boxes')) ?? '{}')).length).toBeGreaterThan(10);
+    await page.waitForTimeout(1500);
+    const box = await canvas.boundingBox();
+    const positions = JSON.parse((await canvas.getAttribute('data-node-positions')) ?? '{}') as Record<string, Point>;
+    const labels = JSON.parse((await canvas.getAttribute('data-label-boxes')) ?? '{}') as Record<string, { x0: number; y0: number; x1: number; y1: number; size: number }>;
+    expect(Object.keys(labels)).toContain('ajax');
+    for (const [id, label] of Object.entries(labels)) {
+      const { x, y } = positionOf(positions, id);
+      const half = label.size / 2;
+      const gapX = Math.max(label.x0 - (x + half), x - half - label.x1, 0);
+      const gapY = Math.max(label.y0 - (y + half), y - half - label.y1, 0);
+      expect(Math.hypot(gapX, gapY), `${id} label is next to its medallion`).toBeLessThanOrEqual(12);
+      expect(label.x0, id).toBeGreaterThanOrEqual(0);
+      expect(label.x1, id).toBeLessThanOrEqual(box?.width ?? 0);
+      expect(label.y0, id).toBeGreaterThanOrEqual(0);
+      expect(label.y1, id).toBeLessThanOrEqual(box?.height ?? 0);
+    }
+  });
+});

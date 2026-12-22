@@ -106,7 +106,7 @@ export interface Metrics {
   fontSize: number;
   /** Half-width the canvas offers; a label that would cross it is moved above or below its node. */
   reach?: number;
-  /** Try the side of the node before stacking a label above or below it, as the tight phone ring has no room for tiers. */
+  /** Try the side of the node before stacking a label above or below it, as the tight phone ring has no room for tiers; the focus ring grows taller instead until the centre label sits right under its node. */
   besideFirst?: boolean;
   /** Neighbour spacing along the flat top and bottom of a wide ring, where labels sit above and below and need more room than `slot`. */
   poleSlot?: number;
@@ -128,6 +128,8 @@ export const LINE_HEIGHT = 1.25;
 const FOCUS_RING_GAP = 14;
 
 const LABEL_GAP = 6;
+const MAX_STRETCH = 1.5;
+const STRETCH_STEP = 0.02;
 const MAX_TIERS = 7;
 const GROUP_GAP_DEGREES = 8;
 const VERTICAL_LABEL_COS = 0.5;
@@ -434,30 +436,44 @@ export function focusLayout(
   const scale = Math.max(fill, clearX / aspect, clearY, minRadius / Math.min(aspect, 1));
   const widthOf = (labelWidth?: number) => Math.min(labelWidth ?? metrics.labelWidth, metrics.labelWidth);
 
-  const seats: Seat[] = [];
-  let slot = 0;
-  ordered.forEach((neighbour, i) => {
-    if (i > 0 && neighbour.type !== ordered[i - 1]?.type) slot += TYPE_GAP_SLOTS;
-    const t = ellipseParameter(aspect, 1, (slot + 0.5) / slots, counts);
-    slot += 1;
-    const nx = Math.cos(t) / aspect;
-    const ny = Math.sin(t);
-    const length = Math.hypot(nx, ny);
-    seats.push({
-      id: neighbour.id,
-      x: scale * aspect * Math.cos(t),
-      y: scale * Math.sin(t),
-      width: widthOf(neighbour.labelWidth),
-      vertical: Math.abs(nx / length) <= VERTICAL_LABEL_COS,
-      top: ny < 0,
-      ...(neighbour.labelHeight === undefined ? {} : { height: neighbour.labelHeight }),
+  const arrange = (stretch: number): Map<string, RingNode> => {
+    const seats: Seat[] = [];
+    let slot = 0;
+    ordered.forEach((neighbour, i) => {
+      if (i > 0 && neighbour.type !== ordered[i - 1]?.type) slot += TYPE_GAP_SLOTS;
+      const t = ellipseParameter(aspect, 1, (slot + 0.5) / slots, counts);
+      slot += 1;
+      const nx = Math.cos(t) / aspect;
+      const ny = Math.sin(t);
+      const length = Math.hypot(nx, ny);
+      seats.push({
+        id: neighbour.id,
+        x: scale * aspect * Math.cos(t),
+        y: scale * stretch * Math.sin(t),
+        width: widthOf(neighbour.labelWidth),
+        vertical: Math.abs(nx / length) <= VERTICAL_LABEL_COS,
+        top: ny < 0,
+        ...(neighbour.labelHeight === undefined ? {} : { height: neighbour.labelHeight }),
+      });
     });
-  });
 
-  const centreSeat: Seat = { id: centre.id, x: 0, y: 0, width: widthOf(centre.labelWidth), vertical: true, top: false, size: metrics.centre, height: metrics.centreLabelHeight };
-  const placed = [nodeBox(centreSeat, metrics), ...seats.map((seat) => nodeBox(seat, metrics))];
-  const centred = placeLabels([centreSeat], metrics, placed);
-  return new Map([...centred, ...placeLabels(seats, metrics, placed)]);
+    const centreSeat: Seat = { id: centre.id, x: 0, y: 0, width: widthOf(centre.labelWidth), vertical: true, top: false, size: metrics.centre, height: metrics.centreLabelHeight };
+    const placed = [nodeBox(centreSeat, metrics), ...seats.map((seat) => nodeBox(seat, metrics))];
+    const centred = placeLabels([centreSeat], metrics, placed);
+    return new Map([...centred, ...placeLabels(seats, metrics, placed)]);
+  };
+
+  let stretch = 1;
+  let layout = arrange(stretch);
+  const detached = (map: Map<string, RingNode>) => {
+    const label = map.get(centre.id)?.label;
+    return label !== undefined && label.halign === 'center' && Math.abs(label.marginY) > LABEL_GAP;
+  };
+  while (metrics.besideFirst && detached(layout) && stretch < MAX_STRETCH) {
+    stretch += STRETCH_STEP;
+    layout = arrange(stretch);
+  }
+  return layout;
 }
 
 export interface TextPlacement {
